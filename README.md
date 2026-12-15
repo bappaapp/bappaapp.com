@@ -66,7 +66,13 @@ Everything an admin changes is written to `audit_log` (`GET /admin/v1/audit`).
 
 ## App design
 
-The look lives in [apps/mobile/lib/src/ui](apps/mobile/lib/src/ui): `theme.dart` holds the palette (saffron, marigold, kumkum, maroon on cream; plum and night in dark mode), gradients and component styles, and `widgets.dart` the shared pieces (mandala motif, gradient panels and headers, entrance animation, the 108-bead mala ring). Screens use these rather than their own colours.
+The look is built on the logo ([logo.png](logo.png)) and its orange, `#FF5722`. It lives in [apps/mobile/lib/src/ui](apps/mobile/lib/src/ui):
+- `theme.dart` holds the palette: the logo orange with gold as its one accent, warm whites by day and warm charcoal by night. It also holds the gradients and component styles.
+- `widgets.dart` holds the shared pieces: `BrandMark` (the logo on a white tile), the mandala motif, gradient panels and headers, the entrance animation and the 108-bead mala ring.
+
+Screens use these rather than their own colours.
+
+**Icons**: the Android launcher icon (adaptive and legacy), the splash logo, the web icons and the favicon are all made from `logo.png`. If the logo changes, regenerate them all.
 
 Fonts are bundled so Indic text looks the same everywhere and offline: Mukta for the interface (Latin + Devanagari) and Tiro Devanagari Marathi for headings and lyrics. Both are under the SIL Open Font License (`apps/mobile/assets/fonts/OFL-*.txt`). Other scripts (Tamil, Telugu, ...) fall back to the system font until their Noto fonts are added.
 

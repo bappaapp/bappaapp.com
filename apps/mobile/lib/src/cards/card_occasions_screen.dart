@@ -33,7 +33,7 @@ class _CardOccasionsScreenState extends State<CardOccasionsScreen> {
               _kind == 'invite' ? 'card.invitations' : 'card.greetings',
             ),
             subtitle: app.t('card.choose_occasion'),
-            gradient: _kind == 'invite' ? Gradients.sunrise : Gradients.violet,
+            gradient: _kind == 'invite' ? Gradients.sunrise : Gradients.gold,
             bottom: Row(
               children: [
                 for (final k in const ['greeting', 'invite'])
@@ -69,7 +69,6 @@ class _CardOccasionsScreenState extends State<CardOccasionsScreen> {
                       index: i,
                       child: _OccasionTile(
                         occasion: occasions[i],
-                        design: catalog.designsFor(occasions[i]).firstOrNull,
                         onTap: () => Navigator.of(context).push(
                           MaterialPageRoute(
                             builder: (_) =>
@@ -88,30 +87,21 @@ class _CardOccasionsScreenState extends State<CardOccasionsScreen> {
 
 /// A tile with the occasion's motif on its first design's colours.
 class _OccasionTile extends StatelessWidget {
-  const _OccasionTile({
-    required this.occasion,
-    required this.design,
-    required this.onTap,
-  });
+  const _OccasionTile({required this.occasion, required this.onTap});
 
   final CardOccasion occasion;
-  final CardDesign? design;
   final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
-    final d = design;
-    final primary = Color(
-      d?.color('primary', fallback: 0xFFC2410C) ?? 0xFFC2410C,
-    );
-    final accent = Color(
-      d?.color('accent', fallback: 0xFFF59E0B) ?? 0xFFF59E0B,
-    );
-    final bg = Color(
-      d?.color('background', fallback: 0xFFFFF7E8) ?? 0xFFFFF7E8,
-    );
-    final ink = Color(d?.color('text', fallback: 0xFF2B1A12) ?? 0xFF2B1A12);
+    // Tiles wear the app's colours, not a card design's, so the grid is calm
+    // and on brand; the designs show up in the editor.
+    final scheme = Theme.of(context).colorScheme;
+    const primary = Palette.brand;
+    const accent = Palette.marigold;
+    final bg = scheme.surfaceContainerLowest;
+    final ink = scheme.onSurface;
     final motif = switch (occasion.motif) {
       'diya' => Diya(size: 76, body: primary, rim: accent),
       'kalash' => Kalash(size: 80, body: primary, band: accent),
@@ -125,10 +115,10 @@ class _OccasionTile extends StatelessWidget {
         decoration: BoxDecoration(
           color: bg,
           borderRadius: BorderRadius.circular(24),
-          border: Border.all(color: accent.withValues(alpha: 0.6), width: 1.5),
+          border: Border.all(color: scheme.outlineVariant),
           boxShadow: [
             BoxShadow(
-              color: primary.withValues(alpha: 0.18),
+              color: primary.withValues(alpha: 0.12),
               blurRadius: 16,
               offset: const Offset(0, 6),
             ),

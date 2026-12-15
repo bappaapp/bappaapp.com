@@ -39,32 +39,7 @@ class LanguageScreen extends StatelessWidget {
                       FadeSlideIn(
                         child: Column(
                           children: [
-                            Container(
-                              width: 96,
-                              height: 96,
-                              alignment: Alignment.center,
-                              decoration: BoxDecoration(
-                                shape: BoxShape.circle,
-                                gradient: Gradients.sunrise,
-                                boxShadow: [
-                                  BoxShadow(
-                                    color: Palette.marigold.withValues(
-                                      alpha: 0.5,
-                                    ),
-                                    blurRadius: 40,
-                                  ),
-                                ],
-                              ),
-                              child: const Text(
-                                'ॐ',
-                                style: TextStyle(
-                                  fontFamily: displayFont,
-                                  fontSize: 52,
-                                  height: 1.2,
-                                  color: Colors.white,
-                                ),
-                              ),
-                            ),
+                            const BrandMark(size: 96),
                             const SizedBox(height: 28),
                             // The prompt in every language, because none is chosen yet.
                             const Text(

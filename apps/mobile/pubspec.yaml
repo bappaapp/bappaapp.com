@@ -28,6 +28,8 @@ flutter:
 
   # Bundled so Indic text looks the same on every phone and offline (NFR-4).
   # Both under the SIL Open Font License; see assets/fonts/OFL-*.txt.
+  assets:
+    - assets/brand/logo.png
   fonts:
     - family: Mukta
       fonts:

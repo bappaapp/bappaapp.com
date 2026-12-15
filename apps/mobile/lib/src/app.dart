@@ -20,8 +20,7 @@ class BappaApp extends StatelessWidget {
         builder: (context, _) => MaterialApp(
           title: state.t('app.name'),
           debugShowCheckedModeBanner: false,
-          theme: buildTheme(Brightness.light),
-          darkTheme: buildTheme(Brightness.dark),
+          theme: buildTheme(),
           builder: (context, child) => PhoneFrame(child: child!),
           home: !state.ready
               ? const Scaffold(body: Center(child: CircularProgressIndicator()))

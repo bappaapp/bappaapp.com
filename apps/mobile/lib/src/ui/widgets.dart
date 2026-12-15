@@ -6,6 +6,40 @@ import 'theme.dart';
 
 /// A lotus mandala: rings of petals around a centre, drawn in thin lines.
 /// Used as a quiet decoration behind headers.
+/// The BappaApp logo on a white rounded tile, as on the app icon. Looks the
+/// same in light and dark mode.
+class BrandMark extends StatelessWidget {
+  const BrandMark({super.key, this.size = 44, this.glow = true});
+
+  final double size;
+  final bool glow;
+
+  static const asset = 'assets/brand/logo.png';
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: size,
+      height: size,
+      padding: EdgeInsets.all(size * 0.17),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(size * 0.28),
+        boxShadow: glow
+            ? [
+                BoxShadow(
+                  color: Palette.brand.withValues(alpha: 0.35),
+                  blurRadius: size * 0.35,
+                  offset: Offset(0, size * 0.06),
+                ),
+              ]
+            : null,
+      ),
+      child: Image.asset(asset, fit: BoxFit.contain, semanticLabel: 'BappaApp'),
+    );
+  }
+}
+
 class Mandala extends StatelessWidget {
   const Mandala({
     super.key,

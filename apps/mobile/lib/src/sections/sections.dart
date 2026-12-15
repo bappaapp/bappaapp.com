@@ -199,7 +199,7 @@ class CreateShortcutsSection extends StatelessWidget {
   static const _gradients = {
     'biodata': Gradients.rose,
     'invite': Gradients.sunrise,
-    'greeting': Gradients.violet,
+    'greeting': Gradients.gold,
   };
 
   void _open(BuildContext context, AppState app, String item) {

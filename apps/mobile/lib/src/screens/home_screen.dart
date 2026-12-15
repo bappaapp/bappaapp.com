@@ -63,32 +63,7 @@ class _Greeting extends StatelessWidget {
       padding: EdgeInsets.fromLTRB(20, top + 12, 12, 4),
       child: Row(
         children: [
-          Container(
-            width: 44,
-            height: 44,
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              gradient: const LinearGradient(
-                colors: [Color(0xFFFFB300), Color(0xFFD84315)],
-              ),
-              boxShadow: [
-                BoxShadow(
-                  color: const Color(0xFFF57C00).withValues(alpha: 0.4),
-                  blurRadius: 12,
-                ),
-              ],
-            ),
-            child: const Text(
-              'ॐ',
-              style: TextStyle(
-                fontFamily: 'Tiro',
-                fontSize: 24,
-                color: Colors.white,
-                height: 1.2,
-              ),
-            ),
-          ),
+          const BrandMark(size: 44),
           const SizedBox(width: 12),
           Expanded(
             child: Column(

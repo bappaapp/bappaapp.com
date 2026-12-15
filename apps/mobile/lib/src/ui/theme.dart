@@ -1,32 +1,35 @@
 import 'package:material_ui/material_ui.dart';
 
-/// BappaApp's palette: the colours of a temple at dusk. Saffron and marigold
-/// for warmth, kumkum and maroon for depth, sandal and cream for paper.
+/// BappaApp's palette, built on the logo's orange (#FF5722). Gold is the
+/// one accent beside it; surfaces are clean warm whites by day and warm
+/// charcoal by night, so the orange always leads.
 abstract final class Palette {
-  static const saffron = Color(0xFFF57C00);
-  static const marigold = Color(0xFFFFB300);
-  static const kumkum = Color(0xFFD84315);
-  static const maroon = Color(0xFF7B1E3A);
-  static const plum = Color(0xFF3A0D2A);
-  static const night = Color(0xFF170B12);
-  static const sandal = Color(0xFFF6E7D3);
-  static const cream = Color(0xFFFFF8EF);
-  static const ink = Color(0xFF2B1A12);
+  /// The logo colour.
+  static const brand = Color(0xFFFF5722);
+  static const saffron = brand;
+  static const marigold = Color(0xFFFFB020);
+  static const kumkum = Color(0xFFE64A19);
+  static const maroon = Color(0xFFA8300E);
+  static const plum = Color(0xFF2A1D17);
+  static const night = Color(0xFF110D0B);
+  static const sandal = Color(0xFFF7ECE6);
+  static const cream = Color(0xFFFFFBF8);
+  static const ink = Color(0xFF1F1410);
 }
 
 abstract final class Gradients {
-  /// Morning sky: marigold into saffron into kumkum.
+  /// The brand gradient: a lighter orange into the logo orange.
   static const sunrise = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    colors: [Palette.marigold, Palette.saffron, Palette.kumkum],
+    colors: [Color(0xFFFF8A4C), Palette.brand, Palette.kumkum],
   );
 
-  /// Evening aarti: kumkum into maroon into plum.
+  /// Deeper: the logo orange into burnt orange into charcoal.
   static const dusk = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    colors: [Palette.kumkum, Palette.maroon, Palette.plum],
+    colors: [Palette.brand, Palette.maroon, Palette.plum],
   );
 
   /// Night sky for full-screen moments such as jap.
@@ -39,13 +42,13 @@ abstract final class Gradients {
   static const rose = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    colors: [Color(0xFFEC407A), Palette.maroon],
+    colors: [Color(0xFFFF6F61), Color(0xFFC2185B)],
   );
 
-  static const violet = LinearGradient(
+  static const gold = LinearGradient(
     begin: Alignment.topLeft,
     end: Alignment.bottomRight,
-    colors: [Color(0xFF9575CD), Color(0xFF4527A0)],
+    colors: [Color(0xFFFFB020), Color(0xFFE65100)],
   );
 
   static const teal = LinearGradient(
@@ -56,7 +59,7 @@ abstract final class Gradients {
 
   /// A gradient picked steadily from [key], so each item keeps its colour.
   static LinearGradient forKey(String key) {
-    const all = [sunrise, dusk, rose, violet, teal];
+    const all = [sunrise, dusk, rose, gold, teal];
     return all[key.codeUnits.fold(0, (a, b) => a + b) % all.length];
   }
 }
@@ -66,30 +69,46 @@ abstract final class Gradients {
 const uiFont = 'Mukta';
 const displayFont = 'Tiro';
 
-ThemeData buildTheme(Brightness brightness) {
-  final dark = brightness == Brightness.dark;
-  final scheme =
-      ColorScheme.fromSeed(
-        seedColor: Palette.saffron,
-        brightness: brightness,
-      ).copyWith(
-        primary: dark ? Palette.marigold : Palette.kumkum,
-        secondary: dark ? const Color(0xFFFFCC80) : Palette.maroon,
-        surface: dark ? Palette.night : Palette.cream,
-        surfaceContainerLowest: dark ? const Color(0xFF120910) : Colors.white,
-        surfaceContainerLow: dark ? const Color(0xFF22121B) : Colors.white,
-        surfaceContainer: dark
-            ? const Color(0xFF2A1722)
-            : const Color(0xFFFBEFE0),
-        surfaceContainerHigh: dark ? const Color(0xFF331D29) : Palette.sandal,
-        surfaceContainerHighest: dark
-            ? const Color(0xFF3D2331)
-            : const Color(0xFFEFDCC4),
-      );
+/// BappaApp's one theme: the logo orange on warm white, like the logo
+/// itself. Deliberately light only, so every screen and card looks the same
+/// on every phone.
+ThemeData buildTheme() {
+  const scheme = ColorScheme(
+    brightness: Brightness.light,
+    // A touch deeper than the logo so white text on buttons stays readable.
+    primary: Color(0xFFE8461A),
+    onPrimary: Colors.white,
+    primaryContainer: Color(0xFFFFE3D8),
+    onPrimaryContainer: Color(0xFF5A1600),
+    secondary: Color(0xFFB25E00),
+    onSecondary: Colors.white,
+    secondaryContainer: Color(0xFFFFEBC7),
+    onSecondaryContainer: Color(0xFF3D2000),
+    tertiary: Color(0xFFC2185B),
+    onTertiary: Colors.white,
+    error: Color(0xFFBA1A1A),
+    onError: Colors.white,
+    surface: Palette.cream,
+    onSurface: Palette.ink,
+    onSurfaceVariant: Color(0xFF6B5A52),
+    surfaceContainerLowest: Colors.white,
+    surfaceContainerLow: Colors.white,
+    surfaceContainer: Color(0xFFFFF1EA),
+    surfaceContainerHigh: Palette.sandal,
+    surfaceContainerHighest: Color(0xFFF0E0D7),
+    outline: Color(0xFF9C8A82),
+    outlineVariant: Color(0xFFE6D3C9),
+    inverseSurface: Color(0xFF2A1D17),
+    onInverseSurface: Color(0xFFFFF1EA),
+    inversePrimary: Color(0xFFFFB59C),
+    shadow: Colors.black,
+    scrim: Colors.black,
+    surfaceTint: Colors.transparent,
+  );
 
   final base = ThemeData(
     useMaterial3: true,
-    brightness: brightness,
+    brightness: Brightness.light,
     colorScheme: scheme,
     fontFamily: uiFont,
     scaffoldBackgroundColor: scheme.surface,
@@ -137,9 +156,7 @@ ThemeData buildTheme(Brightness brightness) {
       margin: EdgeInsets.zero,
       shape: RoundedRectangleBorder(
         borderRadius: radius,
-        side: BorderSide(
-          color: scheme.outlineVariant.withValues(alpha: dark ? 0.25 : 0.5),
-        ),
+        side: BorderSide(color: scheme.outlineVariant.withValues(alpha: 0.5)),
       ),
       clipBehavior: Clip.antiAlias,
     ),
@@ -228,7 +245,7 @@ ThemeData buildTheme(Brightness brightness) {
       elevation: 0,
       backgroundColor: Colors.transparent,
       surfaceTintColor: Colors.transparent,
-      indicatorColor: scheme.primary.withValues(alpha: dark ? 0.25 : 0.14),
+      indicatorColor: scheme.primary.withValues(alpha: 0.14),
       indicatorShape: const StadiumBorder(),
       labelBehavior: NavigationDestinationLabelBehavior.onlyShowSelected,
       labelTextStyle: WidgetStateProperty.resolveWith(

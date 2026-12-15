@@ -53,7 +53,7 @@ class AdminApp extends StatelessWidget {
           debugShowCheckedModeBanner: false,
           theme: ThemeData(
             colorScheme: ColorScheme.fromSeed(
-              seedColor: const Color(0xFFFF9933),
+              seedColor: const Color(0xFFFF5722),
             ),
           ),
           home: session.loggedIn ? const AdminShell() : const LoginPage(),
