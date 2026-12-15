@@ -12,8 +12,10 @@ abstract final class Palette {
   static const maroon = Color(0xFFA8300E);
   static const plum = Color(0xFF2A1D17);
   static const night = Color(0xFF110D0B);
-  static const sandal = Color(0xFFF7ECE6);
-  static const cream = Color(0xFFFFFBF8);
+  static const sandal = Color(0xFFF2E2D5);
+
+  /// The page background: warm sand, so white cards stand out on it.
+  static const cream = Color(0xFFFAF0E6);
   static const ink = Color(0xFF1F1410);
 }
 
@@ -90,8 +92,8 @@ ThemeData buildTheme() {
     onPrimaryContainer: Color(0xFF5A1600),
     secondary: Color(0xFFB25E00),
     onSecondary: Colors.white,
-    secondaryContainer: Color(0xFFFFEBC7),
-    onSecondaryContainer: Color(0xFF3D2000),
+    secondaryContainer: Color(0xFFFFDCC8),
+    onSecondaryContainer: Color(0xFF5A1600),
     tertiary: Color(0xFFC2185B),
     onTertiary: Colors.white,
     error: Color(0xFFBA1A1A),
@@ -101,11 +103,11 @@ ThemeData buildTheme() {
     onSurfaceVariant: Color(0xFF6B5A52),
     surfaceContainerLowest: Colors.white,
     surfaceContainerLow: Colors.white,
-    surfaceContainer: Color(0xFFFFF1EA),
+    surfaceContainer: Color(0xFFF5E6D9),
     surfaceContainerHigh: Palette.sandal,
-    surfaceContainerHighest: Color(0xFFF0E0D7),
+    surfaceContainerHighest: Color(0xFFECD9C9),
     outline: Color(0xFF9C8A82),
-    outlineVariant: Color(0xFFE6D3C9),
+    outlineVariant: Color(0xFFE8D6C8),
     inverseSurface: Color(0xFF2A1D17),
     onInverseSurface: Color(0xFFFFF1EA),
     inversePrimary: Color(0xFFFFB59C),
@@ -229,7 +231,8 @@ ThemeData buildTheme() {
     ),
     inputDecorationTheme: InputDecorationTheme(
       filled: true,
-      fillColor: scheme.surfaceContainer,
+      // White fields on the sand background.
+      fillColor: scheme.surfaceContainerLowest,
       border: OutlineInputBorder(
         borderRadius: BorderRadius.circular(16),
         borderSide: BorderSide.none,
