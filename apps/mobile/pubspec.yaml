@@ -1,0 +1,24 @@
+name: bappa_mobile
+description: BappaApp, the daily bhakti companion. Every screen is drawn from backend config.
+publish_to: none
+version: 0.1.0+1
+resolution: workspace
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  bappa_core: any
+  shared_preferences: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  http: ^1.2.0
+
+flutter:
+  uses-material-design: true

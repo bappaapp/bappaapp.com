@@ -1,0 +1,9 @@
+# Pub workspace: the shared Dart package and both Flutter apps resolve together.
+name: bappaapp_workspace
+publish_to: none
+environment:
+  sdk: ^3.14.3
+workspace:
+  - packages/bappa_core
+  - apps/mobile
+  - apps/admin

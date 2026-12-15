@@ -1,0 +1,18 @@
+# Go
+backend/bin/
+*.test
+*.out
+
+# Env files with secrets
+.env
+*.env.local
+
+# Dart / Flutter workspace (apps keep their own .gitignore for build output)
+.dart_tool/
+pubspec_overrides.yaml
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store

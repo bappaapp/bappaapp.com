@@ -1,0 +1,78 @@
+#!/usr/bin/env bash
+# End-to-end check against a running dev API (APP_ENV=dev, so OTPs come back
+# in the response). Usage: scripts/smoke.sh [base_url] [admin_phone]
+set -euo pipefail
+API=${1:-http://localhost:8080}
+ADMIN_PHONE=${2:-+919800000000}
+USER_PHONE=+919811111111
+pass=0
+check() { # name, expected, actual
+  if [[ "$2" == "$3" ]]; then pass=$((pass + 1)); echo "ok   $1"; else echo "FAIL $1: expected [$2], got [$3]"; exit 1; fi
+}
+status() { curl -s -o /dev/null -w '%{http_code}' "$@"; }
+
+check "health" ok "$(curl -s "$API/healthz" | jq -r .status)"
+check "live languages" "mr,hi,en" "$(curl -s "$API/v1/languages" | jq -r '[.languages[].code] | join(",")')"
+
+bundle=$(curl -s "$API/v1/i18n/mr")
+check "marathi string" "आजचे दर्शन" "$(jq -r '.strings["home.title"]' <<<"$bundle")"
+check "fallback chain" "mr,hi,en" "$(jq -r '.chain | join(",")' <<<"$bundle")"
+check "marathi falls back to english" '{count} mala' "$(jq -r '.strings["jap.malas.one"]' <<<"$bundle")"
+etag=$(curl -s -D - -o /dev/null "$API/v1/i18n/mr" | awk 'tolower($1)=="etag:" {print $2}' | tr -d '\r')
+check "bundle etag 304" 304 "$(status -H "If-None-Match: $etag" "$API/v1/i18n/mr")"
+check "unknown language 404" 404 "$(status "$API/v1/i18n/xx")"
+
+boot=$(curl -s "$API/v1/bootstrap?lang=mr&region=MH&app_version=1.0.0")
+check "bootstrap sections" "banner,aarti_of_day,create_shortcuts,jap_card,mandal_feed" \
+  "$(jq -r '[.home.sections[].type] | join(",")' <<<"$boot")"
+check "bootstrap flag" true "$(jq -r .flags.mandal <<<"$boot")"
+check "bootstrap deities" 5 "$(jq -r '.master.deities.items | length' <<<"$boot")"
+check "biodata form" full_name "$(curl -s "$API/v1/forms/biodata" | jq -r '.schema.fields[0].id')"
+
+check "content list" "Sukhkarta Dukhharta" "$(curl -s "$API/v1/content?type=aarti&lang=en" | jq -r '.items[0].title')"
+aarti=$(curl -s "$API/v1/content/sukhkarta-dukhharta?lang=en")
+check "content transliteration" true "$(jq -r '.transliteration | startswith("Sukhakartā")' <<<"$aarti")"
+check "content original is marathi" true "$(jq -r '.original | startswith("सुखकर्ता")' <<<"$aarti")"
+
+check "admin api needs login" 401 "$(status "$API/admin/v1/config")"
+login() {
+  local code; code=$(curl -s -X POST "$API/v1/auth/otp/request" -d "{\"phone\":\"$1\"}" | jq -r .dev_code)
+  curl -s -X POST "$API/v1/auth/otp/verify" -d "{\"phone\":\"$1\",\"code\":\"$code\"}" | jq -r .token
+}
+check "wrong otp rejected" 400 "$(curl -s -o /dev/null -w '%{http_code}' -X POST "$API/v1/auth/otp/verify" -d '{"phone":"+919822222222","code":"000000"}')"
+ADMIN=$(login "$ADMIN_PHONE")
+USER=$(login "$USER_PHONE")
+check "me" "$USER_PHONE" "$(curl -s -H "Authorization: Bearer $USER" "$API/v1/me" | jq -r .phone)"
+check "normal user is not admin" 403 "$(status -H "Authorization: Bearer $USER" "$API/admin/v1/config")"
+
+# Config: new home layout draft, publish, check app sees it, roll back.
+A=(-H "Authorization: Bearer $ADMIN" -H 'Content-Type: application/json')
+v=$(curl -s "${A[@]}" -X POST "$API/admin/v1/config/home_layout/default" \
+  -d '{"scope":{},"body":{"sections":[{"id":"welcome","type":"banner","props":{"title_key":"home.title"}}]}}' | jq -r .version)
+check "draft not live yet" 5 "$(curl -s "$API/v1/bootstrap?lang=mr" | jq '.home.sections | length')"
+curl -s "${A[@]}" -X POST "$API/admin/v1/config/home_layout/default/versions/$v/publish" >/dev/null
+check "published layout live" 1 "$(curl -s "$API/v1/bootstrap?lang=mr" | jq '.home.sections | length')"
+curl -s "${A[@]}" -X POST "$API/admin/v1/config/home_layout/default/versions/1/publish" >/dev/null
+check "rollback to v1" 5 "$(curl -s "$API/v1/bootstrap?lang=mr" | jq '.home.sections | length')"
+check "invalid flags rejected" 422 "$(status "${A[@]}" -X POST "$API/admin/v1/config/feature_flags/default" \
+  -d '{"scope":{},"body":{"flags":{"x":{"enabled":true,"rollout_percent":500}}}}')"
+
+# Strings: add a key in Marathi and see the bundle pick it up.
+curl -s "${A[@]}" -X PUT "$API/admin/v1/i18n/mr/smoke.test" -d '{"value":"चाचणी"}' >/dev/null
+check "admin string edit" "चाचणी" "$(curl -s "$API/v1/i18n/mr" | jq -r '.strings["smoke.test"]')"
+curl -s "${A[@]}" -X PUT "$API/admin/v1/i18n/mr/smoke.test" -d '{"value":""}' >/dev/null
+
+# Mandal: create, add receipt and expense, check ledger and access rules.
+U=(-H "Authorization: Bearer $USER" -H 'Content-Type: application/json')
+mandal=$(curl -s "${U[@]}" -X POST "$API/v1/mandals" \
+  -d '{"name":"Smoke Test Ganeshotsav Mandal","kind":"ganeshotsav","city":"Pune","region":"MH","upi_id":"smoke@upi"}' | jq -r .id)
+r1=$(curl -s "${U[@]}" -X POST "$API/v1/mandals/$mandal/receipts" -d '{"donor_name":"Ramesh","amount_paise":110100,"method":"upi"}' | jq -r .receipt_no)
+r2=$(curl -s "${U[@]}" -X POST "$API/v1/mandals/$mandal/receipts" -d '{"donor_name":"Sita","amount_paise":50000,"method":"cash"}' | jq -r .receipt_no)
+check "receipt numbers" "1,2" "$r1,$r2"
+curl -s "${U[@]}" -X POST "$API/v1/mandals/$mandal/expenses" -d '{"category":"decoration","amount_paise":30000}' >/dev/null
+check "ledger balance" 130100 "$(curl -s "${U[@]}" "$API/v1/mandals/$mandal/ledger" | jq .balance_paise)"
+check "outsider cannot add receipts" 403 "$(status "${A[@]}" -X POST "$API/v1/mandals/$mandal/receipts" -d '{"donor_name":"X","amount_paise":100,"method":"cash"}')"
+check "private ledger needs login" 401 "$(status "$API/v1/mandals/$mandal/ledger")"
+check "audit log" true "$(curl -s "${A[@]}" "$API/admin/v1/audit?limit=50" | jq '[.entries[].action] | index("mandal.receipt") != null')"
+
+echo "all $pass checks passed"

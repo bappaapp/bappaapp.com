@@ -1,0 +1,175 @@
+import 'dart:convert';
+
+import 'package:bappa_core/bappa_core.dart';
+import 'package:bappa_mobile/src/app.dart';
+import 'package:bappa_mobile/src/app_state.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+/// A fake backend with the shapes the Go API returns.
+MockClient fakeBackend({bool mandalFlag = false}) => MockClient((req) async {
+  Object body;
+  switch (req.url.path) {
+    case '/v1/languages':
+      body = {
+        'languages': [
+          {
+            'code': 'mr',
+            'name': 'Marathi',
+            'native_name': 'मराठी',
+            'script': 'Deva',
+          },
+          {
+            'code': 'en',
+            'name': 'English',
+            'native_name': 'English',
+            'script': 'Latn',
+          },
+        ],
+      };
+    case '/v1/i18n/mr':
+      body = {
+        'lang': 'mr',
+        'version': '1',
+        'strings': {
+          'app.name': 'बाप्पा ॲप',
+          'home.title': 'आजचे दर्शन',
+          'home.aarti_of_day': 'आजची आरती',
+          'nav.home': 'मुख्यपृष्ठ',
+          'nav.aarti': 'आरती',
+          'nav.jap': 'नामजप',
+          'nav.mandal': 'मंडळे',
+          'jap.today': 'आज {count} जप',
+        },
+      };
+    case '/v1/bootstrap':
+      body = {
+        'lang': 'mr',
+        'languages': const [],
+        'flags': {'mandal': mandalFlag},
+        'home': {
+          'sections': [
+            {
+              'id': 'welcome',
+              'type': 'banner',
+              'props': {'title_key': 'home.title'},
+            },
+            {'id': 'new', 'type': 'type_from_the_future', 'props': {}},
+            {
+              'id': 'aotd',
+              'type': 'aarti_of_day',
+              'props': {'content_slug': 'sukhkarta-dukhharta'},
+            },
+            {
+              'id': 'jap',
+              'type': 'jap_card',
+              'props': {'mantra': 'ॐ गं गणपतये नमः'},
+            },
+          ],
+        },
+        'master': const {},
+        'versions': const {},
+      };
+    case '/v1/content/sukhkarta-dukhharta':
+      body = {
+        'slug': 'sukhkarta-dukhharta',
+        'type': 'aarti',
+        'deity': 'ganesh',
+        'lang': 'mr',
+        'original_lang': 'mr',
+        'title': 'सुखकर्ता दुःखहर्ता',
+        'original': 'सुखकर्ता दुःखहर्ता वार्ता विघ्नाची।',
+      };
+    default:
+      return http.Response(
+        '{"error":{"code":"not_found","message":"no"}}',
+        404,
+      );
+  }
+  return http.Response.bytes(
+    utf8.encode(jsonEncode(body)),
+    200,
+    headers: {'content-type': 'application/json; charset=utf-8'},
+  );
+});
+
+Future<AppState> startApp(
+  WidgetTester tester, {
+  bool mandalFlag = false,
+  Map<String, Object> prefs = const {},
+}) async {
+  SharedPreferences.setMockInitialValues(prefs);
+  final state = AppState(
+    api: BappaApi(
+      ApiClient(
+        baseUrl: 'http://test',
+        httpClient: fakeBackend(mandalFlag: mandalFlag),
+      ),
+    ),
+    prefs: await SharedPreferences.getInstance(),
+  );
+  await tester.pumpWidget(BappaApp(state: state));
+  await state.init();
+  await tester.pumpAndSettle();
+  return state;
+}
+
+void main() {
+  testWidgets(
+    'first launch: pick a language, then the server-driven home shows',
+    (tester) async {
+      final state = await startApp(tester);
+
+      expect(find.text('मराठी'), findsOneWidget);
+      await tester.tap(find.text('मराठी'));
+      await tester.pumpAndSettle();
+
+      expect(state.lang, 'mr');
+      expect(
+        find.text('आजचे दर्शन'),
+        findsOneWidget,
+        reason: 'banner title from the Marathi bundle',
+      );
+      expect(
+        find.text('सुखकर्ता दुःखहर्ता'),
+        findsOneWidget,
+        reason: 'aarti of the day loaded',
+      );
+      expect(
+        find.text('आज 0 जप'),
+        findsOneWidget,
+        reason: 'jap card with {count}',
+      );
+      expect(
+        find.text('मुख्यपृष्ठ'),
+        findsOneWidget,
+        reason: 'nav label from strings',
+      );
+      expect(
+        find.text('मंडळे'),
+        findsNothing,
+        reason: 'mandal tab hidden while its flag is off',
+      );
+    },
+  );
+
+  testWidgets('feature flag shows the mandal tab', (tester) async {
+    await startApp(tester, mandalFlag: true, prefs: {'lang': 'mr'});
+    expect(find.text('मंडळे'), findsOneWidget);
+  });
+
+  testWidgets('jap screen counts taps', (tester) async {
+    final state = await startApp(tester, prefs: {'lang': 'mr'});
+    state.tab.value = 2;
+    await tester.pumpAndSettle();
+    for (var i = 0; i < 3; i++) {
+      await tester.tap(find.byKey(const Key('jap-tap-area')));
+    }
+    await tester.pumpAndSettle();
+    expect(state.jap.today, 3);
+    expect(find.text('आज 3 जप'), findsOneWidget);
+  });
+}

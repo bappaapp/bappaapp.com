@@ -1,0 +1,167 @@
+import 'api_client.dart';
+import 'models.dart';
+import 'strings.dart';
+
+List<T> _list<T>(Object? v, T Function(Map<String, dynamic>) f) =>
+    (v as List? ?? const []).map((e) => f(e as Map<String, dynamic>)).toList();
+
+/// Result of a conditional string-bundle download.
+class BundleResult {
+  const BundleResult(this.strings, this.etag);
+
+  /// Null when the server said the cached bundle is still current (304).
+  final Strings? strings;
+  final String? etag;
+}
+
+/// Typed calls to the BappaApp API, shared by the app and the admin panel.
+class BappaApi {
+  BappaApi(this.client);
+
+  final ApiClient client;
+
+  // Public app endpoints.
+
+  Future<List<Language>> languages() async => _list(
+    (await client.get('/v1/languages'))['languages'],
+    Language.fromJson,
+  );
+
+  /// Downloads strings for [lang]. Pass the last [etag] to skip unchanged bundles.
+  Future<BundleResult> strings(String lang, {String? etag}) async {
+    final res = await client.send(
+      'GET',
+      '/v1/i18n/$lang',
+      headers: {'If-None-Match': ?etag},
+    );
+    if (res.notModified) return BundleResult(null, etag);
+    return BundleResult(Strings.fromJson(res.json), res.headers['etag']);
+  }
+
+  Future<Bootstrap> bootstrap({
+    required String lang,
+    String? region,
+    String? appVersion,
+  }) async => Bootstrap.fromJson(
+    await client.get(
+      '/v1/bootstrap',
+      query: {'lang': lang, 'region': region, 'app_version': appVersion},
+    ),
+  );
+
+  Future<List<ContentSummary>> contentList({
+    String? type,
+    String? deity,
+    required String lang,
+  }) async => _list(
+    (await client.get(
+      '/v1/content',
+      query: {'type': type, 'deity': deity, 'lang': lang},
+    ))['items'],
+    ContentSummary.fromJson,
+  );
+
+  Future<ContentItem> content(String slug, {required String lang}) async =>
+      ContentItem.fromJson(
+        await client.get('/v1/content/$slug', query: {'lang': lang}),
+      );
+
+  Future<List<Mandal>> mandals({
+    String? city,
+    String? region,
+    int? limit,
+  }) async => _list(
+    (await client.get(
+      '/v1/mandals',
+      query: {'city': city, 'region': region, 'limit': limit?.toString()},
+    ))['mandals'],
+    Mandal.fromJson,
+  );
+
+  // Login.
+
+  /// Sends an OTP. In dev the backend returns the code, so this returns it too.
+  Future<String?> requestOtp(String phone) async =>
+      (await client.post('/v1/auth/otp/request', {'phone': phone}))['dev_code']
+          as String?;
+
+  /// Verifies the OTP and stores the token on the client for later calls.
+  Future<Session> verifyOtp(String phone, String code) async {
+    final j = await client.post('/v1/auth/otp/verify', {
+      'phone': phone,
+      'code': code,
+    });
+    final s = Session(
+      j['token'] as String,
+      User.fromJson(j['user'] as Map<String, dynamic>),
+    );
+    client.token = s.token;
+    return s;
+  }
+
+  Future<User> me() async => User.fromJson(await client.get('/v1/me'));
+
+  // Admin panel.
+
+  Future<List<Language>> adminLanguages() async => _list(
+    (await client.get('/admin/v1/languages'))['languages'],
+    Language.fromJson,
+  );
+
+  Future<void> saveLanguage(Language l) =>
+      client.put('/admin/v1/languages/${l.code}', l.toJson());
+
+  Future<StringTable> adminStrings(
+    List<String> langs, {
+    String prefix = '',
+  }) async => StringTable.fromJson(
+    await client.get(
+      '/admin/v1/i18n',
+      query: {'langs': langs.join(','), 'prefix': prefix},
+    ),
+  );
+
+  /// Sets a string; an empty [value] deletes it.
+  Future<void> setString(String lang, String key, String value) =>
+      client.put('/admin/v1/i18n/$lang/$key', {'value': value});
+
+  Future<List<ConfigSummary>> configDocuments() async => _list(
+    (await client.get('/admin/v1/config'))['documents'],
+    ConfigSummary.fromJson,
+  );
+
+  Future<List<ConfigDocument>> configVersions(
+    String key,
+    String variant,
+  ) async => _list(
+    (await client.get('/admin/v1/config/$key/$variant'))['versions'],
+    ConfigDocument.fromJson,
+  );
+
+  Future<ConfigDocument> createConfigDraft(
+    String key,
+    String variant, {
+    required Map<String, dynamic> scope,
+    required Map<String, dynamic> body,
+  }) async => ConfigDocument.fromJson(
+    await client.post('/admin/v1/config/$key/$variant', {
+      'scope': scope,
+      'body': body,
+    }),
+  );
+
+  Future<void> publishConfig(String key, String variant, int version) =>
+      client.post('/admin/v1/config/$key/$variant/versions/$version/publish');
+
+  Future<List<ContentSummary>> adminContent({String lang = 'en'}) async =>
+      _list(
+        (await client.get('/admin/v1/content', query: {'lang': lang}))['items'],
+        ContentSummary.fromJson,
+      );
+
+  Future<ContentRecord> contentRecord(String slug) async =>
+      ContentRecord.fromJson(await client.get('/admin/v1/content/$slug'));
+
+  Future<void> saveContent(ContentRecord r) =>
+      client.put('/admin/v1/content/${r.slug}', r.toJson());
+}

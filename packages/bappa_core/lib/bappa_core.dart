@@ -1,0 +1,7 @@
+/// Shared API client, models and i18n for BappaApp.
+library;
+
+export 'src/api_client.dart';
+export 'src/bappa_api.dart';
+export 'src/models.dart';
+export 'src/strings.dart';
