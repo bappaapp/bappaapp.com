@@ -1,32 +1,32 @@
+import 'dart:ui';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
 import 'aarti_list_screen.dart';
 import 'home_screen.dart';
 import 'jap_screen.dart';
-import 'mandal_list_screen.dart';
 
-/// Bottom navigation. The mandal tab shows only when its feature flag is on (CFG-9).
+/// Bottom navigation, floating over the content.
 class HomeShell extends StatelessWidget {
   const HomeShell({super.key});
 
   @override
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
-    final showMandal = app.config?.flag('mandal') ?? false;
     final tabs = <(NavigationDestination, Widget)>[
       (
         NavigationDestination(
           icon: const Icon(Icons.home_outlined),
-          selectedIcon: const Icon(Icons.home),
+          selectedIcon: const Icon(Icons.home_rounded),
           label: app.t('nav.home'),
         ),
         const HomeScreen(),
       ),
       (
         NavigationDestination(
-          icon: const Icon(Icons.library_music_outlined),
-          selectedIcon: const Icon(Icons.library_music),
+          icon: const Icon(Icons.auto_stories_outlined),
+          selectedIcon: const Icon(Icons.auto_stories),
           label: app.t('nav.aarti'),
         ),
         const AartiListScreen(),
@@ -39,33 +39,74 @@ class HomeShell extends StatelessWidget {
         ),
         const JapScreen(),
       ),
-      if (showMandal)
-        (
-          NavigationDestination(
-            icon: const Icon(Icons.groups_outlined),
-            selectedIcon: const Icon(Icons.groups),
-            label: app.t('nav.mandal'),
-          ),
-          const MandalListScreen(),
-        ),
     ];
     return ValueListenableBuilder<int>(
       valueListenable: app.tab,
       builder: (context, index, _) {
         final i = index.clamp(0, tabs.length - 1);
         return Scaffold(
+          extendBody: true,
           // Rebuild screens when the language changes so they reload content.
-          body: KeyedSubtree(
-            key: ValueKey('${app.lang}-$i'),
-            child: tabs[i].$2,
+          body: AnimatedSwitcher(
+            duration: const Duration(milliseconds: 250),
+            child: KeyedSubtree(
+              key: ValueKey('${app.lang}-$i'),
+              child: tabs[i].$2,
+            ),
           ),
-          bottomNavigationBar: NavigationBar(
-            selectedIndex: i,
-            onDestinationSelected: (v) => app.tab.value = v,
+          bottomNavigationBar: _FloatingNav(
+            selected: i,
+            onSelected: (v) => app.tab.value = v,
             destinations: [for (final t in tabs) t.$1],
           ),
         );
       },
+    );
+  }
+}
+
+class _FloatingNav extends StatelessWidget {
+  const _FloatingNav({
+    required this.selected,
+    required this.onSelected,
+    required this.destinations,
+  });
+
+  final int selected;
+  final ValueChanged<int> onSelected;
+  final List<NavigationDestination> destinations;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return SafeArea(
+      minimum: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(32),
+          boxShadow: [
+            BoxShadow(
+              color: Colors.black.withValues(alpha: 0.18),
+              blurRadius: 24,
+              offset: const Offset(0, 8),
+            ),
+          ],
+        ),
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(32),
+          child: BackdropFilter(
+            filter: ImageFilter.blur(sigmaX: 18, sigmaY: 18),
+            child: ColoredBox(
+              color: scheme.surfaceContainerLow.withValues(alpha: 0.82),
+              child: NavigationBar(
+                selectedIndex: selected,
+                onDestinationSelected: onSelected,
+                destinations: destinations,
+              ),
+            ),
+          ),
+        ),
+      ),
     );
   }
 }

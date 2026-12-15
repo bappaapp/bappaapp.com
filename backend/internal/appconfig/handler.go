@@ -15,7 +15,7 @@ import (
 )
 
 // masterKeys are master-data documents sent in every bootstrap response.
-var masterKeys = []string{"master.deities"}
+var masterKeys = []string{"master.deities", "master.biodata"}
 
 type LanguageLister interface {
 	Languages(ctx context.Context, statuses ...string) ([]i18n.Language, error)
@@ -60,12 +60,7 @@ func (h *Handler) requestContext(r *http.Request) RequestContext {
 }
 
 func (h *Handler) resolve(ctx context.Context, key string, rc RequestContext) (Document, bool, error) {
-	docs, err := h.store.Published(ctx, key)
-	if err != nil {
-		return Document{}, false, err
-	}
-	d, ok := Resolve(docs, rc)
-	return d, ok, nil
+	return h.store.Resolve(ctx, key, rc)
 }
 
 // bootstrap is the first call the app makes. It returns everything needed to

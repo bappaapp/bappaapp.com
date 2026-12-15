@@ -28,6 +28,15 @@ class AppState extends ChangeNotifier {
   Bootstrap? config;
   Object? error;
 
+  /// The logged-in user, or null. Browsing works without login; saving needs it.
+  User? user;
+  bool get loggedIn => user != null;
+
+  final Map<String, Strings> _bundles = {};
+
+  BiodataCatalog? get biodataCatalog =>
+      config == null ? null : BiodataCatalog.fromBootstrap(config!);
+
   String t(String key, {Map<String, Object?> vars = const {}, int? count}) =>
       strings.t(key, vars: vars, count: count);
 
@@ -42,6 +51,13 @@ class AppState extends ChangeNotifier {
       await prefs.setString('device_id', deviceId);
     }
     api.client.deviceId = deviceId;
+
+    final token = prefs.getString('auth.token');
+    final savedUser = prefs.getString('auth.user');
+    if (token != null && savedUser != null) {
+      api.client.token = token;
+      user = User.fromJson(jsonDecode(savedUser) as Map<String, dynamic>);
+    }
 
     lang = prefs.getString('lang');
     if (lang != null) {
@@ -61,6 +77,66 @@ class AppState extends ChangeNotifier {
     _loadCached(code);
     notifyListeners();
     await refresh();
+  }
+
+  Future<void> signIn(Session s) async {
+    api.client.token = s.token;
+    user = s.user;
+    await prefs.setString('auth.token', s.token);
+    await prefs.setString('auth.user', jsonEncode(s.user.toJson()));
+    notifyListeners();
+  }
+
+  /// Logs out, for example when the server says the token has expired.
+  Future<void> signOut() async {
+    api.client.token = null;
+    user = null;
+    await prefs.remove('auth.token');
+    await prefs.remove('auth.user');
+    notifyListeners();
+  }
+
+  /// Strings for any language, such as a biodata's second language.
+  /// Uses the device cache when the network is down.
+  Future<Strings> stringsFor(String code) async {
+    if (code == lang) return strings;
+    final known = _bundles[code];
+    if (known != null) return known;
+    final cached = prefs.getString('strings.$code');
+    try {
+      final res = await api.strings(
+        code,
+        etag: cached != null ? prefs.getString('strings_etag.$code') : null,
+      );
+      if (res.strings != null) {
+        await prefs.setString(
+          'strings.$code',
+          jsonEncode(res.strings!.toJson()),
+        );
+        if (res.etag != null) {
+          await prefs.setString('strings_etag.$code', res.etag!);
+        }
+        return _bundles[code] = res.strings!;
+      }
+    } catch (_) {
+      if (cached == null) rethrow;
+    }
+    return _bundles[code] = Strings.fromJson(
+      jsonDecode(cached!) as Map<String, dynamic>,
+    );
+  }
+
+  /// A server-defined form, cached for offline use.
+  Future<FormSchema> formFor(String key) async {
+    try {
+      final raw = await api.client.get('/v1/forms/$key');
+      await prefs.setString('form.$key', jsonEncode(raw['schema']));
+      return FormSchema.fromJson(raw['schema'] as Map<String, dynamic>);
+    } catch (_) {
+      final cached = prefs.getString('form.$key');
+      if (cached == null) rethrow;
+      return FormSchema.fromJson(jsonDecode(cached) as Map<String, dynamic>);
+    }
   }
 
   /// Downloads strings (only if changed) and config, and caches both.
@@ -154,4 +230,8 @@ class AppScope extends InheritedNotifier<AppState> {
 
   static AppState of(BuildContext context) =>
       context.dependOnInheritedWidgetOfExactType<AppScope>()!.notifier!;
+
+  /// For callbacks: reads the state without rebuilding when it changes.
+  static AppState read(BuildContext context) =>
+      context.getInheritedWidgetOfExactType<AppScope>()!.notifier!;
 }

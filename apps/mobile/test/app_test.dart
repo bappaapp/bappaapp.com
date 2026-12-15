@@ -10,95 +10,102 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// A fake backend with the shapes the Go API returns.
-MockClient fakeBackend({bool mandalFlag = false}) => MockClient((req) async {
-  Object body;
-  switch (req.url.path) {
-    case '/v1/languages':
-      body = {
-        'languages': [
-          {
-            'code': 'mr',
-            'name': 'Marathi',
-            'native_name': 'मराठी',
-            'script': 'Deva',
-          },
-          {
-            'code': 'en',
-            'name': 'English',
-            'native_name': 'English',
-            'script': 'Latn',
-          },
-        ],
-      };
-    case '/v1/i18n/mr':
-      body = {
-        'lang': 'mr',
-        'version': '1',
-        'strings': {
-          'app.name': 'बाप्पा ॲप',
-          'home.title': 'आजचे दर्शन',
-          'home.aarti_of_day': 'आजची आरती',
-          'nav.home': 'मुख्यपृष्ठ',
-          'nav.aarti': 'आरती',
-          'nav.jap': 'नामजप',
-          'nav.mandal': 'मंडळे',
-          'jap.today': 'आज {count} जप',
-        },
-      };
-    case '/v1/bootstrap':
-      body = {
-        'lang': 'mr',
-        'languages': const [],
-        'flags': {'mandal': mandalFlag},
-        'home': {
-          'sections': [
-            {
-              'id': 'welcome',
-              'type': 'banner',
-              'props': {'title_key': 'home.title'},
+MockClient fakeBackend({bool mandalFromServer = false}) =>
+    MockClient((req) async {
+      Object body;
+      switch (req.url.path) {
+        case '/v1/languages':
+          body = {
+            'languages': [
+              {
+                'code': 'mr',
+                'name': 'Marathi',
+                'native_name': 'मराठी',
+                'script': 'Deva',
+              },
+              {
+                'code': 'en',
+                'name': 'English',
+                'native_name': 'English',
+                'script': 'Latn',
+              },
+            ],
+          };
+        case '/v1/i18n/mr':
+          body = {
+            'lang': 'mr',
+            'version': '1',
+            'strings': {
+              'app.name': 'बाप्पा ॲप',
+              'home.title': 'आजचे दर्शन',
+              'home.aarti_of_day': 'आजची आरती',
+              'nav.home': 'मुख्यपृष्ठ',
+              'nav.aarti': 'आरती',
+              'nav.jap': 'नामजप',
+              'nav.mandal': 'मंडळे',
+              'jap.today': 'आज {count} जप',
             },
-            {'id': 'new', 'type': 'type_from_the_future', 'props': {}},
-            {
-              'id': 'aotd',
-              'type': 'aarti_of_day',
-              'props': {'content_slug': 'sukhkarta-dukhharta'},
+          };
+        case '/v1/bootstrap':
+          body = {
+            'lang': 'mr',
+            'languages': const [],
+            'flags': {'mandal': mandalFromServer},
+            'home': {
+              'sections': [
+                {
+                  'id': 'welcome',
+                  'type': 'banner',
+                  'props': {'title_key': 'home.title'},
+                },
+                {'id': 'new', 'type': 'type_from_the_future', 'props': {}},
+                {
+                  'id': 'aotd',
+                  'type': 'aarti_of_day',
+                  'props': {'content_slug': 'sukhkarta-dukhharta'},
+                },
+                {
+                  'id': 'jap',
+                  'type': 'jap_card',
+                  'props': {'mantra': 'ॐ गं गणपतये नमः'},
+                },
+                if (mandalFromServer)
+                  {
+                    'id': 'mandals',
+                    'type': 'mandal_feed',
+                    'props': {'limit': 5},
+                  },
+              ],
             },
-            {
-              'id': 'jap',
-              'type': 'jap_card',
-              'props': {'mantra': 'ॐ गं गणपतये नमः'},
-            },
-          ],
-        },
-        'master': const {},
-        'versions': const {},
-      };
-    case '/v1/content/sukhkarta-dukhharta':
-      body = {
-        'slug': 'sukhkarta-dukhharta',
-        'type': 'aarti',
-        'deity': 'ganesh',
-        'lang': 'mr',
-        'original_lang': 'mr',
-        'title': 'सुखकर्ता दुःखहर्ता',
-        'original': 'सुखकर्ता दुःखहर्ता वार्ता विघ्नाची।',
-      };
-    default:
-      return http.Response(
-        '{"error":{"code":"not_found","message":"no"}}',
-        404,
+            'master': const {},
+            'versions': const {},
+          };
+        case '/v1/content/sukhkarta-dukhharta':
+          body = {
+            'slug': 'sukhkarta-dukhharta',
+            'type': 'aarti',
+            'deity': 'ganesh',
+            'lang': 'mr',
+            'original_lang': 'mr',
+            'title': 'सुखकर्ता दुःखहर्ता',
+            'original': 'सुखकर्ता दुःखहर्ता वार्ता विघ्नाची।',
+          };
+        default:
+          return http.Response(
+            '{"error":{"code":"not_found","message":"no"}}',
+            404,
+          );
+      }
+      return http.Response.bytes(
+        utf8.encode(jsonEncode(body)),
+        200,
+        headers: {'content-type': 'application/json; charset=utf-8'},
       );
-  }
-  return http.Response.bytes(
-    utf8.encode(jsonEncode(body)),
-    200,
-    headers: {'content-type': 'application/json; charset=utf-8'},
-  );
-});
+    });
 
 Future<AppState> startApp(
   WidgetTester tester, {
-  bool mandalFlag = false,
+  bool mandalFromServer = false,
   Map<String, Object> prefs = const {},
 }) async {
   SharedPreferences.setMockInitialValues(prefs);
@@ -106,7 +113,7 @@ Future<AppState> startApp(
     api: BappaApi(
       ApiClient(
         baseUrl: 'http://test',
-        httpClient: fakeBackend(mandalFlag: mandalFlag),
+        httpClient: fakeBackend(mandalFromServer: mandalFromServer),
       ),
     ),
     prefs: await SharedPreferences.getInstance(),
@@ -148,17 +155,16 @@ void main() {
         findsOneWidget,
         reason: 'nav label from strings',
       );
-      expect(
-        find.text('मंडळे'),
-        findsNothing,
-        reason: 'mandal tab hidden while its flag is off',
-      );
+      expect(find.text('मंडळे'), findsNothing, reason: 'no mandal tab');
     },
   );
 
-  testWidgets('feature flag shows the mandal tab', (tester) async {
-    await startApp(tester, mandalFlag: true, prefs: {'lang': 'mr'});
-    expect(find.text('मंडळे'), findsOneWidget);
+  testWidgets('no mandal UI, even if the server still sends it', (
+    tester,
+  ) async {
+    await startApp(tester, mandalFromServer: true, prefs: {'lang': 'mr'});
+    expect(find.text('मंडळे'), findsNothing);
+    expect(find.text('मुख्यपृष्ठ'), findsOneWidget, reason: 'home still shows');
   });
 
   testWidgets('jap screen counts taps', (tester) async {

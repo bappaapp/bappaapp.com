@@ -13,6 +13,9 @@ dependencies:
   material_ui: ^1.1.0
   bappa_core: any
   shared_preferences: ^2.3.0
+  image_picker: ^1.2.4
+  share_plus: ^13.3.1
+  pdf: ^3.13.1
 
 dev_dependencies:
   flutter_test:
@@ -22,3 +25,21 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+
+  # Bundled so Indic text looks the same on every phone and offline (NFR-4).
+  # Both under the SIL Open Font License; see assets/fonts/OFL-*.txt.
+  fonts:
+    - family: Mukta
+      fonts:
+        - asset: assets/fonts/Mukta-Regular.ttf
+        - asset: assets/fonts/Mukta-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Mukta-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Mukta-Bold.ttf
+          weight: 700
+    - family: Tiro
+      fonts:
+        - asset: assets/fonts/TiroDevanagariMarathi-Regular.ttf
+        - asset: assets/fonts/TiroDevanagariMarathi-Italic.ttf
+          style: italic

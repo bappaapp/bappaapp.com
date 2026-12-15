@@ -252,40 +252,6 @@ class ContentRecord {
   };
 }
 
-class Mandal {
-  const Mandal({
-    required this.id,
-    required this.name,
-    required this.kind,
-    required this.city,
-    required this.region,
-    this.upiId = '',
-    this.verified = false,
-    this.publicLedger = false,
-    this.followers = 0,
-    this.myRole = '',
-  });
-
-  factory Mandal.fromJson(Map<String, dynamic> j) => Mandal(
-    id: j['id'] as String,
-    name: j['name'] as String,
-    kind: j['kind'] as String,
-    city: j['city'] as String,
-    region: j['region'] as String,
-    upiId: j['upi_id'] as String? ?? '',
-    verified: j['verified'] as bool? ?? false,
-    publicLedger: j['public_ledger'] as bool? ?? false,
-    followers: j['followers'] as int? ?? 0,
-    myRole: j['my_role'] as String? ?? '',
-  );
-
-  final String id, name, kind, city, region, upiId, myRole;
-  final bool verified, publicLedger;
-  final int followers;
-
-  bool get canHandleMoney => myRole == 'admin' || myRole == 'treasurer';
-}
-
 class User {
   const User({
     required this.id,
@@ -303,6 +269,13 @@ class User {
 
   final String id, phone, name;
   final List<String> roles;
+
+  Map<String, dynamic> toJson() => {
+    'id': id,
+    'phone': phone,
+    'name': name,
+    'roles': roles,
+  };
 
   bool hasRole(String role) => roles.contains('admin') || roles.contains(role);
 

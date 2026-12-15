@@ -1,4 +1,7 @@
+import 'dart:typed_data';
+
 import 'api_client.dart';
+import 'biodata.dart';
 import 'models.dart';
 import 'strings.dart';
 
@@ -66,17 +69,35 @@ class BappaApi {
         await client.get('/v1/content/$slug', query: {'lang': lang}),
       );
 
-  Future<List<Mandal>> mandals({
-    String? city,
-    String? region,
-    int? limit,
-  }) async => _list(
-    (await client.get(
-      '/v1/mandals',
-      query: {'city': city, 'region': region, 'limit': limit?.toString()},
-    ))['mandals'],
-    Mandal.fromJson,
+  Future<FormSchema> form(String key) async => FormSchema.fromJson(
+    (await client.get('/v1/forms/$key'))['schema'] as Map<String, dynamic>,
   );
+
+  // Biodata maker (needs login).
+
+  Future<List<Biodata>> biodatas() async =>
+      _list((await client.get('/v1/biodatas'))['biodatas'], Biodata.fromJson);
+
+  /// Creates [b] when it has no id yet, otherwise updates it.
+  Future<Biodata> saveBiodata(Biodata b) async => Biodata.fromJson(
+    b.id == null
+        ? await client.post('/v1/biodatas', b.toInput())
+        : await client.put('/v1/biodatas/${b.id}', b.toInput()),
+  );
+
+  Future<void> deleteBiodata(String id) => client.delete('/v1/biodatas/$id');
+
+  Future<Uint8List?> biodataPhoto(String id) =>
+      client.getBytes('/v1/biodatas/$id/photo');
+
+  Future<void> setBiodataPhoto(
+    String id,
+    List<int> bytes,
+    String contentType,
+  ) => client.putBytes('/v1/biodatas/$id/photo', bytes, contentType);
+
+  Future<void> deleteBiodataPhoto(String id) =>
+      client.delete('/v1/biodatas/$id/photo');
 
   // Login.
 

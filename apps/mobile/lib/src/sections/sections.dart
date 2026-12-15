@@ -2,8 +2,11 @@ import 'package:bappa_core/bappa_core.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
+import '../biodata/biodata_list_screen.dart';
 import '../screens/aarti_detail_screen.dart';
 import '../screens/async_view.dart';
+import '../ui/theme.dart';
+import '../ui/widgets.dart';
 
 typedef SectionBuilder = Widget Function(
   BuildContext context,
@@ -17,7 +20,6 @@ final Map<String, SectionBuilder> sectionBuilders = {
   'aarti_of_day': (_, c) => AartiOfDaySection(config: c),
   'create_shortcuts': (_, c) => CreateShortcutsSection(config: c),
   'jap_card': (_, c) => JapCardSection(config: c),
-  'mandal_feed': (_, c) => MandalFeedSection(config: c),
 };
 
 Widget buildSection(BuildContext context, SectionConfig config) => KeyedSubtree(
@@ -27,17 +29,9 @@ Widget buildSection(BuildContext context, SectionConfig config) => KeyedSubtree(
       const SizedBox.shrink(),
 );
 
-class _SectionTitle extends StatelessWidget {
-  const _SectionTitle(this.text);
-  final String text;
+const _sidePadding = EdgeInsets.symmetric(horizontal: 16);
 
-  @override
-  Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.fromLTRB(16, 16, 16, 8),
-    child: Text(text, style: Theme.of(context).textTheme.titleMedium),
-  );
-}
-
+/// A large gradient card with the day's title, such as "Today" or a festival.
 class BannerSection extends StatelessWidget {
   const BannerSection({super.key, required this.config});
   final SectionConfig config;
@@ -45,27 +39,46 @@ class BannerSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
-    final scheme = Theme.of(context).colorScheme;
-    return Card(
-      margin: const EdgeInsets.all(16),
-      color: scheme.primaryContainer,
-      child: Padding(
-        padding: const EdgeInsets.all(24),
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
+      child: GradientPanel(
+        gradient: Gradients.sunrise,
+        mandalaSize: 260,
+        mandalaAlignment: const Alignment(1.6, 0),
+        padding: const EdgeInsets.fromLTRB(24, 28, 24, 28),
         child: Row(
           children: [
-            Icon(
-              Icons.temple_hindu,
-              size: 48,
-              color: scheme.onPrimaryContainer,
-            ),
-            const SizedBox(width: 16),
             Expanded(
-              child: Text(
-                app.t(config.str('title_key') ?? 'home.title'),
-                style: Theme.of(context).textTheme.headlineSmall
-                    ?.copyWith(color: scheme.onPrimaryContainer),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 10,
+                      vertical: 3,
+                    ),
+                    decoration: BoxDecoration(
+                      color: Colors.white.withValues(alpha: 0.22),
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    child: const Text(
+                      '॥ श्री ॥',
+                      style: TextStyle(fontFamily: displayFont, fontSize: 13),
+                    ),
+                  ),
+                  const SizedBox(height: 12),
+                  Text(
+                    app.t(config.str('title_key') ?? 'home.title'),
+                    style: const TextStyle(
+                      fontFamily: displayFont,
+                      fontSize: 30,
+                      height: 1.2,
+                    ),
+                  ),
+                ],
               ),
             ),
+            const Icon(Icons.temple_hindu, size: 64),
           ],
         ),
       ),
@@ -82,26 +95,86 @@ class AartiOfDaySection extends StatelessWidget {
     final app = AppScope.of(context);
     final slug = config.str('content_slug');
     if (slug == null) return const SizedBox.shrink();
+    final scheme = Theme.of(context).colorScheme;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(app.t('home.aarti_of_day')),
+        SectionHeader(app.t('home.aarti_of_day')),
         AsyncView<ContentItem>(
           load: () => app.api.content(slug, lang: app.lang!),
-          builder: (context, item) => Card(
-            margin: const EdgeInsets.symmetric(horizontal: 16),
-            child: ListTile(
-              leading: const Icon(Icons.music_note),
-              title: Text(item.title),
-              subtitle: Text(
-                item.original.split('\n').first,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-              ),
-              trailing: const Icon(Icons.chevron_right),
+          builder: (context, item) => Padding(
+            padding: _sidePadding,
+            child: Pressable(
               onTap: () => Navigator.of(context).push(
                 MaterialPageRoute(
                   builder: (_) => AartiDetailScreen(slug: slug),
+                ),
+              ),
+              child: Card(
+                child: Stack(
+                  children: [
+                    // A large faint Om behind the text.
+                    Positioned(
+                      right: -8,
+                      bottom: -36,
+                      child: Text(
+                        'ॐ',
+                        style: TextStyle(
+                          fontFamily: displayFont,
+                          fontSize: 150,
+                          color: scheme.primary.withValues(alpha: 0.07),
+                        ),
+                      ),
+                    ),
+                    Padding(
+                      padding: const EdgeInsets.all(20),
+                      child: Row(
+                        children: [
+                          const GradientBadge(
+                            icon: Icons.music_note_rounded,
+                            gradient: Gradients.dusk,
+                            size: 56,
+                          ),
+                          const SizedBox(width: 16),
+                          Expanded(
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(
+                                  item.title,
+                                  style: Theme.of(context)
+                                      .textTheme
+                                      .headlineSmall
+                                      ?.copyWith(fontSize: 22),
+                                ),
+                                const SizedBox(height: 4),
+                                Text(
+                                  item.original.split('\n').first,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: TextStyle(
+                                    fontFamily: displayFont,
+                                    fontStyle: FontStyle.italic,
+                                    color: scheme.onSurfaceVariant,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                          CircleAvatar(
+                            radius: 18,
+                            backgroundColor: scheme.primary,
+                            child: Icon(
+                              Icons.arrow_forward_rounded,
+                              color: scheme.onPrimary,
+                              size: 20,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
                 ),
               ),
             ),
@@ -117,34 +190,97 @@ class CreateShortcutsSection extends StatelessWidget {
   final SectionConfig config;
 
   static const _icons = {
-    'biodata': Icons.description_outlined,
-    'invite': Icons.mail_outline,
-    'greeting': Icons.celebration_outlined,
+    'biodata': Icons.favorite_rounded,
+    'invite': Icons.mail_rounded,
+    'greeting': Icons.celebration_rounded,
   };
+
+  static const _gradients = {
+    'biodata': Gradients.rose,
+    'invite': Gradients.sunrise,
+    'greeting': Gradients.violet,
+  };
+
+  void _open(BuildContext context, AppState app, String item) {
+    if (item == 'biodata' && (app.config?.flag('biodata') ?? false)) {
+      Navigator.of(context)
+          .push(MaterialPageRoute(builder: (_) => const BiodataListScreen()));
+      return;
+    }
+    // TODO(M5): invitation and greeting makers.
+    ScaffoldMessenger.of(context)
+      ..hideCurrentSnackBar()
+      ..showSnackBar(SnackBar(content: Text(app.t('create.coming_soon'))));
+  }
 
   @override
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
+    final items = config.strings('items');
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        _SectionTitle(app.t('home.create')),
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 16),
-          child: Wrap(
-            spacing: 8,
-            runSpacing: 8,
-            children: [
-              for (final item in config.strings('items'))
-                ActionChip(
-                  avatar: Icon(_icons[item] ?? Icons.add),
-                  label: Text(app.t('create.$item')),
-                  // TODO(M4, M5): biodata, invitation and greeting makers.
-                  onPressed: () => ScaffoldMessenger.of(context).showSnackBar(
-                    SnackBar(content: Text(app.t('create.coming_soon'))),
+        SectionHeader(app.t('home.create')),
+        SizedBox(
+          // Extra height below the tiles so their shadows are not clipped.
+          height: 192,
+          child: ListView.separated(
+            scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
+            itemCount: items.length,
+            separatorBuilder: (_, _) => const SizedBox(width: 12),
+            itemBuilder: (context, i) {
+              final item = items[i];
+              final desc = app.strings.has('create.$item.desc')
+                  ? app.t('create.$item.desc')
+                  : null;
+              return Pressable(
+                onTap: () => _open(context, app, item),
+                child: SizedBox(
+                  width: 150,
+                  child: GradientPanel(
+                    gradient: _gradients[item] ?? Gradients.forKey(item),
+                    radius: BorderRadius.circular(24),
+                    padding: const EdgeInsets.all(16),
+                    mandalaSize: 150,
+                    mandalaOpacity: 0.12,
+                    mandalaAlignment: const Alignment(2.2, -2.2),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.all(10),
+                          decoration: BoxDecoration(
+                            color: Colors.white.withValues(alpha: 0.22),
+                            shape: BoxShape.circle,
+                          ),
+                          child: Icon(_icons[item] ?? Icons.add_rounded),
+                        ),
+                        const Spacer(),
+                        Text(
+                          app.t('create.$item'),
+                          style: const TextStyle(
+                            fontSize: 18,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                        if (desc != null)
+                          Text(
+                            desc,
+                            maxLines: 2,
+                            overflow: TextOverflow.ellipsis,
+                            style: const TextStyle(
+                              fontSize: 12.5,
+                              height: 1.25,
+                              color: Colors.white70,
+                            ),
+                          ),
+                      ],
+                    ),
                   ),
                 ),
-            ],
+              );
+            },
           ),
         ),
       ],
@@ -159,70 +295,82 @@ class JapCardSection extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
-    return ListenableBuilder(
-      listenable: app.jap,
-      builder: (context, _) => Card(
-        margin: const EdgeInsets.fromLTRB(16, 16, 16, 0),
-        child: ListTile(
-          leading: const Icon(Icons.self_improvement),
-          title: Text(config.str('mantra') ?? app.t('nav.jap')),
-          subtitle: Text(app.t('jap.today', count: app.jap.today)),
-          trailing: const Icon(Icons.chevron_right),
-          onTap: () => app.tab.value = 2,
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 24, 16, 0),
+      child: Pressable(
+        onTap: () => app.tab.value = 2,
+        child: ListenableBuilder(
+          listenable: app.jap,
+          builder: (context, _) => GradientPanel(
+            gradient: Gradients.night,
+            padding: const EdgeInsets.all(20),
+            mandalaAlignment: const Alignment(-1.6, 1.8),
+            mandalaSize: 200,
+            child: Row(
+              children: [
+                SizedBox.square(
+                  dimension: 84,
+                  child: Stack(
+                    alignment: Alignment.center,
+                    children: [
+                      BeadRing(count: app.jap.beadInMala, size: 84),
+                      Text(
+                        '${app.jap.beadInMala}',
+                        style: const TextStyle(
+                          fontFamily: displayFont,
+                          fontSize: 24,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 18),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        config.str('mantra') ?? app.t('nav.jap'),
+                        style: const TextStyle(
+                          fontFamily: displayFont,
+                          fontSize: 20,
+                          height: 1.3,
+                        ),
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        app.t('jap.today', count: app.jap.today),
+                        style: const TextStyle(color: Colors.white70),
+                      ),
+                      if (app.strings.has('jap.continue')) ...[
+                        const SizedBox(height: 10),
+                        Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Text(
+                              app.t('jap.continue'),
+                              style: const TextStyle(
+                                color: Palette.marigold,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                            const SizedBox(width: 4),
+                            const Icon(
+                              Icons.arrow_forward_rounded,
+                              size: 18,
+                              color: Palette.marigold,
+                            ),
+                          ],
+                        ),
+                      ],
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
         ),
       ),
     );
   }
-}
-
-class MandalFeedSection extends StatelessWidget {
-  const MandalFeedSection({super.key, required this.config});
-  final SectionConfig config;
-
-  @override
-  Widget build(BuildContext context) {
-    final app = AppScope.of(context);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        _SectionTitle(app.t('mandal.list_title')),
-        AsyncView<List<Mandal>>(
-          load: () => app.api.mandals(
-            region: app.region,
-            limit: config.integer('limit') ?? 5,
-          ),
-          builder: (context, mandals) => mandals.isEmpty
-              ? Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 16),
-                  child: Text(app.t('mandal.empty')),
-                )
-              : Column(
-                  children: [for (final m in mandals) MandalTile(mandal: m)],
-                ),
-        ),
-      ],
-    );
-  }
-}
-
-class MandalTile extends StatelessWidget {
-  const MandalTile({super.key, required this.mandal});
-  final Mandal mandal;
-
-  @override
-  Widget build(BuildContext context) => ListTile(
-    leading: const CircleAvatar(child: Icon(Icons.groups)),
-    title: Row(
-      children: [
-        Flexible(child: Text(mandal.name, overflow: TextOverflow.ellipsis)),
-        if (mandal.verified)
-          const Padding(
-            padding: EdgeInsets.only(left: 4),
-            child: Icon(Icons.verified, size: 16),
-          ),
-      ],
-    ),
-    subtitle: Text(mandal.city),
-    trailing: Text('${mandal.followers}'),
-  );
 }

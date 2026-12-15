@@ -75,4 +75,27 @@ check "outsider cannot add receipts" 403 "$(status "${A[@]}" -X POST "$API/v1/ma
 check "private ledger needs login" 401 "$(status "$API/v1/mandals/$mandal/ledger")"
 check "audit log" true "$(curl -s "${A[@]}" "$API/admin/v1/audit?limit=50" | jq '[.entries[].action] | index("mandal.receipt") != null')"
 
+# Biodata: create, validation, premium designs, privacy, photo, delete.
+bd='{"field_set":"marathi","template":"classic_saffron","header":"kuldevta","lang":"mr","second_lang":"en",
+  "data":{"full_name":"स्मोक टेस्ट","birth_date":"1998-04-12","rashi":"meen","kul_devta":"खंडोबा","contact_phone":"+919811111111"}}'
+created=$(curl -s "${U[@]}" -X POST "$API/v1/biodatas" -d "$bd")
+bid=$(jq -r .id <<<"$created")
+check "biodata created" "स्मोक टेस्ट" "$(jq -r .data.full_name <<<"$created")"
+bad=$(curl -s "${U[@]}" -X POST "$API/v1/biodatas" \
+  -d '{"field_set":"general","template":"classic_saffron","header":"ganesh","lang":"mr","data":{"birth_date":"31-12-1999","rashi":"pluto"}}')
+check "biodata field errors" "invalid,required,invalid,required" \
+  "$(jq -r '[.fields.birth_date, .fields.full_name, .fields.rashi, .fields.contact_phone] | join(",")' <<<"$bad")"
+check "premium design blocked" 403 "$(status "${U[@]}" -X POST "$API/v1/biodatas" \
+  -d '{"field_set":"general","template":"classic_maroon","header":"ganesh","lang":"mr","data":{"full_name":"x","birth_date":"1999-01-01","contact_phone":"+919811111111"}}')"
+check "other user cannot see biodata" 404 "$(status "${A[@]}" "$API/v1/biodatas/$bid")"
+check "biodata needs login" 401 "$(status "$API/v1/biodatas")"
+png=$(mktemp); echo 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNkYPhfDwAChwGA60e6kgAAAABJRU5ErkJggg==' | base64 -d >"$png"
+check "photo upload" 200 "$(status -H "Authorization: Bearer $USER" -X PUT --data-binary "@$png" "$API/v1/biodatas/$bid/photo")"
+check "photo download" image/png "$(curl -s -o /dev/null -w '%{content_type}' -H "Authorization: Bearer $USER" "$API/v1/biodatas/$bid/photo")"
+check "non-image rejected" 415 "$(status -H "Authorization: Bearer $USER" -X PUT --data-binary 'hello' "$API/v1/biodatas/$bid/photo")"
+rm -f "$png"
+check "list shows photo flag" true "$(curl -s "${U[@]}" "$API/v1/biodatas" | jq --arg id "$bid" '.biodatas[] | select(.id == $id) | .has_photo')"
+check "biodata delete" 204 "$(status "${U[@]}" -X DELETE "$API/v1/biodatas/$bid")"
+check "deleted biodata gone" 404 "$(status "${U[@]}" "$API/v1/biodatas/$bid")"
+
 echo "all $pass checks passed"

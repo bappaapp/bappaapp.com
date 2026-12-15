@@ -2,6 +2,8 @@ import 'package:bappa_core/bappa_core.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
+import '../ui/theme.dart';
+import '../ui/widgets.dart';
 import 'aarti_detail_screen.dart';
 import 'async_view.dart';
 
@@ -21,46 +23,95 @@ class _AartiListScreenState extends State<AartiListScreen> {
     final app = AppScope.of(context);
     final deities = app.config?.deities ?? const [];
     return Scaffold(
-      appBar: AppBar(title: Text(app.t('aarti.list_title'))),
       body: Column(
         children: [
-          SizedBox(
-            height: 56,
-            child: ListView(
-              scrollDirection: Axis.horizontal,
-              padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-              children: [
-                for (final d in deities)
-                  Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 4),
-                    child: FilterChip(
-                      label: Text(app.t(d.nameKey)),
-                      selected: _deity == d.key,
-                      onSelected: (on) =>
-                          setState(() => _deity = on ? d.key : null),
+          PageHeader(
+            title: app.t('aarti.list_title'),
+            gradient: Gradients.sunrise,
+            bottom: deities.isEmpty
+                ? null
+                : SizedBox(
+                    height: 40,
+                    child: ListView(
+                      scrollDirection: Axis.horizontal,
+                      children: [
+                        for (final d in deities)
+                          Padding(
+                            padding: const EdgeInsets.only(right: 8),
+                            child: _DeityChip(
+                              label: app.t(d.nameKey),
+                              selected: _deity == d.key,
+                              onTap: () => setState(
+                                () => _deity = _deity == d.key ? null : d.key,
+                              ),
+                            ),
+                          ),
+                      ],
                     ),
                   ),
-              ],
-            ),
           ),
           Expanded(
             child: AsyncView<List<ContentSummary>>(
               key: ValueKey(_deity),
               load: () => app.api.contentList(deity: _deity, lang: app.lang!),
-              builder: (context, items) => ListView(
-                children: [
-                  for (final it in items)
-                    ListTile(
-                      leading: const Icon(Icons.music_note),
-                      title: Text(it.title),
-                      subtitle: Text(app.t('deity.${it.deity}')),
+              builder: (context, items) => ListView.separated(
+                padding: const EdgeInsets.fromLTRB(16, 16, 16, 120),
+                itemCount: items.length,
+                separatorBuilder: (_, _) => const SizedBox(height: 10),
+                itemBuilder: (context, i) {
+                  final it = items[i];
+                  return FadeSlideIn(
+                    index: i,
+                    child: Pressable(
                       onTap: () => Navigator.of(context).push(
                         MaterialPageRoute(
                           builder: (_) => AartiDetailScreen(slug: it.slug),
                         ),
                       ),
+                      child: Card(
+                        child: Padding(
+                          padding: const EdgeInsets.all(14),
+                          child: Row(
+                            children: [
+                              GradientBadge(
+                                glyph: it.title.characters.first,
+                                gradient: Gradients.forKey(it.deity),
+                                size: 52,
+                              ),
+                              const SizedBox(width: 14),
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
+                                  children: [
+                                    Text(
+                                      it.title,
+                                      style: const TextStyle(
+                                        fontFamily: displayFont,
+                                        fontSize: 19,
+                                      ),
+                                    ),
+                                    Text(
+                                      app.t('deity.${it.deity}'),
+                                      style: TextStyle(
+                                        color: Theme.of(context)
+                                            .colorScheme
+                                            .onSurfaceVariant,
+                                      ),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                              Icon(
+                                Icons.chevron_right_rounded,
+                                color: Theme.of(context).colorScheme.primary,
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
                     ),
-                ],
+                  );
+                },
               ),
             ),
           ),
@@ -68,4 +119,37 @@ class _AartiListScreenState extends State<AartiListScreen> {
       ),
     );
   }
+}
+
+class _DeityChip extends StatelessWidget {
+  const _DeityChip({
+    required this.label,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final String label;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => Pressable(
+    onTap: onTap,
+    child: AnimatedContainer(
+      duration: const Duration(milliseconds: 200),
+      padding: const EdgeInsets.symmetric(horizontal: 16),
+      alignment: Alignment.center,
+      decoration: BoxDecoration(
+        color: selected ? Colors.white : Colors.white.withValues(alpha: 0.18),
+        borderRadius: BorderRadius.circular(20),
+      ),
+      child: Text(
+        label,
+        style: TextStyle(
+          color: selected ? Palette.kumkum : Colors.white,
+          fontWeight: FontWeight.w600,
+        ),
+      ),
+    ),
+  );
 }

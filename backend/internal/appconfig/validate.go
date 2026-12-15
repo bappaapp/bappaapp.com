@@ -14,22 +14,6 @@ var (
 	variantRe = regexp.MustCompile(`^[a-z0-9][a-z0-9_-]{0,62}$`)
 )
 
-var fieldTypes = []string{"text", "textarea", "number", "date", "time", "phone", "select", "image", "boolean"}
-
-type FormField struct {
-	ID         string   `json:"id"`
-	Type       string   `json:"type"`
-	LabelKey   string   `json:"label_key"`
-	Required   bool     `json:"required,omitempty"`
-	OptionsKey string   `json:"options_key,omitempty"`
-	Options    []string `json:"options,omitempty"`
-	MaxLength  int      `json:"max_length,omitempty"`
-}
-
-type FormSchema struct {
-	Fields []FormField `json:"fields"`
-}
-
 type Section struct {
 	ID    string          `json:"id"`
 	Type  string          `json:"type"`
@@ -72,6 +56,14 @@ func ValidateDocument(key string, body json.RawMessage) error {
 			}
 			seen[s.ID] = true
 		}
+	case key == "master.biodata":
+		var c BiodataCatalog
+		if err := strictDecode(body, &c); err != nil {
+			return err
+		}
+		if err := c.validate(); err != nil {
+			return err
+		}
 	case strings.HasPrefix(key, "form."):
 		var fs FormSchema
 		if err := strictDecode(body, &fs); err != nil {
@@ -87,8 +79,8 @@ func ValidateDocument(key string, body json.RawMessage) error {
 				return fmt.Errorf("field %d: id and label_key are required", i)
 			case !slices.Contains(fieldTypes, f.Type):
 				return fmt.Errorf("field %s: type must be one of %s", f.ID, strings.Join(fieldTypes, ", "))
-			case f.Type == "select" && f.OptionsKey == "" && len(f.Options) == 0:
-				return fmt.Errorf("field %s: a select needs options or options_key", f.ID)
+			case f.Type == "select" && len(f.Options) == 0:
+				return fmt.Errorf("field %s: a select needs options", f.ID)
 			case seen[f.ID]:
 				return fmt.Errorf("field id %q is used twice", f.ID)
 			}

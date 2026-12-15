@@ -14,6 +14,7 @@ import (
 	"bappaapp.com/backend/internal/appconfig"
 	"bappaapp.com/backend/internal/audit"
 	"bappaapp.com/backend/internal/auth"
+	"bappaapp.com/backend/internal/biodata"
 	"bappaapp.com/backend/internal/community"
 	"bappaapp.com/backend/internal/content"
 	"bappaapp.com/backend/internal/i18n"
@@ -75,7 +76,16 @@ func run() error {
 	}))
 	auth.NewHandler(authStore, signer, sender, cfg.TokenSecret, cfg.IsDev()).Register(mux)
 	i18n.NewHandler(i18nStore).Register(mux)
-	appconfig.NewHandler(appconfig.NewStore(db, 30*time.Second), i18nStore).Register(mux)
+	configStore := appconfig.NewStore(db, 30*time.Second)
+	problems, err := configStore.CheckPublished(ctx)
+	if err != nil {
+		return err
+	}
+	for _, p := range problems {
+		slog.Error("invalid published config document", "problem", p)
+	}
+	appconfig.NewHandler(configStore, i18nStore).Register(mux)
+	biodata.NewHandler(biodata.NewStore(db), configStore, i18nStore).Register(mux)
 	content.NewHandler(content.NewStore(db)).Register(mux)
 	panchang.NewHandler(db).Register(mux)
 	community.NewHandler(community.NewStore(db)).Register(mux)

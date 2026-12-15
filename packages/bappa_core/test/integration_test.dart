@@ -58,5 +58,70 @@ void main() {
       expect(rec.texts, isNotEmpty);
       await api.saveContent(rec); // round trip: saving unchanged must succeed
     });
+
+    test(
+      'biodata maker: catalog, form, save, field errors, photo, delete',
+      () async {
+        final b = await api.bootstrap(lang: 'mr');
+        final catalog = BiodataCatalog.fromBootstrap(b)!;
+        final fieldSet = catalog.fieldSet('marathi');
+        final schema = await api.form(fieldSet.form);
+        expect(schema.fields.map((f) => f.id), contains('devak'));
+
+        final code = await api.requestOtp('+919833333333');
+        await api.verifyOtp('+919833333333', code!);
+
+        final draft = Biodata(
+          fieldSet: fieldSet.key,
+          template: catalog.templates.first.key,
+          header: 'ganesh',
+          lang: 'mr',
+        );
+        draft.data.addAll({
+          'full_name': 'चाचणी',
+          'birth_date': '1998-04-12',
+          'contact_phone': '+919833333333',
+        });
+        expect(schema.validate(draft.data), isEmpty);
+        final saved = await api.saveBiodata(draft);
+        expect(saved.id, isNotNull);
+
+        saved.data['rashi'] = 'pluto';
+        await expectLater(
+          api.saveBiodata(saved),
+          throwsA(
+            isA<ApiException>().having(
+              (e) => e.fields['rashi'],
+              'rashi error',
+              'invalid',
+            ),
+          ),
+        );
+
+        const png = [
+          0x89,
+          0x50,
+          0x4E,
+          0x47,
+          0x0D,
+          0x0A,
+          0x1A,
+          0x0A,
+          0,
+          0,
+          0,
+          0x0D,
+          0x49,
+          0x48,
+          0x44,
+          0x52, //
+          0, 0, 0, 1, 0, 0, 0, 1, 8, 6, 0, 0, 0, 0x1F, 0x15, 0xC4, 0x89,
+        ];
+        await api.setBiodataPhoto(saved.id!, png, 'image/png');
+        expect(await api.biodataPhoto(saved.id!), isNotNull);
+        await api.deleteBiodata(saved.id!);
+        expect((await api.biodatas()).where((x) => x.id == saved.id), isEmpty);
+      },
+    );
   });
 }

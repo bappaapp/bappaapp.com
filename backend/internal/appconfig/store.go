@@ -85,6 +85,32 @@ func (s *Store) Published(ctx context.Context, key string) ([]Document, error) {
 	return docs, nil
 }
 
+// Resolve returns the published variant of key that applies to rc.
+func (s *Store) Resolve(ctx context.Context, key string, rc RequestContext) (Document, bool, error) {
+	docs, err := s.Published(ctx, key)
+	if err != nil {
+		return Document{}, false, err
+	}
+	d, ok := Resolve(docs, rc)
+	return d, ok, nil
+}
+
+// CheckPublished validates every published document and returns the problems
+// found, so a bad seed or a hand-edited row shows up at startup.
+func (s *Store) CheckPublished(ctx context.Context) ([]string, error) {
+	docs, err := s.queryDocs(ctx, `SELECT `+docCols+` FROM config_documents WHERE status = 'published' ORDER BY key, variant`)
+	if err != nil {
+		return nil, err
+	}
+	var problems []string
+	for _, d := range docs {
+		if err := ValidateDocument(d.Key, d.Body); err != nil {
+			problems = append(problems, docRef(d.Key, d.Variant, d.Version)+": "+err.Error())
+		}
+	}
+	return problems, nil
+}
+
 func (s *Store) invalidate(key string) {
 	s.mu.Lock()
 	delete(s.cache, key)

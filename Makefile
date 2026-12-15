@@ -1,4 +1,4 @@
-.PHONY: help db-up db-down api test test-backend test-dart analyze smoke admin mobile
+.PHONY: help db-up db-down api test test-backend test-dart analyze smoke admin mobile mobile-web
 
 help:
 	@echo "db-up        start Postgres (localhost:5434)"
@@ -9,6 +9,7 @@ help:
 	@echo "smoke        end-to-end checks against the running API"
 	@echo "admin        run the admin panel in Chrome"
 	@echo "mobile       run the mobile app on a connected device or emulator"
+	@echo "mobile-web   run the mobile app in Chrome (API_BASE_URL=... to point elsewhere)"
 
 db-up:
 	docker compose up -d --wait
@@ -44,3 +45,9 @@ admin:
 
 mobile:
 	cd apps/mobile && flutter run
+
+API_BASE_URL ?= http://localhost:8080
+
+# Fixed port, so the browser keeps the app's saved language and login between runs.
+mobile-web:
+	cd apps/mobile && flutter run -d chrome --web-port 5300 --dart-define=API_BASE_URL=$(API_BASE_URL)

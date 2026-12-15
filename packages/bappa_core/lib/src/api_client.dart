@@ -1,14 +1,18 @@
 import 'dart:convert';
+import 'dart:typed_data';
 
 import 'package:http/http.dart' as http;
 
 /// An error response from the API: `{"error": {"code": ..., "message": ...}}`.
 class ApiException implements Exception {
-  ApiException(this.status, this.code, this.message);
+  ApiException(this.status, this.code, this.message, {this.fields = const {}});
 
   final int status;
   final String code;
   final String message;
+
+  /// Per-field error codes from a 422 (`required`, `invalid`, `too_long`).
+  final Map<String, String> fields;
 
   bool get isUnauthorized => status == 401;
 
@@ -79,15 +83,64 @@ class ApiClient {
     }
     final text = utf8.decode(res.bodyBytes);
     final decoded = text.isEmpty ? null : jsonDecode(text);
-    if (res.statusCode >= 400) {
-      final err = decoded is Map<String, dynamic> ? decoded['error'] : null;
-      throw ApiException(
-        res.statusCode,
-        err is Map ? '${err['code']}' : 'http_${res.statusCode}',
-        err is Map ? '${err['message']}' : 'request failed',
-      );
-    }
+    _throwIfError(res.statusCode, decoded);
     return ApiResponse(res.statusCode, decoded, res.headers);
+  }
+
+  void _throwIfError(int status, Object? decoded) {
+    if (status < 400) return;
+    final body = decoded is Map<String, dynamic> ? decoded : const {};
+    final err = body['error'];
+    final fields = body['fields'];
+    throw ApiException(
+      status,
+      err is Map ? '${err['code']}' : 'http_$status',
+      err is Map ? '${err['message']}' : 'request failed',
+      fields: fields is Map
+          ? fields.map((k, v) => MapEntry('$k', '$v'))
+          : const {},
+    );
+  }
+
+  /// Downloads raw bytes, for example a photo. Returns null on 404.
+  Future<Uint8List?> getBytes(String path) async {
+    final res = await _http.get(
+      uri(path),
+      headers: {if (token != null) 'Authorization': 'Bearer $token'},
+    );
+    if (res.statusCode == 404) return null;
+    if (res.statusCode >= 400) {
+      _throwIfError(res.statusCode, _tryJson(res.bodyBytes));
+    }
+    return res.bodyBytes;
+  }
+
+  /// Uploads raw bytes as the request body.
+  Future<Map<String, dynamic>> putBytes(
+    String path,
+    List<int> bytes,
+    String contentType,
+  ) async {
+    final res = await _http.put(
+      uri(path),
+      body: bytes,
+      headers: {
+        'Content-Type': contentType,
+        'Accept': 'application/json',
+        if (token != null) 'Authorization': 'Bearer $token',
+      },
+    );
+    final decoded = _tryJson(res.bodyBytes);
+    _throwIfError(res.statusCode, decoded);
+    return decoded is Map<String, dynamic> ? decoded : const {};
+  }
+
+  static Object? _tryJson(List<int> bytes) {
+    try {
+      return jsonDecode(utf8.decode(bytes));
+    } catch (_) {
+      return null;
+    }
   }
 
   Future<Map<String, dynamic>> get(
@@ -100,6 +153,8 @@ class ApiClient {
 
   Future<Map<String, dynamic>> put(String path, Object body) async =>
       (await send('PUT', path, body: body)).json;
+
+  Future<void> delete(String path) => send('DELETE', path);
 
   void close() => _http.close();
 }

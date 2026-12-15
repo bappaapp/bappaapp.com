@@ -106,10 +106,11 @@ func TestFlagRollout(t *testing.T) {
 
 func TestValidateDocument(t *testing.T) {
 	bad := map[string]string{
-		"feature_flags": `{"flags": {"x": {"enabled": true, "rollout_percent": 150}}}`,
-		"home_layout":   `{"sections": [{"id": "a", "type": "banner"}, {"id": "a", "type": "banner"}]}`,
-		"form.biodata":  `{"fields": [{"id": "x", "type": "select", "label_key": "k"}]}`,
-		"master.x":      `[1, 2]`,
+		"feature_flags":  `{"flags": {"x": {"enabled": true, "rollout_percent": 150}}}`,
+		"home_layout":    `{"sections": [{"id": "a", "type": "banner"}, {"id": "a", "type": "banner"}]}`,
+		"form.biodata":   `{"fields": [{"id": "x", "type": "select", "label_key": "k"}]}`,
+		"master.biodata": `{"field_sets": [{"key": "a", "name_key": "n"}], "templates": [], "headers": []}`,
+		"master.x":       `[1, 2]`,
 	}
 	for key, body := range bad {
 		if err := ValidateDocument(key, json.RawMessage(body)); err == nil {

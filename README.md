@@ -1,6 +1,6 @@
 # BappaApp
 
-A daily bhakti companion for India: aartis, Panchang, naam jap, mandal tools and devotional document makers. Every screen, string, form and feature flag comes from backend config, so languages and festival campaigns go live without an app release.
+A daily bhakti companion for India: aartis, Panchang, naam jap and devotional document makers. Every screen, string, form and feature flag comes from backend config, so languages and festival campaigns go live without an app release.
 
 Requirements: [docs/requirements.md](docs/requirements.md).
 
@@ -24,18 +24,21 @@ make db-up          # Postgres on localhost:5434
 make api            # API on :8080; migrations and seed data apply on start
 make admin          # admin panel in Chrome; log in with +919800000000
 make mobile         # app on an emulator or device
+make mobile-web     # the same app in Chrome, on http://localhost:5300
 ```
 
 In dev (`APP_ENV=dev`) the OTP is logged and returned in the API response, so no SMS is needed. The admin panel fills it in for you. The phone in `BOOTSTRAP_ADMIN_PHONE` gets the admin role at startup.
 
-Apps read the API address from `--dart-define=API_BASE_URL=...`. Without it, the mobile app uses `http://10.0.2.2:8080` on the Android emulator and `http://localhost:8080` elsewhere. A physical phone needs your machine's LAN address.
+Apps read the API address from `--dart-define=API_BASE_URL=...`. Without it, the mobile app uses `http://10.0.2.2:8080` on the Android emulator and `http://localhost:8080` elsewhere. A physical phone needs your machine's LAN address. `make mobile-web API_BASE_URL=https://...` points the web app elsewhere.
+
+On the web the app keeps to phone width on wide screens, and biodata sharing downloads the PNG or PDF when the browser has no share sheet.
 
 ## Checks
 
 ```sh
 make test       # Go unit tests, Dart and widget tests
 make analyze    # go vet, dart/flutter analyze
-make smoke      # with the API running: 28 end-to-end checks + live client tests
+make smoke      # with the API running: 39 end-to-end checks + live client tests
 ```
 
 ## How config drives the app
@@ -45,7 +48,20 @@ make smoke      # with the API running: 28 end-to-end checks + live client tests
 3. Admins change these in **Config**: each save is a new draft version, **Publish** makes it live, and publishing an older version rolls back. A variant's scope (`langs`, `regions`, `min_app_version`, `starts_at`/`ends_at`, `priority`) decides who gets it, which is how a Ganeshotsav home screen runs only for Maharashtra during the festival.
 4. Strings are edited side by side in **Strings**. A missing translation falls back (mr → hi → en).
 
+## Biodata maker
+
+- **Config**: `master.biodata` lists field sets (General, Marathi), designs (layout `classic`/`modern`/`minimal` + colours, some `premium`) and top lines (Ganesh, kuldevta, Shri, none). Each field set points at a form (`form.biodata`, `form.biodata_marathi`) whose fields, sections, options and limits the app draws and both sides validate. Adding a field or design is a config publish, not a release.
+- **Storage**: biodatas are private to their owner (`/v1/biodatas`, login required, 20 per user); the photo is stored separately (JPEG/PNG, 2 MiB max).
+- **Rendering** happens on the phone ([apps/mobile/lib/src/biodata](apps/mobile/lib/src/biodata)): the A4 sheet is a Flutter widget, so Devanagari and other Indic scripts shape correctly; it is captured as PNG and wrapped in a PDF for sharing. Labels can be in two languages side by side.
+- Premium designs are refused (`403 premium_required`) until payments exist; the watermark is always on.
+
 Everything an admin changes is written to `audit_log` (`GET /admin/v1/audit`).
+
+## App design
+
+The look lives in [apps/mobile/lib/src/ui](apps/mobile/lib/src/ui): `theme.dart` holds the palette (saffron, marigold, kumkum, maroon on cream; plum and night in dark mode), gradients and component styles, and `widgets.dart` the shared pieces (mandala motif, gradient panels and headers, entrance animation, the 108-bead mala ring). Screens use these rather than their own colours.
+
+Fonts are bundled so Indic text looks the same everywhere and offline: Mukta for the interface (Latin + Devanagari) and Tiro Devanagari Marathi for headings and lyrics. Both are under the SIL Open Font License (`apps/mobile/assets/fonts/OFL-*.txt`). Other scripts (Tamil, Telugu, ...) fall back to the system font until their Noto fonts are added.
 
 ## API overview
 
@@ -56,10 +72,11 @@ Everything an admin changes is written to `audit_log` (`GET /admin/v1/audit`).
 | Config | `GET /v1/bootstrap`, `GET /v1/forms/{key}` | `/admin/v1/config/...` drafts, publish, unpublish, preview |
 | Content | `GET /v1/content`, `GET /v1/content/{slug}` | `GET/PUT /admin/v1/content/{slug}` |
 | Festivals | `GET /v1/festivals` | `PUT/DELETE /admin/v1/festivals/{key}/{date}` |
-| Mandals | `GET /v1/mandals`, `GET /v1/mandals/{id}`, ledger if public | create, follow, members, receipts, expenses |
+| Biodata | | `GET/POST /v1/biodatas`, `GET/PUT/DELETE /v1/biodatas/{id}`, `GET/PUT/DELETE /v1/biodatas/{id}/photo` |
+| Mandals (API only, not in the apps) | `GET /v1/mandals`, `GET /v1/mandals/{id}`, ledger if public | create, follow, members, receipts, expenses |
 
 Roles: `admin` (everything), `editor` (config, content, strings), `translator` (strings, draft content). Mandal roles (`admin`, `treasurer`, ...) are separate and per mandal.
 
 ## Not built yet
 
-Daily Panchang calculation (M2), biodata, invitation and greeting makers (M4, M5), mandal screens in the app beyond the list, audio playback, SMS/WhatsApp OTP sender for production, Redis cache, bundled Indic fonts. See the module list in the requirements.
+Daily Panchang calculation (M2), invitation and greeting makers (M5), biodata payments, kundali chart and photo cropping, audio playback, SMS/WhatsApp OTP sender for production, Redis cache. See the module list in the requirements.
