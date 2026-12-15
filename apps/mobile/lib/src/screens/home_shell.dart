@@ -1,5 +1,3 @@
-import 'dart:ui';
-
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
@@ -94,15 +92,14 @@ class _FloatingNav extends StatelessWidget {
         ),
         child: ClipRRect(
           borderRadius: BorderRadius.circular(32),
-          child: BackdropFilter(
-            filter: ImageFilter.blur(sigmaX: 18, sigmaY: 18),
-            child: ColoredBox(
-              color: scheme.surfaceContainerLow.withValues(alpha: 0.82),
-              child: NavigationBar(
-                selectedIndex: selected,
-                onDestinationSelected: onSelected,
-                destinations: destinations,
-              ),
+          // Nearly opaque instead of a live backdrop blur, which redrew on
+          // every scroll frame and could exhaust the GPU in the browser.
+          child: ColoredBox(
+            color: scheme.surfaceContainerLow.withValues(alpha: 0.96),
+            child: NavigationBar(
+              selectedIndex: selected,
+              onDestinationSelected: onSelected,
+              destinations: destinations,
             ),
           ),
         ),

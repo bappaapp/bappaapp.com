@@ -1,5 +1,3 @@
-import 'dart:ui';
-
 import 'package:material_ui/material_ui.dart';
 
 import '../ui/theme.dart';
@@ -83,19 +81,11 @@ class _Aurora extends StatelessWidget {
     final mix = Color.lerp(s.primary, s.accent, 0.5)!;
     return Stack(
       children: [
-        // Soft glows of colour, heavily blurred.
-        Positioned.fill(
-          child: ImageFiltered(
-            imageFilter: ImageFilter.blur(sigmaX: 60, sigmaY: 60),
-            child: Stack(
-              children: [
-                _blob(s.primary, 420, left: -140, top: -120),
-                _blob(s.accent, 360, right: -140, top: size.height * 0.32),
-                _blob(mix, 380, left: -120, bottom: -140),
-              ],
-            ),
-          ),
-        ),
+        // Soft glows of colour. Radial gradients, not a blur filter: they
+        // look the same and cost the GPU nothing, which matters on the web.
+        _blob(s.primary, 420, left: -140, top: -120),
+        _blob(s.accent, 360, right: -140, top: size.height * 0.32),
+        _blob(mix, 380, left: -120, bottom: -140),
         Padding(
           padding: EdgeInsets.fromLTRB(36, 36 + safe.top, 36, 22 + safe.bottom),
           child: Column(
@@ -143,20 +133,34 @@ class _Aurora extends StatelessWidget {
     double? right,
     double? top,
     double? bottom,
-  }) => Positioned(
-    left: left,
-    right: right,
-    top: top,
-    bottom: bottom,
-    child: Container(
-      width: d,
-      height: d,
-      decoration: BoxDecoration(
-        shape: BoxShape.circle,
-        color: c.withValues(alpha: 0.55),
+  }) {
+    // A circle of diameter [d] as if blurred: the glow spreads [spread]
+    // beyond its edge and fades out like a gaussian.
+    const spread = 130.0;
+    return Positioned(
+      left: left == null ? null : left - spread,
+      right: right == null ? null : right - spread,
+      top: top == null ? null : top - spread,
+      bottom: bottom == null ? null : bottom - spread,
+      child: Container(
+        width: d + spread * 2,
+        height: d + spread * 2,
+        decoration: BoxDecoration(
+          shape: BoxShape.circle,
+          gradient: RadialGradient(
+            colors: [
+              c.withValues(alpha: 0.55),
+              c.withValues(alpha: 0.5),
+              c.withValues(alpha: 0.22),
+              c.withValues(alpha: 0.05),
+              c.withValues(alpha: 0),
+            ],
+            stops: const [0, 0.3, 0.55, 0.8, 1],
+          ),
+        ),
       ),
-    ),
-  );
+    );
+  }
 
   Widget _panel(_Lines l) {
     final muted = s.ink.withValues(alpha: 0.65);
