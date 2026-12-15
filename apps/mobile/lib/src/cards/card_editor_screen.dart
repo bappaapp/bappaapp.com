@@ -1,8 +1,11 @@
 import 'package:bappa_core/bappa_core.dart';
+import 'package:flutter/foundation.dart';
+import 'package:image_picker/image_picker.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:pdf/pdf.dart';
 
 import '../app_state.dart';
+import '../biodata/biodata_editor_screen.dart' show isJpegOrPng, maxPhotoBytes;
 import '../ui/share.dart';
 import '../ui/widgets.dart';
 import 'card_sheet.dart';
@@ -13,9 +16,12 @@ const rememberedFields = {'from_name', 'host_names', 'venue', 'contact_phone'};
 /// Makes one card: a live preview on top, design and text below, then share.
 /// No login: cards are drawn and shared on the phone and never uploaded.
 class CardEditorScreen extends StatefulWidget {
-  const CardEditorScreen({super.key, required this.occasion});
+  const CardEditorScreen({super.key, required this.occasion, this.picker});
 
   final CardOccasion occasion;
+
+  /// Replaceable in tests.
+  final ImagePicker? picker;
 
   @override
   State<CardEditorScreen> createState() => _CardEditorScreenState();
@@ -30,6 +36,10 @@ class _CardEditorScreenState extends State<CardEditorScreen> {
   bool _schemaFailed = false;
   Map<String, String> _errors = {};
   late String _design;
+  CardFormat _format = CardFormat.post;
+
+  /// Kept in memory only: the photo leaves the phone only inside the shared card.
+  Uint8List? _photo;
   bool _busy = false;
   bool _started = false;
 
@@ -43,6 +53,9 @@ class _CardEditorScreenState extends State<CardEditorScreen> {
     final app = AppScope.read(context);
     final designs = app.cardCatalog?.designsFor(o) ?? const [];
     _design = designs.isEmpty ? '' : designs.first.key;
+    _format =
+        CardFormat.values.asNameMap()[app.prefs.getString('card.format')] ??
+        CardFormat.post;
     for (final id in rememberedFields) {
       final v = app.prefs.getString('card.remember.$id');
       if (v != null && v.isNotEmpty) _data[id] = v;
@@ -82,6 +95,32 @@ class _CardEditorScreenState extends State<CardEditorScreen> {
     }
     _errors.remove(id);
   });
+
+  void _setFormat(CardFormat f) {
+    setState(() => _format = f);
+    AppScope.read(context).prefs.setString('card.format', f.name);
+  }
+
+  Future<void> _pickPhoto(ImageSource source) async {
+    final app = AppScope.read(context);
+    final messenger = ScaffoldMessenger.of(context);
+    final picker = widget.picker ?? ImagePicker();
+    final file = await picker.pickImage(
+      source: source,
+      maxWidth: 1600,
+      maxHeight: 1600,
+      imageQuality: 85,
+    );
+    if (file == null) return;
+    final bytes = await file.readAsBytes();
+    if (!isJpegOrPng(bytes) || bytes.length > maxPhotoBytes) {
+      messenger
+        ..hideCurrentSnackBar()
+        ..showSnackBar(SnackBar(content: Text(app.t('form.invalid'))));
+      return;
+    }
+    if (mounted) setState(() => _photo = bytes);
+  }
 
   void _useMessage(String text) {
     _controller('message').text = text;
@@ -125,7 +164,7 @@ class _CardEditorScreenState extends State<CardEditorScreen> {
         name: fileBase('card', app.t(o.nameKey)),
         text: app.t(o.titleKey),
         pdf: pdf,
-        pageFormat: PdfPageFormat(CardSheet.size.width, CardSheet.size.height),
+        pageFormat: PdfPageFormat(_format.size.width, _format.size.height),
       );
     } catch (_) {
       messenger.showSnackBar(SnackBar(content: Text(app.t('common.error'))));
@@ -183,8 +222,9 @@ class _CardEditorScreenState extends State<CardEditorScreen> {
       body: Column(
         children: [
           // The card itself, updating as the user types.
-          Container(
-            height: 300,
+          AnimatedContainer(
+            duration: const Duration(milliseconds: 250),
+            height: _format == CardFormat.status ? 360 : 300,
             width: double.infinity,
             color: scheme.surfaceContainer,
             padding: const EdgeInsets.all(12),
@@ -207,6 +247,8 @@ class _CardEditorScreenState extends State<CardEditorScreen> {
                             design: design,
                             data: Map.of(_data),
                             strings: app.strings,
+                            format: _format,
+                            photo: _photo,
                           ),
                         ),
                       ),
@@ -220,6 +262,25 @@ class _CardEditorScreenState extends State<CardEditorScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
+                  const SizedBox(height: 14),
+                  SegmentedButton<CardFormat>(
+                    key: const Key('card-format'),
+                    showSelectedIcon: false,
+                    segments: [
+                      for (final f in CardFormat.values)
+                        ButtonSegment(
+                          value: f,
+                          label: Text(app.t(f.labelKey)),
+                          icon: Icon(
+                            f == CardFormat.post
+                                ? Icons.crop_portrait_rounded
+                                : Icons.smartphone_rounded,
+                          ),
+                        ),
+                    ],
+                    selected: {_format},
+                    onSelectionChanged: (v) => _setFormat(v.first),
+                  ),
                   SectionHeader(
                     app.t('card.design'),
                     padding: const EdgeInsets.only(top: 16, bottom: 10),
@@ -233,6 +294,7 @@ class _CardEditorScreenState extends State<CardEditorScreen> {
                       ],
                     ),
                   ),
+                  if (design?.layout == 'photo') _photoRow(app),
                   if (o.messageKeys.isNotEmpty) ...[
                     SectionHeader(
                       app.t('card.message_ideas'),
@@ -272,6 +334,51 @@ class _CardEditorScreenState extends State<CardEditorScreen> {
                 ],
               ),
             ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _photoRow(AppState app) {
+    final scheme = Theme.of(context).colorScheme;
+    return Padding(
+      padding: const EdgeInsets.only(top: 12),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Wrap(
+            spacing: 8,
+            runSpacing: 8,
+            children: [
+              FilledButton.tonalIcon(
+                key: const Key('card-photo'),
+                onPressed: () => _pickPhoto(ImageSource.gallery),
+                icon: const Icon(Icons.photo_library_outlined),
+                label: Text(
+                  app.t(
+                    _photo == null ? 'card.photo_add' : 'card.photo_change',
+                  ),
+                ),
+              ),
+              if (!kIsWeb)
+                IconButton.filledTonal(
+                  onPressed: () => _pickPhoto(ImageSource.camera),
+                  icon: const Icon(Icons.photo_camera_outlined),
+                ),
+              if (_photo != null)
+                TextButton.icon(
+                  onPressed: () => setState(() => _photo = null),
+                  icon: const Icon(Icons.close_rounded),
+                  label: Text(app.t('card.photo_remove')),
+                ),
+            ],
+          ),
+          const SizedBox(height: 4),
+          Text(
+            app.t('card.photo_hint'),
+            style: Theme.of(context).textTheme.bodySmall
+                ?.copyWith(color: scheme.onSurfaceVariant),
           ),
         ],
       ),

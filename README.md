@@ -38,7 +38,7 @@ On the web the app keeps to phone width on wide screens, and biodata sharing dow
 ```sh
 make test       # Go unit tests, Dart and widget tests
 make analyze    # go vet, dart/flutter analyze
-make smoke      # with the API running: 42 end-to-end checks + live client tests
+make smoke      # with the API running: 43 end-to-end checks + live client tests
 ```
 
 ## How config drives the app
@@ -59,8 +59,9 @@ Everything an admin changes is written to `audit_log` (`GET /admin/v1/audit`).
 
 ## Greeting and invitation makers
 
-- **Config**: `master.cards` lists occasions (Diwali, Ganesh Chaturthi, griha pravesh, Satyanarayan puja, ...) with their kind (`greeting` or `invite`), motif (`diya`, `kalash`, `toran`, `mandala`), suggested messages and allowed designs; designs are a layout (`festive`, `night`, `rangoli`) plus colours. Fields come from `form.card_greeting` and `form.card_invite`. A new festival is a config publish.
-- **No login, no upload**: cards are drawn on the phone ([apps/mobile/lib/src/cards](apps/mobile/lib/src/cards)) at 1080 × 1350 and shared as PNG, or PDF for invitations. Names and venue are remembered on the device for the next card.
+- **Config**: `master.cards` lists occasions (Diwali, Ganesh Chaturthi, griha pravesh, Satyanarayan puja, ...) with their kind (`greeting` or `invite`), motif (`diya`, `kalash`, `toran`, `mandala`), suggested messages and allowed designs; designs are a layout plus colours. Modern layouts come first: `aurora` (soft colour glows behind a frosted panel), `poster` (big left-aligned type) and `photo` (the user's own photo under a dark fade); the traditional `festive`, `night` and `rangoli` follow. Fields come from `form.card_greeting` and `form.card_invite`. A new festival is a config publish.
+- **Made for posting**: each card comes in two sizes, **Post** (4:5, 1080 × 1350, for the Instagram feed and WhatsApp chats) and **Status** (9:16, 1080 × 1920, for WhatsApp status and Instagram stories). Status cards keep text out of the top and bottom bands that those apps cover. Dates are written out (रविवार, 24 जानेवारी 2027) from the `month.*` and `weekday.*` strings.
+- **No login, no upload**: cards are drawn on the phone ([apps/mobile/lib/src/cards](apps/mobile/lib/src/cards)) and shared as PNG, or PDF for invitations. A photo for the `photo` layout stays in memory and leaves the phone only inside the shared card. Names and venue are remembered on the device for the next card.
 - Motifs are painted in code, so there are no image assets to license.
 
 ## App design

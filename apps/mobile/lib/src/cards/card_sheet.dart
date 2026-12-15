@@ -1,13 +1,37 @@
 import 'dart:math' as math;
 
 import 'package:bappa_core/bappa_core.dart';
+import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../ui/theme.dart';
 import 'card_art.dart';
+import 'card_modern.dart';
 
-/// A greeting or invitation card, 540 × 675 (4:5, captured at 2× for
-/// 1080 × 1350, which suits WhatsApp chats and status alike).
+/// Where a card will be posted. Sizes are logical; cards are captured at 2×.
+enum CardFormat {
+  /// Instagram feed and WhatsApp chats: 1080 × 1350.
+  post(Size(540, 675), 'card.format.post'),
+
+  /// WhatsApp status and Instagram stories: 1080 × 1920. The apps draw their
+  /// own controls over the top and bottom, so text keeps clear of those strips.
+  status(Size(540, 960), 'card.format.status');
+
+  const CardFormat(this.size, this.labelKey);
+
+  final Size size;
+  final String labelKey;
+
+  /// Space at the top and bottom that the posting app may cover.
+  EdgeInsets get safeArea => this == status
+      ? const EdgeInsets.only(top: 110, bottom: 140)
+      : EdgeInsets.zero;
+}
+
+/// Layouts drawn by [ModernCard]; the rest are traditional.
+const modernLayouts = {'aurora', 'poster', 'photo'};
+
+/// A greeting or invitation card in one of the designs from config.
 class CardSheet extends StatelessWidget {
   const CardSheet({
     super.key,
@@ -15,16 +39,22 @@ class CardSheet extends StatelessWidget {
     required this.design,
     required this.data,
     required this.strings,
+    this.format = CardFormat.post,
+    this.photo,
     this.watermark = true,
   });
-
-  static const size = Size(540, 675);
 
   final CardOccasion occasion;
   final CardDesign design;
   final Map<String, Object?> data;
   final Strings strings;
+  final CardFormat format;
+
+  /// The user's photo, for the `photo` layout.
+  final Uint8List? photo;
   final bool watermark;
+
+  Size get size => format.size;
 
   Color _c(String name, int fallback) =>
       Color(design.color(name, fallback: fallback));
@@ -38,9 +68,56 @@ class CardSheet extends StatelessWidget {
 
   String _s(String id) => '${data[id] ?? ''}'.trim();
 
+  /// A form value as text, trimmed.
+  String value(String id) => _s(id);
+
+  /// The line at the top, such as "॥ श्री गणेशाय नमः ॥".
+  String get headerText =>
+      occasion.headerKey == null ? '' : strings.t(occasion.headerKey!);
+
+  String get titleText => strings.t(occasion.titleKey);
+
+  /// The event date in words when month names are available, such as
+  /// "रविवार, 24 जानेवारी 2027", else 24-01-2027.
+  String get dateText {
+    final iso = _s('event_date');
+    if (iso.isEmpty) return '';
+    final d = DateTime.tryParse(iso);
+    if (d == null) return iso;
+    if (!strings.has('month.1') || !strings.has('weekday.1')) {
+      return FormFieldDef.formatDate(d);
+    }
+    return '${strings.t('weekday.${d.weekday}')}, ${d.day} '
+        '${strings.t('month.${d.month}')} ${d.year}';
+  }
+
+  /// The centre motif for this occasion; [onDark] picks colours that show on
+  /// a dark background.
+  Widget motif({double size = 132, bool onDark = false}) =>
+      _motif(onDark, size: size);
+
   @override
   Widget build(BuildContext context) {
     final night = design.layout == 'night';
+    if (modernLayouts.contains(design.layout)) {
+      return SizedBox.fromSize(
+        size: size,
+        child: Material(
+          color: background,
+          clipBehavior: Clip.hardEdge,
+          child: DefaultTextStyle(
+            style: TextStyle(
+              fontFamily: uiFont,
+              color: ink,
+              fontSize: 17,
+              height: 1.4,
+            ),
+            child: ModernCard(sheet: this),
+          ),
+        ),
+      );
+    }
+    final safe = format.safeArea;
     return SizedBox.fromSize(
       size: size,
       child: Material(
@@ -71,9 +148,9 @@ class CardSheet extends StatelessWidget {
               Padding(
                 padding: EdgeInsets.fromLTRB(
                   44,
-                  occasion.motif == 'toran' ? 84 : 44,
+                  (occasion.motif == 'toran' ? 84 : 44) + safe.top,
                   44,
-                  watermark ? 44 : 40,
+                  (watermark ? 44 : 40) + safe.bottom,
                 ),
                 child: _content(night),
               ),
@@ -81,7 +158,7 @@ class CardSheet extends StatelessWidget {
                 Positioned(
                   left: 0,
                   right: 0,
-                  bottom: 26,
+                  bottom: 26 + safe.bottom,
                   child: Text(
                     strings.t('biodata.watermark'),
                     textAlign: TextAlign.center,
@@ -194,8 +271,8 @@ class CardSheet extends StatelessWidget {
     ),
   ];
 
-  Widget _motif(bool night) {
-    const s = 132.0;
+  Widget _motif(bool night, {double size = 132}) {
+    final s = size;
     return switch (occasion.motif) {
       'diya' => Diya(size: s, body: primary, rim: accent),
       'kalash' => Kalash(
@@ -204,7 +281,7 @@ class CardSheet extends StatelessWidget {
         band: night ? primary : accent,
       ),
       'mandala' => Rangoli(
-        size: 120,
+        size: s * 0.9,
         // Dark designs use the bright colours, or the petals vanish.
         colors: night
             ? [accent, Color.lerp(accent, Colors.white, 0.45)!, accent]
@@ -212,8 +289,8 @@ class CardSheet extends StatelessWidget {
       ),
       // With a toran across the top, the centre holds a glowing Om.
       _ => Container(
-        width: 104,
-        height: 104,
+        width: s * 0.79,
+        height: s * 0.79,
         alignment: Alignment.center,
         decoration: BoxDecoration(
           shape: BoxShape.circle,
@@ -222,11 +299,11 @@ class CardSheet extends StatelessWidget {
             BoxShadow(color: accent.withValues(alpha: 0.5), blurRadius: 30),
           ],
         ),
-        child: const Text(
+        child: Text(
           'ॐ',
           style: TextStyle(
             fontFamily: displayFont,
-            fontSize: 58,
+            fontSize: s * 0.44,
             color: Colors.white,
             height: 1.2,
           ),
@@ -343,7 +420,7 @@ class CardSheet extends StatelessWidget {
     final date = _s('event_date');
     final time = _s('event_time');
     final when = [
-      if (date.isNotEmpty) _formatDate(date),
+      if (date.isNotEmpty) dateText,
       if (time.isNotEmpty) time,
     ].join(' · ');
     final venue = _s('venue');
@@ -423,9 +500,4 @@ class CardSheet extends StatelessWidget {
       ],
     ),
   );
-
-  static String _formatDate(String iso) {
-    final d = DateTime.tryParse(iso);
-    return d == null ? iso : FormFieldDef.formatDate(d);
-  }
 }

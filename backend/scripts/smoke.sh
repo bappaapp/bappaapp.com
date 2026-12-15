@@ -30,6 +30,8 @@ check "bootstrap deities" 5 "$(jq -r '.master.deities.items | length' <<<"$boot"
 check "biodata form" full_name "$(curl -s "$API/v1/forms/biodata" | jq -r '.schema.fields[0].id')"
 check "card occasions" "6,4" \
   "$(jq -r '[(.master.cards.occasions | map(select(.kind=="greeting")) | length), (.master.cards.occasions | map(select(.kind=="invite")) | length)] | join(",")' <<<"$boot")"
+check "card designs, modern first" "13,aurora" \
+  "$(jq -r '[(.master.cards.designs | length), .master.cards.designs[0].layout] | join(",")' <<<"$boot")"
 check "card invite form" "host_names" "$(curl -s "$API/v1/forms/card_invite" | jq -r '.schema.fields[0].id')"
 check "card title in marathi" "दिवाळीच्या हार्दिक शुभेच्छा" "$(jq -r '.strings["card.title.diwali"]' <<<"$bundle")"
 

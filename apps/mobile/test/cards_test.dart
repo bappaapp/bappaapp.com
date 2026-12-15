@@ -37,7 +37,7 @@ const _strings = {
   'biodata.watermark': 'बाप्पा ॲपवर बनवले',
 };
 
-const _catalog = {
+final _catalog = {
   'designs': [
     {
       'key': 'marigold',
@@ -61,6 +61,18 @@ const _catalog = {
         'text': '#FFF7E8',
       },
     },
+    for (final layout in modernLayouts)
+      {
+        'key': '${layout}_test',
+        'layout': layout,
+        'name_key': 'card.design.$layout',
+        'colors': {
+          'primary': '#BE123C',
+          'accent': '#FBBF24',
+          'background': '#1E0B2E',
+          'text': '#FFFFFF',
+        },
+      },
   ],
   'occasions': [
     {
@@ -72,7 +84,13 @@ const _catalog = {
       'form': 'card_greeting',
       'motif': 'diya',
       'message_keys': ['card.msg.diwali.1', 'card.msg.diwali.2'],
-      'designs': ['marigold', 'night_gold'],
+      'designs': [
+        'marigold',
+        'night_gold',
+        'aurora_test',
+        'poster_test',
+        'photo_test',
+      ],
     },
     {
       'key': 'griha_pravesh',
@@ -81,7 +99,7 @@ const _catalog = {
       'title_key': 'card.title.griha_pravesh',
       'form': 'card_invite',
       'motif': 'kalash',
-      'designs': ['marigold'],
+      'designs': ['marigold', 'aurora_test', 'poster_test', 'photo_test'],
     },
   ],
 };
@@ -151,13 +169,22 @@ Future<AppState> startApp(WidgetTester tester) async {
   return state;
 }
 
-Widget sheet(CardOccasion o, Map<String, Object?> data) => MaterialApp(
+Widget sheet(
+  CardOccasion o,
+  Map<String, Object?> data, {
+  String design = 'marigold',
+  CardFormat format = CardFormat.post,
+}) => MaterialApp(
   home: Center(
-    child: CardSheet(
-      occasion: o,
-      design: CardCatalog.fromJson(_catalog).designs.first,
-      data: data,
-      strings: Strings('mr', _strings),
+    child: FittedBox(
+      child: CardSheet(
+        occasion: o,
+        design: CardCatalog.fromJson(_catalog).designs
+            .firstWhere((d) => d.key == design),
+        data: data,
+        strings: Strings('mr', _strings),
+        format: format,
+      ),
     ),
   ),
 );
@@ -201,6 +228,49 @@ void main() {
     expect(find.text('देशमुख परिवार'), findsOneWidget);
     expect(tester.takeException(), isNull);
   });
+
+  for (final layout in modernLayouts) {
+    for (final format in CardFormat.values) {
+      testWidgets('$layout layout fits the ${format.name} format', (
+        tester,
+      ) async {
+        await tester.pumpWidget(
+          sheet(
+            griha,
+            {
+              'host_names': 'देशमुख परिवार',
+              'event_date': '2027-01-24',
+              'event_time': '11:30',
+              'venue': 'कोथरूड, पुणे',
+              'message': 'नक्की या',
+            },
+            design: '${layout}_test',
+            format: format,
+          ),
+        );
+        expect(tester.getSize(find.byType(CardSheet)), format.size);
+        expect(find.text('वास्तुशांती व गृहप्रवेश'), findsOneWidget);
+        expect(find.textContaining('24-01-2027'), findsOneWidget);
+        expect(find.textContaining('कोथरूड, पुणे'), findsOneWidget);
+        expect(find.textContaining('देशमुख परिवार'), findsOneWidget);
+        expect(find.text('बाप्पा ॲपवर बनवले'), findsOneWidget);
+        expect(tester.takeException(), isNull);
+
+        await tester.pumpWidget(
+          sheet(
+            diwali,
+            {'to_name': 'सई', 'message': 'पहिला संदेश', 'from_name': 'पाटील'},
+            design: '${layout}_test',
+            format: format,
+          ),
+        );
+        expect(find.text('दिवाळीच्या हार्दिक शुभेच्छा'), findsOneWidget);
+        expect(find.text('पहिला संदेश'), findsOneWidget);
+        expect(find.textContaining('पाटील'), findsOneWidget);
+        expect(tester.takeException(), isNull);
+      });
+    }
+  }
 
   testWidgets('home tile opens the greeting maker', (tester) async {
     await startApp(tester);
@@ -273,6 +343,30 @@ void main() {
         isNull,
         reason: 'saved only when shared',
       );
+
+      expect(find.byKey(const Key('card-photo')), findsNothing);
+      await tester.scrollUntilVisible(
+        find.byKey(const Key('design-photo_test')),
+        120,
+        scrollable: find.descendant(
+          of: find.byType(ListView),
+          matching: find.byType(Scrollable),
+        ),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.byKey(const Key('design-photo_test')));
+      await tester.pumpAndSettle();
+      expect(
+        find.byKey(const Key('card-photo')),
+        findsOneWidget,
+        reason: 'photo designs offer a photo picker',
+      );
+
+      await tester.ensureVisible(find.byKey(const Key('card-format')));
+      await tester.tap(find.byIcon(Icons.smartphone_rounded));
+      await tester.pumpAndSettle();
+      expect(tester.widget<CardSheet>(preview).format, CardFormat.status);
+      expect(state.prefs.getString('card.format'), 'status');
     },
   );
 }

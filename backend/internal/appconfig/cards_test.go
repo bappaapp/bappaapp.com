@@ -39,7 +39,7 @@ func TestCardCatalog(t *testing.T) {
 		"unknown kind":    `"kind": "poster"`,
 		"unknown motif":   `"motif": "fireworks"`,
 		"bad colour":      `"orange"`,
-		"unknown layout":  `"layout": "poster"`,
+		"unknown layout":  `"layout": "billboard"`,
 		"missing form":    ``,
 		"unknown field":   `"extra": 1, "designs": [`,
 		"no occasions":    `"occasions": [], "old": [`,

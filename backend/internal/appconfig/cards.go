@@ -38,7 +38,7 @@ type CardDesign struct {
 
 var (
 	cardKinds   = []string{"greeting", "invite"}
-	cardLayouts = []string{"festive", "night", "rangoli"}
+	cardLayouts = []string{"festive", "night", "rangoli", "aurora", "poster", "photo"}
 	cardMotifs  = []string{"diya", "toran", "mandala", "kalash"}
 )
 
