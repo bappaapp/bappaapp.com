@@ -1,14 +1,9 @@
-import 'dart:ui' as ui;
-
 import 'package:bappa_core/bappa_core.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/rendering.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:pdf/pdf.dart';
-import 'package:pdf/widgets.dart' as pw;
-import 'package:share_plus/share_plus.dart';
 
 import '../app_state.dart';
+import '../ui/share.dart';
 import 'biodata_sheet.dart';
 
 /// Shows the finished biodata and shares it as an image or a PDF.
@@ -49,69 +44,20 @@ class _BiodataPreviewScreenState extends State<BiodataPreviewScreen> {
     }();
   }
 
-  Future<Uint8List> _png() async {
-    final boundary =
-        _sheetKey.currentContext!.findRenderObject()! as RenderRepaintBoundary;
-    final image = await boundary.toImage(pixelRatio: 3);
-    final data = await image.toByteData(format: ui.ImageByteFormat.png);
-    image.dispose();
-    return data!.buffer.asUint8List();
-  }
-
-  String get _fileBase {
-    final name = widget.biodata.name.replaceAll(
-      RegExp(r'[^\p{L}\p{N}]+', unicode: true),
-      '_',
-    );
-    return name.isEmpty ? 'biodata' : 'biodata_$name';
-  }
-
   Future<void> _share({required bool pdf}) async {
     final app = AppScope.read(context);
     final messenger = ScaffoldMessenger.of(context);
-    final box = context.findRenderObject() as RenderBox?;
     setState(() => _busy = true);
     try {
-      final png = await _png();
-      final XFile file;
-      if (pdf) {
-        final doc = pw.Document(
-          title: widget.biodata.name,
-          creator: 'BappaApp',
-        );
-        doc.addPage(
-          pw.Page(
-            pageFormat: PdfPageFormat.a4,
-            margin: pw.EdgeInsets.zero,
-            build: (_) => pw.Image(pw.MemoryImage(png), fit: pw.BoxFit.fill),
-          ),
-        );
-        file = XFile.fromData(
-          await doc.save(),
-          name: '$_fileBase.pdf',
-          mimeType: 'application/pdf',
-        );
-      } else {
-        file = XFile.fromData(
-          png,
-          name: '$_fileBase.png',
-          mimeType: 'image/png',
-        );
-      }
-      final result = await SharePlus.instance.share(
-        ShareParams(
-          files: [file],
-          fileNameOverrides: [file.name],
-          text: widget.biodata.name,
-          sharePositionOrigin: box == null
-              ? null
-              : box.localToGlobal(Offset.zero) & box.size,
-        ),
+      final png = await capturePng(_sheetKey);
+      if (!mounted) return;
+      await sharePng(
+        context,
+        png,
+        name: fileBase('biodata', widget.biodata.name),
+        text: widget.biodata.name,
+        pdf: pdf,
       );
-      // Browsers without the Web Share API (most desktop ones) get a download.
-      if (kIsWeb && result.status == ShareResultStatus.unavailable) {
-        await file.saveTo(file.name);
-      }
     } catch (_) {
       messenger.showSnackBar(SnackBar(content: Text(app.t('common.error'))));
     } finally {

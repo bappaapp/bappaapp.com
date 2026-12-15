@@ -64,6 +64,14 @@ func ValidateDocument(key string, body json.RawMessage) error {
 		if err := c.validate(); err != nil {
 			return err
 		}
+	case key == "master.cards":
+		var c CardCatalog
+		if err := strictDecode(body, &c); err != nil {
+			return err
+		}
+		if err := c.validate(); err != nil {
+			return err
+		}
 	case strings.HasPrefix(key, "form."):
 		var fs FormSchema
 		if err := strictDecode(body, &fs); err != nil {

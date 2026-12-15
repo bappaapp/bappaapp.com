@@ -37,6 +37,9 @@ class AppState extends ChangeNotifier {
   BiodataCatalog? get biodataCatalog =>
       config == null ? null : BiodataCatalog.fromBootstrap(config!);
 
+  CardCatalog? get cardCatalog =>
+      config == null ? null : CardCatalog.fromBootstrap(config!);
+
   String t(String key, {Map<String, Object?> vars = const {}, int? count}) =>
       strings.t(key, vars: vars, count: count);
 

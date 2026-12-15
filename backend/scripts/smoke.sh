@@ -28,6 +28,10 @@ check "bootstrap sections" "banner,aarti_of_day,create_shortcuts,jap_card,mandal
 check "bootstrap flag" true "$(jq -r .flags.mandal <<<"$boot")"
 check "bootstrap deities" 5 "$(jq -r '.master.deities.items | length' <<<"$boot")"
 check "biodata form" full_name "$(curl -s "$API/v1/forms/biodata" | jq -r '.schema.fields[0].id')"
+check "card occasions" "6,4" \
+  "$(jq -r '[(.master.cards.occasions | map(select(.kind=="greeting")) | length), (.master.cards.occasions | map(select(.kind=="invite")) | length)] | join(",")' <<<"$boot")"
+check "card invite form" "host_names" "$(curl -s "$API/v1/forms/card_invite" | jq -r '.schema.fields[0].id')"
+check "card title in marathi" "दिवाळीच्या हार्दिक शुभेच्छा" "$(jq -r '.strings["card.title.diwali"]' <<<"$bundle")"
 
 check "content list" "Sukhkarta Dukhharta" "$(curl -s "$API/v1/content?type=aarti&lang=en" | jq -r '.items[0].title')"
 aarti=$(curl -s "$API/v1/content/sukhkarta-dukhharta?lang=en")

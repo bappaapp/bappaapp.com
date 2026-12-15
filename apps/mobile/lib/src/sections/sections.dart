@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
 import '../biodata/biodata_list_screen.dart';
+import '../cards/card_occasions_screen.dart';
 import '../screens/aarti_detail_screen.dart';
 import '../screens/async_view.dart';
 import '../ui/theme.dart';
@@ -202,12 +203,19 @@ class CreateShortcutsSection extends StatelessWidget {
   };
 
   void _open(BuildContext context, AppState app, String item) {
+    final nav = Navigator.of(context);
     if (item == 'biodata' && (app.config?.flag('biodata') ?? false)) {
-      Navigator.of(context)
-          .push(MaterialPageRoute(builder: (_) => const BiodataListScreen()));
+      nav.push(MaterialPageRoute(builder: (_) => const BiodataListScreen()));
       return;
     }
-    // TODO(M5): invitation and greeting makers.
+    // Greetings and invitations open when the server sends occasions for them.
+    if ((item == 'greeting' || item == 'invite') &&
+        (app.cardCatalog?.ofKind(item).isNotEmpty ?? false)) {
+      nav.push(
+        MaterialPageRoute(builder: (_) => CardOccasionsScreen(kind: item)),
+      );
+      return;
+    }
     ScaffoldMessenger.of(context)
       ..hideCurrentSnackBar()
       ..showSnackBar(SnackBar(content: Text(app.t('create.coming_soon'))));

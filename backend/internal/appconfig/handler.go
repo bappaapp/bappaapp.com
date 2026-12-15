@@ -15,7 +15,7 @@ import (
 )
 
 // masterKeys are master-data documents sent in every bootstrap response.
-var masterKeys = []string{"master.deities", "master.biodata"}
+var masterKeys = []string{"master.deities", "master.biodata", "master.cards"}
 
 type LanguageLister interface {
 	Languages(ctx context.Context, statuses ...string) ([]i18n.Language, error)

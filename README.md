@@ -38,7 +38,7 @@ On the web the app keeps to phone width on wide screens, and biodata sharing dow
 ```sh
 make test       # Go unit tests, Dart and widget tests
 make analyze    # go vet, dart/flutter analyze
-make smoke      # with the API running: 39 end-to-end checks + live client tests
+make smoke      # with the API running: 42 end-to-end checks + live client tests
 ```
 
 ## How config drives the app
@@ -56,6 +56,12 @@ make smoke      # with the API running: 39 end-to-end checks + live client tests
 - Premium designs are refused (`403 premium_required`) until payments exist; the watermark is always on.
 
 Everything an admin changes is written to `audit_log` (`GET /admin/v1/audit`).
+
+## Greeting and invitation makers
+
+- **Config**: `master.cards` lists occasions (Diwali, Ganesh Chaturthi, griha pravesh, Satyanarayan puja, ...) with their kind (`greeting` or `invite`), motif (`diya`, `kalash`, `toran`, `mandala`), suggested messages and allowed designs; designs are a layout (`festive`, `night`, `rangoli`) plus colours. Fields come from `form.card_greeting` and `form.card_invite`. A new festival is a config publish.
+- **No login, no upload**: cards are drawn on the phone ([apps/mobile/lib/src/cards](apps/mobile/lib/src/cards)) at 1080 × 1350 and shared as PNG, or PDF for invitations. Names and venue are remembered on the device for the next card.
+- Motifs are painted in code, so there are no image assets to license.
 
 ## App design
 
@@ -79,4 +85,4 @@ Roles: `admin` (everything), `editor` (config, content, strings), `translator` (
 
 ## Not built yet
 
-Daily Panchang calculation (M2), invitation and greeting makers (M5), biodata payments, kundali chart and photo cropping, audio playback, SMS/WhatsApp OTP sender for production, Redis cache. See the module list in the requirements.
+Daily Panchang calculation (M2), saved and editable invitations, biodata payments, kundali chart and photo cropping, audio playback, SMS/WhatsApp OTP sender for production, Redis cache. See the module list in the requirements.
