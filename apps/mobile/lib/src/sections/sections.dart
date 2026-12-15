@@ -310,7 +310,7 @@ class JapCardSection extends StatelessWidget {
         child: ListenableBuilder(
           listenable: app.jap,
           builder: (context, _) => GradientPanel(
-            gradient: Gradients.night,
+            gradient: Gradients.kumkum,
             padding: const EdgeInsets.all(20),
             mandalaAlignment: const Alignment(-1.6, 1.8),
             mandalaSize: 200,

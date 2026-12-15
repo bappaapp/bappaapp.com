@@ -32,6 +32,14 @@ abstract final class Gradients {
     colors: [Palette.brand, Palette.maroon, Palette.plum],
   );
 
+  /// Deep kumkum: the logo orange darkened into burnt red. Rich enough for
+  /// gold beads and text, and set apart from the bright orange cards.
+  static const kumkum = LinearGradient(
+    begin: Alignment.topLeft,
+    end: Alignment.bottomRight,
+    colors: [Color(0xFFD9411A), Color(0xFFA8300E), Color(0xFF6E1A08)],
+  );
+
   /// Night sky for full-screen moments such as jap.
   static const night = LinearGradient(
     begin: Alignment.topCenter,
