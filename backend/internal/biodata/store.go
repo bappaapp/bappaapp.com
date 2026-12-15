@@ -29,9 +29,12 @@ type Biodata struct {
 	Lang       string         `json:"lang"`
 	SecondLang string         `json:"second_lang,omitempty"`
 	Data       map[string]any `json:"data"`
-	HasPhoto   bool           `json:"has_photo"`
-	CreatedAt  time.Time      `json:"created_at"`
-	UpdatedAt  time.Time      `json:"updated_at"`
+	// Status is "draft" while details are being filled in, and "ready" once
+	// the user has finished and chosen a design.
+	Status    string    `json:"status"`
+	HasPhoto  bool      `json:"has_photo"`
+	CreatedAt time.Time `json:"created_at"`
+	UpdatedAt time.Time `json:"updated_at"`
 }
 
 // Input is what the app sends to create or update a biodata.
@@ -42,19 +45,26 @@ type Input struct {
 	Lang       string         `json:"lang"`
 	SecondLang string         `json:"second_lang"`
 	Data       map[string]any `json:"data"`
+	// Status is "draft" or "ready"; empty means ready, as older apps send.
+	Status string `json:"status"`
 }
+
+const (
+	StatusDraft = "draft"
+	StatusReady = "ready"
+)
 
 type Store struct{ db *pgxpool.Pool }
 
 func NewStore(db *pgxpool.Pool) *Store { return &Store{db: db} }
 
-const cols = `b.id::text, b.field_set, b.template_key, b.header, b.lang, coalesce(b.second_lang, ''), b.data,
+const cols = `b.id::text, b.field_set, b.template_key, b.header, b.lang, coalesce(b.second_lang, ''), b.data, b.status,
 	EXISTS (SELECT 1 FROM biodata_photos p WHERE p.biodata_id = b.id), b.created_at, b.updated_at`
 
 func scan(row pgx.Row) (Biodata, error) {
 	var b Biodata
 	var data []byte
-	err := row.Scan(&b.ID, &b.FieldSet, &b.Template, &b.Header, &b.Lang, &b.SecondLang, &data, &b.HasPhoto, &b.CreatedAt, &b.UpdatedAt)
+	err := row.Scan(&b.ID, &b.FieldSet, &b.Template, &b.Header, &b.Lang, &b.SecondLang, &data, &b.Status, &b.HasPhoto, &b.CreatedAt, &b.UpdatedAt)
 	if errors.Is(err, pgx.ErrNoRows) {
 		return b, ErrNotFound
 	} else if err != nil {
@@ -98,11 +108,11 @@ func (s *Store) Create(ctx context.Context, userID string, in Input) (Biodata, e
 		return Biodata{}, err
 	}
 	var id string
-	err = s.db.QueryRow(ctx, `INSERT INTO biodatas (user_id, field_set, template_key, header, lang, second_lang, data)
-		SELECT $1, $2, $3, $4, $5, $6, $7
+	err = s.db.QueryRow(ctx, `INSERT INTO biodatas (user_id, field_set, template_key, header, lang, second_lang, data, status)
+		SELECT $1, $2, $3, $4, $5, $6, $7, $9
 		WHERE (SELECT count(*) FROM biodatas WHERE user_id = $1) < $8
 		RETURNING id::text`,
-		userID, in.FieldSet, in.Template, in.Header, in.Lang, nullable(in.SecondLang), data, MaxPerUser).Scan(&id)
+		userID, in.FieldSet, in.Template, in.Header, in.Lang, nullable(in.SecondLang), data, MaxPerUser, in.Status).Scan(&id)
 	if errors.Is(err, pgx.ErrNoRows) {
 		return Biodata{}, ErrLimit
 	} else if err != nil {
@@ -117,8 +127,8 @@ func (s *Store) Update(ctx context.Context, userID, id string, in Input) (Biodat
 		return Biodata{}, err
 	}
 	tag, err := s.db.Exec(ctx, `UPDATE biodatas SET field_set = $3, template_key = $4, header = $5, lang = $6,
-		second_lang = $7, data = $8, updated_at = now() WHERE id = $1 AND user_id = $2`,
-		id, userID, in.FieldSet, in.Template, in.Header, in.Lang, nullable(in.SecondLang), data)
+		second_lang = $7, data = $8, status = $9, updated_at = now() WHERE id = $1 AND user_id = $2`,
+		id, userID, in.FieldSet, in.Template, in.Header, in.Lang, nullable(in.SecondLang), data, in.Status)
 	if err != nil {
 		return Biodata{}, err
 	}

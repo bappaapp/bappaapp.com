@@ -33,6 +33,12 @@ const _mr = {
   'biodata.premium': 'प्रीमियम डिझाइन',
   'biodata.fix_fields': 'चुका दुरुस्त करा',
   'biodata.empty': 'अजून बायोडाटा नाही',
+  'biodata.save_draft': 'मसुदा जतन करा',
+  'biodata.draft_saved': 'मसुदा जतन झाला',
+  'biodata.draft': 'मसुदा',
+  'biodata.next_design': 'पुढे: डिझाइन निवडा',
+  'biodata.ready': 'तयार आहे',
+  'biodata.leave_title': 'बदल जतन करायचे?',
   'auth.why': 'लॉगिन आवश्यक',
   'form.required': 'आवश्यक',
 };
@@ -186,7 +192,19 @@ MockClient fakeBackend() => MockClient((req) async {
             'second_lang': '',
             'data': {'full_name': 'सई पाटील'},
             'has_photo': false,
+            'status': 'ready',
             'updated_at': '2026-12-01T10:00:00Z',
+          },
+          {
+            'id': 'b3',
+            'field_set': 'general',
+            'template': 'classic_saffron',
+            'header': 'ganesh',
+            'lang': 'mr',
+            'data': {'full_name': 'अर्धा बायोडाटा'},
+            'has_photo': false,
+            'status': 'draft',
+            'updated_at': '2026-12-02T10:00:00Z',
           },
         ],
       };
@@ -308,44 +326,53 @@ void main() {
     await push(tester, const BiodataListScreen());
     expect(find.text('सई पाटील'), findsOneWidget);
     expect(find.text('नवीन बायोडाटा'), findsOneWidget, reason: 'new button');
+    expect(
+      find.textContaining('मसुदा', findRichText: true),
+      findsOneWidget,
+      reason: 'only the half-filled one is marked as a draft',
+    );
   });
 
-  testWidgets('editor validates, locks premium designs and saves', (
+  void tallView(WidgetTester tester) {
+    tester.view.physicalSize = const Size(1080, 2400);
+    tester.view.devicePixelRatio = 2.5;
+    addTearDown(tester.view.reset);
+  }
+
+  Map<String, dynamic> lastSaved() =>
+      bodies['POST /v1/biodatas']! as Map<String, dynamic>;
+
+  testWidgets(
+    'details: a half-filled draft saves; next needs required fields',
+    (tester) async {
+      tallView(tester);
+      await startApp(tester);
+      await push(tester, const BiodataEditorScreen());
+
+      await tester.tap(find.byKey(const Key('biodata-next')));
+      await tester.pumpAndSettle();
+      expect(
+        find.text('आवश्यक'),
+        findsNWidgets(2),
+        reason: 'name and birth date are needed before the design step',
+      );
+      expect(find.byKey(const Key('biodata-finish')), findsNothing);
+      expect(requests, isNot(contains('POST /v1/biodatas')));
+
+      await tester.enterText(find.byKey(const Key('field-education')), 'B.Com');
+      await tester.tap(find.byKey(const Key('biodata-save')));
+      await tester.pumpAndSettle();
+      expect(requests, contains('POST /v1/biodatas'));
+      expect(lastSaved()['status'], 'draft');
+      expect(lastSaved()['data'], {'education': 'B.Com'});
+      expect(find.text('मसुदा जतन झाला'), findsOneWidget);
+    },
+  );
+
+  testWidgets('design: premium is locked; finish saves ready and shows share', (
     tester,
   ) async {
-    tester.view.physicalSize = const Size(1080, 2400);
-    tester.view.devicePixelRatio = 2.5;
-    addTearDown(tester.view.reset);
-
-    await startApp(tester);
-    await push(tester, const BiodataEditorScreen());
-
-    await tester.tap(find.byKey(const Key('biodata-save')));
-    await tester.pumpAndSettle();
-    expect(
-      find.text('आवश्यक'),
-      findsNWidgets(2),
-      reason: 'name and birth date are required',
-    );
-    expect(requests, isNot(contains('POST /v1/biodatas')));
-
-    await tester.tap(find.byKey(const Key('template-classic_maroon')));
-    await tester.pumpAndSettle();
-    expect(find.text('प्रीमियम डिझाइन'), findsOneWidget);
-
-    await tester.enterText(
-      find.byKey(const Key('field-full_name')),
-      'सई पाटील',
-    );
-    await tester.pumpAndSettle();
-    expect(find.text('आवश्यक'), findsOneWidget, reason: 'only birth date left');
-  });
-
-  testWidgets('editor saves an existing biodata', (tester) async {
-    tester.view.physicalSize = const Size(1080, 2400);
-    tester.view.devicePixelRatio = 2.5;
-    addTearDown(tester.view.reset);
-
+    tallView(tester);
     await startApp(tester);
     final b = Biodata(
       fieldSet: 'general',
@@ -355,14 +382,85 @@ void main() {
       data: {'full_name': 'सई पाटील', 'birth_date': '1999-04-14'},
     );
     await push(tester, BiodataEditorScreen(biodata: b));
-    await tester.tap(find.byKey(const Key('biodata-save')));
+    expect(
+      find.byKey(const Key('biodata-next')),
+      findsOneWidget,
+      reason: 'a draft opens on the details step',
+    );
+
+    await tester.tap(find.byKey(const Key('biodata-next')));
+    await tester.pumpAndSettle();
+    expect(
+      find.byType(BiodataSheet),
+      findsNWidgets(3),
+      reason: 'a large preview and one thumbnail per design',
+    );
+
+    await tester.tap(find.byKey(const Key('template-classic_maroon')));
+    await tester.pumpAndSettle();
+    expect(find.text('प्रीमियम डिझाइन'), findsOneWidget);
+
+    await tester.ensureVisible(find.byKey(const Key('header-kuldevta')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byKey(const Key('header-kuldevta')));
+    await tester.pumpAndSettle();
+    expect(requests, isNot(contains('POST /v1/biodatas')));
+
+    await tester.tap(find.byKey(const Key('biodata-finish')));
+    await tester.pumpAndSettle();
+    expect(lastSaved()['status'], 'ready');
+    expect(lastSaved()['header'], 'kuldevta');
+    expect(lastSaved()['template'], 'classic_saffron');
+    expect(find.byKey(const Key('biodata-share-image')), findsOneWidget);
+    expect(find.text('तयार आहे'), findsOneWidget);
+  });
+
+  testWidgets(
+    'a finished biodata opens on share and its details can be edited',
+    (tester) async {
+      tallView(tester);
+      await startApp(tester);
+      final b = Biodata(
+        fieldSet: 'general',
+        template: 'classic_saffron',
+        header: 'ganesh',
+        lang: 'mr',
+        status: Biodata.ready,
+        data: {'full_name': 'सई पाटील', 'birth_date': '1999-04-14'},
+      );
+      await push(tester, BiodataEditorScreen(biodata: b));
+      expect(find.byKey(const Key('biodata-share-image')), findsOneWidget);
+
+      await tester.tap(find.byKey(const Key('step-0')));
+      await tester.pumpAndSettle();
+      await tester.enterText(find.byKey(const Key('field-education')), 'MBA');
+      await tester.tap(find.byKey(const Key('biodata-save')));
+      await tester.pumpAndSettle();
+      expect(
+        lastSaved()['status'],
+        'ready',
+        reason: 'still complete, so it stays finished',
+      );
+      expect(lastSaved()['data'], containsPair('education', 'MBA'));
+    },
+  );
+
+  testWidgets('leaving with unsaved changes offers to keep a draft', (
+    tester,
+  ) async {
+    tallView(tester);
+    await startApp(tester);
+    await push(tester, const BiodataEditorScreen());
+    await tester.enterText(find.byKey(const Key('field-education')), 'B.Com');
     await tester.pumpAndSettle();
 
-    expect(requests, contains('POST /v1/biodatas'));
-    final sent = bodies['POST /v1/biodatas']! as Map<String, dynamic>;
-    expect(sent['template'], 'classic_saffron');
-    expect(sent['second_lang'], '');
-    expect(sent['data'], {'full_name': 'सई पाटील', 'birth_date': '1999-04-14'});
-    expect(find.text('जतन झाले'), findsOneWidget);
+    await tester.tap(find.byType(BackButton));
+    await tester.pumpAndSettle();
+    expect(find.text('बदल जतन करायचे?'), findsOneWidget);
+
+    await tester.tap(find.byKey(const Key('leave-save')));
+    await tester.pumpAndSettle();
+    expect(lastSaved()['status'], 'draft');
+    expect(find.byType(BiodataEditorScreen), findsNothing, reason: 'closed');
   });
 }

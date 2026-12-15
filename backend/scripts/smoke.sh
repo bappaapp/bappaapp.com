@@ -91,6 +91,12 @@ bad=$(curl -s "${U[@]}" -X POST "$API/v1/biodatas" \
   -d '{"field_set":"general","template":"classic_saffron","header":"ganesh","lang":"mr","data":{"birth_date":"31-12-1999","rashi":"pluto"}}')
 check "biodata field errors" "invalid,required,invalid,required" \
   "$(jq -r '[.fields.birth_date, .fields.full_name, .fields.rashi, .fields.contact_phone] | join(",")' <<<"$bad")"
+draft=$(curl -s "${U[@]}" -X POST "$API/v1/biodatas" \
+  -d '{"field_set":"general","template":"classic_saffron","header":"ganesh","lang":"mr","status":"draft","data":{"education":"B.Com"}}')
+check "half-filled draft saves" "draft,B.Com" "$(jq -r '[.status, .data.education] | join(",")' <<<"$draft")"
+check "draft still checks values" 422 "$(status "${U[@]}" -X POST "$API/v1/biodatas" \
+  -d '{"field_set":"general","template":"classic_saffron","header":"ganesh","lang":"mr","status":"draft","data":{"birth_date":"31-12-1999"}}')"
+curl -s "${U[@]}" -X DELETE "$API/v1/biodatas/$(jq -r .id <<<"$draft")" >/dev/null
 check "premium design blocked" 403 "$(status "${U[@]}" -X POST "$API/v1/biodatas" \
   -d '{"field_set":"general","template":"classic_maroon","header":"ganesh","lang":"mr","data":{"full_name":"x","birth_date":"1999-01-01","contact_phone":"+919811111111"}}')"
 check "other user cannot see biodata" 404 "$(status "${A[@]}" "$API/v1/biodatas/$bid")"

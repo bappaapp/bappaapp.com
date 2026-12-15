@@ -85,6 +85,22 @@ void main() {
         expect(schema.validate(draft.data), isEmpty);
         final saved = await api.saveBiodata(draft);
         expect(saved.id, isNotNull);
+        expect(saved.isReady, isFalse, reason: 'new biodatas start as drafts');
+
+        // A draft may be saved before the required fields are filled.
+        final half = Biodata(
+          fieldSet: fieldSet.key,
+          template: catalog.templates.first.key,
+          header: 'ganesh',
+          lang: 'mr',
+          data: {'education': 'B.Com'},
+        );
+        final halfSaved = await api.saveBiodata(half);
+        expect(halfSaved.status, Biodata.draft);
+        await api.deleteBiodata(halfSaved.id!);
+
+        saved.status = Biodata.ready;
+        expect((await api.saveBiodata(saved)).isReady, isTrue);
 
         saved.data['rashi'] = 'pluto';
         await expectLater(

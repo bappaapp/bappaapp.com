@@ -71,3 +71,18 @@ func TestBiodataCatalogValidation(t *testing.T) {
 		}
 	}
 }
+
+func TestFormValidateDraft(t *testing.T) {
+	fs := FormSchema{Fields: []FormField{
+		{ID: "name", Type: "text", LabelKey: "l", Required: true},
+		{ID: "dob", Type: "date", LabelKey: "l", Required: true},
+		{ID: "phone", Type: "phone", LabelKey: "l"},
+	}}
+	got := fs.ValidateDraft(map[string]any{"phone": "call me"})
+	if len(got) != 1 || got["phone"] != ErrInvalid {
+		t.Fatalf("got %v, want only phone invalid: drafts may miss required fields but not hold bad values", got)
+	}
+	if got := fs.ValidateDraft(map[string]any{}); len(got) != 0 {
+		t.Fatalf("empty draft: got %v, want no errors", got)
+	}
+}

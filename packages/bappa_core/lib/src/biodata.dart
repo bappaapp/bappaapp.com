@@ -245,7 +245,14 @@ class Biodata {
     Map<String, Object?>? data,
     this.hasPhoto = false,
     this.updatedAt,
+    this.status = draft,
   }) : data = data ?? {};
+
+  /// Details still being filled in; saved as often as the user likes.
+  static const draft = 'draft';
+
+  /// Finished: details complete and a design chosen.
+  static const ready = 'ready';
 
   factory Biodata.fromJson(Map<String, dynamic> j) => Biodata(
     id: j['id'] as String?,
@@ -258,6 +265,8 @@ class Biodata {
         : j['second_lang'] as String,
     data: Map<String, Object?>.from(j['data'] as Map? ?? const {}),
     hasPhoto: j['has_photo'] as bool? ?? false,
+    // Older servers have no status; their biodatas are all complete.
+    status: j['status'] as String? ?? ready,
     updatedAt: j['updated_at'] == null
         ? null
         : DateTime.parse(j['updated_at'] as String),
@@ -269,6 +278,9 @@ class Biodata {
   Map<String, Object?> data;
   bool hasPhoto;
   DateTime? updatedAt;
+  String status;
+
+  bool get isReady => status == ready;
 
   String get name => '${data['full_name'] ?? ''}'.trim();
 
@@ -280,6 +292,7 @@ class Biodata {
     'lang': lang,
     'second_lang': secondLang ?? '',
     'data': data,
+    'status': status,
   };
 
   Map<String, dynamic> toJson() => {

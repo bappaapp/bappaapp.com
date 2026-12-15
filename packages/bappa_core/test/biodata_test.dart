@@ -132,4 +132,23 @@ void main() {
     expect(Biodata.fromJson(b.toJson()).hasPhoto, isTrue);
     expect(b.toInput()['second_lang'], '');
   });
+
+  test('biodata status: new ones are drafts, old server data is ready', () {
+    final b = Biodata(
+      fieldSet: 'general',
+      template: 't',
+      header: 'h',
+      lang: 'mr',
+    );
+    expect(b.isReady, isFalse);
+    expect(b.toInput()['status'], 'draft');
+    final old = Biodata.fromJson({
+      'field_set': 'general',
+      'template': 't',
+      'header': 'h',
+      'lang': 'mr',
+      'data': <String, Object?>{},
+    });
+    expect(old.isReady, isTrue);
+  });
 }

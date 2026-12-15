@@ -48,6 +48,18 @@ func (f FormField) maxLength() int {
 	return 200
 }
 
+// ValidateDraft is Validate for a draft: values given must be well formed,
+// but required fields may still be empty.
+func (fs FormSchema) ValidateDraft(data map[string]any) map[string]string {
+	errs := fs.Validate(data)
+	for id, code := range errs {
+		if code == ErrRequired {
+			delete(errs, id)
+		}
+	}
+	return errs
+}
+
 // Validate checks values from a JSON object against the schema and returns
 // field id → error code. Fields not in the schema are left alone, so data
 // survives when an admin removes a field.

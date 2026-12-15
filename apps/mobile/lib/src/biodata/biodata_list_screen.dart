@@ -204,12 +204,27 @@ class _BiodataListScreenState extends State<BiodataListScreen> {
                         fontSize: 17,
                       ),
                     ),
-                    subtitle: Text(
-                      [
-                        app.t('biodata.template.${b.template}'),
-                        if (b.updatedAt != null)
-                          FormFieldDef.formatDate(b.updatedAt!),
-                      ].join(' · '),
+                    subtitle: Text.rich(
+                      TextSpan(
+                        children: [
+                          if (!b.isReady)
+                            TextSpan(
+                              text: '${app.t('biodata.draft')} · ',
+                              style: TextStyle(
+                                color: Theme.of(context).colorScheme.primary,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                          TextSpan(
+                            text: [
+                              if (b.isReady)
+                                app.t('biodata.template.${b.template}'),
+                              if (b.updatedAt != null)
+                                FormFieldDef.formatDate(b.updatedAt!),
+                            ].join(' · '),
+                          ),
+                        ],
+                      ),
                     ),
                     onTap: () => _open(b),
                     trailing: PopupMenuButton<String>(

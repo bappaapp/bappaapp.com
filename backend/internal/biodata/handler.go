@@ -88,6 +88,13 @@ func (h *Handler) check(ctx context.Context, in *Input) error {
 	if in.SecondLang == in.Lang {
 		in.SecondLang = ""
 	}
+	switch in.Status {
+	case "":
+		in.Status = StatusReady
+	case StatusDraft, StatusReady:
+	default:
+		return httpx.BadRequest("unknown status")
+	}
 	for _, code := range []string{in.Lang, in.SecondLang} {
 		if code == "" {
 			continue
@@ -139,7 +146,13 @@ func (h *Handler) check(ctx context.Context, in *Input) error {
 	if err := json.Unmarshal(form.Body, &schema); err != nil {
 		return err
 	}
-	if errs := schema.Validate(in.Data); len(errs) > 0 {
+	// A draft may be saved half filled; a ready biodata needs every
+	// required field.
+	errs := schema.Validate(in.Data)
+	if in.Status == StatusDraft {
+		errs = schema.ValidateDraft(in.Data)
+	}
+	if len(errs) > 0 {
 		return fieldErrors(errs)
 	}
 	return nil

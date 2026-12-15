@@ -38,7 +38,7 @@ On the web the app keeps to phone width on wide screens, and biodata sharing dow
 ```sh
 make test       # Go unit tests, Dart and widget tests
 make analyze    # go vet, dart/flutter analyze
-make smoke      # with the API running: 43 end-to-end checks + live client tests
+make smoke      # with the API running: 45 end-to-end checks + live client tests
 ```
 
 ## How config drives the app
@@ -51,6 +51,7 @@ make smoke      # with the API running: 43 end-to-end checks + live client tests
 ## Biodata maker
 
 - **Config**: `master.biodata` lists field sets (General, Marathi), designs (layout `classic`/`modern`/`minimal` + colours, some `premium`) and top lines (Ganesh, kuldevta, Shri, none). Each field set points at a form (`form.biodata`, `form.biodata_marathi`) whose fields, sections, options and limits the app draws and both sides validate. Adding a field or design is a config publish, not a release.
+- **Three steps**: (1) **Details**, the profile itself, saved as a draft whenever the user likes, even half filled, and reopened to carry on; (2) **Design**, where the user's own biodata is shown in each design and they pick one, the top line and the languages; (3) **Share**. A biodata has a `status`: `draft` (values must be well formed, required fields may be empty) or `ready` (everything required is filled in). Older apps send no status, which counts as `ready`. Drafts reopen on Details, finished ones on Share, and leaving with unsaved changes offers to save a draft.
 - **Storage**: biodatas are private to their owner (`/v1/biodatas`, login required, 20 per user); the photo is stored separately (JPEG/PNG, 2 MiB max).
 - **Rendering** happens on the phone ([apps/mobile/lib/src/biodata](apps/mobile/lib/src/biodata)): the A4 sheet is a Flutter widget, so Devanagari and other Indic scripts shape correctly; it is captured as PNG and wrapped in a PDF for sharing. Labels can be in two languages side by side.
 - Premium designs are refused (`403 premium_required`) until payments exist; the watermark is always on.
