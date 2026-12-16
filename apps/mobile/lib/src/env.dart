@@ -13,3 +13,6 @@ String apiBaseUrl() {
 }
 
 const appVersion = '0.1.0';
+
+/// The app's name. A brand, so it is the same in every language.
+const appName = 'BappaApp';

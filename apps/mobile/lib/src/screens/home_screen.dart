@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
+import '../env.dart';
 import '../sections/sections.dart';
 import '../ui/widgets.dart';
 import 'async_view.dart';
@@ -63,7 +64,7 @@ class _Header extends StatelessWidget {
         children: [
           Expanded(
             child: Text(
-              app.t('app.name'),
+              appName,
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: Theme.of(context).textTheme.headlineMedium?.copyWith(

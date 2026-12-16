@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'app_state.dart';
+import 'env.dart';
 import 'screens/home_shell.dart';
 import 'screens/language_screen.dart';
 import 'ui/theme.dart';
@@ -18,7 +19,7 @@ class BappaApp extends StatelessWidget {
       child: ListenableBuilder(
         listenable: state,
         builder: (context, _) => MaterialApp(
-          title: state.t('app.name'),
+          title: appName,
           debugShowCheckedModeBanner: false,
           theme: buildTheme(),
           builder: (context, child) => PhoneFrame(child: child!),
