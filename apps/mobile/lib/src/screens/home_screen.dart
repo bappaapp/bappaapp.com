@@ -72,12 +72,21 @@ class _Header extends StatelessWidget {
               ),
             ),
           ),
-          IconButton.filledTonal(
-            tooltip: app.t('profile.title'),
-            iconSize: 28,
-            icon: const Icon(Icons.person_rounded),
-            onPressed: () => Navigator.of(context).push(
-              MaterialPageRoute<void>(builder: (_) => const ProfileScreen()),
+          Tooltip(
+            message: app.t('profile.title'),
+            child: Pressable(
+              key: const Key('profile-button'),
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(builder: (_) => const ProfileScreen()),
+              ),
+              child: RingAvatar(
+                name: app.user == null
+                    ? ''
+                    : (app.user!.name.isNotEmpty
+                          ? app.user!.name
+                          : app.user!.email),
+                size: 48,
+              ),
             ),
           ),
         ],

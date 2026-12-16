@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
+import '../ui/widgets.dart';
 import 'login_screen.dart';
 
 /// The user's account and the app language.
@@ -23,14 +24,10 @@ class ProfileScreen extends StatelessWidget {
               padding: const EdgeInsets.all(20),
               child: Column(
                 children: [
-                  CircleAvatar(
-                    radius: 36,
-                    backgroundColor: scheme.primaryContainer,
-                    child: Icon(
-                      Icons.person_rounded,
-                      size: 40,
-                      color: scheme.onPrimaryContainer,
-                    ),
+                  RingAvatar(
+                    name: user == null
+                        ? ''
+                        : (user.name.isNotEmpty ? user.name : user.email),
                   ),
                   const SizedBox(height: 12),
                   if (user != null) ...[

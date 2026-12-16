@@ -195,7 +195,7 @@ void main() {
   ) async {
     await startApp(tester, prefs: {'lang': 'mr'});
     expect(find.text('बाप्पा ॲप'), findsOneWidget, reason: 'app name on top');
-    await tester.tap(find.byIcon(Icons.person_rounded));
+    await tester.tap(find.byKey(const Key('profile-button')));
     await tester.pumpAndSettle();
     expect(find.text('प्रोफाइल'), findsOneWidget);
     expect(find.text('लॉग इन केलेले नाही'), findsOneWidget);
@@ -206,7 +206,7 @@ void main() {
     tester,
   ) async {
     final state = await startApp(tester, prefs: {'lang': 'mr'});
-    await tester.tap(find.byIcon(Icons.person_rounded));
+    await tester.tap(find.byKey(const Key('profile-button')));
     await tester.pumpAndSettle();
     await tester.tap(find.widgetWithText(FilledButton, 'लॉग इन'));
     await tester.pumpAndSettle();

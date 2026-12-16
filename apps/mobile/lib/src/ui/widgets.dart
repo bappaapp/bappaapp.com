@@ -450,3 +450,62 @@ class _BeadPainter extends CustomPainter {
   bool shouldRepaint(_BeadPainter old) =>
       old.count != count || old.dark != dark;
 }
+
+/// A round avatar in a glowing saffron ring: the person's initial on the
+/// brand gradient, or a person icon before they log in.
+class RingAvatar extends StatelessWidget {
+  const RingAvatar({super.key, this.name = '', this.size = 96});
+
+  /// The name or email the initial comes from; empty shows an icon.
+  final String name;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    final initial = name.trim().isEmpty
+        ? null
+        : name.trim().characters.first.toUpperCase();
+    return Container(
+      width: size,
+      height: size,
+      padding: EdgeInsets.all(size * 0.05),
+      decoration: BoxDecoration(
+        shape: BoxShape.circle,
+        gradient: const SweepGradient(
+          colors: [
+            Palette.marigold,
+            Palette.brand,
+            Palette.kumkum,
+            Color(0xFFFF8A4C),
+            Palette.marigold,
+          ],
+        ),
+        boxShadow: [
+          BoxShadow(
+            color: Palette.brand.withValues(alpha: 0.35),
+            blurRadius: size * 0.3,
+          ),
+        ],
+      ),
+      child: Container(
+        alignment: Alignment.center,
+        decoration: BoxDecoration(
+          shape: BoxShape.circle,
+          gradient: Gradients.sunrise,
+          border: Border.all(color: Colors.white, width: size * 0.04),
+        ),
+        child: initial == null
+            ? Icon(Icons.person_rounded, color: Colors.white, size: size * 0.5)
+            : Text(
+                initial,
+                style: TextStyle(
+                  fontSize: size * 0.4,
+                  fontWeight: FontWeight.w700,
+                  color: Colors.white,
+                  height: 1,
+                ),
+              ),
+      ),
+    );
+  }
+}
