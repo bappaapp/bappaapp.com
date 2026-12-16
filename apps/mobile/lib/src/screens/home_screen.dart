@@ -15,35 +15,45 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
     final config = app.config;
+    // Like manmokale's top bar: the header sits on its own above the list,
+    // transparent over the page's canvas, and the list scrolls up to its
+    // edge rather than under it.
     return Scaffold(
-      body: Stack(
-        children: [
-          RefreshIndicator(
-            onRefresh: app.refresh,
-            edgeOffset: MediaQuery.paddingOf(context).top,
-            child: CustomScrollView(
-              slivers: [
-                const SliverToBoxAdapter(child: _Header()),
-                if (config == null)
-                  SliverFillRemaining(
-                    hasScrollBody: false,
-                    child: app.error != null
-                        ? Center(child: ErrorRetry(onRetry: app.refresh))
-                        : const Center(child: CircularProgressIndicator()),
-                  )
-                else
-                  SliverList.list(
-                    children: [
-                      for (final (i, s) in config.sections.indexed)
-                        FadeSlideIn(index: i, child: buildSection(context, s)),
-                    ],
-                  ),
-                // Room for the floating navigation bar.
-                const SliverToBoxAdapter(child: SizedBox(height: 120)),
-              ],
+      body: SafeArea(
+        bottom: false,
+        child: Column(
+          children: [
+            const _Header(),
+            Expanded(
+              child: RefreshIndicator(
+                onRefresh: app.refresh,
+                child: CustomScrollView(
+                  slivers: [
+                    if (config == null)
+                      SliverFillRemaining(
+                        hasScrollBody: false,
+                        child: app.error != null
+                            ? Center(child: ErrorRetry(onRetry: app.refresh))
+                            : const Center(child: CircularProgressIndicator()),
+                      )
+                    else
+                      SliverList.list(
+                        children: [
+                          for (final (i, s) in config.sections.indexed)
+                            FadeSlideIn(
+                              index: i,
+                              child: buildSection(context, s),
+                            ),
+                        ],
+                      ),
+                    // Room for the floating navigation bar.
+                    const SliverToBoxAdapter(child: SizedBox(height: 120)),
+                  ],
+                ),
+              ),
             ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
   }
@@ -57,9 +67,9 @@ class _Header extends StatelessWidget {
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
     final scheme = Theme.of(context).colorScheme;
-    final top = MediaQuery.paddingOf(context).top;
-    return Padding(
-      padding: EdgeInsets.fromLTRB(20, top + 12, 12, 4),
+    return Container(
+      height: 72,
+      padding: const EdgeInsets.fromLTRB(20, 0, 12, 0),
       child: Row(
         children: [
           Expanded(
