@@ -1,0 +1,59 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend
+  labels:
+    app: bappaapp-backend
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate # migrations run at startup: never two versions at once
+  selector:
+    matchLabels:
+      app: bappaapp-backend
+  template:
+    metadata:
+      labels:
+        app: bappaapp-backend
+    spec:
+      containers:
+        - name: backend
+          image: ghcr.io/bappaapp/bappaapp-backend:pilot-initial
+          imagePullPolicy: Always
+          envFrom:
+            # APP_ENV, DATABASE_URL, TOKEN_SECRET, CORS_ORIGINS
+            - secretRef:
+                name: bappaapp-config
+          ports:
+            - name: http
+              containerPort: 8080
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            initialDelaySeconds: 3
+            periodSeconds: 5
+          livenessProbe:
+            tcpSocket:
+              port: http
+            initialDelaySeconds: 10
+            periodSeconds: 15
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: backend
+spec:
+  selector:
+    app: bappaapp-backend
+  ports:
+    - name: http
+      port: 8080
+      targetPort: http

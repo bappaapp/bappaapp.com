@@ -84,6 +84,15 @@ Screens use these rather than their own colours.
 
 Fonts are bundled so Indic text looks the same everywhere and offline: Mukta for the interface (Latin + Devanagari) and Tiro Devanagari Marathi for headings and lyrics. Both are under the SIL Open Font License (`apps/mobile/assets/fonts/OFL-*.txt`). Other scripts (Tamil, Telugu, ...) fall back to the system font until their Noto fonts are added.
 
+## Deploy (bappaapp.com)
+
+Same setup as the zshala services, on the same Kubernetes node:
+- Every push to `main` runs the tests, builds two images (`ghcr.io/bappaapp/bappaapp-backend` and `bappaapp-web`, the Flutter web app behind nginx), bumps their tags in [k8s/](k8s) and commits. See [.github/workflows/deploy.yml](.github/workflows/deploy.yml).
+- ArgoCD syncs [k8s/](k8s) into the `bappaapp` namespace: Postgres (its own volume), the API and the web app. The ingress serves the app at `bappaapp.com`, the API at `bappaapp.com/v1`, and redirects `www` to the bare domain. `admin.` and `api.bappaapp.com` belong to zshala and are left alone.
+- Secrets come from configs-prod (`bappaapp/prod.env`). The one-time setup is infra's `make deploy-bappaapp`, run from the home network or VPN.
+- Migrations run when the API starts, so a new release brings its data with it.
+- Login stays off in production until an SMS/WhatsApp OTP sender is added (`backend/cmd/api/main.go`). Until then, saving a biodata and the admin app don't work there; everything else does.
+
 ## API overview
 
 | Area | Public | Logged in / admin |

@@ -1,0 +1,47 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: web
+  labels:
+    app: bappaapp-web
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: bappaapp-web
+  template:
+    metadata:
+      labels:
+        app: bappaapp-web
+    spec:
+      containers:
+        - name: web
+          image: ghcr.io/bappaapp/bappaapp-web:pilot-initial
+          imagePullPolicy: Always
+          ports:
+            - name: http
+              containerPort: 80
+          readinessProbe:
+            httpGet:
+              path: /
+              port: http
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: 10m
+              memory: 16Mi
+            limits:
+              cpu: 200m
+              memory: 64Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: web
+spec:
+  selector:
+    app: bappaapp-web
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
