@@ -125,7 +125,8 @@ class ContentSummary {
   const ContentSummary({
     required this.slug,
     required this.type,
-    required this.deity,
+    this.category = '',
+    this.deity = '',
     required this.title,
     this.audioUrl = '',
     this.status = '',
@@ -134,20 +135,22 @@ class ContentSummary {
   factory ContentSummary.fromJson(Map<String, dynamic> j) => ContentSummary(
     slug: j['slug'] as String,
     type: j['type'] as String,
-    deity: j['deity'] as String,
+    category: j['category'] as String? ?? '',
+    deity: j['deity'] as String? ?? '',
     title: j['title'] as String,
     audioUrl: j['audio_url'] as String? ?? '',
     status: j['status'] as String? ?? '',
   );
 
-  final String slug, type, deity, title, audioUrl, status;
+  final String slug, type, category, deity, title, audioUrl, status;
 }
 
 class ContentItem {
   const ContentItem({
     required this.slug,
     required this.type,
-    required this.deity,
+    this.category = '',
+    this.deity = '',
     required this.lang,
     required this.originalLang,
     required this.title,
@@ -160,7 +163,8 @@ class ContentItem {
   factory ContentItem.fromJson(Map<String, dynamic> j) => ContentItem(
     slug: j['slug'] as String,
     type: j['type'] as String,
-    deity: j['deity'] as String,
+    category: j['category'] as String? ?? '',
+    deity: j['deity'] as String? ?? '',
     lang: j['lang'] as String,
     originalLang: j['original_lang'] as String,
     title: j['title'] as String,
@@ -172,6 +176,7 @@ class ContentItem {
 
   final String slug,
       type,
+      category,
       deity,
       lang,
       originalLang,
@@ -215,7 +220,8 @@ class ContentRecord {
   ContentRecord({
     required this.slug,
     required this.type,
-    required this.deity,
+    this.category = '',
+    this.deity = '',
     required this.originalLang,
     this.audioUrl = '',
     this.status = 'draft',
@@ -226,7 +232,8 @@ class ContentRecord {
   factory ContentRecord.fromJson(Map<String, dynamic> j) => ContentRecord(
     slug: j['slug'] as String,
     type: j['type'] as String,
-    deity: j['deity'] as String,
+    category: j['category'] as String? ?? '',
+    deity: j['deity'] as String? ?? '',
     originalLang: j['original_lang'] as String,
     audioUrl: j['audio_url'] as String? ?? '',
     status: j['status'] as String,
@@ -234,7 +241,7 @@ class ContentRecord {
     texts: _list(j['texts'], ContentText.fromJson),
   );
 
-  String slug, type, deity, originalLang, audioUrl, status;
+  String slug, type, category, deity, originalLang, audioUrl, status;
   int sortOrder;
   List<ContentText> texts;
 
@@ -243,6 +250,7 @@ class ContentRecord {
   Map<String, dynamic> toJson() => {
     'slug': slug,
     'type': type,
+    'category': category,
     'deity': deity,
     'original_lang': originalLang,
     'audio_url': audioUrl,

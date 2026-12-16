@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
-import 'aarti_list_screen.dart';
+import '../library/library_screen.dart';
 import 'home_screen.dart';
 import 'jap_screen.dart';
 
@@ -25,9 +25,9 @@ class HomeShell extends StatelessWidget {
         NavigationDestination(
           icon: const Icon(Icons.auto_stories_outlined),
           selectedIcon: const Icon(Icons.auto_stories),
-          label: app.t('nav.aarti'),
+          label: app.t('nav.library'),
         ),
-        const AartiListScreen(),
+        const LibraryScreen(),
       ),
       (
         NavigationDestination(

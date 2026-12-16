@@ -40,7 +40,7 @@ MockClient fakeBackend({bool mandalFromServer = false}) =>
               'home.title': 'आजचे दर्शन',
               'home.aarti_of_day': 'आजची आरती',
               'nav.home': 'मुख्यपृष्ठ',
-              'nav.aarti': 'आरती',
+              'nav.library': 'संग्रह',
               'nav.jap': 'नामजप',
               'nav.mandal': 'मंडळे',
               'jap.today': 'आज {count} जप',

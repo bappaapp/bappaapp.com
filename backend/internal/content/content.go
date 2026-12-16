@@ -1,5 +1,7 @@
-// Package content serves the aarti, bhajan and stotra library (M1). Each
-// item has text per language and kind, and only published text is public.
+// Package content serves the reading library (M1): aartis, stotras, mantras,
+// home remedies and more. Each item has a type (its shelf), an optional
+// category within the shelf and deity, and text per language and kind; only
+// published text is public.
 package content
 
 import (
@@ -29,7 +31,8 @@ var (
 type Summary struct {
 	Slug     string `json:"slug"`
 	Type     string `json:"type"`
-	Deity    string `json:"deity"`
+	Category string `json:"category,omitempty"`
+	Deity    string `json:"deity,omitempty"`
 	Title    string `json:"title"`
 	AudioURL string `json:"audio_url,omitempty"`
 	Status   string `json:"status,omitempty"`
@@ -39,7 +42,8 @@ type Summary struct {
 type Item struct {
 	Slug            string `json:"slug"`
 	Type            string `json:"type"`
-	Deity           string `json:"deity"`
+	Category        string `json:"category,omitempty"`
+	Deity           string `json:"deity,omitempty"`
 	Lang            string `json:"lang"`
 	OriginalLang    string `json:"original_lang"`
 	Title           string `json:"title"`
@@ -60,6 +64,7 @@ type Text struct {
 type Record struct {
 	Slug         string `json:"slug"`
 	Type         string `json:"type"`
+	Category     string `json:"category"`
 	Deity        string `json:"deity"`
 	OriginalLang string `json:"original_lang"`
 	AudioURL     string `json:"audio_url"`
@@ -73,14 +78,14 @@ type Store struct{ db *pgxpool.Pool }
 func NewStore(db *pgxpool.Pool) *Store { return &Store{db: db} }
 
 type Filter struct {
-	Type, Deity, Lang  string
-	Limit              int
-	IncludeUnpublished bool
+	Type, Category, Deity, Lang string
+	Limit                       int
+	IncludeUnpublished          bool
 }
 
 func (s *Store) List(ctx context.Context, f Filter) ([]Summary, error) {
 	rows, err := s.db.Query(ctx, `
-		SELECT c.slug, c.type, c.deity, coalesce(tl.body, tor.body, c.slug), coalesce(c.audio_url, ''), c.status
+		SELECT c.slug, c.type, c.category, c.deity, coalesce(tl.body, tor.body, c.slug), coalesce(c.audio_url, ''), c.status
 		FROM content_items c
 		LEFT JOIN content_texts tl ON tl.content_id = c.id AND tl.kind = 'title' AND tl.lang = $3
 			AND (tl.review_status = 'published' OR $5)
@@ -88,7 +93,8 @@ func (s *Store) List(ctx context.Context, f Filter) ([]Summary, error) {
 			AND (tor.review_status = 'published' OR $5)
 		WHERE (c.status = 'published' OR $5)
 			AND ($1::text = '' OR c.type = $1) AND ($2::text = '' OR c.deity = $2)
-		ORDER BY c.sort_order, c.slug LIMIT $4`, f.Type, f.Deity, f.Lang, f.Limit, f.IncludeUnpublished)
+			AND ($6::text = '' OR c.category = $6)
+		ORDER BY c.sort_order, c.slug LIMIT $4`, f.Type, f.Deity, f.Lang, f.Limit, f.IncludeUnpublished, f.Category)
 	if err != nil {
 		return nil, err
 	}
@@ -96,7 +102,7 @@ func (s *Store) List(ctx context.Context, f Filter) ([]Summary, error) {
 	out := []Summary{}
 	for rows.Next() {
 		var sm Summary
-		if err := rows.Scan(&sm.Slug, &sm.Type, &sm.Deity, &sm.Title, &sm.AudioURL, &sm.Status); err != nil {
+		if err := rows.Scan(&sm.Slug, &sm.Type, &sm.Category, &sm.Deity, &sm.Title, &sm.AudioURL, &sm.Status); err != nil {
 			return nil, err
 		}
 		if !f.IncludeUnpublished {
@@ -112,9 +118,9 @@ func (s *Store) List(ctx context.Context, f Filter) ([]Summary, error) {
 func (s *Store) Get(ctx context.Context, slug, lang string) (Item, error) {
 	it := Item{Slug: slug, Lang: lang}
 	var id string
-	err := s.db.QueryRow(ctx, `SELECT id::text, type, deity, original_lang, coalesce(audio_url, '')
+	err := s.db.QueryRow(ctx, `SELECT id::text, type, category, deity, original_lang, coalesce(audio_url, '')
 		FROM content_items WHERE slug = $1 AND status = 'published'`, slug).
-		Scan(&id, &it.Type, &it.Deity, &it.OriginalLang, &it.AudioURL)
+		Scan(&id, &it.Type, &it.Category, &it.Deity, &it.OriginalLang, &it.AudioURL)
 	if errors.Is(err, pgx.ErrNoRows) {
 		return it, ErrNotFound
 	} else if err != nil {
@@ -149,9 +155,9 @@ func (s *Store) Get(ctx context.Context, slug, lang string) (Item, error) {
 func (s *Store) Record(ctx context.Context, slug string) (Record, error) {
 	rec := Record{Slug: slug, Texts: []Text{}}
 	var id string
-	err := s.db.QueryRow(ctx, `SELECT id::text, type, deity, original_lang, coalesce(audio_url, ''), status, sort_order
+	err := s.db.QueryRow(ctx, `SELECT id::text, type, category, deity, original_lang, coalesce(audio_url, ''), status, sort_order
 		FROM content_items WHERE slug = $1`, slug).
-		Scan(&id, &rec.Type, &rec.Deity, &rec.OriginalLang, &rec.AudioURL, &rec.Status, &rec.SortOrder)
+		Scan(&id, &rec.Type, &rec.Category, &rec.Deity, &rec.OriginalLang, &rec.AudioURL, &rec.Status, &rec.SortOrder)
 	if errors.Is(err, pgx.ErrNoRows) {
 		return rec, ErrNotFound
 	} else if err != nil {
@@ -181,13 +187,13 @@ func (s *Store) Save(ctx context.Context, rec Record, actor string) error {
 			audio = rec.AudioURL
 		}
 		var id string
-		if err := tx.QueryRow(ctx, `INSERT INTO content_items (slug, type, deity, original_lang, audio_url, status, sort_order)
-			VALUES ($1, $2, $3, $4, $5, $6, $7)
-			ON CONFLICT (slug) DO UPDATE SET type = EXCLUDED.type, deity = EXCLUDED.deity,
+		if err := tx.QueryRow(ctx, `INSERT INTO content_items (slug, type, deity, original_lang, audio_url, status, sort_order, category)
+			VALUES ($1, $2, $3, $4, $5, $6, $7, $8)
+			ON CONFLICT (slug) DO UPDATE SET type = EXCLUDED.type, deity = EXCLUDED.deity, category = EXCLUDED.category,
 				original_lang = EXCLUDED.original_lang, audio_url = EXCLUDED.audio_url,
 				status = EXCLUDED.status, sort_order = EXCLUDED.sort_order, updated_at = now()
 			RETURNING id::text`,
-			rec.Slug, rec.Type, rec.Deity, rec.OriginalLang, audio, rec.Status, rec.SortOrder).Scan(&id); err != nil {
+			rec.Slug, rec.Type, rec.Deity, rec.OriginalLang, audio, rec.Status, rec.SortOrder, rec.Category).Scan(&id); err != nil {
 			return err
 		}
 		if _, err := tx.Exec(ctx, `DELETE FROM content_texts WHERE content_id = $1`, id); err != nil {
@@ -208,8 +214,8 @@ func (rec Record) validate() error {
 	switch {
 	case !slugRe.MatchString(rec.Slug):
 		return httpx.BadRequest("slug uses lowercase letters, digits and hyphens")
-	case rec.Type == "" || rec.Deity == "" || rec.OriginalLang == "":
-		return httpx.BadRequest("type, deity and original_lang are required")
+	case rec.Type == "" || rec.OriginalLang == "":
+		return httpx.BadRequest("type and original_lang are required")
 	case !slices.Contains(itemStates, rec.Status):
 		return httpx.BadRequest("status must be draft, published or archived")
 	}
@@ -257,7 +263,7 @@ func (h *Handler) Register(mux *http.ServeMux) {
 func (h *Handler) list(w http.ResponseWriter, r *http.Request) error {
 	q := r.URL.Query()
 	items, err := h.store.List(r.Context(), Filter{
-		Type: q.Get("type"), Deity: q.Get("deity"), Lang: q.Get("lang"),
+		Type: q.Get("type"), Category: q.Get("category"), Deity: q.Get("deity"), Lang: q.Get("lang"),
 		Limit: httpx.QueryInt(r, "limit", 50, 1, 200),
 	})
 	if err != nil {
@@ -283,7 +289,7 @@ func (h *Handler) get(w http.ResponseWriter, r *http.Request) error {
 func (h *Handler) adminList(w http.ResponseWriter, r *http.Request, _ auth.Claims) error {
 	q := r.URL.Query()
 	items, err := h.store.List(r.Context(), Filter{
-		Type: q.Get("type"), Deity: q.Get("deity"), Lang: q.Get("lang"),
+		Type: q.Get("type"), Category: q.Get("category"), Deity: q.Get("deity"), Lang: q.Get("lang"),
 		Limit: httpx.QueryInt(r, "limit", 200, 1, 1000), IncludeUnpublished: true,
 	})
 	if err != nil {

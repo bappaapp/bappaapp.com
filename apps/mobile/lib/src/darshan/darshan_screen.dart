@@ -2,7 +2,7 @@ import 'package:bappa_core/bappa_core.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
-import '../screens/aarti_detail_screen.dart';
+import '../screens/content_detail_screen.dart';
 import '../ui/dates.dart';
 import '../ui/share.dart';
 import '../ui/theme.dart';
@@ -302,7 +302,7 @@ class DarshanScreen extends StatelessWidget {
                   ),
                   onPressed: () => Navigator.of(context).push(
                     MaterialPageRoute(
-                      builder: (_) => AartiDetailScreen(slug: aarti),
+                      builder: (_) => ContentDetailScreen(slug: aarti),
                     ),
                   ),
                   icon: const Icon(Icons.music_note_rounded),

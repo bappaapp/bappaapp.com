@@ -43,6 +43,7 @@ class _ContentPageState extends State<ContentPage> {
             ContentRecord(
               slug: '',
               type: 'aarti',
+              category: 'ganesh',
               deity: 'ganesh',
               originalLang: 'mr',
             ),
@@ -54,7 +55,13 @@ class _ContentPageState extends State<ContentPage> {
             for (final it in items)
               ListTile(
                 title: Text(it.title),
-                subtitle: Text('${it.slug} · ${it.type} · ${it.deity}'),
+                subtitle: Text(
+                  [
+                    it.slug,
+                    it.type,
+                    it.category,
+                  ].where((v) => v.isNotEmpty).join(' · '),
+                ),
                 trailing: StatusChip(it.status),
                 onTap: () async {
                   ContentRecord? rec;
@@ -157,8 +164,11 @@ class _ContentEditorState extends State<ContentEditor> {
                 (v) => r.slug = v.trim(),
                 enabled: widget.isNew,
               ),
-              _field('Type', r.type, (v) => r.type = v.trim()),
-              _field('Deity', r.deity, (v) => r.deity = v.trim()),
+              // Type is the library shelf (aarti, stotra, mantra, remedy,
+              // ...) and category a category on it, as master.library lists.
+              _field('Type (shelf)', r.type, (v) => r.type = v.trim()),
+              _field('Category', r.category, (v) => r.category = v.trim()),
+              _field('Deity (optional)', r.deity, (v) => r.deity = v.trim()),
               _field(
                 'Original language',
                 r.originalLang,

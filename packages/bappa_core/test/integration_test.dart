@@ -38,6 +38,19 @@ void main() {
       expect(b.deities.map((d) => d.key), contains('ganesh'));
     });
 
+    test('library shelves and content by category', () async {
+      final shelves = await api.library(lang: 'mr');
+      expect(shelves.map((s) => s.key), containsAll(['aarti', 'remedy']));
+      final aarti = shelves.firstWhere((s) => s.key == 'aarti');
+      expect(aarti.filled.map((c) => c.key), contains('ganesh'));
+      final items = await api.contentList(
+        type: 'aarti',
+        category: 'ganesh',
+        lang: 'mr',
+      );
+      expect(items.map((i) => i.slug), contains('sukhkarta-dukhharta'));
+    });
+
     test('darshan by weekday, and for today', () async {
       final monday = await api.darshan(date: '2026-12-14', region: 'MH');
       expect(monday.deity.key, 'shiv');

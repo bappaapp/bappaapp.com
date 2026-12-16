@@ -38,7 +38,7 @@ On the web the app keeps to phone width on wide screens, and biodata sharing dow
 ```sh
 make test       # Go unit tests, Dart and widget tests
 make analyze    # go vet, dart/flutter analyze
-make smoke      # with the API running: 52 end-to-end checks + live client tests
+make smoke      # with the API running: 55 end-to-end checks + live client tests
 ```
 
 ## How config drives the app
@@ -64,6 +64,13 @@ Everything an admin changes is written to `audit_log` (`GET /admin/v1/audit`).
 - **Made for posting**: each card comes in two sizes, **Post** (4:5, 1080 × 1350, for the Instagram feed and WhatsApp chats) and **Status** (9:16, 1080 × 1920, for WhatsApp status and Instagram stories). Status cards keep text out of the top and bottom bands that those apps cover. Dates are written out (रविवार, 24 जानेवारी 2027) from the `month.*` and `weekday.*` strings.
 - **No login, no upload**: cards are drawn on the phone ([apps/mobile/lib/src/cards](apps/mobile/lib/src/cards)) and shared as PNG, or PDF for invitations. A photo for the `photo` layout stays in memory and leaves the phone only inside the shared card. Names and venue are remembered on the device for the next card.
 - Motifs are painted in code, so there are no image assets to license.
+
+## Library (the middle tab)
+
+- **Shelves from config**: `master.library` lists the shelves: aartis, stotras, mantras and home remedies today. Each has a name, a description, an icon or glyph, a gradient, a layout (`verse`, centred like an aarti book, or `prose`), an optional note shown above every item (remedies carry a "see a doctor" note), and its categories (deities for aartis, stotras and mantras; cold and cough, digestion, skin and hair, sleep for remedies). A new shelf, such as vrat kathas, is a config publish plus content, with no app release.
+- **Content**: an item's `type` puts it on a shelf and its `category` in a category. `GET /v1/library` returns the shelves with how many published items each shelf and category holds; `GET /v1/content?type=&category=` lists them.
+- **App**: shelves, then categories ("All" first; empty ones hidden), then the list, then the reading page. A shelf with a single category opens straight on its list, and an empty shelf shows "coming soon".
+- Sample stotras, mantras and remedies are seeded as drafts. An editor proof-reads and publishes them in the admin, and they appear on their own.
 
 ## Daily darshan
 

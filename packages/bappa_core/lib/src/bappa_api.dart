@@ -3,6 +3,7 @@ import 'dart:typed_data';
 import 'api_client.dart';
 import 'biodata.dart';
 import 'darshan.dart';
+import 'library.dart';
 import 'models.dart';
 import 'strings.dart';
 
@@ -65,14 +66,21 @@ class BappaApi {
 
   Future<List<ContentSummary>> contentList({
     String? type,
+    String? category,
     String? deity,
     required String lang,
   }) async => _list(
     (await client.get(
       '/v1/content',
-      query: {'type': type, 'deity': deity, 'lang': lang},
+      query: {'type': type, 'category': category, 'deity': deity, 'lang': lang},
     ))['items'],
     ContentSummary.fromJson,
+  );
+
+  /// The reading library's shelves, with how many items each one holds.
+  Future<List<LibraryShelf>> library({required String lang}) async => _list(
+    (await client.get('/v1/library', query: {'lang': lang}))['shelves'],
+    LibraryShelf.fromJson,
   );
 
   Future<ContentItem> content(String slug, {required String lang}) async =>

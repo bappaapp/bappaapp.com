@@ -46,6 +46,10 @@ check "darshan meaning in marathi" "सर्व विघ्ने दूर �
 check "card invite form" "host_names" "$(curl -s "$API/v1/forms/card_invite" | jq -r '.schema.fields[0].id')"
 check "card title in marathi" "दिवाळीच्या हार्दिक शुभेच्छा" "$(jq -r '.strings["card.title.diwali"]' <<<"$bundle")"
 
+check "library shelves" "aarti,stotra,mantra,remedy" "$(curl -s "$API/v1/library?lang=mr" | jq -r '[.shelves[].key] | join(",")')"
+check "library counts only published items" "aarti:1:ganesh=1" \
+  "$(curl -s "$API/v1/library" | jq -r '.shelves[0] | "\(.key):\(.count):" + ([.categories[] | select(.count > 0) | "\(.key)=\(.count)"] | join(","))')"
+check "content by category" "sukhkarta-dukhharta" "$(curl -s "$API/v1/content?type=aarti&category=ganesh&lang=mr" | jq -r '[.items[].slug] | join(",")')"
 check "content list" "Sukhkarta Dukhharta" "$(curl -s "$API/v1/content?type=aarti&lang=en" | jq -r '.items[0].title')"
 aarti=$(curl -s "$API/v1/content/sukhkarta-dukhharta?lang=en")
 check "content transliteration" true "$(jq -r '.transliteration | startswith("Sukhakartā")' <<<"$aarti")"

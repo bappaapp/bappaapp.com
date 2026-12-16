@@ -5,7 +5,7 @@ import '../darshan/darshan_screen.dart';
 import '../app_state.dart';
 import '../biodata/biodata_list_screen.dart';
 import '../cards/card_occasions_screen.dart';
-import '../screens/aarti_detail_screen.dart';
+import '../screens/content_detail_screen.dart';
 import '../screens/async_view.dart';
 import '../ui/theme.dart';
 import '../ui/widgets.dart';
@@ -110,7 +110,7 @@ class AartiOfDaySection extends StatelessWidget {
             child: Pressable(
               onTap: () => Navigator.of(context).push(
                 MaterialPageRoute(
-                  builder: (_) => AartiDetailScreen(slug: slug),
+                  builder: (_) => ContentDetailScreen(slug: slug),
                 ),
               ),
               child: Card(

@@ -67,6 +67,21 @@ abstract final class Gradients {
     colors: [Color(0xFF26A69A), Color(0xFF00695C)],
   );
 
+  /// The gradient a config document names, e.g. "teal"; [fallback] if unknown.
+  static LinearGradient named(
+    String name, {
+    LinearGradient fallback = sunrise,
+  }) => switch (name) {
+    'sunrise' => sunrise,
+    'dusk' => dusk,
+    'kumkum' => kumkum,
+    'night' => night,
+    'rose' => rose,
+    'gold' => gold,
+    'teal' => teal,
+    _ => fallback,
+  };
+
   /// A gradient picked steadily from [key], so each item keeps its colour.
   static LinearGradient forKey(String key) {
     const all = [sunrise, dusk, rose, gold, teal];
