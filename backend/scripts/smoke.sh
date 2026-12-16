@@ -38,7 +38,7 @@ check "darshan on a tuesday is ganpati, with aarti" "ganesh,sukhkarta-dukhharta"
   "$(curl -s "$API/v1/darshan?date=2026-12-15" | jq -r '[.deity.key, .deity.aarti] | join(",")')"
 check "a festival takes over the weekday" "datta,datta_jayanti" \
   "$(curl -s "$API/v1/darshan?date=2026-12-23" | jq -r '[.deity.key, .festival] | join(",")')"
-check "an aarti in review is not linked" "devi," \
+check "a published aarti is linked from the darshan" "devi,durge-durghat-bhari" \
   "$(curl -s "$API/v1/darshan?date=2027-10-03" | jq -r '[.deity.key, (.deity.aarti // "")] | join(",")')"
 check "darshan for today" true "$(curl -s "$API/v1/darshan" | jq '.date | test("^[0-9]{4}-[0-9]{2}-[0-9]{2}$")')"
 check "darshan rejects a bad date" 400 "$(status "$API/v1/darshan?date=14-12-2026")"
@@ -47,7 +47,7 @@ check "card invite form" "host_names" "$(curl -s "$API/v1/forms/card_invite" | j
 check "card title in marathi" "दिवाळीच्या हार्दिक शुभेच्छा" "$(jq -r '.strings["card.title.diwali"]' <<<"$bundle")"
 
 check "library shelves" "aarti,stotra,mantra,remedy" "$(curl -s "$API/v1/library?lang=mr" | jq -r '[.shelves[].key] | join(",")')"
-check "library counts only published items" "aarti:1:ganesh=1" \
+check "library counts published items" "aarti:6:ganesh=1,shiv=1,vitthal=1,datta=1,devi=1,hanuman=1" \
   "$(curl -s "$API/v1/library" | jq -r '.shelves[0] | "\(.key):\(.count):" + ([.categories[] | select(.count > 0) | "\(.key)=\(.count)"] | join(","))')"
 check "content by category" "sukhkarta-dukhharta" "$(curl -s "$API/v1/content?type=aarti&category=ganesh&lang=mr" | jq -r '[.items[].slug] | join(",")')"
 check "content list" "Sukhkarta Dukhharta" "$(curl -s "$API/v1/content?type=aarti&lang=en" | jq -r '.items[0].title')"
