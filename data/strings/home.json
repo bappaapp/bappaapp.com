@@ -1,0 +1,22 @@
+{
+  "home.greeting.afternoon": {
+    "en": "Namaste",
+    "hi": "नमस्ते",
+    "mr": "नमस्कार"
+  },
+  "home.greeting.evening": {
+    "en": "Good evening",
+    "hi": "शुभ संध्या",
+    "mr": "शुभ संध्याकाळ"
+  },
+  "home.greeting.morning": {
+    "en": "Good morning",
+    "hi": "सुप्रभात",
+    "mr": "शुभ सकाळ"
+  },
+  "home.greeting.night": {
+    "en": "Good Night",
+    "hi": "शुभ रात्रि",
+    "mr": "शुभ रात्री"
+  }
+}
