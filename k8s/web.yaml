@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: ghcr.io/bappaapp/bappaapp-web:pilot-3fc5d50
+          image: ghcr.io/bappaapp/bappaapp-web:pilot-24ad2ab
           imagePullPolicy: Always
           ports:
             - name: http
