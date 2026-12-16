@@ -4,6 +4,7 @@ import '../app_state.dart';
 import '../sections/sections.dart';
 import '../ui/widgets.dart';
 import 'async_view.dart';
+import 'profile_screen.dart';
 
 /// The home screen: the app's name, then the sections the server chose (CFG-7).
 class HomeScreen extends StatelessWidget {
@@ -63,7 +64,7 @@ class HomeScreen extends StatelessWidget {
   }
 }
 
-/// The app's name, large, with the language switcher.
+/// The app's name, large, with the profile button.
 class _Header extends StatelessWidget {
   const _Header();
 
@@ -87,37 +88,12 @@ class _Header extends StatelessWidget {
               ),
             ),
           ),
-          PopupMenuButton<String>(
-            tooltip: '',
-            onSelected: app.chooseLanguage,
-            itemBuilder: (_) => [
-              for (final l in app.config?.languages ?? const [])
-                CheckedPopupMenuItem(
-                  value: l.code,
-                  checked: l.code == app.lang,
-                  child: Text(l.nativeName),
-                ),
-            ],
-            child: Container(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
-              decoration: BoxDecoration(
-                color: scheme.surfaceContainer,
-                borderRadius: BorderRadius.circular(20),
-              ),
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Icon(Icons.translate, size: 18, color: scheme.primary),
-                  const SizedBox(width: 6),
-                  Text(
-                    (app.lang ?? '').toUpperCase(),
-                    style: TextStyle(
-                      fontWeight: FontWeight.w700,
-                      color: scheme.primary,
-                    ),
-                  ),
-                ],
-              ),
+          IconButton.filledTonal(
+            tooltip: app.t('profile.title'),
+            iconSize: 28,
+            icon: const Icon(Icons.person_rounded),
+            onPressed: () => Navigator.of(context).push(
+              MaterialPageRoute<void>(builder: (_) => const ProfileScreen()),
             ),
           ),
         ],

@@ -1,0 +1,22 @@
+{
+  "profile.guest": {
+    "en": "Not logged in",
+    "hi": "लॉग इन नहीं किया",
+    "mr": "लॉग इन केलेले नाही"
+  },
+  "profile.language": {
+    "en": "Language",
+    "hi": "भाषा",
+    "mr": "भाषा"
+  },
+  "profile.sign_out": {
+    "en": "Log out",
+    "hi": "लॉग आउट",
+    "mr": "लॉग आउट"
+  },
+  "profile.title": {
+    "en": "Profile",
+    "hi": "प्रोफ़ाइल",
+    "mr": "प्रोफाइल"
+  }
+}

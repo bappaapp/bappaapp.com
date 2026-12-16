@@ -44,6 +44,9 @@ MockClient fakeBackend({bool mandalFromServer = false}) =>
               'nav.jap': 'नामजप',
               'nav.mandal': 'मंडळे',
               'jap.today': 'आज {count} जप',
+              'profile.title': 'प्रोफाइल',
+              'profile.guest': 'लॉग इन केलेले नाही',
+              'auth.title': 'लॉग इन',
             },
           };
         case '/v1/bootstrap':
@@ -177,5 +180,17 @@ void main() {
     await tester.pumpAndSettle();
     expect(state.jap.today, 3);
     expect(find.text('आज 3 जप'), findsOneWidget);
+  });
+
+  testWidgets('the profile button opens the profile, with a login', (
+    tester,
+  ) async {
+    await startApp(tester, prefs: {'lang': 'mr'});
+    expect(find.text('बाप्पा ॲप'), findsOneWidget, reason: 'app name on top');
+    await tester.tap(find.byIcon(Icons.person_rounded));
+    await tester.pumpAndSettle();
+    expect(find.text('प्रोफाइल'), findsOneWidget);
+    expect(find.text('लॉग इन केलेले नाही'), findsOneWidget);
+    expect(find.widgetWithText(FilledButton, 'लॉग इन'), findsOneWidget);
   });
 }
