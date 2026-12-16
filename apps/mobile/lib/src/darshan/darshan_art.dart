@@ -40,7 +40,19 @@ class DarshanHalo extends StatelessWidget {
         fontSize: inner * (deity.symbol.characters.length > 2 ? 0.3 : 0.48),
         height: 1.15,
         color: deity.accent,
-        shadows: [Shadow(color: deity.accent, blurRadius: size * 0.08)],
+        // A dark edge keeps the strokes crisp; a faint, tight halo gives the
+        // glow. A wide halo in the text's own colour smudged the letters.
+        shadows: [
+          Shadow(
+            color: Colors.black.withValues(alpha: 0.45),
+            offset: Offset(0, size * 0.004),
+            blurRadius: size * 0.008,
+          ),
+          Shadow(
+            color: deity.accent.withValues(alpha: 0.35),
+            blurRadius: size * 0.03,
+          ),
+        ],
       ),
     );
     return SizedBox.square(
