@@ -3,6 +3,8 @@ import 'dart:convert';
 import 'package:bappa_core/bappa_core.dart';
 import 'package:bappa_mobile/src/app.dart';
 import 'package:bappa_mobile/src/app_state.dart';
+import 'package:bappa_mobile/src/screens/language_screen.dart';
+import 'package:bappa_mobile/src/screens/profile_screen.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -237,17 +239,26 @@ void main() {
     );
   });
 
-  testWidgets('the profile changes the language from a dropdown', (
+  testWidgets('the profile opens the language page, which comes back', (
     tester,
   ) async {
     final state = await startApp(tester, prefs: {'lang': 'mr'});
     await tester.tap(find.byKey(const Key('profile-button')));
     await tester.pumpAndSettle();
     expect(find.text('मराठी'), findsOneWidget, reason: 'current language');
-    await tester.tap(find.byKey(const Key('language-dropdown')));
+    await tester.tap(find.byKey(const Key('language-row')));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('English').last);
+    expect(find.byType(LanguageScreen), findsOneWidget);
+    await tester.tap(find.byKey(const Key('language-back')));
+    await tester.pumpAndSettle();
+    expect(find.byType(LanguageScreen), findsNothing, reason: 'back works');
+    await tester.tap(find.byKey(const Key('language-row')));
+    await tester.pumpAndSettle();
+    expect(find.byIcon(Icons.check_circle_rounded), findsOneWidget);
+    await tester.tap(find.text('English').first);
     await tester.pumpAndSettle();
     expect(state.lang, 'en');
+    expect(find.byType(LanguageScreen), findsNothing);
+    expect(find.byType(ProfileScreen), findsOneWidget);
   });
 }
