@@ -1,0 +1,34 @@
+{
+  "day": "12-20",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कृतज्ञता हे प्रार्थनेचे सर्वात सुंदर रूप आहे.",
+        "hi": "कृतज्ञता प्रार्थना का सबसे सुंदर रूप है।",
+        "en": "Gratitude is the most beautiful form of prayer."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "अडचणी येतात त्या आपल्याला घडवण्यासाठी.",
+        "hi": "मुश्किलें हमें गढ़ने के लिए आती हैं।",
+        "en": "Difficulties come to shape us."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना सज्जना भक्तिपंथेंचि जावें ।\nतरी श्रीहरी पाविजे तो स्वभावें ॥\nजनीं निंद्य तें सर्व सोडूनि द्यावें ।\nजनीं वंद्य तें सर्व भावें करावें ॥"
+      },
+      "meaning": {
+        "mr": "हे सज्जन मना, भक्तीच्या मार्गाने चाल, म्हणजे श्रीहरी सहज भेटतो. लोकांत जे निंद्य ते सोडून दे आणि जे वंदनीय ते मनापासून कर.",
+        "hi": "हे सज्जन मन, भक्ति के मार्ग पर चलो, तब श्रीहरि सहज मिलते हैं। जो निंदनीय है उसे छोड़ दो, और जो वंदनीय है उसे मन से करो।",
+        "en": "O good mind, walk the path of devotion and Shri Hari is reached naturally. Give up all that people rightly condemn, and wholeheartedly do what deserves respect."
+      }
+    }
+  ]
+}

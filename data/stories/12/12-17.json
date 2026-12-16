@@ -1,0 +1,34 @@
+{
+  "day": "12-17",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जसे बीज तसे फळ, जसे विचार तसे आयुष्य.",
+        "hi": "जैसा बीज, वैसा फल; जैसे विचार, वैसा जीवन।",
+        "en": "As the seed, so the fruit; as your thoughts, so your life."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "पडणे म्हणजे हरणे नव्हे; न उठणे म्हणजे हरणे.",
+        "hi": "गिरना हार नहीं है; न उठना हार है।",
+        "en": "Falling is not failing; staying down is."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "दुरितांचें तिमिर जावो ।\nविश्व स्वधर्मसूर्यें पाहो ।\nजो जें वांछील तो तें लाहो ।\nप्राणिजात ॥"
+      },
+      "meaning": {
+        "mr": "पापाचा अंधार दूर होवो, सारे जग स्वधर्माच्या सूर्यप्रकाशात पाहो, आणि प्रत्येक जीवाला जे हवे ते मिळो.",
+        "hi": "पाप का अंधकार मिटे, सारा जगत स्वधर्म के सूर्य के प्रकाश में देखे, और हर प्राणी को वह मिले जो वह चाहता है।",
+        "en": "May the darkness of wrongdoing pass, may the world see by the sun of its own dharma, and may every being receive what it longs for."
+      }
+    }
+  ]
+}

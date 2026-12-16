@@ -1,0 +1,456 @@
+import 'package:bappa_core/bappa_core.dart';
+import 'package:material_ui/material_ui.dart';
+
+import '../app_state.dart';
+import '../darshan/darshan_art.dart';
+import '../darshan/darshan_screen.dart';
+import '../ui/theme.dart';
+import 'sant_portrait.dart';
+import 'stories_row.dart';
+
+/// Opens the full-screen viewer at [index]; it plays on through the rest.
+Future<void> openStories(
+  BuildContext context,
+  List<DayStory> stories,
+  int index,
+) => Navigator.of(context).push(
+  PageRouteBuilder<void>(
+    pageBuilder: (_, _, _) => StoryViewer(stories: stories, initial: index),
+    transitionsBuilder: (_, a, _, child) => FadeTransition(
+      opacity: a,
+      child: ScaleTransition(
+        scale: Tween(
+          begin: 0.94,
+          end: 1.0,
+        ).animate(CurvedAnimation(parent: a, curve: Curves.easeOutCubic)),
+        child: child,
+      ),
+    ),
+  ),
+);
+
+/// Plays the day's stories one after another: bars along the top show how
+/// far along it is. Tap the right to go on, the left to go back; hold to
+/// pause; drag down to close.
+class StoryViewer extends StatefulWidget {
+  const StoryViewer({super.key, required this.stories, this.initial = 0});
+
+  final List<DayStory> stories;
+  final int initial;
+
+  @override
+  State<StoryViewer> createState() => _StoryViewerState();
+}
+
+class _StoryViewerState extends State<StoryViewer>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _progress;
+  late int _index;
+  double _drag = 0;
+
+  @override
+  void initState() {
+    super.initState();
+    _index = widget.initial.clamp(0, widget.stories.length - 1);
+    _progress = AnimationController(vsync: this)
+      ..addStatusListener((s) {
+        if (s == AnimationStatus.completed) _next();
+      });
+    WidgetsBinding.instance.addPostFrameCallback((_) => _show(_index));
+  }
+
+  @override
+  void dispose() {
+    _progress.dispose();
+    super.dispose();
+  }
+
+  DayStory get _story => widget.stories[_index];
+
+  static Duration _lengthOf(DayStory s) => switch (s.story?.kind) {
+    null => const Duration(seconds: 8),
+    'abhang' => const Duration(seconds: 12),
+    _ => const Duration(seconds: 7),
+  };
+
+  void _show(int i) {
+    if (!mounted) return;
+    setState(() => _index = i);
+    AppScope.read(context).markStorySeen(widget.stories[i].id);
+    _progress
+      ..duration = _lengthOf(widget.stories[i])
+      ..forward(from: 0);
+  }
+
+  void _next() {
+    if (_index + 1 < widget.stories.length) {
+      _show(_index + 1);
+    } else {
+      _close();
+    }
+  }
+
+  void _previous() => _show(_index > 0 ? _index - 1 : 0);
+
+  void _close() {
+    _progress.stop();
+    if (mounted) Navigator.of(context).maybePop();
+  }
+
+  void _pause() => _progress.stop();
+
+  void _resume() {
+    if (mounted && !_progress.isAnimating) _progress.forward();
+  }
+
+  Future<void> _openDarshan(Darshan d) async {
+    _pause();
+    await Navigator.of(
+      context,
+    ).push(MaterialPageRoute<void>(builder: (_) => DarshanScreen(darshan: d)));
+    _resume();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final app = AppScope.of(context);
+    final story = _story;
+    final width = MediaQuery.sizeOf(context).width;
+    return Scaffold(
+      backgroundColor: Colors.black,
+      body: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTapUp: (d) => d.localPosition.dx < width / 3 ? _previous() : _next(),
+        onLongPressStart: (_) => _pause(),
+        onLongPressEnd: (_) => _resume(),
+        onVerticalDragStart: (_) => _pause(),
+        onVerticalDragUpdate: (d) =>
+            setState(() => _drag = (_drag + d.delta.dy).clamp(0, 400)),
+        onVerticalDragEnd: (d) {
+          if (_drag > 120 || (d.primaryVelocity ?? 0) > 700) {
+            _close();
+          } else {
+            setState(() => _drag = 0);
+            _resume();
+          }
+        },
+        child: Transform.translate(
+          offset: Offset(0, _drag),
+          child: Opacity(
+            opacity: 1 - (_drag / 600).clamp(0, 0.5),
+            child: DecoratedBox(
+              key: ValueKey('story-page-${story.id}'),
+              decoration: BoxDecoration(gradient: _background(story)),
+              child: SafeArea(
+                child: Column(
+                  children: [
+                    _Bars(
+                      count: widget.stories.length,
+                      index: _index,
+                      progress: _progress,
+                    ),
+                    _Header(story: story, onClose: _close),
+                    Expanded(
+                      child: AnimatedSwitcher(
+                        duration: const Duration(milliseconds: 250),
+                        child: KeyedSubtree(
+                          key: ValueKey(_index),
+                          child: _Content(
+                            story: story,
+                            app: app,
+                            onOpenDarshan: _openDarshan,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  static Gradient _background(DayStory s) {
+    final d = s.darshan;
+    if (d != null) return d.deity.gradient;
+    return switch (s.story!.kind) {
+      'motivation' => const LinearGradient(
+        begin: Alignment.topLeft,
+        end: Alignment.bottomRight,
+        colors: [Color(0xFFB4570B), Color(0xFF5A1E08)],
+      ),
+      'abhang' => const LinearGradient(
+        begin: Alignment.topCenter,
+        end: Alignment.bottomCenter,
+        colors: [Color(0xFF4A2A1A), Palette.night],
+      ),
+      _ => const LinearGradient(
+        begin: Alignment.topLeft,
+        end: Alignment.bottomRight,
+        colors: [Palette.kumkum, Palette.maroon, Color(0xFF3A120A)],
+      ),
+    };
+  }
+}
+
+/// One bar per story: full for those watched, filling for this one.
+class _Bars extends StatelessWidget {
+  const _Bars({
+    required this.count,
+    required this.index,
+    required this.progress,
+  });
+
+  final int count, index;
+  final Animation<double> progress;
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(10, 8, 10, 0),
+      child: AnimatedBuilder(
+        animation: progress,
+        builder: (context, _) => Row(
+          children: [
+            for (var i = 0; i < count; i++)
+              Expanded(
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 2),
+                  child: ClipRRect(
+                    borderRadius: BorderRadius.circular(2),
+                    child: LinearProgressIndicator(
+                      minHeight: 3,
+                      value: i < index
+                          ? 1
+                          : i == index
+                          ? progress.value
+                          : 0,
+                      color: Colors.white,
+                      backgroundColor: Colors.white.withValues(alpha: 0.3),
+                    ),
+                  ),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _Header extends StatelessWidget {
+  const _Header({required this.story, required this.onClose});
+
+  final DayStory story;
+  final VoidCallback onClose;
+
+  @override
+  Widget build(BuildContext context) {
+    final app = AppScope.of(context);
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(14, 10, 4, 0),
+      child: Row(
+        children: [
+          StoryCircle(story: story, seen: true, size: 40),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Text(
+              app.t(story.labelKey(app)),
+              style: const TextStyle(
+                color: Colors.white,
+                fontWeight: FontWeight.w700,
+                fontSize: 16,
+              ),
+            ),
+          ),
+          IconButton(
+            key: const Key('story-close'),
+            onPressed: onClose,
+            icon: const Icon(Icons.close_rounded, color: Colors.white),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _Content extends StatelessWidget {
+  const _Content({
+    required this.story,
+    required this.app,
+    required this.onOpenDarshan,
+  });
+
+  final DayStory story;
+  final AppState app;
+  final ValueChanged<Darshan> onOpenDarshan;
+
+  static const _white = TextStyle(color: Colors.white);
+
+  @override
+  Widget build(BuildContext context) {
+    final d = story.darshan;
+    if (d != null) return _darshan(context, d);
+    final s = story.story!;
+    if (s.isAbhang) return _abhang(context, s);
+    return _thought(context, s);
+  }
+
+  Widget _scroll(List<Widget> children) => Center(
+    child: SingleChildScrollView(
+      padding: const EdgeInsets.fromLTRB(28, 16, 28, 40),
+      child: Column(mainAxisSize: MainAxisSize.min, children: children),
+    ),
+  );
+
+  Widget _darshan(BuildContext context, Darshan d) {
+    final deity = d.deity;
+    return _scroll([
+      DarshanHalo(deity: deity, size: 220),
+      const SizedBox(height: 20),
+      if (d.festival != null)
+        Padding(
+          padding: const EdgeInsets.only(bottom: 6),
+          child: Text(
+            app.t('festival.${d.festival}'),
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              color: deity.accent,
+              fontWeight: FontWeight.w700,
+              fontSize: 15,
+              letterSpacing: 0.5,
+            ),
+          ),
+        ),
+      Text(
+        app.t(deity.nameKey),
+        textAlign: TextAlign.center,
+        style: _white.copyWith(
+          fontFamily: displayFont,
+          fontSize: 30,
+          fontWeight: FontWeight.w700,
+        ),
+      ),
+      const SizedBox(height: 14),
+      Text(
+        deity.mantra,
+        textAlign: TextAlign.center,
+        style: TextStyle(
+          color: deity.accent,
+          fontFamily: displayFont,
+          fontSize: 22,
+          height: 1.5,
+        ),
+      ),
+      const SizedBox(height: 10),
+      Text(
+        app.t(deity.meaningKey),
+        textAlign: TextAlign.center,
+        style: _white.copyWith(
+          fontSize: 15,
+          height: 1.5,
+          color: Colors.white.withValues(alpha: 0.85),
+        ),
+      ),
+      const SizedBox(height: 24),
+      FilledButton.icon(
+        key: const Key('story-open-darshan'),
+        onPressed: () => onOpenDarshan(d),
+        style: FilledButton.styleFrom(
+          backgroundColor: deity.accent,
+          foregroundColor: deity.background,
+        ),
+        icon: const Icon(Icons.temple_hindu_rounded),
+        label: Text(app.t('stories.open_darshan')),
+      ),
+    ]);
+  }
+
+  Widget _thought(BuildContext context, Story s) {
+    final motivation = s.kind == 'motivation';
+    return _scroll([
+      Icon(
+        motivation ? Icons.wb_sunny_rounded : Icons.format_quote_rounded,
+        color: Palette.marigold,
+        size: 56,
+      ),
+      const SizedBox(height: 18),
+      Text(
+        s.textFor(app.lang ?? 'mr'),
+        textAlign: TextAlign.center,
+        style: _white.copyWith(
+          fontFamily: displayFont,
+          fontSize: 28,
+          height: 1.5,
+          fontWeight: FontWeight.w600,
+        ),
+      ),
+    ]);
+  }
+
+  Widget _abhang(BuildContext context, Story s) {
+    final sant = app.santCatalog?.byKey(s.sant);
+    final meaning = s.meaningFor(app.lang ?? 'mr');
+    return _scroll([
+      Container(
+        padding: const EdgeInsets.all(4),
+        decoration: const BoxDecoration(
+          shape: BoxShape.circle,
+          color: Palette.marigold,
+        ),
+        child: ClipOval(child: SantPortrait(sant: sant, size: 140)),
+      ),
+      const SizedBox(height: 12),
+      if (sant != null)
+        Text(
+          app.t(sant.nameKey),
+          style: const TextStyle(
+            color: Palette.marigold,
+            fontWeight: FontWeight.w700,
+            fontSize: 18,
+          ),
+        ),
+      const SizedBox(height: 18),
+      Text(
+        s.textFor(app.lang ?? 'mr'),
+        textAlign: TextAlign.center,
+        style: _white.copyWith(
+          fontFamily: displayFont,
+          fontSize: 23,
+          height: 1.6,
+        ),
+      ),
+      if (meaning != null && meaning.isNotEmpty) ...[
+        const SizedBox(height: 22),
+        Container(
+          width: double.infinity,
+          padding: const EdgeInsets.all(16),
+          decoration: BoxDecoration(
+            color: Colors.white.withValues(alpha: 0.08),
+            borderRadius: BorderRadius.circular(16),
+            border: Border.all(color: Colors.white.withValues(alpha: 0.12)),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                app.t('stories.meaning'),
+                style: const TextStyle(
+                  color: Palette.marigold,
+                  fontWeight: FontWeight.w700,
+                  fontSize: 13,
+                  letterSpacing: 0.5,
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(meaning, style: _white.copyWith(fontSize: 15, height: 1.5)),
+            ],
+          ),
+        ),
+      ],
+    ]);
+  }
+}

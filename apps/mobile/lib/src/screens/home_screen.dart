@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app_state.dart';
 import '../env.dart';
 import '../sections/sections.dart';
+import '../stories/stories_row.dart';
 import '../ui/widgets.dart';
 import 'async_view.dart';
 import 'profile_screen.dart';
@@ -36,7 +37,8 @@ class HomeScreen extends StatelessWidget {
                             ? Center(child: ErrorRetry(onRetry: app.refresh))
                             : const Center(child: CircularProgressIndicator()),
                       )
-                    else
+                    else ...[
+                      const SliverToBoxAdapter(child: StoriesRow()),
                       SliverList.list(
                         children: [
                           for (final (i, s) in config.sections.indexed)
@@ -46,6 +48,7 @@ class HomeScreen extends StatelessWidget {
                             ),
                         ],
                       ),
+                    ],
                     // Room for the floating navigation bar.
                     const SliverToBoxAdapter(child: SizedBox(height: 120)),
                   ],

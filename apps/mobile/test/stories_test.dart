@@ -1,0 +1,184 @@
+import 'dart:convert';
+
+import 'package:bappa_core/bappa_core.dart';
+import 'package:bappa_mobile/src/app.dart';
+import 'package:bappa_mobile/src/app_state.dart';
+import 'package:bappa_mobile/src/darshan/darshan_screen.dart';
+import 'package:bappa_mobile/src/stories/sant_portrait.dart';
+import 'package:bappa_mobile/src/stories/story_viewer.dart';
+import 'package:bappa_mobile/src/ui/dates.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:http/http.dart' as http;
+import 'package:http/testing.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+const _strings = {
+  'deity.ganesh': 'गणपती',
+  'darshan.meaning.ganesh': 'सर्व विघ्ने दूर करणाऱ्या गणपतीला नमस्कार.',
+  'stories.darshan': 'दर्शन',
+  'stories.suvichar': 'सुविचार',
+  'stories.motivation': 'प्रेरणा',
+  'stories.meaning': 'अर्थ',
+  'stories.open_darshan': 'दर्शन पहा',
+  'sant.tukaram': 'संत तुकाराम',
+};
+
+Map<String, Object?> _darshan(String date) => {
+  'date': date,
+  'weekday': 'tue',
+  'deity': {
+    'key': 'ganesh',
+    'name_key': 'deity.ganesh',
+    'mantra': 'ॐ गं गणपतये नमः',
+    'meaning_key': 'darshan.meaning.ganesh',
+    'symbol': 'श्री',
+  },
+};
+
+const _stories = [
+  {
+    'kind': 'suvichar',
+    'text': {'mr': 'आजचा सुविचार', 'en': 'Thought of the day'},
+  },
+  {
+    'kind': 'motivation',
+    'text': {'mr': 'उठा, चला'},
+  },
+  {
+    'kind': 'abhang',
+    'sant': 'tukaram',
+    'text': {'mr': 'सुंदर तें ध्यान'},
+    'meaning': {'mr': 'विठ्ठलाचे रूप सुंदर आहे.'},
+  },
+];
+
+MockClient _backend(String today) => MockClient((req) async {
+  final body = switch (req.url.path) {
+    '/v1/i18n/mr' => {'lang': 'mr', 'version': '1', 'strings': _strings},
+    '/v1/bootstrap' => {
+      'lang': 'mr',
+      'languages': const [],
+      'flags': const {},
+      'home': {'sections': const []},
+      'master': {
+        'sants': {
+          'sants': [
+            {
+              'key': 'tukaram',
+              'name_key': 'sant.tukaram',
+              'look': {'headwear': 'pagdi', 'beard': true},
+            },
+          ],
+        },
+      },
+      'versions': const {},
+    },
+    '/v1/darshan' => _darshan(today),
+    '/v1/stories' => {'date': today, 'stories': _stories},
+    _ => null,
+  };
+  if (body == null) {
+    return http.Response('{"error":{"code":"x","message":"no"}}', 503);
+  }
+  return http.Response.bytes(
+    utf8.encode(jsonEncode(body)),
+    200,
+    headers: {'content-type': 'application/json; charset=utf-8'},
+  );
+});
+
+Future<AppState> _start(WidgetTester tester) async {
+  tester.view.physicalSize = const Size(1080, 2400);
+  tester.view.devicePixelRatio = 2.5;
+  addTearDown(tester.view.reset);
+  SharedPreferences.setMockInitialValues({'lang': 'mr'});
+  final today = isoDate(DateTime.now());
+  final state = AppState(
+    api: BappaApi(
+      ApiClient(baseUrl: 'http://test', httpClient: _backend(today)),
+    ),
+    prefs: await SharedPreferences.getInstance(),
+  );
+  await tester.pumpWidget(BappaApp(state: state));
+  await state.init();
+  await tester.pumpAndSettle();
+  return state;
+}
+
+/// Lets the viewer's opening transition finish without waiting on the
+/// story timer, which pumpAndSettle would run to the end.
+Future<void> _settle(WidgetTester tester) async {
+  for (var i = 0; i < 10; i++) {
+    await tester.pump(const Duration(milliseconds: 50));
+  }
+}
+
+void main() {
+  testWidgets('the row shows darshan first, then the day\'s stories', (
+    tester,
+  ) async {
+    await _start(tester);
+    for (final id in ['darshan', 'suvichar', 'motivation', 'abhang']) {
+      expect(find.byKey(Key('story-$id')), findsOneWidget, reason: id);
+    }
+    expect(find.text('संत तुकाराम'), findsOneWidget, reason: 'sant label');
+    expect(find.byType(SantPortrait), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('tap opens a story; taps go on and back; it plays through', (
+    tester,
+  ) async {
+    final state = await _start(tester);
+    await tester.tap(find.byKey(const Key('story-suvichar')));
+    await _settle(tester);
+    expect(find.byType(StoryViewer), findsOneWidget);
+    expect(find.text('आजचा सुविचार'), findsOneWidget);
+    expect(state.seenStories, {'suvichar'});
+
+    // Right side: next.
+    await tester.tapAt(const Offset(380, 500));
+    await _settle(tester);
+    expect(find.text('उठा, चला'), findsOneWidget);
+
+    // Left side: back.
+    await tester.tapAt(const Offset(20, 500));
+    await _settle(tester);
+    expect(find.text('आजचा सुविचार'), findsOneWidget);
+
+    // Left alone, it moves on by itself to the abhang, then closes.
+    await tester.pump(const Duration(seconds: 7));
+    await _settle(tester);
+    await tester.pump(const Duration(seconds: 7));
+    await _settle(tester);
+    expect(find.text('सुंदर तें ध्यान'), findsOneWidget);
+    expect(find.text('विठ्ठलाचे रूप सुंदर आहे.'), findsOneWidget);
+    await tester.pump(const Duration(seconds: 12));
+    await tester.pumpAndSettle();
+    expect(find.byType(StoryViewer), findsNothing);
+    expect(state.seenStories, {'suvichar', 'motivation', 'abhang'});
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('the darshan story opens the darshan page; close shuts it', (
+    tester,
+  ) async {
+    await _start(tester);
+    await tester.tap(find.byKey(const Key('story-darshan')));
+    await _settle(tester);
+    expect(find.text('ॐ गं गणपतये नमः'), findsOneWidget);
+
+    await tester.tap(find.byKey(const Key('story-open-darshan')));
+    await _settle(tester);
+    expect(find.byType(DarshanScreen), findsOneWidget);
+    await tester.pageBack();
+    await _settle(tester);
+    expect(find.byType(StoryViewer), findsOneWidget);
+
+    await tester.tap(find.byKey(const Key('story-close')));
+    await tester.pumpAndSettle();
+    expect(find.byType(StoryViewer), findsNothing);
+    expect(tester.takeException(), isNull);
+  });
+}

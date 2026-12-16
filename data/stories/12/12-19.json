@@ -1,0 +1,34 @@
+{
+  "day": "12-19",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शांत मन हेच खरे सामर्थ्य आहे.",
+        "hi": "शांत मन ही सच्ची शक्ति है।",
+        "en": "A calm mind is true strength."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "रोज एक पाऊल पुढे, एवढेच पुरेसे आहे.",
+        "hi": "हर दिन एक कदम आगे, इतना ही काफ़ी है।",
+        "en": "One step forward every day is enough."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "विठू माझा लेकुरवाळा ।\nसंगें गोपाळांचा मेळा ॥"
+      },
+      "meaning": {
+        "mr": "माझा विठ्ठल लेकरांनी वेढलेला आहे; त्याच्यासोबत नेहमी भक्तांचा मेळा असतो.",
+        "hi": "मेरे विट्ठल बच्चों से घिरे रहते हैं; उनके साथ सदा भक्तों का मेला रहता है।",
+        "en": "My Vitthal is surrounded by children; a gathering of devotees is always with him."
+      }
+    }
+  ]
+}

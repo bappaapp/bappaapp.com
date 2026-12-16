@@ -1,0 +1,84 @@
+{
+  "sants": [
+    {
+      "key": "tukaram",
+      "name_key": "sant.tukaram",
+      "look": {
+        "headwear": "pagdi",
+        "headwear_color": "#F7F1E3",
+        "shawl_color": "#B85C1E",
+        "skin": "#C68642",
+        "beard": true,
+        "tilak": "vaishnav"
+      }
+    },
+    {
+      "key": "dnyaneshwar",
+      "name_key": "sant.dnyaneshwar",
+      "look": {
+        "headwear": "topi",
+        "headwear_color": "#E8590C",
+        "shawl_color": "#F28C28",
+        "skin": "#D9A066",
+        "tilak": "vaishnav"
+      }
+    },
+    {
+      "key": "namdev",
+      "name_key": "sant.namdev",
+      "look": {
+        "headwear": "pagdi",
+        "headwear_color": "#FFFFFF",
+        "shawl_color": "#7A5230",
+        "skin": "#B9784A",
+        "beard": true,
+        "tilak": "vaishnav"
+      }
+    },
+    {
+      "key": "janabai",
+      "name_key": "sant.janabai",
+      "look": {
+        "headwear": "pallu",
+        "headwear_color": "#8E24AA",
+        "shawl_color": "#8E24AA",
+        "skin": "#C68642",
+        "tilak": "none"
+      }
+    },
+    {
+      "key": "ramdas",
+      "name_key": "sant.ramdas",
+      "look": {
+        "headwear": "none",
+        "shawl_color": "#E65100",
+        "skin": "#C68642",
+        "beard": true,
+        "tilak": "vaishnav"
+      }
+    },
+    {
+      "key": "chokhamela",
+      "name_key": "sant.chokhamela",
+      "look": {
+        "headwear": "pagdi",
+        "headwear_color": "#F2E2C4",
+        "shawl_color": "#5D4037",
+        "skin": "#9C6B3F",
+        "tilak": "vaishnav"
+      }
+    },
+    {
+      "key": "eknath",
+      "name_key": "sant.eknath",
+      "look": {
+        "headwear": "pagdi",
+        "headwear_color": "#FFFFFF",
+        "shawl_color": "#C79100",
+        "skin": "#C68642",
+        "beard": true,
+        "tilak": "vaishnav"
+      }
+    }
+  ]
+}

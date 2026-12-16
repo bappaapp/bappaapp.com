@@ -1,0 +1,34 @@
+{
+  "day": "12-16",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "प्रयत्नांती परमेश्वर.",
+        "hi": "प्रयत्न करने वाले को ही ईश्वर मिलता है।",
+        "en": "God is found at the end of honest effort."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आजचा छोटा प्रयत्न उद्याचे मोठे यश घडवतो.",
+        "hi": "आज की छोटी कोशिश कल की बड़ी सफलता बनाती है।",
+        "en": "Today's small effort builds tomorrow's big success."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "सुंदर तें ध्यान उभें विटेवरी ।\nकर कटावरी ठेवूनियां ॥"
+      },
+      "meaning": {
+        "mr": "विटेवर उभा, कमरेवर हात ठेवलेला विठ्ठल — त्याचे ते रूप किती सुंदर आहे!",
+        "hi": "ईंट पर खड़े, कमर पर हाथ रखे विट्ठल का रूप कितना सुंदर है।",
+        "en": "How beautiful is Vitthal's form, standing on the brick with his hands on his hips."
+      }
+    }
+  ]
+}

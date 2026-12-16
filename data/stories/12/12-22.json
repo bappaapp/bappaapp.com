@@ -1,0 +1,34 @@
+{
+  "day": "12-22",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सेवा हीच खरी पूजा.",
+        "hi": "सेवा ही सच्ची पूजा है।",
+        "en": "Service is the truest worship."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "मेहनत करा, फळ बाप्पावर सोडा.",
+        "hi": "मेहनत कीजिए, फल बप्पा पर छोड़ दीजिए।",
+        "en": "Do your work; leave the fruit to Bappa."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "eknath",
+      "text": {
+        "mr": "माझें माहेर पंढरी ।\nआहे भिवरेच्या तीरीं ॥"
+      },
+      "meaning": {
+        "mr": "भीमा नदीच्या काठी असलेले पंढरपूर हेच माझे माहेर आहे.",
+        "hi": "भीमा नदी के तट पर बसा पंढरपुर ही मेरा मायका है।",
+        "en": "Pandharpur, on the banks of the Bhima, is my mother's home."
+      }
+    }
+  ]
+}

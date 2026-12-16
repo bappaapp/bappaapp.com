@@ -80,6 +80,14 @@ func ValidateDocument(key string, body json.RawMessage) error {
 		if err := c.validate(); err != nil {
 			return err
 		}
+	case key == "master.sants":
+		var c SantCatalog
+		if err := strictDecode(body, &c); err != nil {
+			return err
+		}
+		if err := c.validate(); err != nil {
+			return err
+		}
 	case key == "master.darshan":
 		var c DarshanCatalog
 		if err := strictDecode(body, &c); err != nil {

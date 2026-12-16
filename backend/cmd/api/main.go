@@ -27,6 +27,7 @@ import (
 	"bappaapp.com/backend/internal/platform/config"
 	"bappaapp.com/backend/internal/platform/database"
 	"bappaapp.com/backend/internal/platform/httpx"
+	"bappaapp.com/backend/internal/stories"
 	"bappaapp.com/backend/migrations"
 )
 
@@ -104,6 +105,7 @@ func run() error {
 	panchang.NewHandler(db).Register(mux)
 	darshan.NewHandler(db, configStore).Register(mux)
 	library.NewHandler(db, configStore).Register(mux)
+	stories.NewHandler(db).Register(mux)
 	community.NewHandler(community.NewStore(db)).Register(mux)
 	mux.Handle("GET /admin/v1/audit", auth.RequireRole(func(w http.ResponseWriter, r *http.Request, _ auth.Claims) error {
 		return audit.ListHandler(db)(w, r)

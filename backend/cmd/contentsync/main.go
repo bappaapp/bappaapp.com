@@ -1,6 +1,6 @@
 // Command contentsync keeps the app's data in JSON files under data/:
-// library items in content/, config documents in config/ and UI strings in
-// strings/. Pull writes them from the API; push uploads what changed through
+// library items in content/, config documents in config/, UI strings in
+// strings/ and the daily stories in stories/. Pull writes them from the API; push uploads what changed through
 // the admin API (strings, then config, then content).
 //
 //	BAPPA_TOKEN=$(go run ./cmd/api admin-token +919800000000) \
@@ -68,7 +68,10 @@ func pullAll(c client, dir string) error {
 	if err := pullConfig(c, filepath.Join(dir, "config")); err != nil {
 		return err
 	}
-	return pull(c, filepath.Join(dir, "content"))
+	if err := pull(c, filepath.Join(dir, "content")); err != nil {
+		return err
+	}
+	return pullStories(c, filepath.Join(dir, "stories"))
 }
 
 func pushAll(c client, dir string, dry bool) error {
@@ -76,7 +79,7 @@ func pushAll(c client, dir string, dry bool) error {
 	for _, part := range []struct {
 		name string
 		push func(client, string, bool) (int, int, []string, error)
-	}{{"strings", pushStrings}, {"config", pushConfig}, {"content", push}} {
+	}{{"strings", pushStrings}, {"config", pushConfig}, {"content", push}, {"stories", pushStories}} {
 		files, changed, probs, err := part.push(c, filepath.Join(dir, part.name), dry)
 		if err != nil {
 			return err

@@ -5,6 +5,7 @@ import 'biodata.dart';
 import 'darshan.dart';
 import 'library.dart';
 import 'models.dart';
+import 'stories.dart';
 import 'strings.dart';
 
 List<T> _list<T>(Object? v, T Function(Map<String, dynamic>) f) =>
@@ -63,6 +64,16 @@ class BappaApi {
           query: {'date': date, 'region': region, 'lang': lang},
         ),
       );
+
+  /// The day's stories for [date] (YYYY-MM-DD, the phone's own day), or
+  /// today in India. Today's darshan is fetched separately.
+  Future<List<Story>> stories({String? date}) async {
+    final j = await client.get('/v1/stories', query: {'date': date});
+    return [
+      for (final s in j['stories'] as List? ?? const [])
+        Story.fromJson(s as Map<String, dynamic>),
+    ];
+  }
 
   Future<List<ContentSummary>> contentList({
     String? type,

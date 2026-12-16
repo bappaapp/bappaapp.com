@@ -1,0 +1,34 @@
+{
+  "day": "12-18",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "दुसऱ्याच्या सुखात आपले सुख शोधा.",
+        "hi": "दूसरों की खुशी में अपनी खुशी खोजिए।",
+        "en": "Find your joy in the joy of others."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "स्वतःवर विश्वास ठेवा, अर्धी लढाई तिथेच जिंकली जाते.",
+        "hi": "खुद पर भरोसा रखिए, आधी लड़ाई वहीं जीत ली जाती है।",
+        "en": "Believe in yourself; half the battle is won right there."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "नाचूं कीर्तनाचे रंगीं ।\nज्ञानदीप लावूं जगीं ॥"
+      },
+      "meaning": {
+        "mr": "कीर्तनाच्या आनंदात नाचूया आणि जगात ज्ञानाचा दिवा लावूया.",
+        "hi": "कीर्तन के रंग में नाचें और संसार में ज्ञान का दीप जलाएँ।",
+        "en": "Let us dance in the joy of kirtan and light the lamp of knowledge in the world."
+      }
+    }
+  ]
+}

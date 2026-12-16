@@ -43,6 +43,9 @@ class AppState extends ChangeNotifier {
   CardCatalog? get cardCatalog =>
       config == null ? null : CardCatalog.fromBootstrap(config!);
 
+  SantCatalog? get santCatalog =>
+      config == null ? null : SantCatalog.fromBootstrap(config!);
+
   String t(String key, {Map<String, Object?> vars = const {}, int? count}) =>
       strings.t(key, vars: vars, count: count);
 
@@ -91,6 +94,52 @@ class AppState extends ChangeNotifier {
   }
 
   DateTime? _darshanTriedAt;
+
+  /// Today's stories (suvichar, motivation, abhang), held for the day. Not
+  /// cached on the device yet; they load with the home screen.
+  List<Story>? stories;
+  String? _storiesDate;
+  DateTime? _storiesTriedAt;
+  bool _storiesLoading = false;
+
+  /// Loads today's stories unless they are already here; retries at most
+  /// once a minute, so an offline home screen stays quiet.
+  Future<void> ensureStoriesFresh() async {
+    final today = _today;
+    if (_storiesDate == today || _storiesLoading) return;
+    final now = DateTime.now();
+    final last = _storiesTriedAt;
+    if (last != null && now.difference(last) < const Duration(minutes: 1)) {
+      return;
+    }
+    _storiesTriedAt = now;
+    _storiesLoading = true;
+    try {
+      stories = await api.stories(date: today);
+      _storiesDate = today;
+      notifyListeners();
+    } catch (_) {
+    } finally {
+      _storiesLoading = false;
+    }
+  }
+
+  /// Which of today's stories have been watched, by id ("darshan" or the
+  /// story's kind), so their rings turn grey.
+  Set<String> get seenStories {
+    final raw = prefs.getString('stories.seen') ?? '';
+    final (date, ids) = raw.contains('|')
+        ? (raw.split('|')[0], raw.split('|')[1])
+        : ('', '');
+    return date == _today && ids.isNotEmpty ? ids.split(',').toSet() : {};
+  }
+
+  void markStorySeen(String id) {
+    final seen = seenStories;
+    if (!seen.add(id)) return;
+    prefs.setString('stories.seen', '$_today|${seen.join(',')}');
+    notifyListeners();
+  }
 
   Future<void> init() async {
     var deviceId = prefs.getString('device_id');

@@ -1,0 +1,34 @@
+{
+  "day": "12-21",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "वेळ आणि शब्द जपून वापरा; ते परत येत नाहीत.",
+        "hi": "समय और शब्द सोच-समझकर खर्च करें; वे लौटकर नहीं आते।",
+        "en": "Spend time and words with care; neither comes back."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "जे आज करू शकता ते उद्यावर ढकलू नका.",
+        "hi": "जो आज कर सकते हैं, उसे कल पर मत टालिए।",
+        "en": "Don't put off to tomorrow what you can do today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "ऊंस डोंगा परी रस नोहे डोंगा ।\nकाय भुललासी वरलिया रंगा ॥"
+      },
+      "meaning": {
+        "mr": "ऊस वाकडा असला तरी त्याचा रस वाकडा नसतो; मग बाहेरच्या रंगाला का भुलतोस?",
+        "hi": "गन्ना टेढ़ा हो, पर उसका रस टेढ़ा नहीं होता; फिर बाहरी रंग पर क्यों मोहित होते हो?",
+        "en": "The sugarcane may be crooked, but its juice is not; why be fooled by the colour on the outside?"
+      }
+    }
+  ]
+}
