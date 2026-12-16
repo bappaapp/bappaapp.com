@@ -52,7 +52,20 @@ MockClient fakeBackend({bool mandalFromServer = false}) =>
         case '/v1/bootstrap':
           body = {
             'lang': 'mr',
-            'languages': const [],
+            'languages': [
+              {
+                'code': 'mr',
+                'name': 'Marathi',
+                'native_name': 'मराठी',
+                'script': 'Deva',
+              },
+              {
+                'code': 'en',
+                'name': 'English',
+                'native_name': 'English',
+                'script': 'Latn',
+              },
+            ],
             'flags': {'mandal': mandalFromServer},
             'home': {
               'sections': [
@@ -222,5 +235,19 @@ void main() {
       findsOneWidget,
       reason: 'back on the profile',
     );
+  });
+
+  testWidgets('the profile changes the language from a dropdown', (
+    tester,
+  ) async {
+    final state = await startApp(tester, prefs: {'lang': 'mr'});
+    await tester.tap(find.byKey(const Key('profile-button')));
+    await tester.pumpAndSettle();
+    expect(find.text('मराठी'), findsOneWidget, reason: 'current language');
+    await tester.tap(find.byKey(const Key('language-dropdown')));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('English').last);
+    await tester.pumpAndSettle();
+    expect(state.lang, 'en');
   });
 }

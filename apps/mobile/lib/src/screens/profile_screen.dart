@@ -59,27 +59,39 @@ class ProfileScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 24),
-          Padding(
-            padding: const EdgeInsets.only(left: 4, bottom: 8),
-            child: Text(
-              app.t('profile.language'),
-              style: text.titleSmall?.copyWith(color: scheme.primary),
-            ),
-          ),
           Card(
             clipBehavior: Clip.antiAlias,
-            child: Column(
-              children: [
-                for (final l in app.config?.languages ?? const [])
-                  ListTile(
-                    leading: const Icon(Icons.translate),
-                    title: Text(l.nativeName),
-                    trailing: l.code == app.lang
-                        ? Icon(Icons.check_circle, color: scheme.primary)
-                        : null,
-                    onTap: () => app.chooseLanguage(l.code),
-                  ),
-              ],
+            child: ListTile(
+              leading: Icon(Icons.translate, color: scheme.primary),
+              title: Text(app.t('profile.language')),
+              trailing: DropdownButtonHideUnderline(
+                child: DropdownButton<String>(
+                  key: const Key('language-dropdown'),
+                  // Only a language that is in the list, or the dropdown
+                  // throws (the list is empty until config loads).
+                  value:
+                      (app.config?.languages ?? const []).any(
+                        (l) => l.code == app.lang,
+                      )
+                      ? app.lang
+                      : null,
+                  borderRadius: BorderRadius.circular(16),
+                  style: text.titleMedium?.copyWith(color: scheme.primary),
+                  iconEnabledColor: scheme.primary,
+                  items: [
+                    for (final l in app.config?.languages ?? const [])
+                      DropdownMenuItem(
+                        value: l.code,
+                        child: Text(l.nativeName),
+                      ),
+                  ],
+                  onChanged: (code) {
+                    if (code != null && code != app.lang) {
+                      app.chooseLanguage(code);
+                    }
+                  },
+                ),
+              ),
             ),
           ),
           if (user != null) ...[
