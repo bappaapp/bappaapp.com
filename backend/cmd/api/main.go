@@ -4,10 +4,13 @@ package main
 import (
 	"context"
 	"errors"
+	"fmt"
 	"log/slog"
 	"net/http"
 	"os"
 	"os/signal"
+	"strconv"
+	"strings"
 	"syscall"
 	"time"
 
@@ -29,6 +32,13 @@ import (
 
 func main() {
 	slog.SetDefault(slog.New(slog.NewJSONHandler(os.Stdout, nil)))
+	if len(os.Args) > 1 && os.Args[1] == "admin-token" {
+		if err := adminToken(os.Args[2:]); err != nil {
+			fmt.Fprintln(os.Stderr, "admin-token:", err)
+			os.Exit(1)
+		}
+		return
+	}
 	if err := run(); err != nil {
 		slog.Error("fatal", "err", err)
 		os.Exit(1)
@@ -121,5 +131,53 @@ func run() error {
 		defer cancel()
 		return srv.Shutdown(shutdownCtx)
 	}
+	return nil
+}
+
+// adminToken prints a login token for an admin, for scripts such as the
+// content uploader, while production has no SMS/WhatsApp sender for OTP
+// login. It gives the phone's account the admin role (creating it if
+// needed). Only someone who can run the binary with the production
+// settings, i.e. who has access to the server, can use it:
+//
+//	api admin-token +919800000000 [days]
+func adminToken(args []string) error {
+	if len(args) < 1 || len(args) > 2 || !strings.HasPrefix(args[0], "+") {
+		return errors.New("usage: api admin-token +<phone> [days, default 7]")
+	}
+	days := 7
+	if len(args) == 2 {
+		n, err := strconv.Atoi(args[1])
+		if err != nil || n < 1 || n > 90 {
+			return errors.New("days must be 1 to 90")
+		}
+		days = n
+	}
+	cfg, err := config.Load()
+	if err != nil {
+		return err
+	}
+	ctx := context.Background()
+	db, err := database.Connect(ctx, cfg.DatabaseURL)
+	if err != nil {
+		return err
+	}
+	defer db.Close()
+	store := auth.NewStore(db)
+	if err := store.GrantRole(ctx, args[0], auth.RoleAdmin); err != nil {
+		return err
+	}
+	user, err := store.UpsertByPhone(ctx, args[0])
+	if err != nil {
+		return err
+	}
+	token, err := auth.NewSigner(cfg.TokenSecret).Sign(auth.Claims{
+		UserID: user.ID, Roles: user.Roles,
+		Expiry: time.Now().Add(time.Duration(days) * 24 * time.Hour).Unix(),
+	})
+	if err != nil {
+		return err
+	}
+	fmt.Println(token)
 	return nil
 }

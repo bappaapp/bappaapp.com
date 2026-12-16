@@ -1,4 +1,4 @@
-.PHONY: help db-up db-down api test test-backend test-dart analyze smoke admin mobile mobile-web
+.PHONY: help db-up db-down api test test-backend test-dart analyze smoke admin mobile mobile-web content-pull content-check content-push prod-token
 
 help:
 	@echo "db-up        start Postgres (localhost:5434)"
@@ -10,6 +10,10 @@ help:
 	@echo "admin        run the admin panel in Chrome"
 	@echo "mobile       run the mobile app on a connected device or emulator"
 	@echo "mobile-web   run the mobile app in Chrome (API_BASE_URL=... to point elsewhere)"
+	@echo "content-pull   write the library from the API into data/content"
+	@echo "content-check  list data/content files that differ from the API"
+	@echo "content-push   upload changed data/content files (API=https://bappaapp.com BAPPA_TOKEN=...)"
+	@echo "prod-token     print a production admin token (SSH=user@server PHONE=+91...)"
 
 db-up:
 	docker compose up -d --wait
@@ -51,3 +55,22 @@ API_BASE_URL ?= http://localhost:8080
 # Fixed port, so the browser keeps the app's saved language and login between runs.
 mobile-web:
 	cd apps/mobile && flutter run -d chrome --web-port 5300 --dart-define=API_BASE_URL=$(API_BASE_URL)
+
+# Content data files (data/content, see data/README.md). Against the local
+# API a token for the dev admin is made on the fly; elsewhere set
+# BAPPA_TOKEN (see prod-token).
+API ?= http://localhost:8080
+CONTENTSYNC = cd backend && BAPPA_TOKEN=$${BAPPA_TOKEN:-$$(go run ./cmd/api admin-token +919800000000 1)} go run ./cmd/contentsync -api $(API)
+
+content-pull:
+	$(CONTENTSYNC) pull
+
+content-check:
+	$(CONTENTSYNC) -dry-run push
+
+content-push:
+	$(CONTENTSYNC) push
+
+prod-token:
+	@test -n "$(SSH)" -a -n "$(PHONE)" || (echo "usage: make prod-token SSH=user@server PHONE=+91..." >&2 && exit 1)
+	@ssh $(SSH) 'sudo KUBECONFIG=/etc/kubernetes/admin.conf kubectl exec -n bappaapp deploy/backend -- /app/api admin-token $(PHONE)'

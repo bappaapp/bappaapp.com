@@ -70,7 +70,7 @@ Everything an admin changes is written to `audit_log` (`GET /admin/v1/audit`).
 - **Shelves from config**: `master.library` lists the shelves: aartis, stotras, mantras and home remedies today. Each has a name, a description, an icon or glyph, a gradient, a layout (`verse`, centred like an aarti book, or `prose`), an optional note shown above every item (remedies carry a "see a doctor" note), and its categories (deities for aartis, stotras and mantras; cold and cough, digestion, skin and hair, sleep for remedies). A new shelf, such as vrat kathas, is a config publish plus content, with no app release.
 - **Content**: an item's `type` puts it on a shelf and its `category` in a category. `GET /v1/library` returns the shelves with how many published items each shelf and category holds; `GET /v1/content?type=&category=` lists them.
 - **App**: shelves, then categories ("All" first; empty ones hidden), then the list, then the reading page. A shelf with a single category opens straight on its list, and an empty shelf shows "coming soon".
-- Sample aartis, stotras, mantras and remedies are seeded (migrations 0009 and 0010) and published (0011). New items start as drafts; an editor publishes them in the admin and they appear on their own.
+- **Content lives in [data/content](data/content)**: one file per item, arranged as `<shelf>/<category>/<slug>.md`. To change content, edit a file and run `make content-push`. For production, add `API=https://bappaapp.com` and a token. See [data/README.md](data/README.md). Migrations seed only the first set of items.
 
 ## Daily darshan
 
