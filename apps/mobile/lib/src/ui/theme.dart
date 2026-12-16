@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'backdrop.dart';
+
 /// BappaApp's palette, built on the logo's orange (#FF5722). Gold is the
 /// one accent beside it; surfaces are clean warm whites by day and warm
 /// charcoal by night, so the orange always leads.
@@ -136,7 +138,15 @@ ThemeData buildTheme() {
     brightness: Brightness.light,
     colorScheme: scheme,
     fontFamily: uiFont,
-    scaffoldBackgroundColor: scheme.surface,
+    // Pages are see-through: AuroraBackdrop paints the canvas behind each
+    // one (see pageTransitionsTheme). Dark pages still set their own colour.
+    scaffoldBackgroundColor: Colors.transparent,
+    pageTransitionsTheme: PageTransitionsTheme(
+      builders: {
+        for (final e in const PageTransitionsTheme().builders.entries)
+          e.key: BackdropPageTransitions(e.value),
+      },
+    ),
   );
   final text = base.textTheme;
   TextStyle? display(TextStyle? s, {double? size}) => s?.copyWith(
@@ -176,7 +186,8 @@ ThemeData buildTheme() {
     ),
     cardTheme: CardThemeData(
       elevation: 0,
-      color: scheme.surfaceContainerLow,
+      // A little of the glow shows through, like frosted glass.
+      color: Colors.white.withValues(alpha: 0.86),
       surfaceTintColor: Colors.transparent,
       margin: EdgeInsets.zero,
       shape: RoundedRectangleBorder(

@@ -17,22 +17,6 @@ class HomeScreen extends StatelessWidget {
     return Scaffold(
       body: Stack(
         children: [
-          // A soft peach glow behind the header, fading into the sand.
-          const Positioned(
-            top: 0,
-            left: 0,
-            right: 0,
-            height: 380,
-            child: DecoratedBox(
-              decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topCenter,
-                  end: Alignment.bottomCenter,
-                  colors: [Color(0xFFFFDCC6), Color(0x00FAF0E6)],
-                ),
-              ),
-            ),
-          ),
           RefreshIndicator(
             onRefresh: app.refresh,
             edgeOffset: MediaQuery.paddingOf(context).top,
