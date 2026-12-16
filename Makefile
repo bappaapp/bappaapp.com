@@ -1,4 +1,4 @@
-.PHONY: help db-up db-down api test test-backend test-dart analyze smoke admin mobile mobile-web content-pull content-check content-push prod-token
+.PHONY: help db-up db-down api test test-backend test-dart analyze smoke admin mobile mobile-web data-pull data-check data-push prod-token
 
 help:
 	@echo "db-up        start Postgres (localhost:5434)"
@@ -10,9 +10,9 @@ help:
 	@echo "admin        run the admin panel in Chrome"
 	@echo "mobile       run the mobile app on a connected device or emulator"
 	@echo "mobile-web   run the mobile app in Chrome (API_BASE_URL=... to point elsewhere)"
-	@echo "content-pull   write the library from the API into data/content"
-	@echo "content-check  list data/content files that differ from the API"
-	@echo "content-push   upload changed data/content files (API=https://bappaapp.com BAPPA_TOKEN=...)"
+	@echo "data-pull      write content, config and strings from the API into data/"
+	@echo "data-check     list data/ files that differ from the API"
+	@echo "data-push      upload changed data/ files (API=https://bappaapp.com BAPPA_TOKEN=...)"
 	@echo "prod-token     print a production admin token (SSH=user@server PHONE=+91...)"
 
 db-up:
@@ -56,19 +56,19 @@ API_BASE_URL ?= http://localhost:8080
 mobile-web:
 	cd apps/mobile && flutter run -d chrome --web-port 5300 --dart-define=API_BASE_URL=$(API_BASE_URL)
 
-# Content data files (data/content, see data/README.md). Against the local
+# Data files (data/: content, config, strings; see data/README.md). Against the local
 # API a token for the dev admin is made on the fly; elsewhere set
 # BAPPA_TOKEN (see prod-token).
 API ?= http://localhost:8080
 CONTENTSYNC = cd backend && BAPPA_TOKEN=$${BAPPA_TOKEN:-$$(go run ./cmd/api admin-token +919800000000 1)} go run ./cmd/contentsync -api $(API)
 
-content-pull:
+data-pull:
 	$(CONTENTSYNC) pull
 
-content-check:
+data-check:
 	$(CONTENTSYNC) -dry-run push
 
-content-push:
+data-push:
 	$(CONTENTSYNC) push
 
 prod-token:

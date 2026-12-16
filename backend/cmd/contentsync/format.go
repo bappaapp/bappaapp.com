@@ -1,40 +1,37 @@
 package main
 
 import (
-	"bufio"
+	"bytes"
+	"encoding/json"
 	"fmt"
 	"path/filepath"
 	"slices"
-	"strconv"
 	"strings"
 
 	"bappaapp.com/backend/internal/content"
 )
 
-// A content file is one library item:
+// A content file is one library item as JSON:
 //
-//	---
-//	slug: sukhkarta-dukhharta
-//	type: aarti
-//	category: ganesh
-//	deity: ganesh
-//	original_lang: mr
-//	status: published
-//	sort_order: 1
-//	---
+//	{
+//	  "slug": "sukhkarta-dukhharta",
+//	  "type": "aarti",
+//	  "category": "ganesh",
+//	  "deity": "ganesh",
+//	  "original_lang": "mr",
+//	  "status": "published",
+//	  "sort_order": 1,
+//	  "title": {"mr": "सुखकर्ता दुःखहर्ता", "en": "Sukhkarta Dukhharta"},
+//	  "original": {"mr": ["सुखकर्ता दुःखहर्ता वार्ता विघ्नाची ।", "..."]},
+//	  "transliteration": {"en": ["..."]},
+//	  "meaning": {"en": ["..."]}
+//	}
 //
-//	### title mr
-//	सुखकर्ता दुःखहर्ता
-//
-//	### original mr
-//	सुखकर्ता दुःखहर्ता वार्ता विघ्नाची ।
-//	...
-//
-// The header holds the item's fields; each "### <kind> <lang>" section is
-// one text (kind: title, original, transliteration or meaning). Its texts
-// share the item's status: published items have published texts.
-// Files live at data/content/<type>/<category>/<slug>.md ("general" when an
-// item has no category).
+// Titles are strings; the other texts are lists of lines ("" for a blank
+// line between stanzas), one list per language. Texts share the item's
+// status: published items have published texts. Files live at
+// data/content/<type>/<category>/<slug>.json ("general" when an item has no
+// category).
 
 const noCategory = "general"
 
@@ -46,82 +43,138 @@ func Path(root string, rec content.Record) string {
 	if cat == "" {
 		cat = noCategory
 	}
-	return filepath.Join(root, rec.Type, cat, rec.Slug+".md")
+	return filepath.Join(root, rec.Type, cat, rec.Slug+".json")
+}
+
+type file struct {
+	Slug            string    `json:"slug"`
+	Type            string    `json:"type"`
+	Category        string    `json:"category"`
+	Deity           string    `json:"deity"`
+	OriginalLang    string    `json:"original_lang"`
+	Status          string    `json:"status"`
+	SortOrder       int       `json:"sort_order"`
+	AudioURL        string    `json:"audio_url,omitempty"`
+	Title           langTexts `json:"title"`
+	Original        langTexts `json:"original"`
+	Transliteration langTexts `json:"transliteration,omitempty"`
+	Meaning         langTexts `json:"meaning,omitempty"`
+}
+
+func (f *file) kind(k string) *langTexts {
+	switch k {
+	case "title":
+		return &f.Title
+	case "original":
+		return &f.Original
+	case "transliteration":
+		return &f.Transliteration
+	default:
+		return &f.Meaning
+	}
+}
+
+// langTexts is one kind of text in each language, kept in file order.
+type langTexts []langText
+
+type langText struct {
+	Lang, Body string
+	Lines      bool // written as a list of lines rather than one string
+}
+
+func (ts langTexts) MarshalJSON() ([]byte, error) {
+	var b bytes.Buffer
+	b.WriteByte('{')
+	for i, t := range ts {
+		if i > 0 {
+			b.WriteByte(',')
+		}
+		k, _ := marshal(t.Lang)
+		b.Write(k)
+		b.WriteByte(':')
+		var v []byte
+		if t.Lines {
+			v, _ = marshal(strings.Split(t.Body, "\n"))
+		} else {
+			v, _ = marshal(t.Body)
+		}
+		b.Write(v)
+	}
+	b.WriteByte('}')
+	return b.Bytes(), nil
+}
+
+func (ts *langTexts) UnmarshalJSON(data []byte) error {
+	dec := json.NewDecoder(bytes.NewReader(data))
+	if tok, err := dec.Token(); err != nil || tok != json.Delim('{') {
+		return fmt.Errorf("want an object of language: text")
+	}
+	for dec.More() {
+		tok, err := dec.Token()
+		if err != nil {
+			return err
+		}
+		lang := tok.(string)
+		var raw json.RawMessage
+		if err := dec.Decode(&raw); err != nil {
+			return err
+		}
+		var s string
+		var lines []string
+		switch {
+		case json.Unmarshal(raw, &s) == nil:
+			*ts = append(*ts, langText{Lang: lang, Body: s})
+		case json.Unmarshal(raw, &lines) == nil:
+			*ts = append(*ts, langText{Lang: lang, Body: strings.Join(lines, "\n"), Lines: true})
+		default:
+			return fmt.Errorf("%q: want a string or a list of lines", lang)
+		}
+	}
+	_, err := dec.Token()
+	return err
+}
+
+func marshal(v any) ([]byte, error) {
+	var b bytes.Buffer
+	enc := json.NewEncoder(&b)
+	enc.SetEscapeHTML(false)
+	if err := enc.Encode(v); err != nil {
+		return nil, err
+	}
+	return bytes.TrimRight(b.Bytes(), "\n"), nil
 }
 
 // Format writes rec as a content file.
 func Format(rec content.Record) string {
-	var b strings.Builder
-	b.WriteString("---\n")
-	for _, kv := range [][2]string{
-		{"slug", rec.Slug}, {"type", rec.Type}, {"category", rec.Category},
-		{"deity", rec.Deity}, {"original_lang", rec.OriginalLang},
-		{"status", rec.Status}, {"sort_order", strconv.Itoa(rec.SortOrder)},
-		{"audio_url", rec.AudioURL},
-	} {
-		if kv[1] != "" || kv[0] == "category" || kv[0] == "deity" {
-			fmt.Fprintf(&b, "%s:%s\n", kv[0], strings.TrimRight(" "+kv[1], " "))
-		}
+	f := file{
+		Slug: rec.Slug, Type: rec.Type, Category: rec.Category, Deity: rec.Deity,
+		OriginalLang: rec.OriginalLang, Status: rec.Status, SortOrder: rec.SortOrder, AudioURL: rec.AudioURL,
 	}
-	b.WriteString("---\n")
 	texts := slices.Clone(rec.Texts)
 	sortTexts(texts, rec.OriginalLang)
 	for _, t := range texts {
-		fmt.Fprintf(&b, "\n### %s %s\n%s\n", t.Kind, t.Lang, strings.TrimSpace(t.Body))
+		lt := f.kind(t.Kind)
+		*lt = append(*lt, langText{Lang: t.Lang, Body: strings.TrimSpace(t.Body), Lines: t.Kind != "title"})
 	}
-	return b.String()
+	raw, _ := marshal(f)
+	out, _ := indentJSON(raw)
+	return string(out)
 }
 
 // Parse reads a content file. Texts take the item's status.
 func Parse(src string) (content.Record, error) {
-	rec := content.Record{Texts: []content.Text{}}
-	sc := bufio.NewScanner(strings.NewReader(src))
-	sc.Buffer(make([]byte, 1024*1024), 1024*1024)
-	if !sc.Scan() || strings.TrimSpace(sc.Text()) != "---" {
-		return rec, fmt.Errorf("must start with a --- header")
+	var f file
+	dec := json.NewDecoder(strings.NewReader(src))
+	dec.DisallowUnknownFields()
+	if err := dec.Decode(&f); err != nil {
+		return content.Record{}, err
 	}
-	closed := false
-	for sc.Scan() {
-		line := strings.TrimSpace(sc.Text())
-		if line == "---" {
-			closed = true
-			break
-		}
-		if line == "" || strings.HasPrefix(line, "#") {
-			continue
-		}
-		k, v, ok := strings.Cut(line, ":")
-		if !ok {
-			return rec, fmt.Errorf("header line %q is not key: value", line)
-		}
-		v = strings.TrimSpace(v)
-		switch strings.TrimSpace(k) {
-		case "slug":
-			rec.Slug = v
-		case "type":
-			rec.Type = v
-		case "category":
-			rec.Category = v
-		case "deity":
-			rec.Deity = v
-		case "original_lang":
-			rec.OriginalLang = v
-		case "status":
-			rec.Status = v
-		case "audio_url":
-			rec.AudioURL = v
-		case "sort_order":
-			n, err := strconv.Atoi(v)
-			if err != nil {
-				return rec, fmt.Errorf("sort_order must be a number")
-			}
-			rec.SortOrder = n
-		default:
-			return rec, fmt.Errorf("unknown header field %q", k)
-		}
+	if dec.More() {
+		return content.Record{}, fmt.Errorf("text after the JSON object")
 	}
-	if !closed {
-		return rec, fmt.Errorf("the header has no closing ---")
+	rec := content.Record{
+		Slug: f.Slug, Type: f.Type, Category: f.Category, Deity: f.Deity, OriginalLang: f.OriginalLang,
+		Status: f.Status, SortOrder: f.SortOrder, AudioURL: f.AudioURL, Texts: []content.Text{},
 	}
 	if rec.Status == "" {
 		rec.Status = "draft"
@@ -130,36 +183,12 @@ func Parse(src string) (content.Record, error) {
 	if review == "archived" {
 		review = "draft"
 	}
-	var cur *content.Text
-	var body []string
-	flush := func() {
-		if cur != nil {
-			cur.Body = strings.TrimSpace(strings.Join(body, "\n"))
-			rec.Texts = append(rec.Texts, *cur)
+	for _, k := range kindOrder {
+		for _, t := range *f.kind(k) {
+			rec.Texts = append(rec.Texts, content.Text{Lang: t.Lang, Kind: k, Body: strings.TrimSpace(t.Body), ReviewStatus: review})
 		}
-		body = nil
 	}
-	for sc.Scan() {
-		line := sc.Text()
-		if rest, ok := strings.CutPrefix(line, "### "); ok {
-			flush()
-			f := strings.Fields(rest)
-			if len(f) != 2 || !slices.Contains(kindOrder, f[0]) {
-				return rec, fmt.Errorf("section %q must be \"### <title|original|transliteration|meaning> <lang>\"", line)
-			}
-			cur = &content.Text{Kind: f[0], Lang: f[1], ReviewStatus: review}
-			continue
-		}
-		if cur == nil {
-			if strings.TrimSpace(line) != "" {
-				return rec, fmt.Errorf("text %q before the first ### section", line)
-			}
-			continue
-		}
-		body = append(body, line)
-	}
-	flush()
-	return rec, sc.Err()
+	return rec, nil
 }
 
 // sortTexts orders texts by kind, then the original language first.

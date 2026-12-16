@@ -1,0 +1,21 @@
+{
+  "slug": "ova-pachan",
+  "type": "remedy",
+  "category": "digestion",
+  "deity": "",
+  "original_lang": "mr",
+  "status": "published",
+  "sort_order": 1,
+  "title": {
+    "mr": "ओवा",
+    "en": "Ajwain for bloating",
+    "hi": "ओवा"
+  },
+  "original": {
+    "mr": [
+      "जेवणानंतर पोट जड वाटल्यास किंवा फुगल्यास अर्धा चमचा ओवा चिमूटभर मिठासोबत चावून खा.",
+      "",
+      "किंवा एक चमचा ओवा एक कप पाण्यात उकळून, कोमट झाल्यावर प्या."
+    ]
+  }
+}

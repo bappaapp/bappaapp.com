@@ -1,46 +1,64 @@
 # Data
 
-Content the app shows, kept as files so it can be edited, reviewed and
-versioned like code, and uploaded with one command.
+What the app shows, kept as JSON files so it can be edited, reviewed and
+versioned like code, and uploaded with one command (no migrations).
 
 ```
 data/
-  content/                  the library (the app's middle tab)
-    <shelf>/                aarti, stotra, mantra, remedy, ... (the item's type)
-      <category>/           a deity (ganesh, shiv, ...) or a topic (cold_cough, ...)
-        <slug>.md           one item
+  content/                    the library (the app's middle tab)
+    <shelf>/                  aarti, stotra, mantra, remedy (the item's type)
+      <category>/             a deity (ganesh, swami_samarth, ...) or a topic (cold_cough, ...)
+        <slug>.json           one item
+  config/
+    master.library.json       the shelves and their categories: order, icons, colours
+  strings/
+    library.json              names shown in the app: shelves, categories, deities
 ```
 
-Shelves and categories themselves (names, colours, icons, order) are the
-`master.library` config, so a new shelf or category needs an entry there
-too. Items without a category go in a `general` folder.
+## Adding a category
+
+For example Swami Samarth on the aarti shelf:
+
+1. In `config/master.library.json`, add `{"key": "swami_samarth", "name_key": "deity.swami_samarth"}` to the shelf's `categories`, in the place it should appear.
+2. In `strings/library.json`, add `"deity.swami_samarth"` with its name in `en`, `hi` and `mr`.
+3. Put its items in `content/aarti/swami_samarth/`.
+
+A category with no published items stays hidden in the app.
 
 ## An item
 
+```json
+{
+  "slug": "ale-madh",
+  "type": "remedy",
+  "category": "cold_cough",
+  "deity": "",
+  "original_lang": "mr",
+  "status": "published",
+  "sort_order": 2,
+  "title": {
+    "mr": "आले आणि मध",
+    "en": "Ginger and honey"
+  },
+  "original": {
+    "mr": [
+      "अर्धा चमचा आल्याचा रस एक चमचा मधात मिसळा.",
+      "",
+      "..."
+    ]
+  }
+}
 ```
----
-slug: ale-madh
-type: remedy
-category: cold_cough
-deity:
-original_lang: mr
-status: published
-sort_order: 2
----
 
-### title mr
-आले आणि मध
-
-### title en
-Ginger and honey
-
-### original mr
-अर्धा चमचा आल्याचा रस एक चमचा मधात मिसळा.
-...
-```
-
-- **Header:** `slug` (also the file name), `type` and `category` (also the folders), `deity` (optional), `original_lang`, `status` (`draft`, `published` or `archived`) and `sort_order` (smaller comes first).
-- **Sections:** each `### <kind> <lang>` section is one text. The kinds are `title`, `original` (the text in its own language and script), `transliteration` and `meaning`. To give Hindi readers the meaning, add a `### meaning hi` section, and so on for other languages.
+- **Fields:**
+  - `slug` is also the file name, and `type` and `category` are also the folders.
+  - `deity` can be empty.
+  - `status` is `draft`, `published` or `archived`.
+  - `sort_order`: smaller numbers come first.
+- **Texts:**
+  - `title` gives a string per language.
+  - `original` is the text in its own language and script. `transliteration` and `meaning` are optional. Each gives a list of lines per language, with `""` for the blank line between stanzas.
+  - To give Hindi readers the meaning, add `"hi"` under `meaning`, and so on for other languages.
 - **Status:** texts follow the item's status. A `published` item is live and a `draft` one is hidden.
 
 ## Commands
@@ -49,9 +67,9 @@ Run these from the repo root.
 
 | Command | What it does |
 | --- | --- |
-| `make content-check` | Lists the files that differ from the API. Uploads nothing. |
-| `make content-push` | Uploads the files that changed and skips the rest. |
-| `make content-pull` | Overwrites the files with what the API has, for example after edits in the admin. |
+| `make data-check` | Lists what differs from the API. Uploads nothing. |
+| `make data-push` | Uploads what changed (strings, then config, then content) and skips the rest. A changed config file becomes a new version and is published. |
+| `make data-pull` | Overwrites the files with what the API has. |
 
 They use the local API (`make api`) unless `API=` says otherwise.
 
@@ -61,9 +79,9 @@ Production has no SMS login yet, so get a token on the server. It is valid
 for 7 days, and the account gets the admin role:
 
 ```
-export BAPPA_TOKEN=$(make -s prod-token SSH=<user>@<server> PHONE=+91XXXXXXXXXX)
-make content-check API=https://bappaapp.com
-make content-push API=https://bappaapp.com
+export BAPPA_TOKEN=$(make -s prod-token SSH=<user>@<server> PHONE=+910000000000)
+make data-check API=https://bappaapp.com
+make data-push API=https://bappaapp.com
 ```
 
 Keep the token to yourself: it can change anything in the admin API.

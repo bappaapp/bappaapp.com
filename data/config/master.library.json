@@ -1,0 +1,161 @@
+{
+  "shelves": [
+    {
+      "key": "aarti",
+      "icon": "flame",
+      "type": "aarti",
+      "layout": "verse",
+      "desc_key": "library.aarti.desc",
+      "gradient": "sunrise",
+      "name_key": "library.aarti",
+      "categories": [
+        {
+          "key": "ganesh",
+          "name_key": "deity.ganesh"
+        },
+        {
+          "key": "shiv",
+          "name_key": "deity.shiv"
+        },
+        {
+          "key": "vitthal",
+          "name_key": "deity.vitthal"
+        },
+        {
+          "key": "datta",
+          "name_key": "deity.datta"
+        },
+        {
+          "key": "swami_samarth",
+          "name_key": "deity.swami_samarth"
+        },
+        {
+          "key": "devi",
+          "name_key": "deity.devi"
+        },
+        {
+          "key": "hanuman",
+          "name_key": "deity.hanuman"
+        },
+        {
+          "key": "surya",
+          "name_key": "deity.surya"
+        }
+      ]
+    },
+    {
+      "key": "stotra",
+      "icon": "book",
+      "type": "stotra",
+      "layout": "verse",
+      "desc_key": "library.stotra.desc",
+      "gradient": "kumkum",
+      "name_key": "library.stotra",
+      "categories": [
+        {
+          "key": "ganesh",
+          "name_key": "deity.ganesh"
+        },
+        {
+          "key": "shiv",
+          "name_key": "deity.shiv"
+        },
+        {
+          "key": "vitthal",
+          "name_key": "deity.vitthal"
+        },
+        {
+          "key": "datta",
+          "name_key": "deity.datta"
+        },
+        {
+          "key": "swami_samarth",
+          "name_key": "deity.swami_samarth"
+        },
+        {
+          "key": "devi",
+          "name_key": "deity.devi"
+        },
+        {
+          "key": "hanuman",
+          "name_key": "deity.hanuman"
+        },
+        {
+          "key": "surya",
+          "name_key": "deity.surya"
+        }
+      ]
+    },
+    {
+      "key": "mantra",
+      "type": "mantra",
+      "glyph": "ॐ",
+      "layout": "verse",
+      "desc_key": "library.mantra.desc",
+      "gradient": "gold",
+      "name_key": "library.mantra",
+      "categories": [
+        {
+          "key": "ganesh",
+          "name_key": "deity.ganesh"
+        },
+        {
+          "key": "shiv",
+          "name_key": "deity.shiv"
+        },
+        {
+          "key": "vitthal",
+          "name_key": "deity.vitthal"
+        },
+        {
+          "key": "datta",
+          "name_key": "deity.datta"
+        },
+        {
+          "key": "swami_samarth",
+          "name_key": "deity.swami_samarth"
+        },
+        {
+          "key": "devi",
+          "name_key": "deity.devi"
+        },
+        {
+          "key": "hanuman",
+          "name_key": "deity.hanuman"
+        },
+        {
+          "key": "surya",
+          "name_key": "deity.surya"
+        }
+      ]
+    },
+    {
+      "key": "remedy",
+      "icon": "leaf",
+      "type": "remedy",
+      "layout": "prose",
+      "desc_key": "library.remedy.desc",
+      "gradient": "teal",
+      "name_key": "library.remedy",
+      "note_key": "library.remedy.note",
+      "categories": [
+        {
+          "key": "cold_cough",
+          "name_key": "remedy.cat.cold_cough"
+        },
+        {
+          "key": "digestion",
+          "name_key": "remedy.cat.digestion"
+        },
+        {
+          "key": "skin_hair",
+          "name_key": "remedy.cat.skin_hair"
+        },
+        {
+          "key": "sleep",
+          "name_key": "remedy.cat.sleep"
+        }
+      ]
+    }
+  ]
+}

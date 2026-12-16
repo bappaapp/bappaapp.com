@@ -1,9 +1,10 @@
-// Command contentsync keeps the library's content in data files: pull
-// writes every item from the API to data/content, push uploads changed
-// files through the admin API.
+// Command contentsync keeps the app's data in JSON files under data/:
+// library items in content/, config documents in config/ and UI strings in
+// strings/. Pull writes them from the API; push uploads what changed through
+// the admin API (strings, then config, then content).
 //
 //	BAPPA_TOKEN=$(go run ./cmd/api admin-token +919800000000) \
-//	  go run ./cmd/contentsync [-api URL] [-dir ../data/content] pull|push [-dry-run]
+//	  go run ./cmd/contentsync [-api URL] [-dir ../data] [-dry-run] pull|push
 //
 // A token comes from "api admin-token" (see the README).
 package main
@@ -29,7 +30,7 @@ import (
 
 func main() {
 	api := flag.String("api", "http://localhost:8080", "API base URL")
-	dir := flag.String("dir", "../data/content", "content folder")
+	dir := flag.String("dir", "../data", "data folder")
 	dry := flag.Bool("dry-run", false, "push: only check the files and report what would change")
 	flag.Usage = func() {
 		fmt.Fprintln(os.Stderr, "usage: contentsync [flags] pull|push  (token in BAPPA_TOKEN)")
@@ -43,9 +44,9 @@ func main() {
 	var err error
 	switch flag.Arg(0) {
 	case "pull":
-		err = pull(c, *dir)
+		err = pullAll(c, *dir)
 	case "push":
-		err = push(c, *dir, *dry)
+		err = pushAll(c, *dir, *dry)
 	default:
 		flag.Usage()
 		os.Exit(2)
@@ -58,6 +59,35 @@ func main() {
 func fail(err error) {
 	fmt.Fprintln(os.Stderr, "contentsync:", err)
 	os.Exit(1)
+}
+
+func pullAll(c client, dir string) error {
+	if err := pullStrings(c, filepath.Join(dir, "strings")); err != nil {
+		return err
+	}
+	if err := pullConfig(c, filepath.Join(dir, "config")); err != nil {
+		return err
+	}
+	return pull(c, filepath.Join(dir, "content"))
+}
+
+func pushAll(c client, dir string, dry bool) error {
+	var problems []string
+	for _, part := range []struct {
+		name string
+		push func(client, string, bool) (int, int, []string, error)
+	}{{"strings", pushStrings}, {"config", pushConfig}, {"content", push}} {
+		files, changed, probs, err := part.push(c, filepath.Join(dir, part.name), dry)
+		if err != nil {
+			return err
+		}
+		fmt.Printf("%s: %d files, %d changed\n", part.name, files, changed)
+		problems = append(problems, probs...)
+	}
+	if len(problems) > 0 {
+		return errors.New("\n  " + strings.Join(problems, "\n  "))
+	}
+	return nil
 }
 
 func pull(c client, dir string) error {
@@ -85,23 +115,25 @@ func pull(c client, dir string) error {
 	return nil
 }
 
-func push(c client, dir string, dry bool) error {
+func push(c client, dir string, dry bool) (int, int, []string, error) {
 	var files []string
 	err := filepath.WalkDir(dir, func(p string, d fs.DirEntry, err error) error {
-		if err == nil && !d.IsDir() && strings.HasSuffix(p, ".md") && d.Name() != "README.md" {
+		if err == nil && !d.IsDir() && strings.HasSuffix(p, ".json") {
 			files = append(files, p)
 		}
 		return err
 	})
-	if err != nil {
-		return err
+	if errors.Is(err, fs.ErrNotExist) {
+		return 0, 0, nil, nil
+	} else if err != nil {
+		return 0, 0, nil, err
 	}
 	var problems []string
 	changed := 0
 	for _, p := range files {
 		src, err := os.ReadFile(p)
 		if err != nil {
-			return err
+			return 0, 0, nil, err
 		}
 		rec, err := Parse(string(src))
 		if err == nil && Path(dir, rec) != p {
@@ -116,7 +148,7 @@ func push(c client, dir string, dry bool) error {
 		switch {
 		case errors.As(err, &notFound):
 		case err != nil:
-			return err
+			return 0, 0, nil, err
 		case same(cur, rec):
 			continue
 		}
@@ -131,11 +163,7 @@ func push(c client, dir string, dry bool) error {
 		}
 		fmt.Println("uploaded", rec.Slug)
 	}
-	fmt.Printf("%d files, %d changed\n", len(files), changed)
-	if len(problems) > 0 {
-		return errors.New("\n  " + strings.Join(problems, "\n  "))
-	}
-	return nil
+	return len(files), changed, problems, nil
 }
 
 // same compares two records as their files would show them.

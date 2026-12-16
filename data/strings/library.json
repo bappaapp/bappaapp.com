@@ -1,0 +1,142 @@
+{
+  "deity.datta": {
+    "en": "Datta",
+    "hi": "दत्त",
+    "mr": "दत्त"
+  },
+  "deity.devi": {
+    "en": "Devi",
+    "hi": "देवी",
+    "mr": "देवी"
+  },
+  "deity.ganesh": {
+    "en": "Ganesh",
+    "hi": "गणेश",
+    "mr": "गणपती"
+  },
+  "deity.hanuman": {
+    "en": "Hanuman",
+    "hi": "हनुमान",
+    "mr": "हनुमान"
+  },
+  "deity.shiv": {
+    "en": "Shiv",
+    "hi": "शिव",
+    "mr": "शिव"
+  },
+  "deity.surya": {
+    "en": "Surya",
+    "hi": "सूर्य देव",
+    "mr": "सूर्यदेव"
+  },
+  "deity.swami_samarth": {
+    "en": "Swami Samarth",
+    "hi": "स्वामी समर्थ",
+    "mr": "स्वामी समर्थ"
+  },
+  "deity.vitthal": {
+    "en": "Vitthal",
+    "hi": "विट्ठल",
+    "mr": "विठ्ठल"
+  },
+  "library.aarti": {
+    "en": "Aartis",
+    "hi": "आरती",
+    "mr": "आरत्या"
+  },
+  "library.aarti.desc": {
+    "en": "Sing along at puja time",
+    "hi": "पूजा के समय गाने के लिए",
+    "mr": "पूजेच्या वेळी म्हणण्यासाठी"
+  },
+  "library.all": {
+    "en": "All",
+    "hi": "सभी",
+    "mr": "सर्व"
+  },
+  "library.count.one": {
+    "en": "{count} to read",
+    "hi": "{count} पढ़ने को",
+    "mr": "{count} वाचण्यासाठी"
+  },
+  "library.count.other": {
+    "en": "{count} to read",
+    "hi": "{count} पढ़ने को",
+    "mr": "{count} वाचण्यासाठी"
+  },
+  "library.empty": {
+    "en": "Nothing here yet.",
+    "hi": "यहाँ अभी कुछ नहीं है।",
+    "mr": "इथे अजून काही नाही."
+  },
+  "library.mantra": {
+    "en": "Mantras",
+    "hi": "मंत्र",
+    "mr": "मंत्र"
+  },
+  "library.mantra.desc": {
+    "en": "For daily jap and meditation",
+    "hi": "रोज़ जप और ध्यान के लिए",
+    "mr": "रोजच्या जप आणि ध्यानासाठी"
+  },
+  "library.remedy": {
+    "en": "Home remedies",
+    "hi": "घरेलू नुस्खे",
+    "mr": "घरगुती उपाय"
+  },
+  "library.remedy.desc": {
+    "en": "Simple remedies from the kitchen",
+    "hi": "रसोई के आसान नुस्खे",
+    "mr": "स्वयंपाकघरातील सोपे उपाय"
+  },
+  "library.remedy.note": {
+    "en": "These home remedies are general information. If the trouble gets worse or does not ease, see a doctor.",
+    "hi": "ये घरेलू नुस्खे सामान्य जानकारी के लिए हैं। तकलीफ़ बढ़े या कम न हो तो डॉक्टर से सलाह लें।",
+    "mr": "हे घरगुती उपाय सर्वसाधारण माहितीसाठी आहेत. त्रास वाढल्यास किंवा कमी न झाल्यास डॉक्टरांचा सल्ला घ्या."
+  },
+  "library.soon": {
+    "en": "Coming soon",
+    "hi": "जल्द आ रहा है",
+    "mr": "लवकरच"
+  },
+  "library.stotra": {
+    "en": "Stotras",
+    "hi": "स्तोत्र",
+    "mr": "स्तोत्रे"
+  },
+  "library.stotra.desc": {
+    "en": "Hymns of praise",
+    "hi": "देवताओं की स्तुति",
+    "mr": "देवांची स्तुती"
+  },
+  "library.subtitle": {
+    "en": "Aartis, stotras, mantras and more",
+    "hi": "आरती, स्तोत्र, मंत्र और बहुत कुछ",
+    "mr": "आरत्या, स्तोत्रे, मंत्र आणि बरेच काही"
+  },
+  "library.title": {
+    "en": "Library",
+    "hi": "धार्मिक संग्रह",
+    "mr": "वाचन संग्रह"
+  },
+  "remedy.cat.cold_cough": {
+    "en": "Cold and cough",
+    "hi": "सर्दी-खांसी",
+    "mr": "सर्दी-खोकला"
+  },
+  "remedy.cat.digestion": {
+    "en": "Digestion",
+    "hi": "पाचन",
+    "mr": "पचन"
+  },
+  "remedy.cat.skin_hair": {
+    "en": "Skin and hair",
+    "hi": "त्वचा और बाल",
+    "mr": "त्वचा व केस"
+  },
+  "remedy.cat.sleep": {
+    "en": "Sleep and calm",
+    "hi": "नींद और शांति",
+    "mr": "झोप व शांतता"
+  }
+}
