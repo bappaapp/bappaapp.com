@@ -5,7 +5,7 @@ import '../sections/sections.dart';
 import '../ui/widgets.dart';
 import 'async_view.dart';
 
-/// The home screen: a greeting, then the sections the server chose (CFG-7).
+/// The home screen: the app's name, then the sections the server chose (CFG-7).
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
@@ -16,7 +16,7 @@ class HomeScreen extends StatelessWidget {
     return Scaffold(
       body: Stack(
         children: [
-          // A soft peach glow behind the greeting, fading into the sand.
+          // A soft peach glow behind the header, fading into the sand.
           const Positioned(
             top: 0,
             left: 0,
@@ -37,7 +37,7 @@ class HomeScreen extends StatelessWidget {
             edgeOffset: MediaQuery.paddingOf(context).top,
             child: CustomScrollView(
               slivers: [
-                const SliverToBoxAdapter(child: _Greeting()),
+                const SliverToBoxAdapter(child: _Header()),
                 if (config == null)
                   SliverFillRemaining(
                     hasScrollBody: false,
@@ -63,16 +63,9 @@ class HomeScreen extends StatelessWidget {
   }
 }
 
-/// "Good morning" in the user's language, with the language switcher.
-class _Greeting extends StatelessWidget {
-  const _Greeting();
-
-  static String greetingKey(int hour) => switch (hour) {
-    >= 4 && < 12 => 'home.greeting.morning',
-    >= 12 && < 17 => 'home.greeting.afternoon',
-    >= 17 && < 21 => 'home.greeting.evening',
-    _ => 'home.greeting.night',
-  };
+/// The app's name, large, with the language switcher.
+class _Header extends StatelessWidget {
+  const _Header();
 
   @override
   Widget build(BuildContext context) {
@@ -86,21 +79,14 @@ class _Greeting extends StatelessWidget {
           const BrandMark(size: 44),
           const SizedBox(width: 12),
           Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  app.t(greetingKey(DateTime.now().hour)),
-                  style: Theme.of(context).textTheme.headlineSmall,
-                ),
-                Text(
-                  app.t('app.name'),
-                  style: TextStyle(
-                    color: scheme.onSurfaceVariant,
-                    fontSize: 14,
-                  ),
-                ),
-              ],
+            child: Text(
+              app.t('app.name'),
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: Theme.of(context).textTheme.headlineMedium?.copyWith(
+                fontWeight: FontWeight.w800,
+                color: scheme.primary,
+              ),
             ),
           ),
           PopupMenuButton<String>(
