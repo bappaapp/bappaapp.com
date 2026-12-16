@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# End-to-end check against a running dev API (APP_ENV=dev, so OTPs come back
-# in the response). Usage: scripts/smoke.sh [base_url] [admin_phone]
+# End-to-end check against a running dev API (APP_ENV=dev, which has the
+# email login /v1/auth/dev). Usage: scripts/smoke.sh [base_url] [admin_email]
 set -euo pipefail
 API=${1:-http://localhost:8080}
-ADMIN_PHONE=${2:-+919800000000}
-USER_PHONE=+919811111111
+ADMIN_EMAIL=${2:-admin@bappaapp.local}
+USER_EMAIL=smoke-user@bappaapp.local
 pass=0
 check() { # name, expected, actual
   if [[ "$2" == "$3" ]]; then pass=$((pass + 1)); echo "ok   $1"; else echo "FAIL $1: expected [$2], got [$3]"; exit 1; fi
@@ -57,13 +57,15 @@ check "content original is marathi" true "$(jq -r '.original | startswith("рд╕ре
 
 check "admin api needs login" 401 "$(status "$API/admin/v1/config")"
 login() {
-  local code; code=$(curl -s -X POST "$API/v1/auth/otp/request" -d "{\"phone\":\"$1\"}" | jq -r .dev_code)
-  curl -s -X POST "$API/v1/auth/otp/verify" -d "{\"phone\":\"$1\",\"code\":\"$code\"}" | jq -r .token
+  curl -s -X POST "$API/v1/auth/dev" -d "{\"email\":\"$1\"}" | jq -r .token
 }
-check "wrong otp rejected" 400 "$(curl -s -o /dev/null -w '%{http_code}' -X POST "$API/v1/auth/otp/verify" -d '{"phone":"+919822222222","code":"000000"}')"
-ADMIN=$(login "$ADMIN_PHONE")
-USER=$(login "$USER_PHONE")
-check "me" "$USER_PHONE" "$(curl -s -H "Authorization: Bearer $USER" "$API/v1/me" | jq -r .phone)"
+check "otp login is gone" 404 "$(status -X POST "$API/v1/auth/otp/request" -d '{"phone":"+919822222222"}')"
+google=$(status -X POST "$API/v1/auth/google" -d '{"id_token":"x.y.z"}')
+check "a bad google token is refused (401, or 503 with google off)" true "$([[ $google == 401 || $google == 503 ]] && echo true || echo "$google")"
+check "dev login is offered" true "$(curl -s "$API/v1/auth/providers" | jq -r .dev_login)"
+ADMIN=$(login "$ADMIN_EMAIL")
+USER=$(login "$USER_EMAIL")
+check "me" "$USER_EMAIL" "$(curl -s -H "Authorization: Bearer $USER" "$API/v1/me" | jq -r .email)"
 check "normal user is not admin" 403 "$(status -H "Authorization: Bearer $USER" "$API/admin/v1/config")"
 
 # Config: new home layout draft, publish, check app sees it, roll back.

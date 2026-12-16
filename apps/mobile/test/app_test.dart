@@ -83,6 +83,14 @@ MockClient fakeBackend({bool mandalFromServer = false}) =>
             'master': const {},
             'versions': const {},
           };
+        case '/v1/auth/providers':
+          body = {'google_client_id': '', 'dev_login': true};
+        case '/v1/auth/dev':
+          final email = (jsonDecode(req.body) as Map)['email'];
+          body = {
+            'token': 't',
+            'user': {'id': 'u1', 'email': email, 'name': '', 'roles': []},
+          };
         case '/v1/content/sukhkarta-dukhharta':
           body = {
             'slug': 'sukhkarta-dukhharta',
@@ -192,5 +200,27 @@ void main() {
     expect(find.text('प्रोफाइल'), findsOneWidget);
     expect(find.text('लॉग इन केलेले नाही'), findsOneWidget);
     expect(find.widgetWithText(FilledButton, 'लॉग इन'), findsOneWidget);
+  });
+
+  testWidgets('log in from the profile with the dev email login', (
+    tester,
+  ) async {
+    final state = await startApp(tester, prefs: {'lang': 'mr'});
+    await tester.tap(find.byIcon(Icons.person_rounded));
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(FilledButton, 'लॉग इन'));
+    await tester.pumpAndSettle();
+    await tester.enterText(
+      find.byKey(const Key('dev-email')),
+      'bhakt@example.com',
+    );
+    await tester.tap(find.text('Dev login'));
+    await tester.pumpAndSettle();
+    expect(state.user?.email, 'bhakt@example.com');
+    expect(
+      find.text('bhakt@example.com'),
+      findsOneWidget,
+      reason: 'back on the profile',
+    );
   });
 }

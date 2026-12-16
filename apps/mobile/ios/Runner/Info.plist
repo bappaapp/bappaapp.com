@@ -75,5 +75,20 @@
 		<string>UIInterfaceOrientationLandscapeLeft</string>
 		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
+	<key>GIDClientID</key>
+	<string>119437797362-ap9npoc2qs34529veku2r12hjggtiinb.apps.googleusercontent.com</string>
+	<key>GIDServerClientID</key>
+	<string>119437797362-j3morgchncnm1pgpv2dfi1mgsiidgpmi.apps.googleusercontent.com</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.119437797362-ap9npoc2qs34529veku2r12hjggtiinb</string>
+			</array>
+		</dict>
+	</array>
 </dict>
 </plist>

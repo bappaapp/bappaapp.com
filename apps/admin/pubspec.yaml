@@ -12,6 +12,8 @@ dependencies:
     sdk: flutter
   material_ui: ^1.1.0
   bappa_core: any
+  google_sign_in: ^7.2.0
+  google_sign_in_web: ^1.1.3
 
 dev_dependencies:
   flutter_test:

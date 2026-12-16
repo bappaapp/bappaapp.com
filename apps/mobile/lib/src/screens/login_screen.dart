@@ -1,7 +1,11 @@
+import 'dart:async';
+
 import 'package:bappa_core/bappa_core.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
+import '../auth/google_auth.dart';
+import '../auth/google_button.dart';
 import '../ui/theme.dart';
 import '../ui/widgets.dart';
 
@@ -13,7 +17,8 @@ Future<bool> ensureLoggedIn(BuildContext context) async {
   return ok ?? false;
 }
 
-/// Phone OTP login. Ten digits are taken as an Indian number (+91).
+/// Login with Google. A dev backend also offers an email login, so the app
+/// can be tried locally without Google set up.
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
 
@@ -22,63 +27,77 @@ class LoginScreen extends StatefulWidget {
 }
 
 class _LoginScreenState extends State<LoginScreen> {
-  final _phone = TextEditingController();
-  final _code = TextEditingController();
-  bool _sent = false;
+  final _email = TextEditingController();
+  AuthProviders? _providers;
+  bool _googleReady = false;
   bool _busy = false;
   String? _error;
+  StreamSubscription<String>? _tokens;
+
+  @override
+  void initState() {
+    super.initState();
+    _start();
+  }
 
   @override
   void dispose() {
-    _phone.dispose();
-    _code.dispose();
+    _tokens?.cancel();
+    _email.dispose();
     super.dispose();
   }
 
-  String get _e164 {
-    final digits = _phone.text.replaceAll(RegExp(r'[^0-9+]'), '');
-    return digits.length == 10 && !digits.startsWith('+')
-        ? '+91$digits'
-        : digits;
+  Future<void> _start() async {
+    final app = AppScope.read(context);
+    try {
+      final p = await app.api.authProviders();
+      if (!mounted) return;
+      setState(() => _providers = p);
+      if (p.googleClientId.isNotEmpty) {
+        await GoogleAuth.ensureReady(p.googleClientId);
+        _tokens = GoogleAuth.idTokens().listen(
+          (t) => _run(() => app.api.googleLogin(t)),
+        );
+        if (mounted) setState(() => _googleReady = true);
+      }
+    } catch (_) {
+      if (mounted) setState(() => _error = app.t('common.error'));
+    }
   }
 
-  Future<void> _run(Future<void> Function() action) async {
+  Future<void> _run(Future<Session> Function() login) async {
+    if (_busy) return;
+    final app = AppScope.read(context);
+    final nav = Navigator.of(context);
     setState(() {
       _busy = true;
       _error = null;
     });
-    final app = AppScope.read(context);
     try {
-      await action();
+      await app.signIn(await login());
+      nav.pop(true);
+      return;
     } on ApiException catch (e) {
-      setState(
-        () => _error = e.code == 'invalid_code'
-            ? app.t('auth.wrong_code')
-            : e.message,
-      );
+      _error = e.code == 'invalid_token' ? app.t('auth.failed') : e.message;
     } catch (_) {
-      setState(() => _error = app.t('common.error'));
+      _error = app.t('auth.failed');
     }
     if (mounted) setState(() => _busy = false);
   }
 
-  Future<void> _send() => _run(() async {
-    final devCode = await AppScope.read(context).api.requestOtp(_e164);
-    if (devCode != null) _code.text = devCode; // dev backend only
-    setState(() => _sent = true);
-  });
-
-  Future<void> _verify() => _run(() async {
-    final app = AppScope.read(context);
-    final nav = Navigator.of(context);
-    await app.signIn(await app.api.verifyOtp(_e164, _code.text.trim()));
-    nav.pop(true);
-  });
+  Future<void> _googleButton() async {
+    try {
+      await GoogleAuth.authenticate(); // the token arrives on the stream
+    } catch (_) {
+      // Closing Google's sheet lands here too; nothing to report.
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
     final scheme = Theme.of(context).colorScheme;
+    final p = _providers;
     return Scaffold(
       body: ListView(
         padding: EdgeInsets.zero,
@@ -101,45 +120,43 @@ class _LoginScreenState extends State<LoginScreen> {
                   ),
                 ),
                 const SizedBox(height: 32),
-                TextField(
-                  controller: _phone,
-                  enabled: !_sent,
-                  keyboardType: TextInputType.phone,
-                  style: const TextStyle(fontSize: 18, letterSpacing: 1),
-                  decoration: InputDecoration(
-                    labelText: app.t('auth.phone'),
-                    prefixIcon: const Icon(Icons.phone_iphone_rounded),
-                    prefixText: '+91 ',
-                  ),
-                ),
-                AnimatedSize(
-                  duration: const Duration(milliseconds: 250),
-                  curve: Curves.easeOutCubic,
-                  child: _sent
-                      ? Padding(
-                          padding: const EdgeInsets.only(top: 16),
-                          child: TextField(
-                            controller: _code,
-                            autofocus: true,
-                            keyboardType: TextInputType.number,
-                            maxLength: 6,
-                            textAlign: TextAlign.center,
-                            style: const TextStyle(
-                              fontSize: 26,
-                              letterSpacing: 12,
-                              fontWeight: FontWeight.w700,
-                            ),
-                            decoration: InputDecoration(
-                              labelText: app.t('auth.code'),
-                              counterText: '',
-                            ),
-                          ),
+                if (p == null && _error == null || _busy)
+                  const Center(child: CircularProgressIndicator())
+                else if (_googleReady)
+                  GoogleAuth.canAuthenticate
+                      ? FilledButton.icon(
+                          onPressed: _googleButton,
+                          icon: const Icon(Icons.account_circle_rounded),
+                          label: Text(app.t('auth.google')),
                         )
-                      : const SizedBox(width: double.infinity),
-                ),
+                      : Center(child: googleWebButton())
+                else if (p != null && !p.devLogin)
+                  Text(
+                    app.t('auth.unavailable'),
+                    textAlign: TextAlign.center,
+                    style: TextStyle(color: scheme.onSurfaceVariant),
+                  ),
+                if (p != null && p.devLogin && !_busy) ...[
+                  const SizedBox(height: 24),
+                  TextField(
+                    key: const Key('dev-email'),
+                    controller: _email,
+                    keyboardType: TextInputType.emailAddress,
+                    decoration: const InputDecoration(
+                      labelText: 'Email (dev login)',
+                      prefixIcon: Icon(Icons.alternate_email),
+                    ),
+                    onSubmitted: (_) => _devLogin(),
+                  ),
+                  const SizedBox(height: 12),
+                  OutlinedButton(
+                    onPressed: _devLogin,
+                    child: const Text('Dev login'),
+                  ),
+                ],
                 if (_error != null)
                   Padding(
-                    padding: const EdgeInsets.only(top: 12),
+                    padding: const EdgeInsets.only(top: 16),
                     child: Row(
                       children: [
                         Icon(
@@ -157,21 +174,17 @@ class _LoginScreenState extends State<LoginScreen> {
                       ],
                     ),
                   ),
-                const SizedBox(height: 28),
-                FilledButton(
-                  onPressed: _busy ? null : (_sent ? _verify : _send),
-                  child: _busy
-                      ? const SizedBox.square(
-                          dimension: 20,
-                          child: CircularProgressIndicator(strokeWidth: 2),
-                        )
-                      : Text(app.t(_sent ? 'auth.verify' : 'auth.send_code')),
-                ),
               ],
             ),
           ),
         ],
       ),
     );
+  }
+
+  void _devLogin() {
+    final email = _email.text.trim();
+    if (email.isEmpty) return;
+    _run(() => AppScope.read(context).api.devLogin(email));
   }
 }

@@ -63,18 +63,20 @@ func run() error {
 	}
 
 	authStore := auth.NewStore(db)
-	if cfg.BootstrapAdminPhone != "" {
-		if err := authStore.GrantRole(ctx, cfg.BootstrapAdminPhone, auth.RoleAdmin); err != nil {
+	if cfg.BootstrapAdminEmail != "" {
+		if err := authStore.GrantRole(ctx, cfg.BootstrapAdminEmail, auth.RoleAdmin); err != nil {
 			return err
 		}
-		slog.Info("bootstrap admin ready", "phone", cfg.BootstrapAdminPhone)
+		slog.Info("bootstrap admin ready", "email", cfg.BootstrapAdminEmail)
 	}
 
-	var sender auth.Sender
-	if cfg.IsDev() {
-		sender = auth.LogSender{}
+	var google auth.Verifier
+	clientID := ""
+	if len(cfg.GoogleClientIDs) > 0 {
+		google, clientID = auth.NewGoogleVerifier(cfg.GoogleClientIDs), cfg.GoogleClientIDs[0]
+	} else {
+		slog.Warn("GOOGLE_CLIENT_IDS is not set: Google login is off")
 	}
-	// TODO: in prod, plug in an SMS or WhatsApp OTP sender here.
 
 	signer := auth.NewSigner(cfg.TokenSecret)
 	i18nStore := i18n.NewStore(db)
@@ -86,7 +88,7 @@ func run() error {
 		}
 		return httpx.WriteJSON(w, http.StatusOK, map[string]string{"status": "ok"})
 	}))
-	auth.NewHandler(authStore, signer, sender, cfg.TokenSecret, cfg.IsDev()).Register(mux)
+	auth.NewHandler(authStore, signer, google, clientID, cfg.IsDev()).Register(mux)
 	i18n.NewHandler(i18nStore).Register(mux)
 	configStore := appconfig.NewStore(db, 30*time.Second)
 	problems, err := configStore.CheckPublished(ctx)
@@ -135,16 +137,17 @@ func run() error {
 }
 
 // adminToken prints a login token for an admin, for scripts such as the
-// content uploader, while production has no SMS/WhatsApp sender for OTP
-// login. It gives the phone's account the admin role (creating it if
-// needed). Only someone who can run the binary with the production
-// settings, i.e. who has access to the server, can use it:
+// data uploader. It gives the email's account the admin role (creating it
+// if needed; Google login with that email then uses the same account).
+// Only someone who can run the binary with the production settings, i.e.
+// who has access to the server, can use it:
 //
-//	api admin-token +919800000000 [days]
+//	api admin-token you@gmail.com [days]
 func adminToken(args []string) error {
-	if len(args) < 1 || len(args) > 2 || !strings.HasPrefix(args[0], "+") {
-		return errors.New("usage: api admin-token +<phone> [days, default 7]")
+	if len(args) < 1 || len(args) > 2 || !auth.EmailRe.MatchString(args[0]) {
+		return errors.New("usage: api admin-token <email> [days, default 7]")
 	}
+	email := strings.ToLower(args[0])
 	days := 7
 	if len(args) == 2 {
 		n, err := strconv.Atoi(args[1])
@@ -164,10 +167,10 @@ func adminToken(args []string) error {
 	}
 	defer db.Close()
 	store := auth.NewStore(db)
-	if err := store.GrantRole(ctx, args[0], auth.RoleAdmin); err != nil {
+	if err := store.GrantRole(ctx, email, auth.RoleAdmin); err != nil {
 		return err
 	}
-	user, err := store.UpsertByPhone(ctx, args[0])
+	user, err := store.UpsertByEmail(ctx, email)
 	if err != nil {
 		return err
 	}

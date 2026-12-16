@@ -8,8 +8,8 @@ import 'package:test/test.dart';
 
 void main() {
   final base = Platform.environment['BAPPA_API'];
-  final adminPhone =
-      Platform.environment['BAPPA_ADMIN_PHONE'] ?? '+919800000000';
+  final adminEmail =
+      Platform.environment['BAPPA_ADMIN_EMAIL'] ?? 'admin@bappaapp.local';
 
   group('live API', skip: base == null ? 'set BAPPA_API to run' : null, () {
     late BappaApi api;
@@ -66,8 +66,8 @@ void main() {
     });
 
     test('admin login and documents', () async {
-      final code = await api.requestOtp(adminPhone);
-      final session = await api.verifyOtp(adminPhone, code!);
+      expect((await api.authProviders()).devLogin, isTrue);
+      final session = await api.devLogin(adminEmail);
       expect(session.user.isStaff, isTrue);
       final docs = await api.configDocuments();
       expect(docs.map((d) => d.key), contains('home_layout'));
@@ -89,8 +89,7 @@ void main() {
         final schema = await api.form(fieldSet.form);
         expect(schema.fields.map((f) => f.id), contains('devak'));
 
-        final code = await api.requestOtp('+919833333333');
-        await api.verifyOtp('+919833333333', code!);
+        await api.devLogin('biodata-test@bappaapp.local');
 
         final draft = Biodata(
           fieldSet: fieldSet.key,

@@ -10,10 +10,10 @@ import 'package:material_ui/material_ui.dart';
 AdminSession fakeSession(List<String> roles) {
   final client = MockClient((req) async {
     final body = switch (req.url.path) {
-      '/v1/auth/otp/request' => {'sent': true, 'dev_code': '123456'},
-      '/v1/auth/otp/verify' => {
+      '/v1/auth/providers' => {'google_client_id': '', 'dev_login': true},
+      '/v1/auth/dev' => {
         'token': 't',
-        'user': {'id': 'u1', 'phone': '+919800000000', 'roles': roles},
+        'user': {'id': 'u1', 'email': 'admin@bappaapp.local', 'roles': roles},
       },
       '/admin/v1/languages' => {
         'languages': [
@@ -65,9 +65,8 @@ Future<void> logIn(WidgetTester tester, AdminSession session) async {
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.reset);
   await tester.pumpWidget(AdminApp(session: session));
-  await tester.enterText(find.byType(TextField), '+919800000000');
-  await tester.tap(find.text('Send code'));
   await tester.pumpAndSettle();
+  await tester.enterText(find.byType(TextField), 'admin@bappaapp.local');
   await tester.tap(find.text('Log in'));
   await tester.pumpAndSettle();
 }

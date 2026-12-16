@@ -50,13 +50,13 @@ void main() {
   });
 
   test('user roles', () {
-    const editor = User(id: '1', phone: '+91', roles: ['editor']);
+    const editor = User(id: '1', email: 'a@b.c', roles: ['editor']);
     expect(editor.isStaff, isTrue);
     expect(editor.hasRole('editor'), isTrue);
     expect(editor.hasRole('finance'), isFalse);
-    const admin = User(id: '2', phone: '+91', roles: ['admin']);
+    const admin = User(id: '2', email: 'a@b.c', roles: ['admin']);
     expect(admin.hasRole('finance'), isTrue);
-    expect(const User(id: '3', phone: '+91').isStaff, isFalse);
+    expect(const User(id: '3', email: 'a@b.c').isStaff, isFalse);
   });
 
   test('content record round trip', () {

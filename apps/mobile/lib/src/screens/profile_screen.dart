@@ -37,7 +37,7 @@ class ProfileScreen extends StatelessWidget {
                     if (user.name.isNotEmpty)
                       Text(user.name, style: text.titleLarge),
                     Text(
-                      user.phone,
+                      user.email,
                       style: user.name.isEmpty
                           ? text.titleLarge
                           : text.bodyMedium?.copyWith(

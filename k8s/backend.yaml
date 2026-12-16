@@ -24,6 +24,10 @@ spec:
             # APP_ENV, DATABASE_URL, TOKEN_SECRET, CORS_ORIGINS
             - secretRef:
                 name: bappaapp-config
+          env:
+            # Google Sign-In OAuth clients (public IDs): web first, then iOS.
+            - name: GOOGLE_CLIENT_IDS
+              value: 119437797362-j3morgchncnm1pgpv2dfi1mgsiidgpmi.apps.googleusercontent.com,119437797362-ap9npoc2qs34529veku2r12hjggtiinb.apps.googleusercontent.com
           ports:
             - name: http
               containerPort: 8080

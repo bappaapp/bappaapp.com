@@ -120,17 +120,21 @@ class BappaApi {
 
   // Login.
 
-  /// Sends an OTP. In dev the backend returns the code, so this returns it too.
-  Future<String?> requestOtp(String phone) async =>
-      (await client.post('/v1/auth/otp/request', {'phone': phone}))['dev_code']
-          as String?;
+  /// How to log in: the Google client ID (empty when Google login is not
+  /// set up) and whether the dev email login is there.
+  Future<AuthProviders> authProviders() async =>
+      AuthProviders.fromJson(await client.get('/v1/auth/providers'));
 
-  /// Verifies the OTP and stores the token on the client for later calls.
-  Future<Session> verifyOtp(String phone, String code) async {
-    final j = await client.post('/v1/auth/otp/verify', {
-      'phone': phone,
-      'code': code,
-    });
+  /// Logs in with a Google ID token and keeps the session's token on the
+  /// client for later calls.
+  Future<Session> googleLogin(String idToken) async =>
+      _session(await client.post('/v1/auth/google', {'id_token': idToken}));
+
+  /// Logs in by email without Google. Only a dev backend has this.
+  Future<Session> devLogin(String email) async =>
+      _session(await client.post('/v1/auth/dev', {'email': email}));
+
+  Session _session(Map<String, dynamic> j) {
     final s = Session(
       j['token'] as String,
       User.fromJson(j['user'] as Map<String, dynamic>),

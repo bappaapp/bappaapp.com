@@ -1,9 +1,14 @@
+import 'dart:async';
+
+import 'package:bappa_core/bappa_core.dart';
+import 'package:google_sign_in/google_sign_in.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'admin_app.dart';
+import 'google_button.dart';
 import 'widgets.dart';
 
-/// Phone OTP login. In dev the backend returns the code and it is filled in.
+/// Login with Google; a dev backend also offers an email login.
 class LoginPage extends StatefulWidget {
   const LoginPage({super.key});
 
@@ -12,39 +17,51 @@ class LoginPage extends StatefulWidget {
 }
 
 class _LoginPageState extends State<LoginPage> {
-  final _phone = TextEditingController(text: '+91');
-  final _code = TextEditingController();
-  bool _codeSent = false;
+  static Future<void>? _googleInit;
+
+  final _email = TextEditingController();
+  AuthProviders? _providers;
+  bool _googleReady = false;
   bool _busy = false;
+  StreamSubscription<GoogleSignInAuthenticationEvent>? _events;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _start());
+  }
 
   @override
   void dispose() {
-    _phone.dispose();
-    _code.dispose();
+    _events?.cancel();
+    _email.dispose();
     super.dispose();
   }
 
-  Future<void> _requestCode() async {
+  Future<void> _start() async {
     final session = AdminScope.of(context);
-    setState(() => _busy = true);
-    final ok = await runAction(context, () async {
-      final devCode = await session.api.requestOtp(_phone.text.trim());
-      if (devCode != null) _code.text = devCode;
-    });
-    setState(() {
-      _busy = false;
-      _codeSent = _codeSent || ok;
+    await runAction(context, () async {
+      final p = await session.api.authProviders();
+      if (mounted) setState(() => _providers = p);
+      if (p.googleClientId.isEmpty) return;
+      await (_googleInit ??= GoogleSignIn.instance.initialize(
+        clientId: p.googleClientId,
+      ));
+      _events = GoogleSignIn.instance.authenticationEvents.listen((e) {
+        final token = e is GoogleSignInAuthenticationEventSignIn
+            ? e.user.authentication.idToken
+            : null;
+        if (token != null) _logIn(() => session.api.googleLogin(token));
+      });
+      if (mounted) setState(() => _googleReady = true);
     });
   }
 
-  Future<void> _verify() async {
+  Future<void> _logIn(Future<Session> Function() login) async {
     final session = AdminScope.of(context);
     setState(() => _busy = true);
     await runAction(context, () async {
-      final s = await session.api.verifyOtp(
-        _phone.text.trim(),
-        _code.text.trim(),
-      );
+      final s = await login();
       if (!s.user.isStaff) {
         session.api.client.token = null;
         throw Exception(
@@ -56,8 +73,15 @@ class _LoginPageState extends State<LoginPage> {
     if (mounted) setState(() => _busy = false);
   }
 
+  void _devLogin() {
+    final email = _email.text.trim();
+    if (email.isEmpty) return;
+    _logIn(() => AdminScope.of(context).api.devLogin(email));
+  }
+
   @override
   Widget build(BuildContext context) {
+    final p = _providers;
     return Scaffold(
       body: Center(
         child: SingleChildScrollView(
@@ -76,33 +100,29 @@ class _LoginPageState extends State<LoginPage> {
                       style: Theme.of(context).textTheme.headlineSmall,
                     ),
                     const SizedBox(height: 24),
-                    TextField(
-                      controller: _phone,
-                      decoration: const InputDecoration(
-                        labelText: 'Phone number',
-                        hintText: '+919800000000',
-                      ),
-                      keyboardType: TextInputType.phone,
-                      enabled: !_codeSent,
-                      onSubmitted: (_) => _requestCode(),
-                    ),
-                    if (_codeSent) ...[
-                      const SizedBox(height: 16),
+                    if (p == null || _busy)
+                      const Center(child: CircularProgressIndicator())
+                    else if (_googleReady)
+                      Center(child: googleWebButton())
+                    else if (!p.devLogin)
+                      const Text('Google login is not set up on this server.'),
+                    if (p != null && p.devLogin) ...[
+                      const SizedBox(height: 24),
                       TextField(
-                        controller: _code,
-                        decoration: const InputDecoration(labelText: 'Code'),
-                        keyboardType: TextInputType.number,
-                        autofocus: true,
-                        onSubmitted: (_) => _verify(),
+                        controller: _email,
+                        decoration: const InputDecoration(
+                          labelText: 'Email (dev login)',
+                          hintText: 'admin@bappaapp.local',
+                        ),
+                        keyboardType: TextInputType.emailAddress,
+                        onSubmitted: (_) => _devLogin(),
+                      ),
+                      const SizedBox(height: 16),
+                      FilledButton(
+                        onPressed: _busy ? null : _devLogin,
+                        child: const Text('Log in'),
                       ),
                     ],
-                    const SizedBox(height: 24),
-                    FilledButton(
-                      onPressed: _busy
-                          ? null
-                          : (_codeSent ? _verify : _requestCode),
-                      child: Text(_codeSent ? 'Log in' : 'Send code'),
-                    ),
                   ],
                 ),
               ),

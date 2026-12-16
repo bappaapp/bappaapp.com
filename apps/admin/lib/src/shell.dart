@@ -48,7 +48,7 @@ class _AdminShellState extends State<AdminShell> {
       appBar: AppBar(
         title: const Text('BappaApp Admin'),
         actions: [
-          Center(child: Text('${user.phone}  ·  ${user.roles.join(', ')}')),
+          Center(child: Text('${user.email}  ·  ${user.roles.join(', ')}')),
           IconButton(
             tooltip: 'Log out',
             icon: const Icon(Icons.logout),

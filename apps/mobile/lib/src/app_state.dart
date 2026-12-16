@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:math';
 
@@ -5,6 +6,7 @@ import 'package:bappa_core/bappa_core.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'auth/google_auth.dart';
 import 'env.dart';
 import 'ui/dates.dart';
 
@@ -140,6 +142,7 @@ class AppState extends ChangeNotifier {
 
   /// Logs out, for example when the server says the token has expired.
   Future<void> signOut() async {
+    unawaited(GoogleAuth.signOut());
     api.client.token = null;
     user = null;
     await prefs.remove('auth.token');

@@ -22,12 +22,12 @@ Needs Go 1.27+, Flutter 3.50+, Docker.
 ```sh
 make db-up          # Postgres on localhost:5434
 make api            # API on :8080; migrations and seed data apply on start
-make admin          # admin panel in Chrome; log in with +919800000000
+make admin          # admin panel in Chrome; log in as admin@bappaapp.local
 make mobile         # app on an emulator or device
 make mobile-web     # the same app in Chrome, on http://localhost:5300
 ```
 
-In dev (`APP_ENV=dev`) the OTP is logged and returned in the API response, so no SMS is needed. The admin panel fills it in for you. The phone in `BOOTSTRAP_ADMIN_PHONE` gets the admin role at startup.
+Login is with Google only. The backend checks the Google ID token against `GOOGLE_CLIENT_IDS` (see `backend/.env.example`). In dev (`APP_ENV=dev`) both apps also offer an email login that needs no Google setup. The email in `BOOTSTRAP_ADMIN_EMAIL` gets the admin role at startup.
 
 Apps read the API address from `--dart-define=API_BASE_URL=...`. Without it, the mobile app uses `http://10.0.2.2:8080` on the Android emulator and `http://localhost:8080` elsewhere. A physical phone needs your machine's LAN address. `make mobile-web API_BASE_URL=https://...` points the web app elsewhere.
 
@@ -98,13 +98,13 @@ Same setup as the zshala services, on the same Kubernetes node:
 - ArgoCD syncs [k8s/](k8s) into the `bappaapp` namespace: Postgres (its own volume), the API and the web app. The ingress serves the app at `bappaapp.com`, the API at `bappaapp.com/v1`, and redirects `www` to the bare domain. `admin.` and `api.bappaapp.com` belong to zshala and are left alone.
 - Secrets come from configs-prod (`bappaapp/prod.env`). The one-time setup is infra's `make deploy-bappaapp`, run from the home network or VPN.
 - Migrations run when the API starts, so a new release brings its data with it.
-- Login stays off in production until an SMS/WhatsApp OTP sender is added (`backend/cmd/api/main.go`). Until then, saving a biodata and the admin app don't work there; everything else does.
+- Google login works in production once `GOOGLE_CLIENT_IDS` is set in the backend's config secret. Until then, saving a biodata and the admin app don't work there; everything else does.
 
 ## API overview
 
 | Area | Public | Logged in / admin |
 | --- | --- | --- |
-| Auth | `POST /v1/auth/otp/request`, `/verify` | `GET /v1/me` |
+| Auth | `GET /v1/auth/providers`, `POST /v1/auth/google` (`/v1/auth/dev` in dev) | `GET /v1/me` |
 | i18n | `GET /v1/languages`, `GET /v1/i18n/{lang}` | `GET/PUT /admin/v1/languages`, `GET /admin/v1/i18n`, `PUT /admin/v1/i18n/{lang}/{key}` |
 | Config | `GET /v1/bootstrap`, `GET /v1/forms/{key}` | `/admin/v1/config/...` drafts, publish, unpublish, preview |
 | Content | `GET /v1/content`, `GET /v1/content/{slug}` | `GET/PUT /admin/v1/content/{slug}` |
@@ -116,4 +116,4 @@ Roles: `admin` (everything), `editor` (config, content, strings), `translator` (
 
 ## Not built yet
 
-Daily Panchang calculation (M2), saved and editable invitations, biodata payments, kundali chart and photo cropping, audio playback, SMS/WhatsApp OTP sender for production, Redis cache. See the module list in the requirements.
+Daily Panchang calculation (M2), saved and editable invitations, biodata payments, kundali chart and photo cropping, audio playback, Redis cache. See the module list in the requirements.

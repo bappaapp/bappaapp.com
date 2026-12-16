@@ -13,7 +13,8 @@ type Config struct {
 	DatabaseURL         string
 	TokenSecret         string
 	CORSOrigins         []string
-	BootstrapAdminPhone string // granted the admin role at startup, if set
+	BootstrapAdminEmail string   // granted the admin role at startup, if set
+	GoogleClientIDs     []string // OAuth client IDs whose Google ID tokens log in; the first is the web one
 }
 
 func (c Config) IsDev() bool { return c.Env == "dev" }
@@ -24,7 +25,12 @@ func Load() (Config, error) {
 		HTTPAddr:            get("HTTP_ADDR", ":8080"),
 		DatabaseURL:         get("DATABASE_URL", "postgres://bappa:bappa@localhost:5434/bappa?sslmode=disable"),
 		TokenSecret:         os.Getenv("TOKEN_SECRET"),
-		BootstrapAdminPhone: os.Getenv("BOOTSTRAP_ADMIN_PHONE"),
+		BootstrapAdminEmail: strings.ToLower(os.Getenv("BOOTSTRAP_ADMIN_EMAIL")),
+	}
+	for _, id := range strings.Split(os.Getenv("GOOGLE_CLIENT_IDS"), ",") {
+		if id = strings.TrimSpace(id); id != "" {
+			c.GoogleClientIDs = append(c.GoogleClientIDs, id)
+		}
 	}
 	for _, o := range strings.Split(get("CORS_ORIGINS", "*"), ",") {
 		if o = strings.TrimSpace(o); o != "" {

@@ -263,24 +263,24 @@ class ContentRecord {
 class User {
   const User({
     required this.id,
-    required this.phone,
+    this.email = '',
     this.name = '',
     this.roles = const [],
   });
 
   factory User.fromJson(Map<String, dynamic> j) => User(
     id: j['id'] as String,
-    phone: j['phone'] as String,
+    email: j['email'] as String? ?? '',
     name: j['name'] as String? ?? '',
     roles: (j['roles'] as List? ?? const []).cast<String>(),
   );
 
-  final String id, phone, name;
+  final String id, email, name;
   final List<String> roles;
 
   Map<String, dynamic> toJson() => {
     'id': id,
-    'phone': phone,
+    'email': email,
     'name': name,
     'roles': roles,
   };
@@ -290,6 +290,18 @@ class User {
   /// Whether this user may use the admin panel at all.
   bool get isStaff =>
       const ['admin', 'editor', 'translator'].any(roles.contains);
+}
+
+class AuthProviders {
+  const AuthProviders({this.googleClientId = '', this.devLogin = false});
+
+  factory AuthProviders.fromJson(Map<String, dynamic> j) => AuthProviders(
+    googleClientId: j['google_client_id'] as String? ?? '',
+    devLogin: j['dev_login'] as bool? ?? false,
+  );
+
+  final String googleClientId;
+  final bool devLogin;
 }
 
 class Session {

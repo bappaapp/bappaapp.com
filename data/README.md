@@ -75,11 +75,11 @@ They use the local API (`make api`) unless `API=` says otherwise.
 
 ### Production
 
-Production has no SMS login yet, so get a token on the server. It is valid
-for 7 days, and the account gets the admin role:
+Get a token on the server. It is valid for 7 days, and the account with
+that email gets the admin role (the same account you log in to with Google):
 
 ```
-export BAPPA_TOKEN=$(make -s prod-token SSH=<user>@<server> PHONE=+910000000000)
+export BAPPA_TOKEN=$(make -s prod-token SSH=<user>@<server> EMAIL=<your gmail>)
 make data-check API=https://bappaapp.com
 make data-push API=https://bappaapp.com
 ```
