@@ -76,8 +76,6 @@ class _Header extends StatelessWidget {
       padding: EdgeInsets.fromLTRB(20, top + 12, 12, 4),
       child: Row(
         children: [
-          const BrandMark(size: 44),
-          const SizedBox(width: 12),
           Expanded(
             child: Text(
               app.t('app.name'),
