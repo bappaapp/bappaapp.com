@@ -3,7 +3,6 @@ import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
 import '../darshan/darshan_art.dart';
-import '../darshan/darshan_screen.dart';
 import '../ui/theme.dart';
 import 'sant_portrait.dart';
 import 'stories_row.dart';
@@ -103,14 +102,6 @@ class _StoryViewerState extends State<StoryViewer>
     if (mounted && !_progress.isAnimating) _progress.forward();
   }
 
-  Future<void> _openDarshan(Darshan d) async {
-    _pause();
-    await Navigator.of(
-      context,
-    ).push(MaterialPageRoute<void>(builder: (_) => DarshanScreen(darshan: d)));
-    _resume();
-  }
-
   @override
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
@@ -155,11 +146,7 @@ class _StoryViewerState extends State<StoryViewer>
                         duration: const Duration(milliseconds: 250),
                         child: KeyedSubtree(
                           key: ValueKey(_index),
-                          child: _Content(
-                            story: story,
-                            app: app,
-                            onOpenDarshan: _openDarshan,
-                          ),
+                          child: _Content(story: story, app: app),
                         ),
                       ),
                     ),
@@ -278,15 +265,10 @@ class _Header extends StatelessWidget {
 }
 
 class _Content extends StatelessWidget {
-  const _Content({
-    required this.story,
-    required this.app,
-    required this.onOpenDarshan,
-  });
+  const _Content({required this.story, required this.app});
 
   final DayStory story;
   final AppState app;
-  final ValueChanged<Darshan> onOpenDarshan;
 
   static const _white = TextStyle(color: Colors.white);
 
@@ -354,17 +336,6 @@ class _Content extends StatelessWidget {
           height: 1.5,
           color: Colors.white.withValues(alpha: 0.85),
         ),
-      ),
-      const SizedBox(height: 24),
-      FilledButton.icon(
-        key: const Key('story-open-darshan'),
-        onPressed: () => onOpenDarshan(d),
-        style: FilledButton.styleFrom(
-          backgroundColor: deity.accent,
-          foregroundColor: deity.background,
-        ),
-        icon: const Icon(Icons.temple_hindu_rounded),
-        label: Text(app.t('stories.open_darshan')),
       ),
     ]);
   }

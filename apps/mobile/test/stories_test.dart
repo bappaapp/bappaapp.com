@@ -3,7 +3,6 @@ import 'dart:convert';
 import 'package:bappa_core/bappa_core.dart';
 import 'package:bappa_mobile/src/app.dart';
 import 'package:bappa_mobile/src/app_state.dart';
-import 'package:bappa_mobile/src/darshan/darshan_screen.dart';
 import 'package:bappa_mobile/src/stories/sant_portrait.dart';
 import 'package:bappa_mobile/src/stories/story_viewer.dart';
 import 'package:bappa_mobile/src/ui/dates.dart';
@@ -20,7 +19,6 @@ const _strings = {
   'stories.suvichar': 'सुविचार',
   'stories.motivation': 'प्रेरणा',
   'stories.meaning': 'अर्थ',
-  'stories.open_darshan': 'दर्शन पहा',
   'sant.tukaram': 'संत तुकाराम',
 };
 
@@ -161,20 +159,14 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('the darshan story opens the darshan page; close shuts it', (
+  testWidgets('the darshan story shows the deity; close shuts it', (
     tester,
   ) async {
     await _start(tester);
     await tester.tap(find.byKey(const Key('story-darshan')));
     await _settle(tester);
     expect(find.text('ॐ गं गणपतये नमः'), findsOneWidget);
-
-    await tester.tap(find.byKey(const Key('story-open-darshan')));
-    await _settle(tester);
-    expect(find.byType(DarshanScreen), findsOneWidget);
-    await tester.pageBack();
-    await _settle(tester);
-    expect(find.byType(StoryViewer), findsOneWidget);
+    expect(find.byKey(const Key('story-open-darshan')), findsNothing);
 
     await tester.tap(find.byKey(const Key('story-close')));
     await tester.pumpAndSettle();

@@ -3,8 +3,7 @@ import 'dart:convert';
 import 'package:bappa_core/bappa_core.dart';
 import 'package:bappa_mobile/src/app.dart';
 import 'package:bappa_mobile/src/app_state.dart';
-import 'package:bappa_mobile/src/darshan/darshan_art.dart';
-import 'package:bappa_mobile/src/darshan/darshan_screen.dart';
+import 'package:bappa_mobile/src/stories/story_viewer.dart';
 import 'package:bappa_mobile/src/ui/dates.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
@@ -105,7 +104,7 @@ Future<AppState> _start(
 void main() {
   final today = isoDate(DateTime.now());
 
-  testWidgets('home shows today\'s deity and opens the darshan page', (
+  testWidgets('today\'s darshan is fetched, cached and leads the stories', (
     tester,
   ) async {
     final calls = <Uri>[];
@@ -116,40 +115,27 @@ void main() {
     );
     expect(calls, isNotEmpty);
     expect(calls.first.queryParameters['date'], today);
-    expect(find.text('गणपती'), findsOneWidget);
-    expect(find.text('ॐ गं गणपतये नमः'), findsOneWidget);
-    expect(
-      find.text('अंगारकी चतुर्थी'),
-      findsOneWidget,
-      reason: 'festival chip',
-    );
+    expect(find.byKey(const Key('story-darshan')), findsOneWidget);
     expect(
       jsonDecode(state.prefs.getString('darshan')!)['date'],
       today,
       reason: 'cached for offline use',
     );
 
-    await tester.tap(find.text('गणपती'));
-    await tester.pumpAndSettle();
-    expect(find.byType(DarshanScreen), findsOneWidget);
-    expect(find.byKey(const Key('darshan-mantra')), findsOneWidget);
+    await tester.tap(find.byKey(const Key('story-darshan')));
+    for (var i = 0; i < 10; i++) {
+      await tester.pump(const Duration(milliseconds: 50));
+    }
+    expect(find.byType(StoryViewer), findsOneWidget);
+    expect(find.text('गणपती'), findsOneWidget);
+    expect(find.text('ॐ गं गणपतये नमः'), findsOneWidget);
+    expect(find.text('अंगारकी चतुर्थी'), findsOneWidget, reason: 'festival');
     expect(
       find.text('सर्व विघ्ने दूर करणाऱ्या गणपतीला नमस्कार.'),
       findsOneWidget,
     );
-    expect(find.byKey(const Key('darshan-aarti')), findsOneWidget);
-
-    await tester.tap(find.byKey(const Key('darshan-share')));
+    await tester.tap(find.byKey(const Key('story-close')));
     await tester.pumpAndSettle();
-    expect(find.byKey(const Key('darshan-share-now')), findsOneWidget);
-    expect(find.byType(DarshanStatusCard), findsOneWidget);
-    expect(
-      find.descendant(
-        of: find.byType(DarshanStatusCard),
-        matching: find.text('बाप्पा ॲपवर बनवले'),
-      ),
-      findsOneWidget,
-    );
     expect(tester.takeException(), isNull);
   });
 
@@ -157,11 +143,10 @@ void main() {
     tester,
   ) async {
     await _start(tester, prefs: {'darshan': jsonEncode(_darshanJson(today))});
-    expect(find.text('गणपती'), findsOneWidget);
-    expect(find.byKey(const ValueKey('darshan-loading')), findsNothing);
+    expect(find.byKey(const Key('story-darshan')), findsOneWidget);
   });
 
-  testWidgets('a stale cache is ignored and the title placeholder shows', (
+  testWidgets('a stale cache is ignored, and offline retries are throttled', (
     tester,
   ) async {
     final calls = <Uri>[];
@@ -170,38 +155,11 @@ void main() {
       prefs: {'darshan': jsonEncode(_darshanJson('2020-01-07'))},
       calls: calls,
     );
-    expect(find.text('गणपती'), findsNothing);
-    expect(find.byKey(const ValueKey('darshan-loading')), findsOneWidget);
-    expect(find.text('आजचे दर्शन'), findsOneWidget);
+    expect(find.byKey(const Key('story-darshan')), findsNothing);
 
     final before = calls.length;
     await tester.pump(const Duration(seconds: 1));
     await tester.pumpAndSettle();
     expect(calls.length, before, reason: 'offline retries are throttled');
-  });
-
-  testWidgets('a deity without an aarti hides the aarti button', (
-    tester,
-  ) async {
-    final json = _darshanJson(today);
-    (json['deity']! as Map<String, Object?>).remove('aarti');
-    tester.view.physicalSize = const Size(1080, 2400);
-    tester.view.devicePixelRatio = 2.5;
-    addTearDown(tester.view.reset);
-    SharedPreferences.setMockInitialValues({});
-    await tester.pumpWidget(
-      AppScope(
-        state: AppState(
-          api: BappaApi(ApiClient(baseUrl: 'http://test')),
-          prefs: await SharedPreferences.getInstance(),
-        ),
-        child: MaterialApp(
-          home: DarshanScreen(darshan: Darshan.fromJson(json)),
-        ),
-      ),
-    );
-    await tester.pumpAndSettle();
-    expect(find.byKey(const Key('darshan-share')), findsOneWidget);
-    expect(find.byKey(const Key('darshan-aarti')), findsNothing);
   });
 }
