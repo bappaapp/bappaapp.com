@@ -38,7 +38,7 @@ On the web the app keeps to phone width on wide screens, and biodata sharing dow
 ```sh
 make test       # Go unit tests, Dart and widget tests
 make analyze    # go vet, dart/flutter analyze
-make smoke      # with the API running: 50 end-to-end checks + live client tests
+make smoke      # with the API running: 52 end-to-end checks + live client tests
 ```
 
 ## How config drives the app

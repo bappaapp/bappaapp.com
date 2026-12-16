@@ -36,6 +36,10 @@ check "darshan on a monday is shiv" "shiv,mon,ॐ नमः शिवाय" \
   "$(curl -s "$API/v1/darshan?date=2026-12-14&region=MH" | jq -r '[.deity.key, .weekday, .deity.mantra] | join(",")')"
 check "darshan on a tuesday is ganpati, with aarti" "ganesh,sukhkarta-dukhharta" \
   "$(curl -s "$API/v1/darshan?date=2026-12-15" | jq -r '[.deity.key, .deity.aarti] | join(",")')"
+check "a festival takes over the weekday" "datta,datta_jayanti" \
+  "$(curl -s "$API/v1/darshan?date=2026-12-23" | jq -r '[.deity.key, .festival] | join(",")')"
+check "an aarti in review is not linked" "devi," \
+  "$(curl -s "$API/v1/darshan?date=2027-10-03" | jq -r '[.deity.key, (.deity.aarti // "")] | join(",")')"
 check "darshan for today" true "$(curl -s "$API/v1/darshan" | jq '.date | test("^[0-9]{4}-[0-9]{2}-[0-9]{2}$")')"
 check "darshan rejects a bad date" 400 "$(status "$API/v1/darshan?date=14-12-2026")"
 check "darshan meaning in marathi" "सर्व विघ्ने दूर करणाऱ्या गणपतीला नमस्कार." "$(jq -r '.strings["darshan.meaning.ganesh"]' <<<"$bundle")"

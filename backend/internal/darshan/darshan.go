@@ -77,6 +77,14 @@ func (h *Handler) today(w http.ResponseWriter, r *http.Request) error {
 		return err
 	}
 	deity, festival := cat.Pick(date, festivals)
+	if deity.Aarti != "" {
+		// Link only an aarti people can open: one still in review stays hidden.
+		if ok, err := h.published(r.Context(), deity.Aarti); err != nil {
+			return err
+		} else if !ok {
+			deity.Aarti = ""
+		}
+	}
 	w.Header().Set("Cache-Control", "public, max-age=300")
 	return httpx.WriteJSON(w, http.StatusOK, Today{
 		Date:     date.Format(dateLayout),
@@ -105,4 +113,12 @@ func (h *Handler) festivals(ctx context.Context, date time.Time, region string) 
 		out = append(out, k)
 	}
 	return out, rows.Err()
+}
+
+// published reports whether the content item slug is live.
+func (h *Handler) published(ctx context.Context, slug string) (bool, error) {
+	var ok bool
+	err := h.db.QueryRow(ctx, `SELECT EXISTS (SELECT 1 FROM content_items
+		WHERE slug = $1 AND status = 'published')`, slug).Scan(&ok)
+	return ok, err
 }
