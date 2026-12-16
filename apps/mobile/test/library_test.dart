@@ -190,6 +190,19 @@ void main() {
     expect(find.byKey(const Key('content-note')), findsNothing);
   });
 
+  testWidgets('a flat shelf opens straight on every item', (tester) async {
+    final aarti = _shelves[0];
+    aarti['flat'] = true;
+    addTearDown(() => aarti.remove('flat'));
+    await _openLibrary(tester);
+    await tester.tap(find.byKey(const Key('shelf-aarti')));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('category-all')), findsNothing);
+    expect(find.byKey(const Key('item-sukhkarta')), findsOneWidget);
+    expect(find.byKey(const Key('item-lavthavati')), findsOneWidget);
+    expect(find.text('गणपती'), findsOneWidget, reason: 'deity under title');
+  });
+
   testWidgets('"All" lists every category', (tester) async {
     await _openLibrary(tester);
     await tester.tap(find.byKey(const Key('shelf-aarti')));

@@ -55,7 +55,7 @@ void openShelf(BuildContext context, LibraryShelf shelf) {
   final filled = shelf.filled;
   Navigator.of(context).push(
     MaterialPageRoute(
-      builder: (_) => filled.length > 1
+      builder: (_) => filled.length > 1 && !shelf.flat
           ? ShelfScreen(shelf: shelf)
           : ShelfItemsScreen(shelf: shelf),
     ),

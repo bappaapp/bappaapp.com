@@ -8,6 +8,7 @@
       "desc_key": "library.aarti.desc",
       "gradient": "sunrise",
       "name_key": "library.aarti",
+      "flat": true,
       "categories": [
         {
           "key": "ganesh",

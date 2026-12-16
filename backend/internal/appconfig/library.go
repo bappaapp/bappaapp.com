@@ -30,7 +30,10 @@ type LibraryShelf struct {
 	// book) or "prose" (left-aligned paragraphs).
 	Layout string `json:"layout,omitempty"`
 	// NoteKey, if set, is shown above every item, e.g. a health disclaimer.
-	NoteKey    string            `json:"note_key,omitempty"`
+	NoteKey string `json:"note_key,omitempty"`
+	// Flat shelves open straight on all their items, each labelled with its
+	// category, e.g. aartis, where every deity has one.
+	Flat       bool              `json:"flat,omitempty"`
 	Categories []LibraryCategory `json:"categories,omitempty"`
 }
 

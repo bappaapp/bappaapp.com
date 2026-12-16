@@ -11,6 +11,7 @@ class LibraryShelf {
     this.gradient = 'sunrise',
     this.layout = 'verse',
     this.noteKey = '',
+    this.flat = false,
     this.count = 0,
     this.categories = const [],
   });
@@ -27,6 +28,7 @@ class LibraryShelf {
         ? j['layout'] as String
         : 'verse',
     noteKey: j['note_key'] as String? ?? '',
+    flat: j['flat'] as bool? ?? false,
     count: j['count'] as int? ?? 0,
     categories: [
       for (final c in j['categories'] as List? ?? const [])
@@ -36,6 +38,9 @@ class LibraryShelf {
 
   final String key, type, nameKey, descKey, icon, glyph, gradient, layout;
   final String noteKey;
+
+  /// Opens straight on all items, each labelled with its category.
+  final bool flat;
 
   /// Published items on the shelf.
   final int count;
