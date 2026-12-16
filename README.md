@@ -38,7 +38,7 @@ On the web the app keeps to phone width on wide screens, and biodata sharing dow
 ```sh
 make test       # Go unit tests, Dart and widget tests
 make analyze    # go vet, dart/flutter analyze
-make smoke      # with the API running: 45 end-to-end checks + live client tests
+make smoke      # with the API running: 50 end-to-end checks + live client tests
 ```
 
 ## How config drives the app
@@ -65,10 +65,17 @@ Everything an admin changes is written to `audit_log` (`GET /admin/v1/audit`).
 - **No login, no upload**: cards are drawn on the phone ([apps/mobile/lib/src/cards](apps/mobile/lib/src/cards)) and shared as PNG, or PDF for invitations. A photo for the `photo` layout stays in memory and leaves the phone only inside the shared card. Names and venue are remembered on the device for the next card.
 - Motifs are painted in code, so there are no image assets to license.
 
+## Daily darshan
+
+- **Config**: `master.darshan` lists the deities. Each one has a name string, a mantra, a meaning string, a symbol (श्री, ॐ, हरि, राम), its own colours and optionally an aarti slug and an `image_url`. The same config maps each weekday to a deity (Mon Shiv, Tue Ganesh, Wed Vitthal, Thu Datta, Fri Devi, Sat Hanuman, Sun Surya) and maps festival keys to deities.
+- **Rule**: `GET /v1/darshan?date=&region=&lang=` returns the deity for the date (default: today in IST). If a mapped festival falls on that date in `festival_dates`, for the region or `ALL`, it wins over the weekday. Festival dates are entered by admins, so overrides only work once those dates are added.
+- **App**: the home card shows the deity, the mantra and any festival. It opens a page with the mantra, its meaning and a link to the aarti, and a **Share on status** button draws a 9:16 card on the phone. The day's darshan is cached on the device, so it still shows offline.
+- **Art**: deities are drawn in code (a halo, a mandala and the symbol) until licensed photos exist. Setting a deity's `image_url` (https) shows the photo instead, with no app release.
+
 ## App design
 
 The look is built on the logo ([logo.png](logo.png)) and its orange, `#FF5722`. It lives in [apps/mobile/lib/src/ui](apps/mobile/lib/src/ui):
-- `theme.dart` holds the palette: the logo orange with gold as its one accent, warm whites by day and warm charcoal by night. It also holds the gradients and component styles.
+- `theme.dart` holds the palette: the logo orange with gold as its one accent, on warm sand backgrounds (one theme, no dark mode). It also holds the gradients and component styles.
 - `widgets.dart` holds the shared pieces: `BrandMark` (the logo on a white tile), the mandala motif, gradient panels and headers, the entrance animation and the 108-bead mala ring.
 
 Screens use these rather than their own colours.

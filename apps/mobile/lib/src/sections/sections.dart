@@ -1,6 +1,7 @@
 import 'package:bappa_core/bappa_core.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../darshan/darshan_screen.dart';
 import '../app_state.dart';
 import '../biodata/biodata_list_screen.dart';
 import '../cards/card_occasions_screen.dart';
@@ -18,6 +19,7 @@ typedef SectionBuilder = Widget Function(
 /// type missing here is skipped, so the server can add new types safely.
 final Map<String, SectionBuilder> sectionBuilders = {
   'banner': (_, c) => BannerSection(config: c),
+  'darshan': (_, c) => DarshanSection(config: c),
   'aarti_of_day': (_, c) => AartiOfDaySection(config: c),
   'create_shortcuts': (_, c) => CreateShortcutsSection(config: c),
   'jap_card': (_, c) => JapCardSection(config: c),

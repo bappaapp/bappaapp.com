@@ -23,7 +23,7 @@ check "bundle etag 304" 304 "$(status -H "If-None-Match: $etag" "$API/v1/i18n/mr
 check "unknown language 404" 404 "$(status "$API/v1/i18n/xx")"
 
 boot=$(curl -s "$API/v1/bootstrap?lang=mr&region=MH&app_version=1.0.0")
-check "bootstrap sections" "banner,aarti_of_day,create_shortcuts,jap_card,mandal_feed" \
+check "bootstrap sections" "darshan,aarti_of_day,create_shortcuts,jap_card,mandal_feed" \
   "$(jq -r '[.home.sections[].type] | join(",")' <<<"$boot")"
 check "bootstrap flag" true "$(jq -r .flags.mandal <<<"$boot")"
 check "bootstrap deities" 5 "$(jq -r '.master.deities.items | length' <<<"$boot")"
@@ -32,6 +32,13 @@ check "card occasions" "6,4" \
   "$(jq -r '[(.master.cards.occasions | map(select(.kind=="greeting")) | length), (.master.cards.occasions | map(select(.kind=="invite")) | length)] | join(",")' <<<"$boot")"
 check "card designs, modern first" "13,aurora" \
   "$(jq -r '[(.master.cards.designs | length), .master.cards.designs[0].layout] | join(",")' <<<"$boot")"
+check "darshan on a monday is shiv" "shiv,mon,ॐ नमः शिवाय" \
+  "$(curl -s "$API/v1/darshan?date=2026-12-14&region=MH" | jq -r '[.deity.key, .weekday, .deity.mantra] | join(",")')"
+check "darshan on a tuesday is ganpati, with aarti" "ganesh,sukhkarta-dukhharta" \
+  "$(curl -s "$API/v1/darshan?date=2026-12-15" | jq -r '[.deity.key, .deity.aarti] | join(",")')"
+check "darshan for today" true "$(curl -s "$API/v1/darshan" | jq '.date | test("^[0-9]{4}-[0-9]{2}-[0-9]{2}$")')"
+check "darshan rejects a bad date" 400 "$(status "$API/v1/darshan?date=14-12-2026")"
+check "darshan meaning in marathi" "सर्व विघ्ने दूर करणाऱ्या गणपतीला नमस्कार." "$(jq -r '.strings["darshan.meaning.ganesh"]' <<<"$bundle")"
 check "card invite form" "host_names" "$(curl -s "$API/v1/forms/card_invite" | jq -r '.schema.fields[0].id')"
 check "card title in marathi" "दिवाळीच्या हार्दिक शुभेच्छा" "$(jq -r '.strings["card.title.diwali"]' <<<"$bundle")"
 
@@ -53,13 +60,14 @@ check "normal user is not admin" 403 "$(status -H "Authorization: Bearer $USER" 
 
 # Config: new home layout draft, publish, check app sees it, roll back.
 A=(-H "Authorization: Bearer $ADMIN" -H 'Content-Type: application/json')
+live=$(curl -s "${A[@]}" "$API/admin/v1/config/home_layout/default" | jq -r '.versions[] | select(.status=="published") | .version')
 v=$(curl -s "${A[@]}" -X POST "$API/admin/v1/config/home_layout/default" \
   -d '{"scope":{},"body":{"sections":[{"id":"welcome","type":"banner","props":{"title_key":"home.title"}}]}}' | jq -r .version)
 check "draft not live yet" 5 "$(curl -s "$API/v1/bootstrap?lang=mr" | jq '.home.sections | length')"
 curl -s "${A[@]}" -X POST "$API/admin/v1/config/home_layout/default/versions/$v/publish" >/dev/null
 check "published layout live" 1 "$(curl -s "$API/v1/bootstrap?lang=mr" | jq '.home.sections | length')"
-curl -s "${A[@]}" -X POST "$API/admin/v1/config/home_layout/default/versions/1/publish" >/dev/null
-check "rollback to v1" 5 "$(curl -s "$API/v1/bootstrap?lang=mr" | jq '.home.sections | length')"
+curl -s "${A[@]}" -X POST "$API/admin/v1/config/home_layout/default/versions/$live/publish" >/dev/null
+check "rollback to the live layout" 5 "$(curl -s "$API/v1/bootstrap?lang=mr" | jq '.home.sections | length')"
 check "invalid flags rejected" 422 "$(status "${A[@]}" -X POST "$API/admin/v1/config/feature_flags/default" \
   -d '{"scope":{},"body":{"flags":{"x":{"enabled":true,"rollout_percent":500}}}}')"
 

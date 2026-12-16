@@ -17,6 +17,7 @@ import (
 	"bappaapp.com/backend/internal/biodata"
 	"bappaapp.com/backend/internal/community"
 	"bappaapp.com/backend/internal/content"
+	"bappaapp.com/backend/internal/darshan"
 	"bappaapp.com/backend/internal/i18n"
 	"bappaapp.com/backend/internal/panchang"
 	"bappaapp.com/backend/internal/platform/config"
@@ -88,6 +89,7 @@ func run() error {
 	biodata.NewHandler(biodata.NewStore(db), configStore, i18nStore).Register(mux)
 	content.NewHandler(content.NewStore(db)).Register(mux)
 	panchang.NewHandler(db).Register(mux)
+	darshan.NewHandler(db, configStore).Register(mux)
 	community.NewHandler(community.NewStore(db)).Register(mux)
 	mux.Handle("GET /admin/v1/audit", auth.RequireRole(func(w http.ResponseWriter, r *http.Request, _ auth.Claims) error {
 		return audit.ListHandler(db)(w, r)

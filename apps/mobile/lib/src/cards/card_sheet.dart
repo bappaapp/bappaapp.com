@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../ui/theme.dart';
 import 'card_art.dart';
+import '../ui/dates.dart';
 import 'card_modern.dart';
 
 /// Where a card will be posted. Sizes are logical; cards are captured at 2×.
@@ -84,11 +85,7 @@ class CardSheet extends StatelessWidget {
     if (iso.isEmpty) return '';
     final d = DateTime.tryParse(iso);
     if (d == null) return iso;
-    if (!strings.has('month.1') || !strings.has('weekday.1')) {
-      return FormFieldDef.formatDate(d);
-    }
-    return '${strings.t('weekday.${d.weekday}')}, ${d.day} '
-        '${strings.t('month.${d.month}')} ${d.year}';
+    return longDate(strings, d);
   }
 
   /// The centre motif for this occasion; [onDark] picks colours that show on

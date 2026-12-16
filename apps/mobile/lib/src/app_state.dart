@@ -6,6 +6,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'env.dart';
+import 'ui/dates.dart';
 
 /// App-wide state: chosen language, UI strings and the server config.
 ///
@@ -43,6 +44,52 @@ class AppState extends ChangeNotifier {
   String t(String key, {Map<String, Object?> vars = const {}, int? count}) =>
       strings.t(key, vars: vars, count: count);
 
+  /// Today's darshan, for the phone's own date. Cached so the home screen
+  /// shows it at once and offline.
+  Darshan? darshan;
+  bool _darshanLoading = false;
+
+  String get _today => isoDate(DateTime.now());
+
+  void _loadCachedDarshan() {
+    final raw = prefs.getString('darshan');
+    if (raw == null) return;
+    try {
+      final d = Darshan.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+      if (d.date == _today) darshan = d;
+    } catch (_) {}
+  }
+
+  /// Fetches today's darshan; quietly keeps the cached one on failure.
+  Future<void> loadDarshan() async {
+    if (_darshanLoading) return;
+    _darshanLoading = true;
+    try {
+      final d = await api.darshan(date: _today, region: region, lang: lang);
+      darshan = d;
+      await prefs.setString('darshan', jsonEncode(d.toJson()));
+      notifyListeners();
+    } catch (_) {
+    } finally {
+      _darshanLoading = false;
+    }
+  }
+
+  /// Loads a new darshan when the day has turned over since the last one.
+  /// Retries at most once a minute so an offline home screen stays quiet.
+  void ensureDarshanFresh() {
+    if (darshan?.date == _today) return;
+    final now = DateTime.now();
+    final last = _darshanTriedAt;
+    if (last != null && now.difference(last) < const Duration(minutes: 1)) {
+      return;
+    }
+    _darshanTriedAt = now;
+    loadDarshan();
+  }
+
+  DateTime? _darshanTriedAt;
+
   Future<void> init() async {
     var deviceId = prefs.getString('device_id');
     if (deviceId == null) {
@@ -62,6 +109,7 @@ class AppState extends ChangeNotifier {
       user = User.fromJson(jsonDecode(savedUser) as Map<String, dynamic>);
     }
 
+    _loadCachedDarshan();
     lang = prefs.getString('lang');
     if (lang != null) {
       _loadCached(lang!);
@@ -146,6 +194,7 @@ class AppState extends ChangeNotifier {
   Future<void> refresh() async {
     final code = lang;
     if (code == null) return;
+    final darshanDone = loadDarshan();
     try {
       final hasCache = prefs.containsKey('strings.$code');
       final res = await api.strings(
@@ -169,6 +218,7 @@ class AppState extends ChangeNotifier {
     } catch (e) {
       error = e;
     }
+    await darshanDone;
     notifyListeners();
   }
 

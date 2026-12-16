@@ -38,6 +38,14 @@ void main() {
       expect(b.deities.map((d) => d.key), contains('ganesh'));
     });
 
+    test('darshan by weekday, and for today', () async {
+      final monday = await api.darshan(date: '2026-12-14', region: 'MH');
+      expect(monday.deity.key, 'shiv');
+      expect(monday.weekday, 'mon');
+      final today = await api.darshan(region: 'MH');
+      expect(today.deity.mantra, isNotEmpty);
+    });
+
     test('content', () async {
       final list = await api.contentList(lang: 'en', type: 'aarti');
       final item = await api.content(list.first.slug, lang: 'en');

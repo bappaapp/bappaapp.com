@@ -2,6 +2,7 @@ import 'dart:typed_data';
 
 import 'api_client.dart';
 import 'biodata.dart';
+import 'darshan.dart';
 import 'models.dart';
 import 'strings.dart';
 
@@ -51,6 +52,16 @@ class BappaApi {
       query: {'lang': lang, 'region': region, 'app_version': appVersion},
     ),
   );
+
+  /// The darshan for [date] (YYYY-MM-DD, the phone's own day), or today in
+  /// India when null.
+  Future<Darshan> darshan({String? date, String? region, String? lang}) async =>
+      Darshan.fromJson(
+        await client.get(
+          '/v1/darshan',
+          query: {'date': date, 'region': region, 'lang': lang},
+        ),
+      );
 
   Future<List<ContentSummary>> contentList({
     String? type,
