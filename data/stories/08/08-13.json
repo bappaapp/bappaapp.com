@@ -1,0 +1,62 @@
+{
+  "day": "08-13",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1795,
+      "title": {
+        "mr": "अहिल्याबाई होळकर स्मृतिदिन",
+        "hi": "अहिल्याबाई होलकर पुण्यतिथि",
+        "en": "Ahilyabai Holkar remembered"
+      },
+      "text": {
+        "mr": "मालव्याच्या राज्यकर्त्या पुण्यश्लोक अहिल्याबाई होळकर यांचे १३ ऑगस्ट १७९५ रोजी महेश्वर येथे निधन झाले. न्यायी राज्यकारभारासोबत त्यांनी काशी विश्वनाथ, सोमनाथ, घृष्णेश्वरसह देशभरातील अनेक मंदिरे, घाट, धर्मशाळा आणि विहिरी बांधल्या किंवा जीर्णोद्धार केला.",
+        "hi": "मालवा की शासिका पुण्यश्लोक अहिल्याबाई होलकर का 13 अगस्त 1795 को महेश्वर में निधन हुआ। न्यायपूर्ण शासन के साथ उन्होंने काशी विश्वनाथ, सोमनाथ, घृष्णेश्वर सहित देश भर में अनेक मंदिर, घाट, धर्मशालाएँ और कुएँ बनवाए या उनका जीर्णोद्धार किया।",
+        "en": "Punyashlok Ahilyabai Holkar, ruler of Malwa, died at Maheshwar on 13 August 1795. Alongside just governance she built or restored temples, ghats, rest houses and wells across India, including Kashi Vishwanath, Somnath and Grishneshwar."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "घृष्णेची भक्ती",
+        "hi": "घुश्मा की भक्ति",
+        "en": "Ghushma's devotion"
+      },
+      "image": "https://bappaapp.com/art/shiva-standing-trishul.webp",
+      "text": {
+        "mr": "वेरूळजवळ घृष्णा नावाची शिवभक्त स्त्री रोज शंभर शिवलिंगे बनवून पूजा करून ती तलावात विसर्जित करायची. मत्सरी नातलगाने तिच्या मुलाचा जीव घेतला. घृष्णा हादरली, पण तिने पूजा थांबवली नाही. रोजच्याप्रमाणे लिंगे विसर्जित करायला ती तलावावर गेली, आणि तिचा मुलगा जिवंत होऊन बाहेर आला. शिव प्रकट झाले आणि तिच्या विनंतीवरून तिथे घृष्णेश्वर ज्योतिर्लिंग म्हणून राहिले. ज्या श्रद्धेने ती पूजा करत होती, त्याच श्रद्धेने अहिल्याबाईंनी ते मंदिर पुन्हा उभे केले.",
+        "hi": "एलोरा के पास घुश्मा नाम की शिवभक्त स्त्री रोज़ सौ शिवलिंग बनाकर पूजा करती और उन्हें तालाब में विसर्जित करती। ईर्ष्यालु रिश्तेदार ने उसके बेटे की जान ले ली। घुश्मा काँप उठी, पर उसने पूजा नहीं रोकी। रोज़ की तरह लिंग विसर्जित करने तालाब पर गई, और उसका बेटा जीवित होकर बाहर आया। शिव प्रकट हुए और उसकी विनती पर वहाँ घृष्णेश्वर ज्योतिर्लिंग के रूप में रहे। जिस श्रद्धा से वह पूजा करती थी, उसी श्रद्धा से अहिल्याबाई ने वह मंदिर फिर खड़ा किया।",
+        "en": "Near Ellora lived Ghushma, a devotee of Shiva who each day shaped a hundred lingas, worshipped them and immersed them in a lake. A jealous relative killed her son. Shaken, she still did not stop her worship, and when she went to the lake as usual, her son came out alive. Shiva appeared and, at her prayer, remained there as the Grishneshwar Jyotirlinga. With the same faith, Ahilyabai later rebuilt that temple."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सत्ता सेवेसाठी वापरली तर इतिहास तिला 'पुण्यश्लोक' म्हणतो.",
+        "hi": "सत्ता सेवा के लिए हो तो इतिहास उसे 'पुण्यश्लोक' कहता है।",
+        "en": "Power used for service is what history calls blessed."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्या गावातील किंवा शहरातील एखाद्या जुन्या वारशाची माहिती घ्या.",
+        "hi": "आज अपने गाँव या शहर की किसी पुरानी धरोहर के बारे में जानिए।",
+        "en": "Today, learn about an old heritage site in your town or village."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "पैल तो गे काऊ कोकताहे ।\nशकुन गे माये सांगताहे ॥"
+      },
+      "meaning": {
+        "mr": "तो पाहा कावळा ओरडतो आहे; जणू शुभशकुन सांगतो आहे की प्रिय विठ्ठल लवकरच भेटणार.",
+        "hi": "देखो, वह कौआ बोल रहा है; मानो शुभ शकुन दे रहा है कि प्रिय विट्ठल जल्द मिलेंगे।",
+        "en": "Look, the crow is calling over there; it brings the good omen that the beloved Lord is coming."
+      }
+    }
+  ]
+}

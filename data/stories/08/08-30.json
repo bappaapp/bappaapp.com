@@ -1,0 +1,61 @@
+{
+  "day": "08-30",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "लघुउद्योग दिन",
+        "hi": "लघु उद्योग दिवस",
+        "en": "Small Industry Day"
+      },
+      "text": {
+        "mr": "दरवर्षी ३० ऑगस्ट हा लघुउद्योग दिन म्हणून पाळला जातो. देशातील कोट्यवधी लोकांना रोजगार देणारे छोटे उद्योग, कुटीर उद्योग आणि बचत गट हे अर्थव्यवस्थेचा कणा आहेत. स्थानिक उत्पादन खरेदी केले की ही चाके फिरत राहतात.",
+        "hi": "हर वर्ष 30 अगस्त को लघु उद्योग दिवस मनाया जाता है। देश के करोड़ों लोगों को रोज़गार देने वाले छोटे उद्योग, कुटीर उद्योग और स्वयं सहायता समूह अर्थव्यवस्था की रीढ़ हैं। स्थानीय उत्पाद ख़रीदें तो ये पहिए घूमते रहते हैं।",
+        "en": "30 August is observed as Small Industry Day. Small and cottage industries and self-help groups, which employ crores of people, are the backbone of the economy. Buying local keeps their wheels turning."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सावता माळी",
+        "hi": "संत सावता माली",
+        "en": "Sant Savata the gardener"
+      },
+      "image": "https://bappaapp.com/art/vitthal-with-rukmini.webp",
+      "text": {
+        "mr": "अरणचे सावता माळी आपल्या मळ्यात भाजीपाला पिकवत. ते कधी पंढरीच्या वारीलाही गेले नाहीत. ते म्हणत, 'कांदा मुळा भाजी, अवघी विठाई माझी.' त्यांच्यासाठी शेतातील प्रत्येक रोप, प्रत्येक काम हीच पूजा होती. परंपरा सांगते, त्यांची भक्ती पाहून विठ्ठल स्वतः त्यांना भेटायला अरणला आला. आपले काम प्रामाणिकपणे आणि प्रेमाने केले तर देव शोधायला दूर जावे लागत नाही.",
+        "hi": "अरण के सावता माली अपने खेत में सब्ज़ियाँ उगाते थे। वे कभी पंढरपुर की वारी पर भी नहीं गए। वे कहते, 'प्याज़, मूली, साग, सब मेरी विठाई है।' उनके लिए खेत का हर पौधा, हर काम ही पूजा थी। परंपरा कहती है, उनकी भक्ति देखकर विट्ठल स्वयं उनसे मिलने अरण आए। अपना काम ईमानदारी और प्रेम से करें तो भगवान को खोजने दूर नहीं जाना पड़ता।",
+        "en": "Savata Mali of Aran grew vegetables in his garden and never even went on the wari to Pandharpur. 'Onion, radish, greens, all of it is my Vitthal,' he said; every plant and every task in the field was worship to him. Tradition says Vitthal himself came to Aran to meet him. Do your work honestly and with love, and you need not travel far to find God."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "छोट्या उद्योगाला दिलेला एक ग्राहक, एका कुटुंबाला दिलेला आधार असतो.",
+        "hi": "छोटे उद्योग को दिया एक ग्राहक, एक परिवार को दिया सहारा है।",
+        "en": "One customer for a small business is support for a whole family."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखादी वस्तू मोठ्या ब्रँडऐवजी स्थानिक कारागीर किंवा बचत गटाकडून घ्या.",
+        "hi": "आज कोई वस्तु बड़े ब्रांड के बजाय स्थानीय कारीगर या स्वयं सहायता समूह से लीजिए।",
+        "en": "Today, buy something from a local artisan or self-help group instead of a big brand."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "हेंचि दान देगा देवा । तुझा विसर न व्हावा ॥\nगुण गाईन आवडी । हेंचि माझी सर्व जोडी ॥"
+      },
+      "meaning": {
+        "mr": "देवा, मला एवढेच दान दे की तुझा कधी विसर पडू नये. आवडीने तुझे गुण गाणे हीच माझी खरी कमाई.",
+        "hi": "हे प्रभु, बस यही दान दो कि तुम्हें कभी न भूलूँ। प्रेम से तुम्हारे गुण गाना ही मेरी सच्ची कमाई है।",
+        "en": "Grant me only this, O Lord: that I never forget you. Singing your glories with love is all the wealth I want."
+      }
+    }
+  ]
+}

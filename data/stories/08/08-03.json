@@ -1,0 +1,63 @@
+{
+  "day": "08-03",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1886,
+      "title": {
+        "mr": "मैथिलीशरण गुप्त जयंती",
+        "hi": "मैथिलीशरण गुप्त जयंती",
+        "en": "Maithili Sharan Gupt's birth anniversary"
+      },
+      "text": {
+        "mr": "हिंदीचे 'राष्ट्रकवी' मैथिलीशरण गुप्त यांचा जन्म ३ ऑगस्ट १८८६ रोजी झाला. 'भारत-भारती'ने स्वातंत्र्यलढ्याला प्रेरणा दिली, तर 'साकेत' मध्ये त्यांनी रामायणातील दुर्लक्षित उर्मिलेची व्यथा मांडली. त्यांचा जन्मदिन कवी दिन म्हणूनही साजरा होतो.",
+        "hi": "हिंदी के 'राष्ट्रकवि' मैथिलीशरण गुप्त का जन्म 3 अगस्त 1886 को हुआ। 'भारत-भारती' ने स्वतंत्रता संग्राम को प्रेरणा दी, और 'साकेत' में उन्होंने रामायण की उपेक्षित उर्मिला की व्यथा रखी। उनका जन्मदिन कवि दिवस के रूप में भी मनाया जाता है।",
+        "en": "Maithili Sharan Gupt, Hindi's 'national poet', was born on 3 August 1886. His Bharat-Bharati inspired the freedom struggle, and in Saket he gave voice to Urmila, the overlooked heroine of the Ramayana. His birthday is also celebrated as Poets' Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "उर्मिलेचा त्याग",
+        "hi": "उर्मिला का त्याग",
+        "en": "Urmila's sacrifice"
+      },
+      "image": "https://bappaapp.com/art/lakshmana-bow.webp",
+      "scene": "https://bappaapp.com/art/scene-ayodhya.webp",
+      "text": {
+        "mr": "लक्ष्मण रामासोबत वनात गेला, पण त्याची पत्नी उर्मिला अयोध्येतच राहिली. लोककथा सांगते, वनवासात लक्ष्मणाला चौदा वर्षे झोपायचे नव्हते, म्हणून निद्रादेवीने त्याची झोप उर्मिलेला दिली. उर्मिलेने कोणतीही तक्रार न करता हा भार स्वीकारला, जेणेकरून तिचा पती आपले कर्तव्य निभावू शकेल. रामायणात ती कमी दिसते, पण तिचा त्याग कोणापेक्षा कमी नाही. पडद्यामागचे त्यागही कथेचा कणा असतात.",
+        "hi": "लक्ष्मण राम के साथ वन गए, पर उनकी पत्नी उर्मिला अयोध्या में ही रहीं। लोककथा कहती है, वनवास में लक्ष्मण को चौदह वर्ष सोना नहीं था, इसलिए निद्रादेवी ने उनकी नींद उर्मिला को दे दी। उर्मिला ने बिना शिकायत यह भार स्वीकार किया, ताकि उनके पति अपना कर्तव्य निभा सकें। रामायण में वे कम दिखती हैं, पर उनका त्याग किसी से कम नहीं। परदे के पीछे के त्याग भी कथा की रीढ़ होते हैं।",
+        "en": "Lakshmana went to the forest with Rama, while his wife Urmila stayed behind in Ayodhya. A folk tradition says that since Lakshmana had to stay awake for fourteen years, the goddess of sleep gave his sleep to Urmila. Without complaint she bore it so her husband could do his duty. She appears little in the Ramayana, but her sacrifice is second to none. The sacrifices behind the curtain are the backbone of every story."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कवी दुर्लक्षितांना आवाज देतो, म्हणून त्याचे शब्द अमर होतात.",
+        "hi": "कवि उपेक्षितों को आवाज़ देता है, इसलिए उसके शब्द अमर होते हैं।",
+        "en": "A poet gives voice to the overlooked, and so the words live on."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरात शांतपणे राबणाऱ्या व्यक्तीचे आभार माना.",
+        "hi": "आज घर में चुपचाप मेहनत करने वाले व्यक्ति का आभार मानिए।",
+        "en": "Today, thank the person at home who works quietly behind the scenes."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "असाध्य तें साध्य करितां सायास ।\nकारण अभ्यास तुका म्हणे ॥"
+      },
+      "meaning": {
+        "mr": "प्रयत्न केले तर असाध्य गोष्टही साध्य होते; त्याचे कारण सतत अभ्यास, असे तुकाराम म्हणतात.",
+        "hi": "प्रयास करने से असाध्य भी साध्य हो जाता है; इसका कारण निरंतर अभ्यास है, ऐसा तुकाराम कहते हैं।",
+        "en": "With effort even the impossible is achieved; the reason is steady practice, says Tuka."
+      }
+    }
+  ]
+}

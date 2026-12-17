@@ -1,0 +1,62 @@
+{
+  "day": "08-22",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "बैलपोळा",
+        "hi": "बैल पोला",
+        "en": "Bail Pola"
+      },
+      "text": {
+        "mr": "श्रावण अमावस्येला, साधारण ऑगस्ट-सप्टेंबरमध्ये, महाराष्ट्रातील शेतकरी बैलपोळा साजरा करतात. वर्षभर शेतात राबणाऱ्या बैलांना या दिवशी विश्रांती देतात, अंघोळ घालतात, शिंगे रंगवतात, झुली घालतात आणि पुरणपोळीचा घास भरवतात. शेतकरी आणि बैल यांच्या नात्याचा हा सण आहे.",
+        "hi": "श्रावण अमावस्या को, आमतौर पर अगस्त-सितंबर में, महाराष्ट्र के किसान बैल पोला मनाते हैं। साल भर खेत में मेहनत करने वाले बैलों को इस दिन आराम देते हैं, नहलाते हैं, सींग रंगते हैं, झूल ओढ़ाते हैं और पूरनपोली खिलाते हैं। यह किसान और बैल के रिश्ते का पर्व है।",
+        "en": "On Shravan Amavasya, usually in August or September, Maharashtra's farmers celebrate Bail Pola. The bullocks that toil in the fields all year are given a day of rest, bathed, their horns painted, draped in decorated cloths and fed puranpoli. It is a festival of the bond between farmer and bull."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नंदीचा जन्म",
+        "hi": "नंदी का जन्म",
+        "en": "How Nandi came to Shiva"
+      },
+      "image": "https://bappaapp.com/art/nandi-bull-vahana.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "शिलाद ऋषींना पुत्र हवा होता. शिवाच्या कृपेने त्यांना शेतात नांगरताना एक तेजस्वी बालक सापडला; त्यांनी त्याचे नाव नंदी ठेवले. मोठा झाल्यावर दोन ऋषींनी सांगितले, 'हा मुलगा अल्पायुषी आहे.' नंदी घाबरला नाही; त्याने शिवाची कठोर तपश्चर्या केली. शिव प्रसन्न झाले, त्यांनी त्याला अमरत्व दिले आणि आपला वाहन, द्वारपाल आणि गणांचा प्रमुख केले. म्हणून प्रत्येक शिवमंदिरात नंदी शिवाकडे तोंड करून बसलेला असतो. निष्ठेने केलेली सेवा माणसाला देवाच्या दारात बसवते.",
+        "hi": "शिलाद ऋषि को पुत्र चाहिए था। शिव की कृपा से खेत जोतते समय उन्हें एक तेजस्वी बालक मिला; उन्होंने उसका नाम नंदी रखा। बड़ा होने पर दो ऋषियों ने कहा, 'यह बालक अल्पायु है।' नंदी डरे नहीं; उन्होंने शिव की कठोर तपस्या की। शिव प्रसन्न हुए, उन्हें अमरत्व दिया और अपना वाहन, द्वारपाल और गणों का प्रमुख बनाया। इसलिए हर शिव मंदिर में नंदी शिव की ओर मुँह करके बैठे होते हैं। निष्ठा से की गई सेवा मनुष्य को भगवान के द्वार पर बिठाती है।",
+        "en": "Sage Shilada longed for a son, and by Shiva's grace found a radiant child while ploughing his field; he named him Nandi. When the boy grew up, two sages foretold that he would die young. Unafraid, Nandi performed fierce penance to Shiva, who granted him immortality and made him his mount, doorkeeper and chief of his hosts. That is why in every Shiva temple Nandi sits facing the Lord. Faithful service seats one at God's own door."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "ज्याच्या खांद्यावर शेती चालते, त्याला एक दिवस तरी देवासारखा मान.",
+        "hi": "जिसके कंधों पर खेती चलती है, उसे एक दिन तो देवता जैसा मान।",
+        "en": "Give the one whose shoulders carry the farm at least one day of a god's honour."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कामात मदत करणाऱ्या प्राण्याला, किंवा तुमच्यासाठी राबणाऱ्या माणसाला, विश्रांती आणि कृतज्ञता द्या.",
+        "hi": "आज काम में मदद करने वाले पशु को, या आपके लिए मेहनत करने वाले व्यक्ति को, आराम और आभार दीजिए।",
+        "en": "Today, give rest and thanks to an animal or a person who works hard for you."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "नको रे मना क्रोध हा खेदकारी । नको रे मना काम नाना विकारी ॥\nनको रे मना लोभ हा अंगिकारूं । नको रे मना मत्सरू दंभ भारू ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, दुःख देणारा क्रोध नको, अनेक विकार जन्माला घालणारा काम नको; लोभ अंगीकारू नकोस आणि मत्सर-दंभाचे ओझे वाहू नकोस.",
+        "hi": "हे मन, दुख देने वाला क्रोध न करो, अनेक विकार जगाने वाली कामना न रखो; लोभ मत अपनाओ और ईर्ष्या-दंभ का बोझ मत ढोओ।",
+        "en": "O mind, no anger, which only brings grief; no lust, the root of many ills; do not take up greed, and do not carry the load of envy and pride."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "08-31",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1919,
+      "title": {
+        "mr": "अमृता प्रीतम जयंती",
+        "hi": "अमृता प्रीतम जयंती",
+        "en": "Amrita Pritam's birth anniversary"
+      },
+      "text": {
+        "mr": "पंजाबी आणि हिंदीतील प्रसिद्ध कवयित्री आणि लेखिका अमृता प्रीतम यांचा जन्म ३१ ऑगस्ट १९१९ रोजी गुजरांवाला येथे झाला. फाळणीच्या वेदनेवरील त्यांची 'अज्ज आखाँ वारिस शाह नूँ' ही कविता अजरामर झाली. ज्ञानपीठ पुरस्कार मिळवणाऱ्या त्या पहिल्या स्त्री लेखिकांपैकी एक होत्या.",
+        "hi": "पंजाबी और हिंदी की प्रसिद्ध कवयित्री और लेखिका अमृता प्रीतम का जन्म 31 अगस्त 1919 को गुजरांवाला में हुआ। विभाजन की पीड़ा पर उनकी कविता 'अज्ज आखाँ वारिस शाह नूँ' अमर हो गई। ज्ञानपीठ पुरस्कार पाने वाली वे पहली महिला लेखिकाओं में से एक थीं।",
+        "en": "Amrita Pritam, the celebrated Punjabi and Hindi poet and writer, was born in Gujranwala on 31 August 1919. Her poem on the pain of Partition, 'Ajj aakhaan Waris Shah nu', became immortal, and she was among the first women to receive the Jnanpith Award."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "आंडाळची माळ",
+        "hi": "आंडाल की माला",
+        "en": "Andal's garland"
+      },
+      "image": "https://bappaapp.com/art/vishnu-four-arms.webp",
+      "text": {
+        "mr": "तामिळनाडूतील पेरियाळ्वार रोज विष्णूसाठी फुलांची माळ गुंफत. त्यांची लहान मुलगी गोदा, जी पुढे आंडाळ म्हणून प्रसिद्ध झाली, ती माळ गुपचूप आधी स्वतः घालून आरशात पाहायची: 'मी देवाला शोभेन का?' एके दिवशी वडिलांनी पाहिले आणि रागावून नवी माळ वाहिली. त्या रात्री स्वप्नात विष्णू म्हणाले, 'मला तिने घातलेलीच माळ हवी.' आंडाळने पुढे 'तिरुप्पावै' हे सुंदर काव्य रचले. प्रेमातून आलेली कविता देवालाही प्रिय होते.",
+        "hi": "तमिलनाडु के पेरियाळ्वार रोज़ विष्णु के लिए फूलों की माला गूँथते थे। उनकी छोटी बेटी गोदा, जो आगे आंडाल के नाम से प्रसिद्ध हुई, वह माला चुपके से पहले स्वयं पहनकर आईने में देखती: 'क्या मैं भगवान के योग्य लगूँगी?' एक दिन पिता ने देख लिया और नाराज़ होकर नई माला चढ़ाई। उस रात स्वप्न में विष्णु बोले, 'मुझे वही माला चाहिए जो उसने पहनी थी।' आंडाल ने आगे 'तिरुप्पावै' जैसा सुंदर काव्य रचा। प्रेम से निकली कविता भगवान को भी प्रिय होती है।",
+        "en": "In Tamil Nadu, Periyalvar wove a garland of flowers for Vishnu every day. His little daughter Goda, later famed as Andal, would secretly wear it first and look in the mirror: 'Would I be worthy of the Lord?' One day her father caught her and, upset, offered a fresh garland. That night Vishnu told him in a dream, 'I want only the garland she has worn.' Andal went on to compose the beautiful Tiruppavai. Poetry born of love is dear even to God."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "वेदनेतून जन्मलेली कविता इतिहासाचीही साक्ष होते.",
+        "hi": "पीड़ा से जन्मी कविता इतिहास की भी गवाह बनती है।",
+        "en": "Poetry born of pain becomes a witness to history."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मनातली एखादी भावना चार ओळींच्या कवितेत लिहून पाहा.",
+        "hi": "आज मन की कोई भावना चार पंक्तियों की कविता में लिखकर देखिए।",
+        "en": "Today, try putting a feeling into a four-line poem."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "जेथें जातों तेथें तूं माझा सांगाती ।\nचालविसी हातीं धरूनियां ॥"
+      },
+      "meaning": {
+        "mr": "मी जिथे जातो तिथे तू माझा सोबती असतोस; माझा हात धरून तूच मला चालवतोस.",
+        "hi": "मैं जहाँ जाता हूँ, वहाँ तुम मेरे साथी हो; मेरा हाथ पकड़कर तुम ही मुझे चलाते हो।",
+        "en": "Wherever I go, you are my companion; you hold my hand and lead me along."
+      }
+    }
+  ]
+}

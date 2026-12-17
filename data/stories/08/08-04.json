@@ -1,0 +1,63 @@
+{
+  "day": "08-04",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1929,
+      "title": {
+        "mr": "किशोर कुमार जयंती",
+        "hi": "किशोर कुमार जयंती",
+        "en": "Kishore Kumar's birth anniversary"
+      },
+      "text": {
+        "mr": "गायक, अभिनेते आणि संगीतकार किशोर कुमार यांचा जन्म ४ ऑगस्ट १९२९ रोजी मध्य प्रदेशातील खांडवा येथे झाला. औपचारिक संगीत शिक्षण नसतानाही त्यांचा आवाज भारतीय चित्रपटसंगीतातील सर्वात लाडक्या आवाजांपैकी एक ठरला.",
+        "hi": "गायक, अभिनेता और संगीतकार किशोर कुमार का जन्म 4 अगस्त 1929 को मध्य प्रदेश के खंडवा में हुआ। औपचारिक संगीत शिक्षा न होने पर भी उनकी आवाज़ भारतीय फ़िल्म संगीत की सबसे प्रिय आवाज़ों में से एक बनी।",
+        "en": "Singer, actor and composer Kishore Kumar was born in Khandwa, Madhya Pradesh, on 4 August 1929. Without formal musical training, his voice became one of the best loved in Indian film music."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रावणाची रुद्रवीणा",
+        "hi": "रावण की रुद्रवीणा",
+        "en": "Ravana's veena"
+      },
+      "image": "https://bappaapp.com/art/ravana-ten-heads.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "कैलास उचलण्याचा प्रयत्न केल्यावर रावण शिवाच्या अंगठ्याखाली दबला. वेदनेत त्याने शिवाची स्तुती गायला सुरुवात केली. परंपरा सांगते की त्याने आपले एक मस्तक दांडी म्हणून आणि शिरा तारा म्हणून वापरून वीणा बनवली आणि शिवतांडव स्तोत्र गायले. ते संगीत ऐकून शिव प्रसन्न झाले आणि त्याला मुक्त केले. रावण दुष्ट होता, पण महान संगीतकारही होता. कला अहंकारालाही नम्र करू शकते, जर ती मनापासून असेल.",
+        "hi": "कैलाश उठाने के प्रयास के बाद रावण शिव के अँगूठे के नीचे दब गया। पीड़ा में उसने शिव की स्तुति गानी शुरू की। परंपरा कहती है कि उसने अपना एक सिर डंडी और नसें तार बनाकर वीणा बनाई और शिव तांडव स्तोत्र गाया। वह संगीत सुनकर शिव प्रसन्न हुए और उसे मुक्त किया। रावण दुष्ट था, पर महान संगीतज्ञ भी था। कला अहंकार को भी झुका सकती है, अगर वह मन से हो।",
+        "en": "Having tried to lift Kailash, Ravana was pinned beneath Shiva's toe. In pain he began singing Shiva's praises; tradition says he made a veena from one of his heads as the neck and his sinews as strings, and sang the Shiva Tandava Stotra. Moved by the music, Shiva set him free. Ravana was wicked, yet a great musician. Art from the heart can humble even pride."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "गाणे कानात नाही, मनात उतरते तेव्हाच ते पूर्ण होते.",
+        "hi": "गीत कानों में नहीं, मन में उतरता है तभी पूरा होता है।",
+        "en": "A song is complete only when it reaches the heart, not just the ear."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आवडते गाणे मोठ्याने गुणगुणा; ताण हलका होईल.",
+        "hi": "आज कोई प्रिय गीत खुलकर गुनगुनाइए; तनाव हल्का होगा।",
+        "en": "Today, hum a favourite song out loud; it will ease the stress."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "रूप पाहतां लोचनीं ।\nसुख जालें वो साजणी ॥"
+      },
+      "meaning": {
+        "mr": "सखे, विठ्ठलाचे रूप डोळ्यांनी पाहिले आणि मन सुखाने भरून गेले.",
+        "hi": "सखी, विट्ठल का रूप आँखों से देखा और मन सुख से भर गया।",
+        "en": "Friend, when my eyes beheld his form, my heart filled with joy."
+      }
+    }
+  ]
+}

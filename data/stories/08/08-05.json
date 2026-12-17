@@ -1,0 +1,61 @@
+{
+  "day": "08-05",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "नागपंचमी",
+        "hi": "नाग पंचमी",
+        "en": "Nag Panchami"
+      },
+      "text": {
+        "mr": "श्रावण शुद्ध पंचमीला, साधारण जुलै-ऑगस्टमध्ये, नागपंचमी साजरी होते. महाराष्ट्रात स्त्रिया नागाच्या चित्राची पूजा करतात, झाडाला झोके बांधतात आणि गाणी म्हणतात. शेतकऱ्यांचा मित्र असलेल्या नागाप्रती कृतज्ञता हा या सणाचा गाभा. या दिवशी शेतात नांगर चालवत नाहीत.",
+        "hi": "श्रावण शुक्ल पंचमी को, आमतौर पर जुलाई-अगस्त में, नाग पंचमी मनाई जाती है। महाराष्ट्र में स्त्रियाँ नाग के चित्र की पूजा करती हैं, पेड़ों पर झूले डालती हैं और गीत गाती हैं। किसानों के मित्र नाग के प्रति कृतज्ञता इस पर्व का सार है। इस दिन खेत में हल नहीं चलाते।",
+        "en": "Nag Panchami falls on the fifth day of the bright half of Shravan, usually in July or August. In Maharashtra women worship images of the cobra, hang swings from trees and sing. The festival thanks the snake as the farmer's friend, and fields are not ploughed that day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शेतकऱ्याची मुलगी आणि नागीण",
+        "hi": "किसान की बेटी और नागिन",
+        "en": "The farmer's daughter and the cobra"
+      },
+      "image": "https://bappaapp.com/art/shesha-serpent.webp",
+      "text": {
+        "mr": "नागपंचमीची पारंपरिक कथा सांगते: एका शेतकऱ्याच्या नांगराखाली नकळत नागाची पिल्ले मेली. संतापलेल्या नागिणीने त्याच्या कुटुंबाचा सूड घेतला. फक्त त्याची विवाहित मुलगी वाचली, कारण ती त्या दिवशी नागाचे चित्र काढून दूध ठेवून पूजा करत होती. तिची भक्ती पाहून नागीण शांत झाली आणि तिच्या विनंतीवरून कुटुंबाला जीवदान दिले. म्हणून या दिवशी नांगर चालवत नाहीत. निसर्गातील जिवांची काळजी घेणे हीच खरी पूजा.",
+        "hi": "नाग पंचमी की पारंपरिक कथा कहती है: एक किसान के हल से अनजाने में नाग के बच्चे मर गए। क्रोधित नागिन ने उसके परिवार से बदला लिया। केवल उसकी विवाहित बेटी बची, क्योंकि वह उस दिन नाग का चित्र बनाकर दूध रखकर पूजा कर रही थी। उसकी भक्ति देखकर नागिन शांत हुई और उसकी विनती पर परिवार को जीवनदान दिया। इसलिए इस दिन हल नहीं चलाते। प्रकृति के जीवों की चिंता करना ही सच्ची पूजा है।",
+        "en": "The traditional Nag Panchami tale: a farmer's plough unknowingly killed a cobra's young, and the grieving mother took revenge on his family. Only his married daughter was spared, for that day she had drawn a serpent and offered milk in worship. Moved by her devotion, the cobra relented and at her plea restored her family. That is why no plough turns on this day. Caring for nature's creatures is true worship."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "निसर्गाशी नाते जपणारे सण आपल्याला जपतात.",
+        "hi": "प्रकृति से रिश्ता निभाने वाले पर्व हमें भी सँभालते हैं।",
+        "en": "Festivals that honour nature end up protecting us."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घराजवळच्या झाडाला किंवा बागेला वेळ द्या; पाणी घाला, कचरा काढा.",
+        "hi": "आज घर के पास के पेड़ या बगीचे को समय दीजिए; पानी दीजिए, कचरा हटाइए।",
+        "en": "Today, give some time to a nearby tree or garden: water it and clear the litter."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "प्रभातें मनीं राम चिंतीत जावा ।\nपुढें वैखरी राम आधीं वदावा ॥"
+      },
+      "meaning": {
+        "mr": "सकाळी उठताच मनात रामाचे चिंतन करावे आणि बोलायला सुरुवात करताना आधी रामनाम घ्यावे.",
+        "hi": "सुबह उठते ही मन में राम का स्मरण करें और बोलना शुरू करने से पहले राम का नाम लें।",
+        "en": "At dawn, let the mind dwell on Rama; before speaking a word, say Rama's name first."
+      }
+    }
+  ]
+}

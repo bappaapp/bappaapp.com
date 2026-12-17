@@ -1,0 +1,63 @@
+{
+  "day": "08-01",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1920,
+      "title": {
+        "mr": "अण्णाभाऊ साठे जयंती",
+        "hi": "अण्णाभाऊ साठे जयंती",
+        "en": "Annabhau Sathe's birth anniversary"
+      },
+      "text": {
+        "mr": "लोकशाहीर आणि साहित्यरत्न अण्णाभाऊ साठे यांचा जन्म १ ऑगस्ट १९२० रोजी सांगली जिल्ह्यातील वाटेगाव येथे झाला. औपचारिक शिक्षण फारसे न झालेल्या अण्णाभाऊंनी 'फकिरा'सह अनेक कादंबऱ्या, कथा आणि पोवाडे लिहिले. संयुक्त महाराष्ट्र चळवळीत त्यांच्या शाहिरीने लोकांना जागवले.",
+        "hi": "लोकशाहीर और साहित्यरत्न अण्णाभाऊ साठे का जन्म 1 अगस्त 1920 को सांगली ज़िले के वाटेगाँव में हुआ। औपचारिक शिक्षा कम होने पर भी अण्णाभाऊ ने 'फकीरा' सहित अनेक उपन्यास, कहानियाँ और पोवाड़े लिखे। संयुक्त महाराष्ट्र आंदोलन में उनकी शाहिरी ने लोगों को जगाया।",
+        "en": "People's poet Annabhau Sathe was born on 1 August 1920 in Wategaon, Sangli district. With little formal schooling he wrote many novels including Fakira, along with stories and ballads, and his songs stirred the people during the Samyukta Maharashtra movement."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गोरा कुंभार",
+        "hi": "संत गोरा कुम्हार",
+        "en": "Sant Gora the potter"
+      },
+      "image": "https://bappaapp.com/art/vitthal-with-rukmini.webp",
+      "scene": "https://bappaapp.com/art/scene-pandharpur.webp",
+      "text": {
+        "mr": "तेरच्या गोरा कुंभाराचे हात मातीत आणि मन विठ्ठलात असे. एकदा माती तुडवताना तो भजनात इतका रंगला की जवळ रांगत आलेले त्याचे बाळ चिखलात तुडवले गेले, हे त्याला कळलेच नाही. संतांच्या परंपरेत सांगितले जाते की त्याच्या दुःखावर विठ्ठलाने कृपा केली. पुढे गोरोबा संतांच्या मेळ्यात 'मडकी तपासणारे' म्हणून प्रसिद्ध झाले; कोणाची भक्ती पक्की आहे हे ते थापटून सांगत. कष्टाचे काम आणि भक्ती एकत्र नांदू शकतात, पण त्यासाठी जागरूकता हवी.",
+        "hi": "तेर के गोरा कुम्हार के हाथ मिट्टी में और मन विट्ठल में रहता था। एक बार मिट्टी रौंदते हुए वे भजन में इतने रम गए कि पास रेंगकर आया उनका बच्चा कीचड़ में रौंदा गया, यह उन्हें पता ही न चला। संत परंपरा में कहा जाता है कि उनके दुःख पर विट्ठल ने कृपा की। आगे गोरोबा संतों की मंडली में 'घड़े परखने वाले' के रूप में प्रसिद्ध हुए; किसकी भक्ति पक्की है यह वे थपथपाकर बताते। मेहनत और भक्ति साथ रह सकती हैं, पर उसके लिए जागरूकता चाहिए।",
+        "en": "Gora the potter of Ter kept his hands in clay and his heart with Vitthal. Once, treading clay, he was so lost in song that he did not notice his crawling child being trampled in the mud. The saints' tradition tells that Vitthal showed grace in his grief. Later Gora became known among the saints as the one who 'tests the pots', tapping to tell whose devotion was well fired. Hard work and devotion can live together, but they need wakefulness."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "लेखणीला शाळेची पदवी लागत नाही, जगण्याचा अनुभव लागतो.",
+        "hi": "क़लम को स्कूल की डिग्री नहीं, जीवन का अनुभव चाहिए।",
+        "en": "A pen needs life's experience more than a school degree."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखादा मराठी पोवाडा किंवा लोकगीत ऐका आणि त्याचा इतिहास जाणून घ्या.",
+        "hi": "आज कोई मराठी पोवाड़ा या लोकगीत सुनिए और उसका इतिहास जानिए।",
+        "en": "Today, listen to a Marathi powada or folk song and learn its history."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना सज्जना भक्तिपंथेंचि जावें ।\nतरी श्रीहरी पाविजे तो स्वभावें ॥\nजनीं निंद्य तें सर्व सोडूनि द्यावें ।\nजनीं वंद्य तें सर्व भावें करावें ॥"
+      },
+      "meaning": {
+        "mr": "हे सज्जन मना, भक्तीच्या मार्गाने चाल, म्हणजे श्रीहरी सहज भेटतो. लोकांत जे निंद्य ते सोडून दे आणि जे वंदनीय ते मनापासून कर.",
+        "hi": "हे सज्जन मन, भक्ति के मार्ग पर चलो, तब श्रीहरि सहज मिलते हैं। जो निंदनीय है उसे छोड़ दो, और जो वंदनीय है उसे मन से करो।",
+        "en": "O good mind, walk the path of devotion and Shri Hari is reached naturally. Give up all that people rightly condemn, and wholeheartedly do what deserves respect."
+      }
+    }
+  ]
+}

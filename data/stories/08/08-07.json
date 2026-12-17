@@ -1,0 +1,63 @@
+{
+  "day": "08-07",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2015,
+      "title": {
+        "mr": "राष्ट्रीय हातमाग दिन",
+        "hi": "राष्ट्रीय हथकरघा दिवस",
+        "en": "National Handloom Day"
+      },
+      "text": {
+        "mr": "७ ऑगस्ट १९०५ रोजी कलकत्त्यात स्वदेशी चळवळीची सुरुवात झाली होती. त्याच्या स्मरणार्थ २०१५ पासून हा दिवस राष्ट्रीय हातमाग दिन म्हणून साजरा होतो. पैठणी, हिमरू, करवत काठी अशा महाराष्ट्राच्या हातमाग परंपरा जपणे म्हणजे लाखो विणकरांचा रोजगार जपणे.",
+        "hi": "7 अगस्त 1905 को कलकत्ता में स्वदेशी आंदोलन की शुरुआत हुई थी। उसकी याद में 2015 से यह दिन राष्ट्रीय हथकरघा दिवस के रूप में मनाया जाता है। पैठणी, हिमरू, करवत काठी जैसी महाराष्ट्र की हथकरघा परंपराएँ सँभालना यानी लाखों बुनकरों का रोज़गार सँभालना।",
+        "en": "The Swadeshi movement was launched in Calcutta on 7 August 1905, and since 2015 the date has been observed as National Handloom Day. Keeping Maharashtra's handloom traditions such as Paithani, Himroo and Karvat Kathi alive keeps lakhs of weavers in work."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सैरंध्री द्रौपदी",
+        "hi": "सैरंध्री द्रौपदी",
+        "en": "Draupadi as Sairandhri"
+      },
+      "image": "https://bappaapp.com/art/draupadi.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "अज्ञातवासात महाराणी द्रौपदी विराटाच्या राणीकडे 'सैरंध्री' म्हणून, म्हणजे केशभूषा आणि वस्त्रांची काळजी घेणारी दासी म्हणून राहिली. राजवाड्यातून आलेल्या स्त्रीला हे काम कठीण होते, पण तिने ते कौशल्याने आणि स्वाभिमानाने केले. राणीची वस्त्रे, फुलांच्या माळा आणि सुगंध यांत तिची कला दिसत असे. कीचकाने तिचा अपमान करण्याचा प्रयत्न केला तेव्हा मात्र तिने आवाज उठवला. कोणतेही काम लहान नसते, पण आत्मसन्मान कधीही विकू नये.",
+        "hi": "अज्ञातवास में महारानी द्रौपदी विराट की रानी के पास 'सैरंध्री' बनकर, यानी केश-सज्जा और वस्त्रों की देखभाल करने वाली दासी बनकर रहीं। राजमहल से आई स्त्री के लिए यह काम कठिन था, पर उन्होंने उसे कुशलता और स्वाभिमान से किया। रानी के वस्त्र, फूलों की मालाएँ और सुगंध में उनकी कला झलकती। कीचक ने उनका अपमान करना चाहा तब उन्होंने आवाज़ उठाई। कोई काम छोटा नहीं, पर आत्मसम्मान कभी नहीं बेचना चाहिए।",
+        "en": "During the year in hiding, Queen Draupadi served King Virata's queen as Sairandhri, a maid who dressed hair and cared for garments. It was hard for one raised in palaces, yet she did it with skill and dignity, and her art showed in the queen's clothes, garlands and perfumes. When Kichaka tried to dishonour her, she raised her voice. No work is beneath us, but self-respect is never for sale."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "हातमागाच्या प्रत्येक धाग्यात विणकराची एक कहाणी असते.",
+        "hi": "हथकरघे के हर धागे में बुनकर की एक कहानी होती है।",
+        "en": "Every handloom thread carries a weaver's story."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कपडे घेताना एखादे हातमागाचे वस्त्र निवडा.",
+        "hi": "आज कपड़े ख़रीदते समय कोई हथकरघा वस्त्र चुनिए।",
+        "en": "Today, choose a handloom garment when you shop for clothes."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "नाहीं निर्मळ जीवन । काय करील साबण ॥\nतैसी चित्तशुद्धी नाहीं । तेथें बोध करील काई ॥"
+      },
+      "meaning": {
+        "mr": "मनच निर्मळ नसेल तर साबण काय करणार? तसेच चित्त शुद्ध नसेल तर उपदेशाचा काही उपयोग होत नाही.",
+        "hi": "जब मन ही निर्मल न हो तो साबुन क्या करेगा? वैसे ही चित्त शुद्ध न हो तो उपदेश का कोई असर नहीं होता।",
+        "en": "If the heart itself is not clean, what can soap do? In the same way, where the mind is not pure, no teaching can take root."
+      }
+    }
+  ]
+}

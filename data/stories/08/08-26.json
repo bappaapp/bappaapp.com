@@ -1,0 +1,62 @@
+{
+  "day": "08-26",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1910,
+      "title": {
+        "mr": "मदर तेरेसा जयंती",
+        "hi": "मदर टेरेसा जयंती",
+        "en": "Mother Teresa's birth anniversary"
+      },
+      "text": {
+        "mr": "गरीब, आजारी आणि निराधारांसाठी आयुष्य वाहिलेल्या मदर तेरेसा यांचा जन्म २६ ऑगस्ट १९१० रोजी स्कोप्ये येथे झाला. कोलकात्यात त्यांनी 'मिशनरीज ऑफ चॅरिटी' स्थापन केली. १९७९ मध्ये त्यांना नोबेल शांतता पुरस्कार आणि १९८० मध्ये 'भारतरत्न' मिळाले.",
+        "hi": "गरीबों, रोगियों और बेसहारों के लिए जीवन समर्पित करने वाली मदर टेरेसा का जन्म 26 अगस्त 1910 को स्कोप्ये में हुआ। कोलकाता में उन्होंने 'मिशनरीज़ ऑफ़ चैरिटी' की स्थापना की। 1979 में उन्हें नोबेल शांति पुरस्कार और 1980 में 'भारत रत्न' मिला।",
+        "en": "Mother Teresa, who devoted her life to the poor, sick and destitute, was born in Skopje on 26 August 1910. She founded the Missionaries of Charity in Kolkata, received the Nobel Peace Prize in 1979 and the Bharat Ratna in 1980."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "एकनाथांची शांती",
+        "hi": "एकनाथ की शांति",
+        "en": "Eknath's patience"
+      },
+      "image": "https://bappaapp.com/art/ganga-water-pot.webp",
+      "text": {
+        "mr": "पैठणला संत एकनाथ रोज गोदावरीत स्नान करून परतत. एका माणसाने त्यांना चिडवायचे ठरवले. ते परतत असताना त्याने त्यांच्या अंगावर थुंकले. एकनाथ काही न बोलता पुन्हा नदीवर गेले, स्नान केले आणि परतले. तो पुन्हा थुंकला. असे अनेक वेळा झाले, आणि एकनाथ प्रत्येक वेळी शांतपणे परत स्नान करून आले. शेवटी तो माणूस त्यांच्या पाया पडला. एकनाथ हसले: 'तुझ्यामुळे आज मला गोदावरीत इतक्या वेळा स्नान घडले.' शांती हीच सर्वात मोठी सेवा.",
+        "hi": "पैठण में संत एकनाथ रोज़ गोदावरी में स्नान करके लौटते थे। एक आदमी ने उन्हें चिढ़ाने की ठानी। लौटते समय उसने उन पर थूक दिया। एकनाथ बिना कुछ कहे फिर नदी पर गए, स्नान किया और लौटे। वह फिर थूका। ऐसा कई बार हुआ, और एकनाथ हर बार शांति से फिर स्नान करके आए। अंत में वह आदमी उनके पैरों पर गिर पड़ा। एकनाथ मुस्कुराए: 'तुम्हारे कारण आज मुझे गोदावरी में इतनी बार स्नान का पुण्य मिला।' शांति ही सबसे बड़ी सेवा है।",
+        "en": "In Paithan, Sant Eknath bathed in the Godavari every day. A man decided to provoke him and spat on him as he returned. Without a word Eknath went back, bathed again and came back. The man spat again, and again, and each time Eknath calmly returned to bathe. At last the man fell at his feet. Eknath smiled: 'Thanks to you, I was blessed with so many baths in the Godavari today.' Peace of mind is the greatest service."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सेवा मोठ्या गोष्टींनी नाही, छोट्या गोष्टी मोठ्या प्रेमाने केल्याने होते.",
+        "hi": "सेवा बड़े कामों से नहीं, छोटे काम बड़े प्रेम से करने से होती है।",
+        "en": "Service is not about great deeds but small deeds done with great love."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जवळच्या आश्रमाला, रुग्णालयाला किंवा गरजूला काही वेळ किंवा मदत द्या.",
+        "hi": "आज पास के आश्रम, अस्पताल या ज़रूरतमंद को कुछ समय या मदद दीजिए।",
+        "en": "Today, give some time or help to a nearby shelter, hospital or person in need."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "ठेविलें अनंतें तैसेंचि राहावें ।\nचित्तीं असों द्यावें समाधान ॥"
+      },
+      "meaning": {
+        "mr": "ईश्वराने ज्या स्थितीत ठेवले आहे त्यात आनंदाने राहावे आणि मनात समाधान ठेवावे.",
+        "hi": "ईश्वर ने जिस हाल में रखा है, उसी में प्रसन्न रहो और मन में संतोष रखो।",
+        "en": "Live as the Infinite has placed you, and keep contentment in your heart."
+      }
+    }
+  ]
+}

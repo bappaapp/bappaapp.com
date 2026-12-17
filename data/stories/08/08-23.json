@@ -1,0 +1,62 @@
+{
+  "day": "08-23",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2023,
+      "title": {
+        "mr": "राष्ट्रीय अंतराळ दिन",
+        "hi": "राष्ट्रीय अंतरिक्ष दिवस",
+        "en": "National Space Day"
+      },
+      "text": {
+        "mr": "२३ ऑगस्ट २०२३ रोजी भारताच्या चांद्रयान-३ मधील 'विक्रम' लँडर चंद्राच्या दक्षिण ध्रुवाजवळ सुखरूप उतरला. असे करणारा भारत पहिला देश ठरला. त्या जागेला 'शिवशक्ती बिंदू' असे नाव देण्यात आले आणि हा दिवस राष्ट्रीय अंतराळ दिन म्हणून साजरा होतो.",
+        "hi": "23 अगस्त 2023 को भारत के चंद्रयान-3 का 'विक्रम' लैंडर चंद्रमा के दक्षिणी ध्रुव के पास सुरक्षित उतरा। ऐसा करने वाला भारत पहला देश बना। उस स्थान को 'शिवशक्ति बिंदु' नाम दिया गया और यह दिन राष्ट्रीय अंतरिक्ष दिवस के रूप में मनाया जाता है।",
+        "en": "On 23 August 2023 the Vikram lander of India's Chandrayaan-3 touched down safely near the Moon's south pole, making India the first country to do so. The site was named Shiv Shakti Point, and the day is celebrated as National Space Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "काकुद्मी आणि ब्रह्मलोकाचा काळ",
+        "hi": "ककुद्मी और ब्रह्मलोक का समय",
+        "en": "King Kakudmi and the time of the gods"
+      },
+      "image": "https://bappaapp.com/art/balarama-plough-mace.webp",
+      "text": {
+        "mr": "राजा काकुद्मी आपली कन्या रेवती हिच्यासाठी योग्य वर विचारायला ब्रह्मदेवाकडे ब्रह्मलोकात गेला. तिथे गायन चालू होते, म्हणून तो थोडा वेळ थांबला. मग ब्रह्मदेव हसून म्हणाले, 'तू इथे थांबलास तेवढ्यात पृथ्वीवर युगे उलटली. तुझे सगळे परिचित काळाच्या पडद्याआड गेले.' पृथ्वीवर परतल्यावर त्याने रेवतीचा विवाह बलरामाशी लावला. वेगवेगळ्या लोकांत काळ वेगळ्या गतीने चालतो, ही प्राचीन कल्पना आज विज्ञानालाही परिचित वाटते.",
+        "hi": "राजा ककुद्मी अपनी पुत्री रेवती के लिए योग्य वर पूछने ब्रह्मा के पास ब्रह्मलोक गए। वहाँ गायन चल रहा था, इसलिए वे थोड़ी देर रुके। फिर ब्रह्मा मुस्कुराकर बोले, 'तुम यहाँ जितनी देर रुके, उतने में पृथ्वी पर युग बीत गए। तुम्हारे सब परिचित काल के परदे के पीछे चले गए।' पृथ्वी पर लौटकर उन्होंने रेवती का विवाह बलराम से किया। अलग-अलग लोकों में समय अलग गति से चलता है, यह प्राचीन कल्पना आज विज्ञान को भी परिचित लगती है।",
+        "en": "King Kakudmi took his daughter Revati to Brahma's realm to ask for a fitting husband. Music was playing, so he waited a little. Then Brahma smiled: 'In the short while you waited, ages passed on earth, and everyone you knew is gone.' Returning to earth, Kakudmi married Revati to Balarama. The ancient idea that time flows differently in different worlds sounds familiar to modern science."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "चंद्रावर पोहोचलेला देश आपल्या गावातही विज्ञानाचा दिवा लावू शकतो.",
+        "hi": "चाँद तक पहुँचा देश अपने गाँव में भी विज्ञान का दीप जला सकता है।",
+        "en": "A nation that reached the Moon can light the lamp of science in every village."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांसोबत रात्री आकाश निरीक्षण करा; एखादा ग्रह किंवा तारकासमूह ओळखा.",
+        "hi": "आज बच्चों के साथ रात में आकाश देखिए; कोई ग्रह या तारामंडल पहचानिए।",
+        "en": "Tonight, stargaze with children and identify a planet or constellation."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "लहानपण दे गा देवा । मुंगी साखरेचा रवा ॥\nऐरावत रत्न थोर । त्यासी अंकुशाचा मार ॥"
+      },
+      "meaning": {
+        "mr": "देवा, मला लहानपण दे. लहान मुंगीला साखरेचा कण मिळतो, पण मोठ्या ऐरावतालाही अंकुशाचा मार खावा लागतो. नम्रतेतच खरे सुख आहे.",
+        "hi": "हे प्रभु, मुझे छोटापन दो। नन्ही चींटी को शक्कर का दाना मिलता है, पर विशाल ऐरावत को भी अंकुश की मार सहनी पड़ती है। विनम्रता में ही सच्चा सुख है।",
+        "en": "Lord, give me smallness. The tiny ant gets a grain of sugar, while even mighty Airavata must bear the goad. True ease lies in humility."
+      }
+    }
+  ]
+}

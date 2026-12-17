@@ -1,0 +1,62 @@
+{
+  "day": "08-19",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1839,
+      "title": {
+        "mr": "जागतिक छायाचित्रण दिन",
+        "hi": "विश्व फ़ोटोग्राफ़ी दिवस",
+        "en": "World Photography Day"
+      },
+      "text": {
+        "mr": "१९ ऑगस्ट १८३९ रोजी फ्रान्स सरकारने डागेरोटाइप छायाचित्रण पद्धत जगाला मोफत भेट म्हणून जाहीर केली. त्यानंतर छायाचित्रणाने इतिहास, विज्ञान आणि आठवणी जपण्याची पद्धतच बदलून टाकली.",
+        "hi": "19 अगस्त 1839 को फ़्रांस सरकार ने डागेरोटाइप फ़ोटोग्राफ़ी पद्धति दुनिया को मुफ़्त उपहार के रूप में घोषित की। इसके बाद फ़ोटोग्राफ़ी ने इतिहास, विज्ञान और यादें सहेजने का तरीक़ा ही बदल दिया।",
+        "en": "On 19 August 1839 the French government announced the daguerreotype process as a free gift to the world. Photography went on to transform how we preserve history, science and memories."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "चित्रलेखेची चित्रे",
+        "hi": "चित्रलेखा के चित्र",
+        "en": "Chitralekha's portraits"
+      },
+      "image": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "बाणासुराची कन्या उषा हिला स्वप्नात एक राजकुमार दिसला, पण तो कोण हे तिला माहीत नव्हते. तिची मैत्रीण चित्रलेखा अप्रतिम चित्रकार होती. तिने एकेक करून जगातील अनेक राजकुमारांची हुबेहूब चित्रे काढली. द्वारकेच्या अनिरुद्धाचे चित्र दिसताच उषा लाजली: 'हाच!' चित्रलेखेच्या कलेमुळे दोघांची भेट झाली. चांगले चित्र हजार शब्दांचे काम करते; कलाकाराची नजर हेच त्याचे खरे साधन.",
+        "hi": "बाणासुर की पुत्री उषा को स्वप्न में एक राजकुमार दिखा, पर वह कौन था यह उसे पता न था। उसकी सखी चित्रलेखा अद्भुत चित्रकार थी। उसने एक-एक करके दुनिया के अनेक राजकुमारों के हूबहू चित्र बनाए। द्वारका के अनिरुद्ध का चित्र देखते ही उषा लजा गई: 'यही!' चित्रलेखा की कला से दोनों का मिलन हुआ। अच्छा चित्र हज़ार शब्दों का काम करता है; कलाकार की दृष्टि ही उसका सच्चा साधन है।",
+        "en": "Usha, daughter of Banasura, saw a prince in a dream but did not know who he was. Her friend Chitralekha was a matchless painter, and one by one she drew true likenesses of many princes of the world. At the portrait of Aniruddha of Dwarka, Usha blushed: 'That's him!' Through Chitralekha's art the two were united. A good picture does the work of a thousand words; an artist's eye is the true instrument."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "फोटो क्षण थांबवतो, पण आठवण मनात जिवंत राहते.",
+        "hi": "फ़ोटो पल को रोकता है, पर याद मन में जीवित रहती है।",
+        "en": "A photo freezes a moment; memory keeps it alive."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कुटुंबातील वडीलधाऱ्यांसोबत एक फोटो काढा आणि जुने फोटो पाहत गप्पा मारा.",
+        "hi": "आज परिवार के बड़ों के साथ एक फ़ोटो खींचिए और पुरानी तस्वीरें देखते हुए बातें कीजिए।",
+        "en": "Today, take a photo with your elders and chat over old family pictures."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "जोहार मायबाप जोहार ।\nतुमच्या महाराचा मी महार ॥"
+      },
+      "meaning": {
+        "mr": "मायबाप, तुम्हाला जोहार! चोखामेळा अत्यंत नम्रतेने स्वतःला देवाच्या दासांचाही दास म्हणवतो.",
+        "hi": "माई-बाप, आपको जोहार! चोखामेला अत्यंत विनम्रता से स्वयं को भगवान के दासों का भी दास कहते हैं।",
+        "en": "Salutations, mother and father! With deep humility Chokhamela calls himself the servant of the Lord's servants."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "08-16",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1886,
+      "title": {
+        "mr": "रामकृष्ण परमहंस स्मृतिदिन",
+        "hi": "रामकृष्ण परमहंस पुण्यतिथि",
+        "en": "Sri Ramakrishna remembered"
+      },
+      "text": {
+        "mr": "दक्षिणेश्वरचे संत रामकृष्ण परमहंस यांनी १६ ऑगस्ट १८८६ रोजी कोलकात्याजवळ काशीपूर येथे देह ठेवला. 'जितके मत, तितके पथ' असे सांगत त्यांनी सर्व मार्ग एकाच सत्याकडे जातात हे शिकवले. स्वामी विवेकानंद त्यांचे सर्वात प्रसिद्ध शिष्य.",
+        "hi": "दक्षिणेश्वर के संत रामकृष्ण परमहंस ने 16 अगस्त 1886 को कोलकाता के पास काशीपुर में देह त्यागी। 'जितने मत, उतने पथ' कहते हुए उन्होंने सिखाया कि सभी मार्ग एक ही सत्य तक ले जाते हैं। स्वामी विवेकानंद उनके सबसे प्रसिद्ध शिष्य थे।",
+        "en": "Sri Ramakrishna Paramahamsa of Dakshineswar left his body at Cossipore near Kolkata on 16 August 1886. 'As many faiths, so many paths,' he taught: all roads lead to the one truth. Swami Vivekananda was his best-known disciple."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कालीची जीभ",
+        "hi": "काली की जीभ",
+        "en": "Why Kali bites her tongue"
+      },
+      "image": "https://bappaapp.com/art/kali-sword-trishul.webp",
+      "text": {
+        "mr": "रक्तबीजाचा वध केल्यानंतरही कालीचा क्रोध शांत होईना. ती रणभूमीवर तांडव करत होती आणि त्या वेगाने जग हादरू लागले. कोणी तिला थांबवू शकत नव्हते. तेव्हा शिव शांतपणे तिच्या मार्गात झोपले. नाचताना तिचा पाय त्यांच्यावर पडला आणि आपण कोणावर पाय ठेवला हे लक्षात येताच तिने लाजेने जीभ बाहेर काढली. तिचा क्रोध क्षणात विरला. प्रचंड शक्तीला शांत करायला आणखी शक्ती नाही, तर शांतता आणि प्रेम लागते.",
+        "hi": "रक्तबीज के वध के बाद भी काली का क्रोध शांत न हुआ। वे रणभूमि पर तांडव कर रही थीं और उस वेग से जगत काँपने लगा। कोई उन्हें रोक न सका। तब शिव शांति से उनके मार्ग में लेट गए। नाचते हुए उनका पैर शिव पर पड़ा और किस पर पैर रखा यह जानते ही उन्होंने लज्जा से जीभ बाहर निकाल ली। उनका क्रोध पल में शांत हो गया। प्रचंड शक्ति को शांत करने के लिए और शक्ति नहीं, शांति और प्रेम चाहिए।",
+        "en": "Even after slaying Raktabija, Kali's fury would not subside. Her wild dance on the battlefield shook the world, and no one could stop her. Then Shiva lay down calmly in her path. As she danced her foot fell on him, and realising who it was she put out her tongue in shame. Her rage vanished in an instant. Overwhelming force is calmed not by more force but by stillness and love."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सत्य एक, मार्ग अनेक; भांडण मार्गांवरून नको.",
+        "hi": "सत्य एक, मार्ग अनेक; झगड़ा मार्गों पर नहीं होना चाहिए।",
+        "en": "Truth is one, the paths are many; let us not quarrel over the paths."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज वेगळ्या श्रद्धेच्या व्यक्तीशी आदराने संवाद साधा आणि त्यांच्याकडून काही शिका.",
+        "hi": "आज किसी अलग आस्था के व्यक्ति से आदरपूर्वक बात कीजिए और उनसे कुछ सीखिए।",
+        "en": "Today, talk respectfully with someone of a different faith and learn something from them."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "मऊ मेणाहूनि आम्ही विष्णुदास ।\nकठिण वज्रास भेदूं ऐसे ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाचे दास मेणापेक्षा मऊ असतात, पण वेळ आली तर वज्रालाही भेदण्याइतके कठोर होतात.",
+        "hi": "विष्णु के दास मोम से भी कोमल होते हैं, पर समय आने पर वज्र को भी भेद दें, इतने कठोर भी।",
+        "en": "We servants of Vishnu are softer than wax, yet hard enough, when needed, to pierce a thunderbolt."
+      }
+    }
+  ]
+}

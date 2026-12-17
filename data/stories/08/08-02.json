@@ -1,0 +1,62 @@
+{
+  "day": "08-02",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1876,
+      "title": {
+        "mr": "पिंगली वेंकय्या जयंती",
+        "hi": "पिंगली वेंकैया जयंती",
+        "en": "Pingali Venkayya's birth anniversary"
+      },
+      "text": {
+        "mr": "भारताच्या राष्ट्रध्वजाचा मूळ आराखडा तयार करणारे स्वातंत्र्यसेनानी पिंगली वेंकय्या यांचा जन्म २ ऑगस्ट १८७६ रोजी आंध्र प्रदेशात झाला. त्यांनी जगभरातील ध्वजांचा अभ्यास करून तिरंग्याचे प्रारूप गांधीजींना सादर केले होते.",
+        "hi": "भारत के राष्ट्रीय ध्वज का मूल प्रारूप तैयार करने वाले स्वतंत्रता सेनानी पिंगली वेंकैया का जन्म 2 अगस्त 1876 को आंध्र प्रदेश में हुआ। उन्होंने दुनिया भर के ध्वजों का अध्ययन कर तिरंगे का प्रारूप गांधीजी को सौंपा था।",
+        "en": "Freedom fighter Pingali Venkayya, who drew the original design of India's national flag, was born in Andhra Pradesh on 2 August 1876. He studied flags from around the world before presenting his design to Gandhiji."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कार्तिकेयाचा कोंबडा ध्वज",
+        "hi": "कार्तिकेय का मुर्गा ध्वज",
+        "en": "Kartikeya's rooster banner"
+      },
+      "image": "https://bappaapp.com/art/kartikeya-vel-spear.webp",
+      "text": {
+        "mr": "असुर शूरपद्माशी कार्तिकेयाचे घनघोर युद्ध झाले. शेवटी पराभव जवळ आला तेव्हा असुराने आंब्याच्या झाडाचे रूप घेतले. कार्तिकेयाने आपल्या भाल्याने ते झाड दुभंगले. एक भाग मोर झाला आणि दुसरा कोंबडा. शरण आलेल्या शत्रूला कार्तिकेयाने नष्ट केले नाही; मोराला आपले वाहन केले आणि कोंबड्याला आपल्या ध्वजावर स्थान दिले. पराभूतालाही सन्मानाचे स्थान देणारा विजयच खरा विजय.",
+        "hi": "असुर शूरपद्म से कार्तिकेय का भयंकर युद्ध हुआ। अंत में हार निकट आई तो असुर ने आम के पेड़ का रूप लिया। कार्तिकेय ने अपने भाले से वह पेड़ चीर दिया। एक भाग मोर बना और दूसरा मुर्गा। शरण में आए शत्रु को कार्तिकेय ने नष्ट नहीं किया; मोर को अपना वाहन बनाया और मुर्गे को अपने ध्वज पर स्थान दिया। पराजित को भी सम्मान का स्थान देने वाली जीत ही सच्ची जीत है।",
+        "en": "Kartikeya fought a fierce war with the asura Surapadman. Facing defeat, the asura turned into a mango tree, and Kartikeya split it with his spear. One half became a peacock, the other a rooster. Kartikeya did not destroy the surrendered foe: he made the peacock his mount and placed the rooster on his banner. A victory that gives even the defeated a place of honour is a true victory."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "ध्वज उंच राहतो कारण अनेकांनी आपले डोके झुकवू दिले नाही.",
+        "hi": "ध्वज ऊँचा रहता है क्योंकि अनेकों ने अपना सिर झुकने नहीं दिया।",
+        "en": "The flag flies high because many refused to bow their heads."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांसोबत कागदावर तिरंगा योग्य प्रमाणात काढा; लांबी-रुंदी ३:२.",
+        "hi": "आज बच्चों के साथ काग़ज़ पर सही अनुपात में तिरंगा बनाइए; लंबाई-चौड़ाई 3:2।",
+        "en": "Today, draw the tricolour with children in the correct 3:2 proportion."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "बोले तैसा चाले ।\nत्याचीं वंदीन पाउलें ॥"
+      },
+      "meaning": {
+        "mr": "जो जसे बोलतो तसेच वागतो, त्याच्या पावलांना मी वंदन करीन.",
+        "hi": "जो जैसा बोलता है वैसा ही चलता है, उसके चरणों को मैं वंदन करूँगा।",
+        "en": "Whoever walks as he talks, I bow to his feet."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "08-25",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "हरितालिका",
+        "hi": "हरतालिका तीज",
+        "en": "Hartalika"
+      },
+      "text": {
+        "mr": "गणेश चतुर्थीच्या आदल्या दिवशी, भाद्रपद शुद्ध तृतीयेला, महाराष्ट्रातील स्त्रिया हरितालिकेचे व्रत करतात. वाळूच्या शिवलिंगाची आणि पार्वती-सखींच्या मूर्तीची पूजा केली जाते. पार्वतीच्या दृढनिश्चयाची आणि मैत्रीची ही आठवण आहे.",
+        "hi": "गणेश चतुर्थी से एक दिन पहले, भाद्रपद शुक्ल तृतीया को, महाराष्ट्र की स्त्रियाँ हरतालिका का व्रत करती हैं। बालू के शिवलिंग और पार्वती-सखियों की मूर्ति की पूजा होती है। यह पार्वती के दृढ़ संकल्प और मित्रता की याद है।",
+        "en": "The day before Ganesh Chaturthi, on the third day of Bhadrapada, women in Maharashtra keep the Hartalika vow, worshipping a sand Shiva linga with images of Parvati and her friends. It recalls Parvati's resolve and the loyalty of friendship."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सखींनी पळवलेली पार्वती",
+        "hi": "सखियों ने ले गई पार्वती",
+        "en": "Parvati and her friends"
+      },
+      "image": "https://bappaapp.com/art/parvati-lotus.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "पार्वतीने मनोमन शिवालाच पती मानले होते. पण तिचे वडील हिमवान यांनी तिचा विवाह विष्णूशी ठरवला. पार्वती व्याकुळ झाली. तिच्या सख्यांनी तिची व्यथा ओळखली आणि तिला गुपचूप घनदाट जंगलात नेले; 'हरित' म्हणजे पळवलेली आणि 'आलिका' म्हणजे सखी, म्हणून 'हरितालिका'. तिथे पार्वतीने वाळूचे शिवलिंग करून कठोर व्रत केले, आणि शिव प्रसन्न झाले. योग्य वेळी साथ देणाऱ्या मैत्रिणी स्वप्ने पूर्ण करायला मदत करतात.",
+        "hi": "पार्वती ने मन ही मन शिव को ही पति मान लिया था। पर उनके पिता हिमवान ने उनका विवाह विष्णु से तय कर दिया। पार्वती व्याकुल हो गईं। उनकी सखियों ने उनकी व्यथा समझी और उन्हें चुपके से घने जंगल में ले गईं; 'हरित' यानी हरण की गई और 'आलिका' यानी सखी, इसलिए 'हरतालिका'। वहाँ पार्वती ने बालू का शिवलिंग बनाकर कठोर व्रत किया, और शिव प्रसन्न हुए। सही समय पर साथ देने वाली सखियाँ सपने पूरे करने में मदद करती हैं।",
+        "en": "Parvati had given her heart to Shiva, but her father Himavan arranged her marriage to Vishnu, and she was distraught. Her friends understood and secretly carried her off to a deep forest; 'harit' means carried away and 'alika' means friend, hence Hartalika. There she made a linga of sand and kept a strict vow, and Shiva was pleased. Friends who stand by you at the right moment help your dreams come true."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "खरी मैत्रीण तुमचे स्वप्न तुमच्याइतकेच जपते.",
+        "hi": "सच्ची सखी आपके सपने को आपकी ही तरह सहेजती है।",
+        "en": "A true friend guards your dream as closely as you do."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्या स्वप्नासाठी साथ दिलेल्या मैत्रिणीला किंवा मित्राला धन्यवाद द्या.",
+        "hi": "आज अपने सपने में साथ देने वाली सखी या दोस्त को धन्यवाद दीजिए।",
+        "en": "Today, thank a friend who stood by you in pursuing your dream."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "eknath",
+      "text": {
+        "mr": "काया ही पंढरी आत्मा हा विठ्ठल ।\nनांदतो केवळ पांडुरंग ॥"
+      },
+      "meaning": {
+        "mr": "हा देहच पंढरी आहे आणि आत्मा हाच विठ्ठल; आपल्या आतच पांडुरंग नांदतो.",
+        "hi": "यह देह ही पंढरी है और आत्मा ही विट्ठल; हमारे भीतर ही पांडुरंग बसते हैं।",
+        "en": "This body is Pandharpur and the soul is Vitthal; Pandurang lives right within us."
+      }
+    }
+  ]
+}

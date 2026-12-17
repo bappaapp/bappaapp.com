@@ -1,0 +1,61 @@
+{
+  "day": "08-14",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "श्रीकृष्ण जन्माष्टमी",
+        "hi": "श्रीकृष्ण जन्माष्टमी",
+        "en": "Krishna Janmashtami"
+      },
+      "text": {
+        "mr": "श्रावण वद्य अष्टमीला, साधारण ऑगस्ट-सप्टेंबरमध्ये, मध्यरात्री श्रीकृष्ण जन्मोत्सव साजरा होतो. मंदिरांत पाळणा हलवला जातो, भजन-कीर्तन होते. महाराष्ट्रात दुसऱ्या दिवशी 'गोपाळकाला' आणि दहीहंडीचा उत्सव रंगतो.",
+        "hi": "श्रावण कृष्ण अष्टमी को, आमतौर पर अगस्त-सितंबर में, आधी रात श्रीकृष्ण जन्मोत्सव मनाया जाता है। मंदिरों में पालना झुलाया जाता है, भजन-कीर्तन होते हैं। महाराष्ट्र में अगले दिन 'गोपालकाला' और दही हांडी का उत्सव धूम से होता है।",
+        "en": "Krishna's birth is celebrated at midnight on the eighth day of the dark half of Shravan, usually in August or September, with cradles rocked in temples and bhajans sung. In Maharashtra the next day brings Gopalkala and the Dahi Handi festivities."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "यमुनेच्या पार",
+        "hi": "यमुना के पार",
+        "en": "Across the Yamuna"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "text": {
+        "mr": "कंसाच्या तुरुंगात मध्यरात्री कृष्णाचा जन्म झाला. पहारेकरी झोपले, साखळ्या गळून पडल्या आणि दरवाजे उघडले. वसुदेवाने बाळाला टोपलीत ठेवले आणि मुसळधार पावसात यमुना पार करायला निघाला. पाणी गळ्यापर्यंत आले, पण बाळाचा पाय पाण्याला लागताच यमुना शांत झाली. शेषनागाने फणा पसरून पावसापासून छत्र धरले. वसुदेव बाळाला सुखरूप गोकुळात यशोदेच्या कुशीत ठेवून परतला. अंधारातही योग्य हेतूने उचललेले पाऊल रस्ता शोधते.",
+        "hi": "कंस के कारागार में आधी रात कृष्ण का जन्म हुआ। पहरेदार सो गए, बेड़ियाँ खुल गईं और दरवाज़े खुल गए। वसुदेव ने बालक को टोकरी में रखा और मूसलाधार बारिश में यमुना पार करने चले। पानी गले तक आया, पर बालक का पैर पानी को छूते ही यमुना शांत हो गई। शेषनाग ने फन फैलाकर बारिश से छत्र किया। वसुदेव बालक को सुरक्षित गोकुल में यशोदा की गोद में रखकर लौटे। अँधेरे में भी सही उद्देश्य से उठा कदम रास्ता ढूँढ लेता है।",
+        "en": "Krishna was born at midnight in Kamsa's prison. The guards fell asleep, the chains fell away and the doors opened. Vasudeva placed the baby in a basket and set out to cross the Yamuna in a pouring storm. The water rose to his neck, but when the baby's foot touched it the river grew calm, and the serpent Shesha spread his hoods as an umbrella. Vasudeva left the child safely with Yashoda in Gokul and returned. Even in darkness, a step taken for a right purpose finds its path."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अंधाराची रात्र कितीही मोठी असो, आशेचा जन्म मध्यरात्रीही होऊ शकतो.",
+        "hi": "अँधेरी रात कितनी भी लंबी हो, आशा का जन्म आधी रात को भी हो सकता है।",
+        "en": "However long the night, hope can be born even at midnight."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील बाळाला किंवा लहान मुलाला एखादे कृष्णगीत गाऊन दाखवा.",
+        "hi": "आज घर के शिशु या छोटे बच्चे को कोई कृष्ण-गीत गाकर सुनाइए।",
+        "en": "Today, sing a Krishna song to a baby or a small child at home."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "अमृताहुनी गोड नाम तुझें देवा ।\nमन माझें केशवा कां बा नेघे ॥"
+      },
+      "meaning": {
+        "mr": "देवा, तुझे नाम अमृतापेक्षाही गोड आहे, तरीही माझे मन ते का घेत नाही, केशवा?",
+        "hi": "हे प्रभु, तुम्हारा नाम अमृत से भी मीठा है, फिर भी मेरा मन उसे क्यों नहीं लेता, केशव?",
+        "en": "Your name is sweeter than nectar, Lord; why then, Keshava, does my mind not take it up?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "08-17",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1909,
+      "title": {
+        "mr": "मदनलाल धिंग्रा बलिदान दिन",
+        "hi": "मदन लाल ढींगरा बलिदान दिवस",
+        "en": "Madan Lal Dhingra's martyrdom"
+      },
+      "text": {
+        "mr": "क्रांतिकारक मदनलाल धिंग्रा यांना १७ ऑगस्ट १९०९ रोजी लंडनमधील पेंटनव्हिल तुरुंगात फाशी देण्यात आली. ते लंडनमध्ये शिकत असताना सावरकरांच्या 'इंडिया हाऊस'शी जोडले गेले होते. न्यायालयात त्यांनी केलेले निवेदन त्या काळात खूप गाजले.",
+        "hi": "क्रांतिकारी मदन लाल ढींगरा को 17 अगस्त 1909 को लंदन की पेंटनविल जेल में फाँसी दी गई। लंदन में पढ़ाई के दौरान वे सावरकर के 'इंडिया हाउस' से जुड़े थे। न्यायालय में दिया गया उनका बयान उस समय बहुत चर्चित हुआ।",
+        "en": "Revolutionary Madan Lal Dhingra was hanged at Pentonville prison in London on 17 August 1909. While studying in London he had joined Savarkar's India House circle, and his statement in court became famous."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बर्बरिकाचे मस्तक",
+        "hi": "बर्बरीक का शीश",
+        "en": "Barbarika's gift"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "घटोत्कचाचा पुत्र बर्बरिक अजेय धनुर्धर होता; त्याचे तीन बाण संपूर्ण युद्ध संपवू शकत. त्याने वचन दिले होते की जो पक्ष हरत असेल त्याच्या बाजूने लढेन. कृष्णाने ओळखले की असे केल्याने तो सतत बाजू बदलत राहील आणि शेवटी कोणीच उरणार नाही. ब्राह्मणवेशातील कृष्णाने त्याच्याकडे दान मागितले, आणि बर्बरिकाने हसत आपले मस्तकच दिले. त्याच्या इच्छेनुसार कृष्णाने ते मस्तक टेकडीवर ठेवले, आणि त्याने संपूर्ण युद्ध पाहिले. आज तो खाटूश्यामजी म्हणून पूजला जातो.",
+        "hi": "घटोत्कच का पुत्र बर्बरीक अजेय धनुर्धर था; उसके तीन बाण पूरा युद्ध समाप्त कर सकते थे। उसने वचन दिया था कि जो पक्ष हार रहा हो उसकी ओर से लड़ेगा। कृष्ण ने समझा कि ऐसा करने से वह बार-बार पक्ष बदलेगा और अंत में कोई नहीं बचेगा। ब्राह्मण वेश में कृष्ण ने उससे दान माँगा, और बर्बरीक ने मुस्कुराते हुए अपना शीश ही दे दिया। उसकी इच्छा से कृष्ण ने वह शीश पहाड़ी पर रखा, और उसने पूरा युद्ध देखा। आज वह खाटू श्याम जी के रूप में पूजे जाते हैं।",
+        "en": "Barbarika, Ghatotkacha's son, was an invincible archer whose three arrows could end the whole war. He had vowed to fight for whichever side was losing. Krishna saw that he would keep switching sides until no one was left. Disguised as a Brahmin, Krishna asked him for a gift, and Barbarika smilingly offered his own head. At his wish Krishna set it on a hilltop, from where he watched the entire war. He is worshipped today as Khatu Shyamji."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "देशासाठी तरुणपणी दिलेले प्राण पिढ्यान्पिढ्या प्रेरणा देतात.",
+        "hi": "देश के लिए जवानी में दिए प्राण पीढ़ियों तक प्रेरणा देते हैं।",
+        "en": "A life given young for the nation inspires generations."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एका स्वातंत्र्यसैनिकाचे चरित्र वाचायला सुरुवात करा.",
+        "hi": "आज किसी स्वतंत्रता सेनानी की जीवनी पढ़ना शुरू कीजिए।",
+        "en": "Today, start reading the biography of a freedom fighter."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना पापसंकल्प सोडूनि द्यावा ।\nमना सत्यसंकल्प जीवीं धरावा ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, पापाचे संकल्प सोडून दे आणि सत्याचा संकल्प मनात घट्ट धर.",
+        "hi": "हे मन, पाप के संकल्प छोड़ दो और सत्य का संकल्प मन में दृढ़ता से धरो।",
+        "en": "O mind, let go of every sinful intention, and hold fast to the resolve of truth."
+      }
+    }
+  ]
+}

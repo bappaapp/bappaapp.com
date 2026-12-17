@@ -1,0 +1,63 @@
+{
+  "day": "08-12",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1919,
+      "title": {
+        "mr": "डॉ. विक्रम साराभाई जयंती",
+        "hi": "डॉ. विक्रम साराभाई जयंती",
+        "en": "Dr Vikram Sarabhai's birth anniversary"
+      },
+      "text": {
+        "mr": "भारतीय अंतराळ कार्यक्रमाचे जनक डॉ. विक्रम साराभाई यांचा जन्म १२ ऑगस्ट १९१९ रोजी अहमदाबाद येथे झाला. त्यांनी इस्रोची स्थापना केली आणि केरळातील थुंबा येथून भारताचे पहिले रॉकेट प्रक्षेपित झाले. चांद्रयानाच्या लँडरचे नाव 'विक्रम' त्यांच्याच सन्मानार्थ ठेवले.",
+        "hi": "भारतीय अंतरिक्ष कार्यक्रम के जनक डॉ. विक्रम साराभाई का जन्म 12 अगस्त 1919 को अहमदाबाद में हुआ। उन्होंने इसरो की स्थापना की और केरल के थुंबा से भारत का पहला रॉकेट प्रक्षेपित हुआ। चंद्रयान के लैंडर का नाम 'विक्रम' उन्हीं के सम्मान में रखा गया।",
+        "en": "Dr Vikram Sarabhai, father of India's space programme, was born in Ahmedabad on 12 August 1919. He founded ISRO, and India's first rocket rose from Thumba in Kerala. Chandrayaan's lander was named Vikram in his honour."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "पुष्पक विमानातून परतणे",
+        "hi": "पुष्पक विमान से वापसी",
+        "en": "Home on the Pushpaka"
+      },
+      "image": "https://bappaapp.com/art/rama-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-ayodhya.webp",
+      "text": {
+        "mr": "रावणवधानंतर विभीषणाने रामाला पुष्पक विमान दिले. राम, सीता, लक्ष्मण, हनुमान आणि मित्र त्यात बसून अयोध्येकडे निघाले. वाटेत राम सीतेला खाली दाखवत होता: 'हा सेतू, हे किष्किंधा, इथे शबरीला भेटलो, इथे तुझा शोध सुरू झाला.' आकाशातून पाहिल्यावर संपूर्ण प्रवास एका नजरेत दिसत होता. उंचीवरून पाहिले की संकटे लहान आणि प्रवास अर्थपूर्ण दिसतो.",
+        "hi": "रावण वध के बाद विभीषण ने राम को पुष्पक विमान दिया। राम, सीता, लक्ष्मण, हनुमान और मित्र उसमें बैठकर अयोध्या की ओर चले। रास्ते में राम सीता को नीचे दिखाते रहे: 'यह सेतु, यह किष्किंधा, यहाँ शबरी से मिले, यहाँ तुम्हारी खोज शुरू हुई।' आकाश से देखने पर पूरी यात्रा एक नज़र में दिख रही थी। ऊँचाई से देखें तो संकट छोटे और यात्रा सार्थक दिखती है।",
+        "en": "After Ravana's fall, Vibhishana gave Rama the flying chariot Pushpaka. Rama, Sita, Lakshmana, Hanuman and their friends set off for Ayodhya, and on the way Rama pointed below: 'There is the bridge, there Kishkindha, here we met Shabari, here the search for you began.' From the sky the whole journey lay in a single view. Seen from a height, troubles look small and the journey meaningful."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "विज्ञान माणसाच्या प्रश्नांसाठी वापरले तरच ते प्रगती ठरते.",
+        "hi": "विज्ञान मनुष्य की समस्याओं के लिए काम आए तभी वह प्रगति है।",
+        "en": "Science is progress only when it serves people's needs."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांसोबत इस्रोच्या एखाद्या मोहिमेबद्दल माहिती वाचा.",
+        "hi": "आज बच्चों के साथ इसरो के किसी मिशन के बारे में पढ़िए।",
+        "en": "Today, read about an ISRO mission with children."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना वासना दुष्ट कामा न ये रे । मना सर्वथा पापबुद्धी नको रे ॥\nमना धर्मता नीति सोडूं नको हो । मना अंतरीं सार वीचार राहो ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, दुष्ट वासना काही कामाच्या नाहीत, पापबुद्धी नकोच. धर्म आणि नीती सोडू नकोस, अंतरात सारासार विचार जागा ठेव.",
+        "hi": "हे मन, दुष्ट वासनाएँ किसी काम की नहीं, पापबुद्धि बिल्कुल न रखो। धर्म और नीति मत छोड़ो, भीतर सही-गलत का विवेक जगाए रखो।",
+        "en": "O mind, wicked desires are of no use; have nothing to do with sinful thoughts. Never give up righteousness and right conduct, and keep clear judgement alive within."
+      }
+    }
+  ]
+}

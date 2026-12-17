@@ -1,0 +1,61 @@
+{
+  "day": "08-27",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "गणेश चतुर्थी",
+        "hi": "गणेश चतुर्थी",
+        "en": "Ganesh Chaturthi"
+      },
+      "text": {
+        "mr": "भाद्रपद शुद्ध चतुर्थीला, साधारण ऑगस्ट-सप्टेंबरमध्ये, घराघरांत आणि सार्वजनिक मंडळांत गणरायाचे आगमन होते. लोकमान्य टिळकांनी १८९३ पासून सार्वजनिक गणेशोत्सवाला चालना दिली. दीड, पाच, सात किंवा दहा दिवस मोदक, आरत्या आणि सजावटीने वातावरण मंगलमय होते.",
+        "hi": "भाद्रपद शुक्ल चतुर्थी को, आमतौर पर अगस्त-सितंबर में, घर-घर और सार्वजनिक मंडलों में गणपति का आगमन होता है। लोकमान्य तिलक ने 1893 से सार्वजनिक गणेशोत्सव को बढ़ावा दिया। डेढ़, पाँच, सात या दस दिन मोदक, आरती और सजावट से वातावरण मंगलमय होता है।",
+        "en": "On the fourth day of the bright half of Bhadrapada, usually in August or September, Ganesha arrives in homes and public pandals. Lokmanya Tilak gave impetus to the public Ganeshotsav from 1893. For one and a half, five, seven or ten days, modaks, aartis and decorations fill the air with joy."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "स्यमंतक मणी",
+        "hi": "स्यमंतक मणि",
+        "en": "The Syamantaka jewel"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "text": {
+        "mr": "सत्राजिताकडे सूर्याने दिलेला स्यमंतक मणी होता. त्याचा भाऊ प्रसेन तो घालून शिकारीला गेला आणि सिंहाने त्याला मारले. लोक म्हणू लागले, 'कृष्णानेच मणी चोरला.' गणेश चतुर्थीला चंद्र पाहिल्याने कृष्णावर हा आळ आला, अशी कथा आहे. कृष्णाने मौन बसण्याऐवजी स्वतः जंगलात शोध घेतला, जांबवानाशी युद्ध करून मणी परत आणला आणि सत्राजिताला सभेत परत केला. खोटा आरोप झाला तर रागावण्याऐवजी सत्य शोधून ते समोर ठेवणे हेच उत्तर.",
+        "hi": "सत्राजित के पास सूर्य द्वारा दी गई स्यमंतक मणि थी। उसका भाई प्रसेन उसे पहनकर शिकार पर गया और एक सिंह ने उसे मार डाला। लोग कहने लगे, 'कृष्ण ने ही मणि चुराई।' गणेश चतुर्थी को चंद्रमा देखने से कृष्ण पर यह कलंक लगा, ऐसी कथा है। कृष्ण ने चुप बैठने के बजाय स्वयं जंगल में खोज की, जांबवान से युद्ध करके मणि वापस लाए और सभा में सत्राजित को लौटा दी। झूठा आरोप लगे तो क्रोध के बजाय सत्य खोजकर सामने रखना ही उत्तर है।",
+        "en": "Satrajit owned the Syamantaka jewel, a gift from the Sun. His brother Prasena wore it hunting and was killed by a lion, and people began to say Krishna had stolen it. The story goes that this slur fell on Krishna because he had looked at the moon on Ganesh Chaturthi. Instead of staying silent, Krishna searched the forest himself, fought Jambavan, recovered the jewel and returned it to Satrajit before the assembly. When falsely accused, answer not with anger but by finding the truth and setting it out."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "बाप्पा बुद्धीचे दैवत; त्याचे स्वागत स्वच्छ आणि पर्यावरणपूरक करूया.",
+        "hi": "बप्पा बुद्धि के देवता हैं; उनका स्वागत स्वच्छ और पर्यावरण-अनुकूल करें।",
+        "en": "Bappa is the god of wisdom; let us welcome him cleanly and in harmony with nature."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज शाडूच्या मातीची किंवा पर्यावरणपूरक मूर्ती आणि सजावट निवडा.",
+        "hi": "आज शाडू मिट्टी की या पर्यावरण-अनुकूल मूर्ति और सजावट चुनिए।",
+        "en": "Today, choose a clay or eco-friendly idol and decorations."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "जनीं सर्वसूखी असा कोण आहे । विचारें मना तूंचि शोधूनि पाहें ॥\nमना त्वांचि रे पूर्वसंचीत केलें । तयासारिखें भोगणें प्राप्त झालें ॥"
+      },
+      "meaning": {
+        "mr": "या जगात पूर्ण सुखी कोण आहे, हे मना, तूच विचार करून शोधून पाहा. जे कर्म तू पूर्वी केलेस, त्याप्रमाणेच भोग वाट्याला येतात.",
+        "hi": "इस जगत में पूरी तरह सुखी कौन है, हे मन, तुम ही विचार कर खोजकर देखो। जो कर्म तुमने पहले किए, उन्हीं के अनुसार भोग मिलते हैं।",
+        "en": "Who in this world is wholly happy? Think it over, O mind, and search for yourself. What you did before is what you now receive."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "08-15",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1947,
+      "title": {
+        "mr": "स्वातंत्र्य दिन",
+        "hi": "स्वतंत्रता दिवस",
+        "en": "Independence Day"
+      },
+      "text": {
+        "mr": "१५ ऑगस्ट १९४७ रोजी भारत स्वतंत्र झाला. मध्यरात्री पंडित नेहरूंनी 'नियतीशी करार' हे भाषण केले आणि सकाळी लाल किल्ल्यावर तिरंगा फडकला. लाखो ज्ञात-अज्ञात स्वातंत्र्यसैनिकांच्या त्यागाचे हे फळ आहे.",
+        "hi": "15 अगस्त 1947 को भारत स्वतंत्र हुआ। आधी रात पंडित नेहरू ने 'नियति से साक्षात्कार' भाषण दिया और सुबह लाल क़िले पर तिरंगा फहराया गया। यह लाखों ज्ञात-अज्ञात स्वतंत्रता सेनानियों के त्याग का फल है।",
+        "en": "India became free on 15 August 1947. At midnight Pandit Nehru gave his 'Tryst with Destiny' speech, and in the morning the tricolour flew over the Red Fort. It was the fruit of sacrifice by lakhs of freedom fighters, known and unknown."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "द्रौपदीचे वरदान",
+        "hi": "द्रौपदी का वरदान",
+        "en": "Draupadi chooses freedom"
+      },
+      "image": "https://bappaapp.com/art/draupadi.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "द्यूतात सर्वस्व हरलेले पांडव दास झाले होते. सभेत झालेल्या अपमानानंतर धृतराष्ट्राने द्रौपदीला वर मागायला सांगितले. पहिल्या वराने तिने युधिष्ठिराचे दास्य संपवले, म्हणजे तिच्या मुलाला कोणी 'दासपुत्र' म्हणू नये. दुसऱ्या वराने उरलेल्या चौघांना शस्त्रांसह मुक्त केले. राजाने तिसरा वर देऊ केला, पण ती म्हणाली, 'जास्त मागणे लोभ आहे. माझे पती स्वतंत्र आहेत; बाकी ते आपल्या पराक्रमाने मिळवतील.' स्वातंत्र्य हेच सर्वात मोठे धन आहे.",
+        "hi": "द्यूत में सर्वस्व हारे पांडव दास बन गए थे। सभा में हुए अपमान के बाद धृतराष्ट्र ने द्रौपदी से वर माँगने को कहा। पहले वर से उन्होंने युधिष्ठिर की दासता समाप्त की, ताकि उनके पुत्र को कोई 'दासपुत्र' न कहे। दूसरे वर से शेष चारों को शस्त्रों सहित मुक्त कराया। राजा ने तीसरा वर देना चाहा, पर वे बोलीं, 'अधिक माँगना लोभ है। मेरे पति स्वतंत्र हैं; बाकी वे अपने पराक्रम से पा लेंगे।' स्वतंत्रता ही सबसे बड़ा धन है।",
+        "en": "Having lost everything at dice, the Pandavas had become slaves. After Draupadi's humiliation in the hall, Dhritarashtra offered her boons. With the first she freed Yudhishthira, so that no one would call her son a slave's child; with the second she freed the other four with their weapons. When the king offered a third, she declined: 'To ask more would be greed. My husbands are free; the rest they will win by their own valour.' Freedom is the greatest wealth."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वातंत्र्य मिळाले, आता ते जबाबदारीने जपणे आपले काम.",
+        "hi": "आज़ादी मिल गई, अब उसे ज़िम्मेदारी से सँभालना हमारा काम है।",
+        "en": "Freedom was won; now keeping it responsibly is our task."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज ध्वजवंदनाला उपस्थित राहा आणि राष्ट्रगीत पूर्ण सन्मानाने म्हणा.",
+        "hi": "आज ध्वजारोहण में शामिल होइए और राष्ट्रगान पूरे सम्मान से गाइए।",
+        "en": "Today, attend a flag-hoisting and sing the national anthem with full respect."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "डोईचा पदर आला खांद्यावरी ।\nभरल्या बाजारीं जाईन मी ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाच्या प्रेमात लोकलाजेची पर्वा उरली नाही; डोक्यावरचा पदर खांद्यावर आला तरी भरल्या बाजारात मी जाईन.",
+        "hi": "विट्ठल के प्रेम में लोकलाज की परवाह नहीं रही; सिर का पल्लू कंधे पर आ गया, फिर भी भरे बाज़ार में जाऊँगी।",
+        "en": "In love with Vitthal I no longer care what people say; my veil has slipped to my shoulder, and still I will walk through the crowded market."
+      }
+    }
+  ]
+}

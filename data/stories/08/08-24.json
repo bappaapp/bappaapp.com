@@ -1,0 +1,63 @@
+{
+  "day": "08-24",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1908,
+      "title": {
+        "mr": "राजगुरू जयंती",
+        "hi": "राजगुरु जयंती",
+        "en": "Rajguru's birth anniversary"
+      },
+      "text": {
+        "mr": "क्रांतिकारक शिवराम हरी राजगुरू यांचा जन्म २४ ऑगस्ट १९०८ रोजी पुण्याजवळील खेड येथे झाला; ते गाव आज 'राजगुरूनगर' म्हणून ओळखले जाते. भगतसिंग आणि सुखदेव यांच्यासोबत २३ मार्च १९३१ रोजी त्यांनी हसत हसत फाशी स्वीकारली.",
+        "hi": "क्रांतिकारी शिवराम हरि राजगुरु का जन्म 24 अगस्त 1908 को पुणे के पास खेड में हुआ; वह गाँव आज 'राजगुरुनगर' कहलाता है। भगत सिंह और सुखदेव के साथ 23 मार्च 1931 को उन्होंने हँसते-हँसते फाँसी स्वीकार की।",
+        "en": "Revolutionary Shivram Hari Rajguru was born on 24 August 1908 at Khed near Pune, now called Rajgurunagar. With Bhagat Singh and Sukhdev he went smiling to the gallows on 23 March 1931."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "भीम आणि कीचक",
+        "hi": "भीम और कीचक",
+        "en": "Bhima and Kichaka"
+      },
+      "image": "https://bappaapp.com/art/bhima-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "अज्ञातवासात विराटाचा सेनापती कीचक सैरंध्री बनलेल्या द्रौपदीला सतत त्रास देत होता. राजाही त्याला घाबरत होता. द्रौपदीने रात्री गुपचूप भीमाकडे, जो स्वयंपाकी बल्लव म्हणून राहत होता, आपली व्यथा सांगितली. भीमाने ओळख उघड होण्याचा धोका पत्करूनही तिचे रक्षण करायचे ठरवले. रात्री नृत्यशाळेत त्याने कीचकाचा सामना केला आणि त्याचा अंत केला. अन्यायाविरुद्ध उभे राहताना स्वतःच्या सुरक्षिततेचा विचार न करणे हेच शौर्य.",
+        "hi": "अज्ञातवास में विराट का सेनापति कीचक सैरंध्री बनी द्रौपदी को लगातार परेशान कर रहा था। राजा भी उससे डरता था। द्रौपदी ने रात में चुपके से भीम से, जो रसोइया बल्लव बनकर रह रहे थे, अपनी व्यथा कही। भीम ने पहचान खुलने का ख़तरा उठाकर भी उनकी रक्षा का निश्चय किया। रात में नृत्यशाला में उन्होंने कीचक का सामना किया और उसका अंत किया। अन्याय के विरुद्ध खड़े होते समय अपनी सुरक्षा न सोचना ही शौर्य है।",
+        "en": "During the year in hiding, Kichaka, commander of Virata's army, kept harassing Draupadi, who was serving as Sairandhri, and even the king feared him. Secretly at night Draupadi told her plight to Bhima, who was living as the cook Ballava. Though it risked exposing them all, Bhima resolved to protect her; that night in the dance hall he confronted Kichaka and ended him. Standing against injustice without thinking of one's own safety is courage."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "हसत फासावर जाणाऱ्यांनी आपल्याला हसत जगण्याचा हक्क दिला.",
+        "hi": "हँसकर फाँसी चढ़ने वालों ने हमें हँसकर जीने का हक़ दिया।",
+        "en": "Those who went smiling to the gallows gave us the right to live smiling."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणावर अन्याय होताना दिसला तर गप्प न बसता योग्य मार्गाने आवाज उठवा.",
+        "hi": "आज किसी पर अन्याय होता दिखे तो चुप न रहकर सही तरीक़े से आवाज़ उठाइए।",
+        "en": "Today, if you see someone treated unjustly, speak up through the right channels instead of staying silent."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "माझा मराठाचि बोलु कवतिकें । परि अमृतातेंहि पैजा जिंके ॥\nऐसीं अक्षरें रसिकें । मेळवीन ॥"
+      },
+      "meaning": {
+        "mr": "माझी मराठी भाषा इतकी गोड आहे की ती अमृतालाही पैजेत जिंकेल; अशी रसाळ अक्षरे मी गुंफीन.",
+        "hi": "मेरी मराठी भाषा इतनी मधुर है कि अमृत को भी होड़ में जीत ले; ऐसे रसीले अक्षर मैं पिरोऊँगा।",
+        "en": "My Marathi is so sweet it could win a wager against nectar itself; such delightful words will I string together."
+      }
+    }
+  ]
+}

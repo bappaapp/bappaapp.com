@@ -1,0 +1,62 @@
+{
+  "day": "08-18",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "दहीहंडी",
+        "hi": "दही हांडी",
+        "en": "Dahi Handi"
+      },
+      "text": {
+        "mr": "कृष्ण जन्माष्टमीच्या दुसऱ्या दिवशी महाराष्ट्रात, विशेषतः मुंबई-ठाण्यात, गोविंदा पथके मानवी मनोरे रचून उंच टांगलेली दहीहंडी फोडतात. बाळकृष्ण आणि त्याचे सवंगडी लोणी चोरण्यासाठी असेच एकमेकांच्या खांद्यावर चढत, त्याची ही आठवण. सांघिक भावना आणि विश्वास हा या खेळाचा आत्मा.",
+        "hi": "कृष्ण जन्माष्टमी के अगले दिन महाराष्ट्र में, ख़ासकर मुंबई-ठाणे में, गोविंदा टोलियाँ मानव पिरामिड बनाकर ऊँची लटकी दही हांडी फोड़ती हैं। बाल कृष्ण और उनके सखा माखन चुराने के लिए ऐसे ही एक-दूसरे के कंधों पर चढ़ते थे, यह उसी की याद है। टीम भावना और भरोसा इस खेल की आत्मा है।",
+        "en": "The day after Janmashtami, Govinda teams across Maharashtra, especially in Mumbai and Thane, build human pyramids to break a pot of curd hung high. It recalls young Krishna and his friends climbing on one another's shoulders to steal butter. Teamwork and trust are the soul of the game."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "यशोदेने पाहिले विश्व",
+        "hi": "यशोदा ने देखा ब्रह्मांड",
+        "en": "Yashoda sees the universe"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "बाळकृष्णाने माती खाल्ली, अशी तक्रार मित्रांनी यशोदेकडे केली. यशोदा रागावली: 'तोंड उघड!' कृष्णाने तोंड उघडले आणि यशोदा थक्क झाली. त्यात तिला पृथ्वी, समुद्र, पर्वत, तारे, सूर्य-चंद्र, संपूर्ण विश्व दिसले, आणि त्यात गोकुळ आणि ती स्वतःही. क्षणभर ती भारावली, आणि मग कृष्णाच्या मायेने ती पुन्हा फक्त आई झाली, त्याला कडेवर घेऊन. ज्या लहान गोष्टींना आपण सामान्य समजतो, त्यांत कधी कधी संपूर्ण विश्व दडलेले असते.",
+        "hi": "बाल कृष्ण ने मिट्टी खाई, ऐसी शिकायत सखाओं ने यशोदा से की। यशोदा नाराज़ हुईं: 'मुँह खोलो!' कृष्ण ने मुँह खोला और यशोदा स्तब्ध रह गईं। उसमें उन्हें पृथ्वी, समुद्र, पर्वत, तारे, सूर्य-चंद्र, पूरा ब्रह्मांड दिखा, और उसमें गोकुल और वे स्वयं भी। पल भर वे अभिभूत रहीं, और फिर कृष्ण की माया से फिर केवल माँ बन गईं, उसे गोद में उठाए। जिन छोटी बातों को हम साधारण समझते हैं, उनमें कभी-कभी पूरा ब्रह्मांड छिपा होता है।",
+        "en": "Krishna's friends complained to Yashoda that he had eaten mud. 'Open your mouth!' she scolded. He did, and she was astounded: inside she saw the earth, oceans, mountains, stars, sun and moon, the whole universe, with Gokul and herself in it. For a moment she was overwhelmed; then, by Krishna's play, she became simply his mother again, lifting him onto her hip. The small things we think ordinary sometimes hold an entire universe."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मनोरा उंच जातो कारण तळाशी कोणीतरी खंबीर उभा असतो.",
+        "hi": "पिरामिड ऊँचा जाता है क्योंकि नीचे कोई मज़बूती से खड़ा होता है।",
+        "en": "The pyramid rises because someone stands firm at the base."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्या टीममधील 'तळाशी उभ्या' व्यक्तीची दखल घ्या आणि धन्यवाद द्या.",
+        "hi": "आज अपनी टीम में 'नींव में खड़े' व्यक्ति को पहचानिए और धन्यवाद दीजिए।",
+        "en": "Today, recognise and thank the person who forms the base of your team."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "भले तरी देऊं कासेची लंगोटी ।\nनाठाळाचे माथीं हाणूं काठी ॥"
+      },
+      "meaning": {
+        "mr": "सज्जनासाठी अंगावरचे वस्त्रही देऊ, पण उद्दामपणा करणाऱ्याला धडा शिकवायलाही मागे हटणार नाही.",
+        "hi": "सज्जन के लिए तन का वस्त्र भी दे देंगे, पर दुष्ट को सबक सिखाने से भी पीछे नहीं हटेंगे।",
+        "en": "For the good we would give even the cloth we wear; for the wicked, we will not hesitate to raise the stick."
+      }
+    }
+  ]
+}

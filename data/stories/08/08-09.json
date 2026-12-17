@@ -1,0 +1,63 @@
+{
+  "day": "08-09",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1925,
+      "title": {
+        "mr": "काकोरी कट",
+        "hi": "काकोरी कांड",
+        "en": "The Kakori action"
+      },
+      "text": {
+        "mr": "९ ऑगस्ट १९२५ रोजी लखनौजवळ काकोरी येथे राम प्रसाद बिस्मिल, अशफाकउल्ला खान आणि त्यांच्या सहकाऱ्यांनी इंग्रज सरकारचा खजिना घेऊन जाणारी रेल्वे थांबवली. स्वातंत्र्यलढ्यासाठी निधी मिळवणे हा उद्देश होता. यातील चार क्रांतिकारकांना फाशी झाली. याच तारखेला १९४२ मध्ये 'भारत छोडो' आंदोलन सुरू झाले.",
+        "hi": "9 अगस्त 1925 को लखनऊ के पास काकोरी में राम प्रसाद बिस्मिल, अशफ़ाक़उल्ला ख़ाँ और उनके साथियों ने अंग्रेज़ सरकार का ख़ज़ाना ले जा रही रेलगाड़ी रोकी। उद्देश्य स्वतंत्रता संग्राम के लिए धन जुटाना था। इनमें से चार क्रांतिकारियों को फाँसी हुई। इसी तारीख़ को 1942 में 'भारत छोड़ो' आंदोलन शुरू हुआ।",
+        "en": "On 9 August 1925 at Kakori near Lucknow, Ram Prasad Bismil, Ashfaqulla Khan and their comrades stopped a train carrying British government funds to finance the freedom struggle; four of them were later hanged. On the same date in 1942 the Quit India movement began."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "एकलव्याची गुरुदक्षिणा",
+        "hi": "एकलव्य की गुरुदक्षिणा",
+        "en": "Ekalavya's offering"
+      },
+      "image": "https://bappaapp.com/art/ekalavya-archer.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "एकलव्याने स्वतः सराव करून अद्भुत धनुर्विद्या मिळवली होती. द्रोणाचार्य त्याच्याकडे आले तेव्हा त्याने त्यांना गुरु मानून वंदन केले. द्रोणांनी गुरुदक्षिणा मागितली: 'तुझ्या उजव्या हाताचा अंगठा.' क्षणाचाही विलंब न करता एकलव्याने अंगठा कापून चरणी ठेवला. ती मागणी योग्य होती का, यावर आजही चर्चा होते. पण एकलव्याचा शब्द पाळण्याचा निर्धार आणि त्याग अजरामर झाला. मोठ्यांच्या चुकीपेक्षा लहानाचा त्याग कधी कधी मोठा ठरतो.",
+        "hi": "एकलव्य ने स्वयं अभ्यास करके अद्भुत धनुर्विद्या पाई थी। द्रोणाचार्य उसके पास आए तो उसने उन्हें गुरु मानकर प्रणाम किया। द्रोण ने गुरुदक्षिणा माँगी: 'तुम्हारे दाहिने हाथ का अँगूठा।' पल भर की देर किए बिना एकलव्य ने अँगूठा काटकर चरणों में रख दिया। वह माँग उचित थी या नहीं, इस पर आज भी चर्चा होती है। पर एकलव्य का वचन निभाने का संकल्प और त्याग अमर हो गया। बड़ों की भूल से छोटे का त्याग कभी-कभी बड़ा सिद्ध होता है।",
+        "en": "Ekalavya had mastered archery through his own practice. When Drona came to him, he bowed to him as his guru. Drona asked for his fee: 'The thumb of your right hand.' Without a moment's delay Ekalavya cut it off and laid it at his feet. Whether the demand was just is debated to this day, but Ekalavya's devotion to his word and his sacrifice became immortal. Sometimes the sacrifice of the humble outshines the error of the great."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वातंत्र्याच्या प्रत्येक पानावर कोणाच्या तरी तारुण्याची स्वाक्षरी आहे.",
+        "hi": "आज़ादी के हर पन्ने पर किसी की जवानी के हस्ताक्षर हैं।",
+        "en": "Every page of our freedom bears the signature of someone's youth."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांना अशफाकउल्ला खान आणि बिस्मिल यांच्या मैत्रीची गोष्ट सांगा.",
+        "hi": "आज बच्चों को अशफ़ाक़उल्ला ख़ाँ और बिस्मिल की दोस्ती की कहानी सुनाइए।",
+        "en": "Today, tell children about the friendship of Ashfaqulla Khan and Bismil."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "मोगरा फुलला मोगरा फुलला ।\nफुलें वेचितां बहरु कळियांसी आला ॥"
+      },
+      "meaning": {
+        "mr": "मनात भक्तीचा मोगरा फुलला आहे; फुले वेचावी तितक्या नव्या कळ्या उमलतात. भक्तीचा आनंद वाटला की वाढतच जातो.",
+        "hi": "मन में भक्ति का मोगरा खिला है; फूल चुनते-चुनते कलियों में और बहार आ जाती है। भक्ति का आनंद बाँटने से बढ़ता ही है।",
+        "en": "The jasmine has bloomed; the more flowers you pick, the more buds burst open. The joy of devotion only grows as you share it."
+      }
+    }
+  ]
+}

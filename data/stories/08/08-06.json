@@ -1,0 +1,63 @@
+{
+  "day": "08-06",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1945,
+      "title": {
+        "mr": "हिरोशिमा दिन",
+        "hi": "हिरोशिमा दिवस",
+        "en": "Hiroshima Day"
+      },
+      "text": {
+        "mr": "६ ऑगस्ट १९४५ रोजी जपानमधील हिरोशिमा शहरावर पहिला अणुबॉम्ब टाकण्यात आला आणि क्षणार्धात हजारो लोक मृत्युमुखी पडले. तीन दिवसांनी नागासाकीवर दुसरा बॉम्ब पडला. युद्धाची भीषणता आणि शांततेचे मोल हा दिवस जगाला आठवण करून देतो.",
+        "hi": "6 अगस्त 1945 को जापान के हिरोशिमा शहर पर पहला परमाणु बम गिराया गया और पल भर में हज़ारों लोग मारे गए। तीन दिन बाद नागासाकी पर दूसरा बम गिरा। युद्ध की भयावहता और शांति का मूल्य यह दिन दुनिया को याद दिलाता है।",
+        "en": "On 6 August 1945 the first atomic bomb was dropped on Hiroshima, Japan, killing tens of thousands in an instant; three days later a second fell on Nagasaki. The day reminds the world of war's horror and the value of peace."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "विजयानंतरचे दुःख",
+        "hi": "विजय के बाद का शोक",
+        "en": "Sorrow after victory"
+      },
+      "image": "https://bappaapp.com/art/yudhishthira.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "अठरा दिवसांचे युद्ध संपले. पांडव जिंकले, पण युधिष्ठिराने रणभूमीवर पाहिले तर गुरु, आजोबा, भाऊ, मुले, सगळे मृत पडले होते. विधवांचा आक्रोश ऐकून तो कोसळला: 'हे राज्य घेऊन मी काय करू?' त्याला सिंहासन नको होते. कृष्ण, व्यास आणि भीष्मांनी त्याला समजावले तेव्हाच त्याने राज्याचा भार स्वीकारला. युद्धात कोणीच खरा विजेता नसतो; उरते ती फक्त राख आणि अश्रू.",
+        "hi": "अठारह दिन का युद्ध समाप्त हुआ। पांडव जीते, पर युधिष्ठिर ने रणभूमि पर देखा तो गुरु, पितामह, भाई, पुत्र, सब मृत पड़े थे। विधवाओं का विलाप सुनकर वे टूट गए: 'यह राज्य लेकर मैं क्या करूँ?' उन्हें सिंहासन नहीं चाहिए था। कृष्ण, व्यास और भीष्म ने उन्हें समझाया तभी उन्होंने राज्य का भार स्वीकारा। युद्ध में कोई सच्चा विजेता नहीं होता; बचती है केवल राख और आँसू।",
+        "en": "The eighteen-day war was over and the Pandavas had won. But looking across the battlefield, Yudhishthira saw teachers, elders, brothers and sons lying dead. Hearing the widows' laments, he broke down: 'What shall I do with this kingdom?' He did not want the throne, and accepted its burden only after Krishna, Vyasa and Bhishma counselled him. War has no true victors; only ashes and tears remain."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शस्त्रांची शर्यत जिंकता येते, पण शांतता हरवली तर सगळे हरतात.",
+        "hi": "हथियारों की दौड़ जीती जा सकती है, पर शांति खोई तो सब हारते हैं।",
+        "en": "An arms race can be won, but when peace is lost everyone loses."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखादा वाद वाढवण्याऐवजी शांतपणे मिटवण्याचा प्रयत्न करा.",
+        "hi": "आज कोई विवाद बढ़ाने के बजाय शांति से सुलझाने का प्रयास कीजिए।",
+        "en": "Today, try to settle a disagreement calmly instead of escalating it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्ही जातो आपुल्या गावा ।\nआमुचा राम राम घ्यावा ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही आता आपल्या गावाला जात आहोत; आमचा राम राम — निरोपाचा नमस्कार — स्वीकारावा.",
+        "hi": "हम अब अपने गाँव जा रहे हैं; हमारा राम-राम — विदाई का नमस्कार — स्वीकार करें।",
+        "en": "We are going now to our own village; please accept our Ram Ram, our farewell."
+      }
+    }
+  ]
+}

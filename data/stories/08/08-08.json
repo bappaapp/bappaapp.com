@@ -1,0 +1,63 @@
+{
+  "day": "08-08",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1942,
+      "title": {
+        "mr": "'भारत छोडो' ठराव",
+        "hi": "'भारत छोड़ो' प्रस्ताव",
+        "en": "The Quit India resolution"
+      },
+      "text": {
+        "mr": "८ ऑगस्ट १९४२ रोजी मुंबईतील गवालिया टँक मैदानावर काँग्रेसने 'भारत छोडो' ठराव मंजूर केला आणि गांधीजींनी 'करा किंवा मरा' असा नारा दिला. हे मैदान आज 'ऑगस्ट क्रांती मैदान' म्हणून ओळखले जाते.",
+        "hi": "8 अगस्त 1942 को मुंबई के गवालिया टैंक मैदान पर कांग्रेस ने 'भारत छोड़ो' प्रस्ताव पारित किया और गांधीजी ने 'करो या मरो' का नारा दिया। यह मैदान आज 'अगस्त क्रांति मैदान' के नाम से जाना जाता है।",
+        "en": "On 8 August 1942 at Gowalia Tank ground in Bombay, the Congress passed the Quit India resolution and Gandhiji gave the call 'Do or die'. The ground is known today as August Kranti Maidan."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अंगदाचा पाय",
+        "hi": "अंगद का पाँव",
+        "en": "Angada's foot"
+      },
+      "image": "https://bappaapp.com/art/sugriva-vanara-king.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "युद्धापूर्वी रामाने शेवटची संधी म्हणून वालीपुत्र अंगदाला दूत म्हणून रावणाकडे पाठवले. रावणाच्या दरबारात अंगदाने शांतपणे सीता परत करण्याचा संदेश दिला. रावणाने उपहास केला. तेव्हा अंगदाने जमिनीवर पाय रोवला आणि आव्हान दिले, 'माझा पाय कोणी हलवला तर राम परत जाईल.' एकेक योद्धा आला आणि हरला. शेवटी रावण स्वतः उठला; अंगद म्हणाला, 'माझे नव्हे, रामाचे पाय धर.' दृढ निश्चयासमोर अहंकार हलतो, निश्चय नाही.",
+        "hi": "युद्ध से पहले राम ने अंतिम अवसर के रूप में वालीपुत्र अंगद को दूत बनाकर रावण के पास भेजा। रावण के दरबार में अंगद ने शांति से सीता लौटाने का संदेश दिया। रावण ने उपहास किया। तब अंगद ने ज़मीन पर पाँव जमाकर चुनौती दी, 'मेरा पाँव कोई हिला दे तो राम लौट जाएँगे।' एक-एक योद्धा आया और हारा। अंत में रावण स्वयं उठा; अंगद बोले, 'मेरे नहीं, राम के चरण पकड़ो।' दृढ़ निश्चय के आगे अहंकार डगमगाता है, निश्चय नहीं।",
+        "en": "Before the war, Rama sent Vali's son Angada as envoy to Ravana as a last chance. In Ravana's court Angada calmly delivered the message to return Sita, and was mocked. Then he planted his foot on the floor: 'If anyone can move my foot, Rama will turn back.' Warrior after warrior tried and failed. At last Ravana himself rose, and Angada said, 'Not my feet; hold Rama's.' Before firm resolve it is pride that wavers."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वातंत्र्य मागून मिळत नाही, ते निर्धाराने घ्यावे लागते.",
+        "hi": "आज़ादी माँगने से नहीं मिलती, उसे संकल्प से लेना पड़ता है।",
+        "en": "Freedom is not given on request; it is taken with resolve."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जे काम टाळत आला आहात त्यासाठी 'करा किंवा मरा' इतका निर्धार करा आणि ते पूर्ण करा.",
+        "hi": "आज जिस काम को टालते आए हैं उसके लिए 'करो या मरो' जैसा संकल्प कीजिए और उसे पूरा कीजिए।",
+        "en": "Today, take up the task you keep avoiding with 'do or die' resolve, and finish it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "गणाधीश जो ईश सर्वां गुणांचा । मुळारंभ आरंभ तो निर्गुणाचा ॥\nनमूं शारदा मूळ चत्वार वाचा । गमूं पंथ आनंत या राघवाचा ॥"
+      },
+      "meaning": {
+        "mr": "मनाच्या श्लोकांचा पहिला श्लोक: सर्व गुणांचा स्वामी, निर्गुणाचाही आरंभ असलेल्या गणेशाला आणि वाणीची मूळ शारदेला नमन करून रामाचा अनंत मार्ग चालू.",
+        "hi": "मनाचे श्लोक का पहला श्लोक: सब गुणों के स्वामी, निर्गुण के भी आरंभ गणेश को और वाणी की मूल शारदा को नमन कर, राम के अनंत पथ पर चलें।",
+        "en": "The first of the Manache Shlok: bowing to Ganesha, lord of all virtues and beginning of the formless, and to Sharada, source of speech, let us walk Rama's endless path."
+      }
+    }
+  ]
+}

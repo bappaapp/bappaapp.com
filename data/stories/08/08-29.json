@@ -1,0 +1,62 @@
+{
+  "day": "08-29",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1905,
+      "title": {
+        "mr": "राष्ट्रीय क्रीडा दिन",
+        "hi": "राष्ट्रीय खेल दिवस",
+        "en": "National Sports Day"
+      },
+      "text": {
+        "mr": "हॉकीचे जादूगर मेजर ध्यानचंद यांचा जन्म २९ ऑगस्ट १९०५ रोजी अलाहाबाद येथे झाला. त्यांच्या नेतृत्वात भारताने १९२८, १९३२ आणि १९३६ अशी सलग तीन ऑलिंपिक सुवर्णपदके जिंकली. त्यांच्या जन्मदिनी राष्ट्रीय क्रीडा दिन साजरा होतो आणि देशाचा सर्वोच्च क्रीडा पुरस्कार त्यांच्या नावाने आहे.",
+        "hi": "हॉकी के जादूगर मेजर ध्यानचंद का जन्म 29 अगस्त 1905 को इलाहाबाद में हुआ। उनके साथ भारत ने 1928, 1932 और 1936 में लगातार तीन ओलंपिक स्वर्ण पदक जीते। उनके जन्मदिन पर राष्ट्रीय खेल दिवस मनाया जाता है और देश का सर्वोच्च खेल पुरस्कार उनके नाम पर है।",
+        "en": "Major Dhyan Chand, the wizard of hockey, was born in Allahabad on 29 August 1905. With him India won three straight Olympic golds in 1928, 1932 and 1936. National Sports Day is celebrated on his birthday, and India's highest sports award bears his name."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बलराम आणि मुष्टिक",
+        "hi": "बलराम और मुष्टिक",
+        "en": "Balarama in the wrestling ring"
+      },
+      "image": "https://bappaapp.com/art/balarama-plough-mace.webp",
+      "text": {
+        "mr": "कंसाने कृष्ण-बलरामांना मथुरेच्या कुस्ती आखाड्यात बोलावले; त्यांचा घात करण्याचा त्याचा डाव होता. त्याचे नामवंत मल्ल चाणूर आणि मुष्टिक होते. गावातले हे दोन तरुण शहरातल्या प्रसिद्ध पहिलवानांसमोर लहान दिसत होते, आणि प्रेक्षक म्हणू लागले, 'हा अन्याय आहे.' पण बलरामाने मुष्टिकाला आणि कृष्णाने चाणूराला हरवले. गावाकडच्या मातीत, गाई राखताना कमावलेले बळ कोणत्याही आखाड्यात कमी पडत नाही.",
+        "hi": "कंस ने कृष्ण-बलराम को मथुरा के कुश्ती अखाड़े में बुलाया; उनका घात करने की उसकी योजना थी। उसके नामी पहलवान चाणूर और मुष्टिक थे। गाँव के ये दो युवक शहर के प्रसिद्ध पहलवानों के सामने छोटे दिखते थे, और दर्शक कहने लगे, 'यह अन्याय है।' पर बलराम ने मुष्टिक को और कृष्ण ने चाणूर को हराया। गाँव की मिट्टी में, गायें चराते हुए कमाया बल किसी भी अखाड़े में कम नहीं पड़ता।",
+        "en": "Kamsa invited Krishna and Balarama to the wrestling arena at Mathura, plotting their death at the hands of his famous wrestlers Chanura and Mushtika. Against the city's champions the two village youths looked small, and the crowd cried that it was unfair. But Balarama defeated Mushtika and Krishna defeated Chanura. Strength earned in village soil, herding cows, falls short in no arena."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "खेळ हरायला नाही, उठून पुन्हा खेळायला शिकवतो.",
+        "hi": "खेल हारना नहीं, उठकर फिर खेलना सिखाता है।",
+        "en": "Sport teaches not how to lose, but how to get up and play again."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांसोबत एखादा पारंपरिक खेळ खेळा: खो-खो, कबड्डी किंवा लगोरी.",
+        "hi": "आज बच्चों के साथ कोई पारंपरिक खेल खेलिए: खो-खो, कबड्डी या पिट्ठू।",
+        "en": "Today, play a traditional game with children: kho-kho, kabaddi or lagori."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "तीर्थ विठ्ठल क्षेत्र विठ्ठल ।\nदेव विठ्ठल देवपूजा विठ्ठल ॥"
+      },
+      "meaning": {
+        "mr": "माझे तीर्थ विठ्ठल, माझे क्षेत्र विठ्ठल; देवही विठ्ठल आणि देवपूजाही विठ्ठलच.",
+        "hi": "मेरा तीर्थ विट्ठल, मेरा क्षेत्र विट्ठल; देव भी विट्ठल और देवपूजा भी विट्ठल।",
+        "en": "Vitthal is my pilgrimage and my holy place; Vitthal is God, and Vitthal is the worship too."
+      }
+    }
+  ]
+}

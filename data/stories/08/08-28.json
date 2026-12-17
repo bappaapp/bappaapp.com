@@ -1,0 +1,62 @@
+{
+  "day": "08-28",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2014,
+      "title": {
+        "mr": "जनधन योजना सुरू",
+        "hi": "जन धन योजना की शुरुआत",
+        "en": "Jan Dhan Yojana launched"
+      },
+      "text": {
+        "mr": "२८ ऑगस्ट २०१४ रोजी देशातील प्रत्येक कुटुंबाला बँक खाते मिळावे म्हणून प्रधानमंत्री जनधन योजना सुरू झाली. पहिल्याच दिवशी दीड कोटीहून अधिक खाती उघडली गेली. बँकेत खाते असणे ही आर्थिक सुरक्षिततेची पहिली पायरी आहे.",
+        "hi": "28 अगस्त 2014 को देश के हर परिवार को बैंक खाता मिले, इसके लिए प्रधानमंत्री जन धन योजना शुरू हुई। पहले ही दिन डेढ़ करोड़ से अधिक खाते खुले। बैंक में खाता होना आर्थिक सुरक्षा की पहली सीढ़ी है।",
+        "en": "The Pradhan Mantri Jan Dhan Yojana was launched on 28 August 2014 to give every household a bank account; over 1.5 crore accounts were opened on the first day. A bank account is the first step to financial security."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "दत्त आणि कार्तवीर्य",
+        "hi": "दत्तात्रेय और कार्तवीर्य",
+        "en": "Dattatreya and Kartavirya"
+      },
+      "image": "https://bappaapp.com/art/dattatreya-three-heads.webp",
+      "text": {
+        "mr": "हैहय राजा कार्तवीर्य अर्जुनाने दत्तात्रेयांची मनोभावे सेवा केली. दत्तांनी प्रसन्न होऊन त्याला सहस्र बाहूंचे बळ आणि न्यायाने राज्य करण्याचे ज्ञान दिले. अनेक वर्षे त्याच्या राज्यात कोणी गरीब, चोर किंवा दुःखी नव्हता. पण पुढे सत्तेच्या मदात त्याने जमदग्नींची कामधेनू बळाने नेली, आणि परशुरामांच्या हातून त्याचा अंत झाला. गुरुकृपेने मिळालेली शक्ती लोककल्याणासाठी वापरली तरच टिकते.",
+        "hi": "हैहय राजा कार्तवीर्य अर्जुन ने दत्तात्रेय की मन से सेवा की। दत्त ने प्रसन्न होकर उन्हें सहस्र भुजाओं का बल और न्याय से राज्य करने का ज्ञान दिया। अनेक वर्ष उनके राज्य में कोई गरीब, चोर या दुखी नहीं था। पर आगे सत्ता के मद में उन्होंने जमदग्नि की कामधेनु बलपूर्वक छीन ली, और परशुराम के हाथों उनका अंत हुआ। गुरुकृपा से मिली शक्ति लोककल्याण में लगे तभी टिकती है।",
+        "en": "King Kartavirya Arjuna of the Haihayas served Dattatreya with devotion. Pleased, Datta gave him the strength of a thousand arms and the wisdom to rule justly, and for many years no one in his kingdom was poor, a thief or unhappy. But later, drunk with power, he seized sage Jamadagni's wish-fulfilling cow by force, and met his end at Parashurama's hands. Power gained by grace lasts only while it serves the people."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पैसा बँकेत सुरक्षित, आणि हिशोब मनात स्वच्छ.",
+        "hi": "पैसा बैंक में सुरक्षित, और हिसाब मन में साफ़।",
+        "en": "Keep your money safe in the bank and your accounts clear in your mind."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील ज्येष्ठांना किंवा कामगारांना बँकेचे व्यवहार, यूपीआय किंवा फसवणूक टाळण्याचे उपाय समजावून सांगा.",
+        "hi": "आज घर के बुज़ुर्गों या कामगारों को बैंक लेन-देन, यूपीआई या धोखाधड़ी से बचने के उपाय समझाइए।",
+        "en": "Today, explain banking, UPI or how to avoid fraud to an elder or a worker you know."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "ॐ नमोजी आद्या । वेदप्रतिपाद्या ॥\nजय जय स्वसंवेद्या । आत्मरूपा ॥"
+      },
+      "meaning": {
+        "mr": "ज्ञानेश्वरीची सुरुवात: आदिरूप, वेदांनी वर्णिलेल्या, स्वतःलाच जाणवणाऱ्या आत्मरूप परमेश्वराला नमस्कार.",
+        "hi": "ज्ञानेश्वरी का आरंभ: आदिरूप, वेदों में वर्णित, स्वयं को ही अनुभव होने वाले आत्मरूप परमेश्वर को नमन।",
+        "en": "The opening of the Dnyaneshwari: salutations to the Primal One, whom the Vedas describe, who is known only by experience, the very Self."
+      }
+    }
+  ]
+}

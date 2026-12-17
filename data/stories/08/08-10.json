@@ -1,0 +1,61 @@
+{
+  "day": "08-10",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "रक्षाबंधन",
+        "hi": "रक्षाबंधन",
+        "en": "Raksha Bandhan"
+      },
+      "text": {
+        "mr": "श्रावण पौर्णिमेला, साधारण ऑगस्टमध्ये, बहीण भावाला राखी बांधते आणि भाऊ तिच्या रक्षणाचे वचन देतो. महाराष्ट्राच्या किनारपट्टीवर याच दिवशी नारळी पौर्णिमा साजरी होते; कोळी बांधव समुद्राला नारळ अर्पण करून मासेमारीचा नवा हंगाम सुरू करतात.",
+        "hi": "श्रावण पूर्णिमा को, आमतौर पर अगस्त में, बहन भाई को राखी बाँधती है और भाई उसकी रक्षा का वचन देता है। महाराष्ट्र के तट पर इसी दिन नारली पूर्णिमा मनाई जाती है; कोली समुदाय समुद्र को नारियल अर्पित कर मछली पकड़ने का नया मौसम शुरू करता है।",
+        "en": "On the full moon of Shravan, usually in August, sisters tie rakhis on their brothers, who promise to protect them. On Maharashtra's coast the same day is Narali Purnima, when Koli fishing communities offer coconuts to the sea and begin the new fishing season."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "लक्ष्मीची राखी",
+        "hi": "लक्ष्मी की राखी",
+        "en": "Lakshmi's rakhi"
+      },
+      "image": "https://bappaapp.com/art/lakshmi-lotus-coins.webp",
+      "text": {
+        "mr": "वामनाला तीन पावले भूमी दान दिल्यानंतर बळीराजाने विष्णूकडे वर मागितला: 'तुम्ही माझ्या पाताळलोकाचे द्वारपाल व्हा.' विष्णू वचनबद्ध होऊन तिथेच राहिले. वैकुंठात लक्ष्मी एकटी पडली. ती एका साध्या स्त्रीच्या रूपात बळीकडे आली आणि श्रावण पौर्णिमेला त्याच्या हाताला राखी बांधली. बळीने बहिणीला भेट विचारली. लक्ष्मी म्हणाली, 'माझा पती मला परत दे.' बळीने आनंदाने विष्णूंना मुक्त केले. प्रेमाचा धागा वचनाच्या साखळीपेक्षाही बळकट असतो.",
+        "hi": "वामन को तीन पग भूमि दान देने के बाद राजा बलि ने विष्णु से वर माँगा: 'आप मेरे पाताल लोक के द्वारपाल बनें।' विष्णु वचनबद्ध होकर वहीं रह गए। वैकुंठ में लक्ष्मी अकेली पड़ गईं। वे एक साधारण स्त्री के रूप में बलि के पास आईं और श्रावण पूर्णिमा को उसके हाथ पर राखी बाँधी। बलि ने बहन से उपहार पूछा। लक्ष्मी बोलीं, 'मेरे पति मुझे लौटा दो।' बलि ने प्रसन्नता से विष्णु को मुक्त कर दिया। प्रेम का धागा वचन की ज़ंजीर से भी मज़बूत होता है।",
+        "en": "After giving Vamana three steps of land, King Bali asked Vishnu for a boon: 'Be the guardian of my door in the netherworld.' Bound by his word, Vishnu stayed. Left alone in Vaikuntha, Lakshmi came to Bali as an ordinary woman and on the Shravan full moon tied a rakhi on his wrist. Bali asked what gift his sister wanted. 'Give me back my husband,' she said, and Bali gladly released Vishnu. A thread of love is stronger than a chain of promises."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "राखीचा धागा हातावर नाही, मनावर बांधला जातो.",
+        "hi": "राखी का धागा हाथ पर नहीं, मन पर बँधता है।",
+        "en": "A rakhi is tied around the heart, not just the wrist."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज बहीण किंवा भावाला, जवळ असो वा दूर, फोन करून त्यांच्याबद्दल वाटणारे प्रेम सांगा.",
+        "hi": "आज बहन या भाई को, पास हों या दूर, फ़ोन करके उनके लिए अपना प्रेम बताइए।",
+        "en": "Today, call your sister or brother, near or far, and tell them what they mean to you."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आनंदाचे डोहीं आनंद तरंग ।\nआनंदचि अंग आनंदाचें ॥"
+      },
+      "meaning": {
+        "mr": "आनंदाच्या डोहात आनंदाच्याच लहरी उठतात; भक्तीत रंगलेल्याचे सारे अंगच आनंदमय होते.",
+        "hi": "आनंद के सरोवर में आनंद की ही लहरें उठती हैं; भक्ति में रंगे व्यक्ति का पूरा अस्तित्व आनंदमय हो जाता है।",
+        "en": "In a pool of joy rise only waves of joy; the one steeped in devotion becomes joy through and through."
+      }
+    }
+  ]
+}

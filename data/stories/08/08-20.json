@@ -1,0 +1,63 @@
+{
+  "day": "08-20",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1897,
+      "title": {
+        "mr": "जागतिक डास दिन",
+        "hi": "विश्व मच्छर दिवस",
+        "en": "World Mosquito Day"
+      },
+      "text": {
+        "mr": "२० ऑगस्ट १८९७ रोजी सिकंदराबाद येथे डॉ. रोनाल्ड रॉस यांनी मलेरियाचे परजीवी डासांद्वारे पसरतात हे सिद्ध केले. या शोधासाठी त्यांना नोबेल पुरस्कार मिळाला. भारतात लागलेल्या या शोधाने जगभरातील कोट्यवधी प्राण वाचवले.",
+        "hi": "20 अगस्त 1897 को सिकंदराबाद में डॉ. रोनाल्ड रॉस ने सिद्ध किया कि मलेरिया के परजीवी मच्छरों से फैलते हैं। इस खोज के लिए उन्हें नोबेल पुरस्कार मिला। भारत में हुई इस खोज ने दुनिया भर में करोड़ों जानें बचाईं।",
+        "en": "On 20 August 1897 in Secunderabad, Dr Ronald Ross proved that malaria parasites are carried by mosquitoes, a discovery that won him the Nobel Prize. Made in India, it has saved millions of lives worldwide."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "डासाएवढा हनुमान",
+        "hi": "मच्छर जितने हनुमान",
+        "en": "Hanuman, small as a mosquito"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "समुद्र ओलांडून हनुमान लंकेच्या वेशीवर पोहोचला. पहारा कडक होता. प्रचंड रूपात गेलो तर सगळे सावध होतील, हे त्याने ओळखले. तुलसीदास सांगतात, त्याने 'मशक समान रूप', म्हणजे डासाएवढे लहान रूप घेतले आणि रात्रीच्या अंधारात शांतपणे लंकेत प्रवेश केला. वेळप्रसंगी मोठे होणे आणि वेळप्रसंगी लहान होणे, हे जाणणे म्हणजे खरी बुद्धी. लहान गोष्टींना कधी कमी लेखू नये; डासही मोठा परिणाम घडवू शकतो.",
+        "hi": "समुद्र लाँघकर हनुमान लंका के द्वार पर पहुँचे। पहरा कड़ा था। विशाल रूप में गए तो सब सावधान हो जाएँगे, यह उन्होंने समझा। तुलसीदास कहते हैं, उन्होंने 'मसक समान रूप', यानी मच्छर जितना छोटा रूप लिया और रात के अँधेरे में चुपचाप लंका में प्रवेश किया। समय आने पर बड़ा होना और समय आने पर छोटा होना, यह जानना ही सच्ची बुद्धि है। छोटी चीज़ों को कभी कम न आँकें; मच्छर भी बड़ा असर कर सकता है।",
+        "en": "Having crossed the sea, Hanuman reached the gates of Lanka. The watch was strict, and he knew a giant form would alert everyone. So, as Tulsidas tells it, he took a form 'the size of a mosquito' and slipped quietly into Lanka in the dark. Knowing when to be great and when to be small is true wisdom. Never underestimate small things; even a mosquito can have a huge effect."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "छोटा शत्रूही दुर्लक्ष केल्यास मोठा होतो.",
+        "hi": "छोटा शत्रु भी अनदेखा करने पर बड़ा हो जाता है।",
+        "en": "Even a small enemy grows large when ignored."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज रात्री झोपताना मच्छरदाणी किंवा योग्य उपाय वापरा, आणि घराजवळचे साचलेले पाणी काढा.",
+        "hi": "आज रात सोते समय मच्छरदानी या सही उपाय इस्तेमाल कीजिए, और घर के पास जमा पानी हटाइए।",
+        "en": "Tonight, use a mosquito net or other protection, and clear standing water near your home."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "देवाचिये द्वारीं उभा क्षणभरी । तेणें मुक्ति चारी साधियेल्या ॥\nहरि मुखें म्हणा हरि मुखें म्हणा । पुण्याची गणना कोण करी ॥"
+      },
+      "meaning": {
+        "mr": "देवाच्या दारी क्षणभर जरी मनापासून उभा राहिलास तरी चारी मुक्ती साधतात. मुखाने हरिनाम घ्या; त्याच्या पुण्याची गणना कोणी करू शकत नाही.",
+        "hi": "भगवान के द्वार पर पल भर भी मन से खड़े हो जाओ तो चारों मुक्तियाँ सध जाती हैं। मुख से हरि का नाम लो; उसके पुण्य की गिनती कोई नहीं कर सकता।",
+        "en": "Stand at God's door even for a moment, with your whole heart, and all four kinds of liberation are won. Say Hari's name; who can count its merit?"
+      }
+    }
+  ]
+}

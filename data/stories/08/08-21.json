@@ -1,0 +1,61 @@
+{
+  "day": "08-21",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "ज्येष्ठ नागरिक दिन",
+        "hi": "वरिष्ठ नागरिक दिवस",
+        "en": "Senior Citizens' Day"
+      },
+      "text": {
+        "mr": "२१ ऑगस्ट हा जागतिक ज्येष्ठ नागरिक दिन म्हणून पाळला जातो. आयुष्यभर कुटुंब आणि समाजासाठी झटलेल्या वडीलधाऱ्यांच्या अनुभवाचा सन्मान करण्याचा हा दिवस. त्यांना सर्वात जास्त गरज असते ती वेळ, संवाद आणि आदराची.",
+        "hi": "21 अगस्त को विश्व वरिष्ठ नागरिक दिवस मनाया जाता है। जीवन भर परिवार और समाज के लिए खपने वाले बुज़ुर्गों के अनुभव का सम्मान करने का यह दिन है। उन्हें सबसे ज़्यादा ज़रूरत समय, संवाद और सम्मान की होती है।",
+        "en": "21 August is World Senior Citizens' Day, a day to honour the experience of elders who spent their lives working for family and society. What they need most is our time, conversation and respect."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "श्रावणबाळ",
+        "hi": "श्रवण कुमार",
+        "en": "Shravan Kumar"
+      },
+      "image": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "श्रावणाचे आई-वडील वृद्ध आणि अंध होते. त्यांची तीर्थयात्रेची इच्छा पूर्ण करण्यासाठी त्याने कावड बनवली आणि दोघांना त्यात बसवून खांद्यावर घेऊन गावोगावी फिरला. एका रात्री तहानलेल्या आई-वडिलांसाठी तो नदीवर पाणी आणायला गेला. शिकारीला निघालेल्या राजा दशरथाला वाटले, एखादा प्राणी पाणी पितोय, आणि त्याने बाण सोडला. मरताना श्रावणाला स्वतःची नाही, आई-वडिलांच्या तहानेची चिंता होती. आई-वडिलांची सेवा हीच मोठी तीर्थयात्रा.",
+        "hi": "श्रवण के माता-पिता वृद्ध और नेत्रहीन थे। उनकी तीर्थयात्रा की इच्छा पूरी करने के लिए उसने काँवर बनाई और दोनों को उसमें बिठाकर कंधे पर उठाकर गाँव-गाँव घूमा। एक रात प्यासे माता-पिता के लिए वह नदी पर पानी लेने गया। शिकार पर निकले राजा दशरथ को लगा कोई पशु पानी पी रहा है, और उन्होंने बाण चला दिया। मरते समय श्रवण को अपनी नहीं, माता-पिता की प्यास की चिंता थी। माता-पिता की सेवा ही सबसे बड़ी तीर्थयात्रा है।",
+        "en": "Shravan's parents were old and blind. To fulfil their wish for pilgrimage he made a carrying pole with two baskets, seated them in it and carried them on his shoulders from place to place. One night he went to a river to fetch water for them. King Dasharatha, out hunting, thought an animal was drinking and loosed an arrow. Dying, Shravan worried not for himself but for his parents' thirst. Serving one's parents is the greatest pilgrimage."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "घरातील वडीलधारे म्हणजे चालते-बोलते ग्रंथालय.",
+        "hi": "घर के बुज़ुर्ग चलते-फिरते पुस्तकालय हैं।",
+        "en": "The elders at home are living libraries."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील ज्येष्ठांसोबत किमान अर्धा तास फोन बाजूला ठेवून गप्पा मारा.",
+        "hi": "आज घर के बुज़ुर्गों के साथ कम से कम आधा घंटा फ़ोन अलग रखकर बातें कीजिए।",
+        "en": "Today, spend at least half an hour talking with your elders, phone put away."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "पुण्य पर उपकार पाप ते परपीडा ।\nआणिक नाहीं जोडा दुजा यासी ॥"
+      },
+      "meaning": {
+        "mr": "दुसऱ्यावर उपकार करणे हेच पुण्य आणि दुसऱ्याला दुःख देणे हेच पाप. धर्माचे सार यापेक्षा वेगळे नाही.",
+        "hi": "दूसरों पर उपकार ही पुण्य है और दूसरों को पीड़ा देना ही पाप। धर्म का सार इससे अलग नहीं।",
+        "en": "Helping others is virtue; hurting others is sin. There is nothing else to set beside this."
+      }
+    }
+  ]
+}

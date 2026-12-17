@@ -1,0 +1,62 @@
+{
+  "day": "08-11",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1908,
+      "title": {
+        "mr": "खुदीराम बोस बलिदान दिन",
+        "hi": "खुदीराम बोस बलिदान दिवस",
+        "en": "Khudiram Bose's martyrdom"
+      },
+      "text": {
+        "mr": "अवघ्या अठराव्या वर्षी क्रांतिकारक खुदीराम बोस यांना ११ ऑगस्ट १९०८ रोजी मुजफ्फरपूर येथे फाशी देण्यात आली. भारताच्या स्वातंत्र्यलढ्यात फाशी गेलेल्या सर्वात तरुण क्रांतिकारकांपैकी ते एक होते. हातात भगवद्गीता घेऊन ते हसत फासावर गेले, असे सांगितले जाते.",
+        "hi": "केवल अठारह वर्ष की आयु में क्रांतिकारी खुदीराम बोस को 11 अगस्त 1908 को मुज़फ़्फ़रपुर में फाँसी दी गई। भारत के स्वतंत्रता संग्राम में फाँसी पाने वाले सबसे युवा क्रांतिकारियों में वे एक थे। कहा जाता है कि हाथ में भगवद्गीता लेकर वे मुस्कुराते हुए फाँसी पर चढ़े।",
+        "en": "Revolutionary Khudiram Bose was hanged at Muzaffarpur on 11 August 1908, aged just eighteen, one of the youngest martyrs of India's freedom struggle. It is said he went to the gallows smiling, with the Bhagavad Gita in his hand."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सिंहाचे दात मोजणारा भरत",
+        "hi": "शेर के दाँत गिनने वाला भरत",
+        "en": "Bharata who counted the lion's teeth"
+      },
+      "image": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "कण्व ऋषींच्या आश्रमात शकुंतलेचा लहान मुलगा सर्वदमन वाढत होता. तो इतका निर्भय होता की सिंहाच्या छाव्यांशी खेळायचा आणि गंमत म्हणून सिंहाचे तोंड उघडून त्याचे दात मोजायचा. पुढे राजा दुष्यंताने त्याला आपला पुत्र म्हणून स्वीकारले. तोच मुलगा पुढे सम्राट भरत झाला, आणि त्याच्या नावावरून आपल्या देशाला 'भारत' हे नाव मिळाले, अशी परंपरा आहे. देशाच्या नावातच निर्भयतेची आठवण आहे.",
+        "hi": "कण्व ऋषि के आश्रम में शकुंतला का छोटा बेटा सर्वदमन पल रहा था। वह इतना निर्भय था कि शेर के बच्चों से खेलता और खेल-खेल में शेर का मुँह खोलकर उसके दाँत गिनता। आगे राजा दुष्यंत ने उसे अपना पुत्र स्वीकार किया। वही बालक आगे सम्राट भरत बना, और उसके नाम से हमारे देश को 'भारत' नाम मिला, ऐसी परंपरा है। देश के नाम में ही निर्भयता की याद है।",
+        "en": "In sage Kanva's ashram, Shakuntala's little son Sarvadamana grew up so fearless that he played with lion cubs and, for fun, opened a lion's jaws to count its teeth. King Dushyanta later accepted him as his son, and he became the emperor Bharata, after whom, tradition says, our land is called Bharat. Fearlessness is written into the very name of the country."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "वय लहान असले तरी ध्येय मोठे असू शकते.",
+        "hi": "उम्र छोटी हो तब भी लक्ष्य बड़ा हो सकता है।",
+        "en": "Young in years can still mean great in purpose."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील किशोरवयीन मुलांशी त्यांच्या स्वप्नांबद्दल गंभीरपणे बोला.",
+        "hi": "आज घर के किशोरों से उनके सपनों के बारे में गंभीरता से बात कीजिए।",
+        "en": "Today, have a serious talk with a teenager at home about their dreams."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्हां घरीं धन शब्दांचीं रत्नें । शब्दांचींच शस्त्रें यत्न करूं ॥\nशब्दचि आमुच्या जीवांचें जीवन । शब्दें वांटूं धन जनलोकां ॥"
+      },
+      "meaning": {
+        "mr": "आमच्या घरी शब्दांचीच रत्ने हेच धन आहे आणि शब्द हीच आमची शस्त्रे. शब्दच आमचे जीवन आहे, आणि हेच धन आम्ही लोकांत वाटतो.",
+        "hi": "हमारे घर में शब्दों के रत्न ही धन हैं और शब्द ही हमारे शस्त्र। शब्द ही हमारा जीवन है और यही धन हम लोगों में बाँटते हैं।",
+        "en": "In our house the only wealth is jewels of words, and words are our weapons too. Words are the life of our life, and this wealth we share with everyone."
+      }
+    }
+  ]
+}
