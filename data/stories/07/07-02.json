@@ -1,0 +1,62 @@
+{
+  "day": "07-02",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "आषाढी एकादशी",
+        "hi": "आषाढ़ी एकादशी",
+        "en": "Ashadhi Ekadashi"
+      },
+      "text": {
+        "mr": "आषाढ शुद्ध एकादशीला, साधारण जून-जुलैमध्ये, लाखो वारकरी पायी वारी करून पंढरपुरात पोहोचतात आणि चंद्रभागेत स्नान करून विठ्ठलाचे दर्शन घेतात. याच दिवसापासून चातुर्मास सुरू होतो. महाराष्ट्राचा हा सर्वात मोठा भक्तिसोहळा आहे.",
+        "hi": "आषाढ़ शुक्ल एकादशी को, आमतौर पर जून-जुलाई में, लाखों वारकरी पैदल वारी करके पंढरपुर पहुँचते हैं और चंद्रभागा में स्नान कर विट्ठल के दर्शन करते हैं। इसी दिन से चातुर्मास शुरू होता है। यह महाराष्ट्र का सबसे बड़ा भक्ति उत्सव है।",
+        "en": "On Ashadhi Ekadashi, which falls in June or July, lakhs of warkaris reach Pandharpur on foot, bathe in the Chandrabhaga and take darshan of Vitthal. Chaturmas, the four holy months, begins that day. It is Maharashtra's greatest festival of devotion."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नामदेव आणि कुत्रा",
+        "hi": "नामदेव और कुत्ता",
+        "en": "Namdev and the dog"
+      },
+      "image": "https://bappaapp.com/art/vitthal-with-rukmini.webp",
+      "scene": "https://bappaapp.com/art/scene-pandharpur.webp",
+      "text": {
+        "mr": "एकदा संत नामदेव जेवायला बसणार इतक्यात एक कुत्रा त्यांची भाकरी तोंडात घेऊन पळाला. लोक त्याला मारायला धावले. नामदेव मात्र तुपाची वाटी घेऊन त्याच्या मागे धावले: 'विठ्ठला, कोरडी भाकरी खाऊ नको, तूप घेऊन जा!' त्यांना त्या कुत्र्यातही विठ्ठलच दिसत होता. सगळ्या जिवांमध्ये देव पाहणे हाच वारकरी पंथाचा गाभा आहे.",
+        "hi": "एक बार संत नामदेव भोजन करने बैठने वाले थे कि एक कुत्ता उनकी रोटी मुँह में लेकर भागा। लोग उसे मारने दौड़े। नामदेव मगर घी की कटोरी लेकर उसके पीछे दौड़े: 'विट्ठल, सूखी रोटी मत खाओ, घी लेकर जाओ!' उन्हें उस कुत्ते में भी विट्ठल ही दिख रहे थे। सब जीवों में भगवान देखना ही वारकरी पंथ का सार है।",
+        "en": "Just as Sant Namdev sat down to eat, a dog snatched his bhakri and ran. People rushed to beat it, but Namdev ran after it with a bowl of ghee: 'Vitthala, don't eat it dry, take the ghee!' He saw Vitthal even in the dog. Seeing God in every living being is the heart of the Warkari path."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पायाखालचा रस्ता लांब असला तरी मुखातले नाम तो छोटा करते.",
+        "hi": "पैरों के नीचे का रास्ता लंबा हो तो भी मुख का नाम उसे छोटा कर देता है।",
+        "en": "However long the road underfoot, the Name on the lips makes it short."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एका भटक्या प्राण्याला अन्न किंवा पाणी द्या.",
+        "hi": "आज किसी आवारा जानवर को खाना या पानी दीजिए।",
+        "en": "Today, give food or water to a stray animal."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "देह जावो अथवा राहो ।\nपांडुरंगीं दृढ भावो ॥"
+      },
+      "meaning": {
+        "mr": "हा देह राहो किंवा जावो, पांडुरंगावरची माझी श्रद्धा दृढ राहो.",
+        "hi": "यह देह रहे या जाए, पांडुरंग पर मेरी श्रद्धा अटल रहे।",
+        "en": "Whether this body stays or goes, may my faith in Pandurang stay firm."
+      }
+    }
+  ]
+}

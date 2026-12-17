@@ -1,0 +1,63 @@
+{
+  "day": "07-20",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1969,
+      "title": {
+        "mr": "मानवाचे चंद्रावर पहिले पाऊल",
+        "hi": "चंद्रमा पर मानव का पहला कदम",
+        "en": "First steps on the Moon"
+      },
+      "text": {
+        "mr": "२० जुलै १९६९ रोजी अपोलो-११ चे यान चंद्रावर उतरले आणि नील आर्मस्ट्राँग चंद्रावर पाऊल ठेवणारा पहिला माणूस ठरला. भारतात तेव्हा २१ जुलैची पहाट होती. पुढे भारताच्या चांद्रयान-३ ने २०२३ मध्ये चंद्राच्या दक्षिण ध्रुवाजवळ यशस्वी अवतरण केले.",
+        "hi": "20 जुलाई 1969 को अपोलो-11 का यान चंद्रमा पर उतरा और नील आर्मस्ट्रांग चंद्रमा पर कदम रखने वाले पहले मनुष्य बने। भारत में तब 21 जुलाई की भोर थी। आगे भारत के चंद्रयान-3 ने 2023 में चंद्रमा के दक्षिणी ध्रुव के पास सफल लैंडिंग की।",
+        "en": "On 20 July 1969 Apollo 11 landed on the Moon and Neil Armstrong became the first person to walk on it; in India it was already the dawn of 21 July. In 2023 India's Chandrayaan-3 landed successfully near the Moon's south pole."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "चंद्रावरचा ससा",
+        "hi": "चंद्रमा का खरगोश",
+        "en": "The hare in the Moon"
+      },
+      "image": "https://bappaapp.com/art/chandra-moon-god.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "एका जंगलात ससा, माकड, कोल्हा आणि ऊद मित्र होते. एके दिवशी एक भुकेला वृद्ध ब्राह्मण आला. माकडाने फळे आणली, कोल्ह्याने दूध, उदाने मासा. सशाकडे देण्यासारखे गवताशिवाय काहीच नव्हते. तो म्हणाला, 'शेकोटी पेटवा; मीच तुमचे अन्न होतो,' आणि त्याने आगीत उडी घेतली. पण आग त्याला जाळू शकली नाही; तो वृद्ध देव होता. त्याने सशाचे चित्र चंद्रावर कोरले, म्हणून आजही चंद्रावर ससा दिसतो, अशी जुनी कथा आहे. सर्वस्व देणाऱ्याची आठवण आकाशात कोरली जाते.",
+        "hi": "एक जंगल में खरगोश, बंदर, सियार और ऊदबिलाव मित्र थे। एक दिन एक भूखा वृद्ध ब्राह्मण आया। बंदर फल लाया, सियार दूध, ऊदबिलाव मछली। खरगोश के पास घास के सिवा देने को कुछ न था। वह बोला, 'अलाव जलाइए; मैं ही आपका भोजन बनता हूँ,' और आग में कूद गया। पर आग उसे जला न सकी; वह वृद्ध देवता थे। उन्होंने खरगोश का चित्र चंद्रमा पर अंकित किया, इसलिए आज भी चंद्रमा पर खरगोश दिखता है, ऐसी पुरानी कथा है। सर्वस्व देने वाले की याद आकाश में अंकित होती है।",
+        "en": "In a forest a hare, a monkey, a jackal and an otter were friends. One day a hungry old Brahmin came by. The monkey brought fruit, the jackal milk, the otter a fish. The hare had nothing but grass, so he said, 'Light a fire; I will be your meal,' and leapt in. The fire did not burn him, for the old man was a god, who drew the hare's image on the Moon. That, the old story says, is the hare we still see there. The memory of one who gives everything is written in the sky."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आकाशाला हात लावायचा असेल तर आधी जमिनीवर पाय घट्ट हवेत.",
+        "hi": "आसमान छूना हो तो पहले ज़मीन पर पाँव मज़बूत चाहिए।",
+        "en": "To reach the sky, first plant your feet firmly on the ground."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज रात्री मुलांसोबत चंद्र पाहा आणि त्याच्या कला समजावून सांगा.",
+        "hi": "आज रात बच्चों के साथ चाँद देखिए और उसकी कलाएँ समझाइए।",
+        "en": "Tonight, look at the Moon with children and explain its phases."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "किंबहुना सर्वसुखीं । पूर्ण होऊनि तिहीं लोकीं ॥\nभजिजो आदिपुरुषीं । अखंडित ॥"
+      },
+      "meaning": {
+        "mr": "फार काय सांगावे, तिन्ही लोक सर्व सुखांनी परिपूर्ण होऊन आदिपुरुषाची अखंड भक्ती करोत.",
+        "hi": "अधिक क्या कहें, तीनों लोक सब सुखों से भरपूर होकर आदिपुरुष की अखंड भक्ति करें।",
+        "en": "In short, may the three worlds be filled with every happiness and worship the Primal Being without end."
+      }
+    }
+  ]
+}

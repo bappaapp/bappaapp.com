@@ -1,0 +1,63 @@
+{
+  "day": "07-22",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1947,
+      "title": {
+        "mr": "राष्ट्रध्वज स्वीकार दिन",
+        "hi": "राष्ट्रीय ध्वज अंगीकरण दिवस",
+        "en": "National Flag adopted"
+      },
+      "text": {
+        "mr": "२२ जुलै १९४७ रोजी संविधान सभेने केशरी, पांढरा आणि हिरवा रंग आणि मध्यभागी अशोकचक्र असलेला तिरंगा भारताचा राष्ट्रध्वज म्हणून स्वीकारला. केशरी धैर्य, पांढरा सत्य आणि शांती, हिरवा समृद्धी, आणि चक्र सतत प्रगती दर्शवते.",
+        "hi": "22 जुलाई 1947 को संविधान सभा ने केसरिया, सफ़ेद और हरे रंग तथा बीच में अशोक चक्र वाले तिरंगे को भारत का राष्ट्रीय ध्वज स्वीकार किया। केसरिया साहस, सफ़ेद सत्य और शांति, हरा समृद्धि, और चक्र निरंतर प्रगति दर्शाता है।",
+        "en": "On 22 July 1947 the Constituent Assembly adopted the tricolour of saffron, white and green, with the Ashoka Chakra at its centre, as India's national flag. Saffron stands for courage, white for truth and peace, green for prosperity, and the wheel for constant progress."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गरुडध्वज",
+        "hi": "गरुड़ध्वज",
+        "en": "Garuda on the banner"
+      },
+      "image": "https://bappaapp.com/art/garuda-eagle-vahana.webp",
+      "scene": "https://bappaapp.com/art/scene-vaikuntha.webp",
+      "text": {
+        "mr": "आईला दास्यातून सोडवण्यासाठी गरुड अमृत घेऊन परतत होता. विष्णूने त्याला अडवले आणि त्याच्या निःस्वार्थतेने प्रसन्न होऊन वर देऊ केला; गरुडाने एक थेंबही अमृत स्वतः प्यायले नव्हते. गरुड म्हणाला, 'मला तुमच्यापेक्षा उंच स्थान हवे.' विष्णू हसले, 'मग माझ्या ध्वजावर बस.' आणि गरुड विष्णूचे वाहनही झाला. तेव्हापासून विष्णूचा ध्वज 'गरुडध्वज' म्हणून ओळखला जातो. ध्वजावरचे स्थान निःस्वार्थ सेवेनेच मिळते.",
+        "hi": "माँ को दासता से छुड़ाने के लिए गरुड़ अमृत लेकर लौट रहे थे। विष्णु ने उन्हें रोका और उनकी निःस्वार्थता से प्रसन्न होकर वर देना चाहा; गरुड़ ने एक बूँद भी अमृत स्वयं नहीं पिया था। गरुड़ बोले, 'मुझे आपसे ऊँचा स्थान चाहिए।' विष्णु मुस्कुराए, 'तो मेरे ध्वज पर बैठो।' और गरुड़ विष्णु के वाहन भी बने। तब से विष्णु का ध्वज 'गरुड़ध्वज' कहलाता है। ध्वज पर स्थान निःस्वार्थ सेवा से ही मिलता है।",
+        "en": "Garuda was returning with the nectar of immortality to free his mother from slavery, without tasting a drop himself. Pleased by such selflessness, Vishnu stopped him and offered a boon. 'I want a place higher than yours,' said Garuda. Vishnu smiled: 'Then sit upon my banner.' Garuda also became Vishnu's mount, and Vishnu's flag has been called Garudadhvaja ever since. A place on the banner is earned only by selfless service."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "ध्वज कापडाचा असतो, पण त्याचा सन्मान आपल्या वागण्यात असतो.",
+        "hi": "ध्वज कपड़े का होता है, पर उसका सम्मान हमारे आचरण में होता है।",
+        "en": "A flag is made of cloth; its honour lives in our conduct."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांना तिरंग्याचे रंग आणि अशोकचक्राच्या चोवीस आऱ्यांचा अर्थ सांगा.",
+        "hi": "आज बच्चों को तिरंगे के रंगों और अशोक चक्र की चौबीस तीलियों का अर्थ बताइए।",
+        "en": "Today, explain to children the colours of the tricolour and the 24 spokes of the Ashoka Chakra."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "जें जें आपणासि ठावें । तें तें इतरांसि शिकवावें ॥\nशहाणे करूनि सोडावे । सकळ जन ॥"
+      },
+      "meaning": {
+        "mr": "आपल्याला जे जे माहीत आहे ते ते इतरांना शिकवावे आणि सर्व लोकांना शहाणे करून सोडावे.",
+        "hi": "जो-जो तुम्हें आता है, वह-वह दूसरों को सिखाओ और सब लोगों को समझदार बनाओ।",
+        "en": "Whatever you know, teach it to others, and leave everyone wiser."
+      }
+    }
+  ]
+}

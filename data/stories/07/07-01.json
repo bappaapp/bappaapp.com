@@ -1,0 +1,63 @@
+{
+  "day": "07-01",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1882,
+      "title": {
+        "mr": "राष्ट्रीय डॉक्टर दिन",
+        "hi": "राष्ट्रीय चिकित्सक दिवस",
+        "en": "National Doctors' Day"
+      },
+      "text": {
+        "mr": "प्रसिद्ध डॉक्टर आणि पश्चिम बंगालचे मुख्यमंत्री डॉ. बिधानचंद्र रॉय यांचा जन्म १ जुलै १८८२ रोजी झाला आणि निधनही १ जुलै १९६२ रोजीच झाले. त्यांच्या स्मरणार्थ भारतात हा दिवस डॉक्टर दिन म्हणून साजरा होतो.",
+        "hi": "प्रसिद्ध चिकित्सक और पश्चिम बंगाल के मुख्यमंत्री डॉ. बिधानचंद्र रॉय का जन्म 1 जुलाई 1882 को हुआ और निधन भी 1 जुलाई 1962 को ही हुआ। उनकी स्मृति में भारत में यह दिन चिकित्सक दिवस के रूप में मनाया जाता है।",
+        "en": "Dr Bidhan Chandra Roy, the celebrated physician and Chief Minister of West Bengal, was born on 1 July 1882 and died on the same date in 1962. India marks the day as National Doctors' Day in his memory."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अश्विनीकुमार आणि च्यवन ऋषी",
+        "hi": "अश्विनी कुमार और च्यवन ऋषि",
+        "en": "The Ashvins and sage Chyavana"
+      },
+      "image": "https://bappaapp.com/art/surya-sun-god.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "सूर्यपुत्र अश्विनीकुमार हे देवांचे वैद्य. वृद्ध, अशक्त च्यवन ऋषींची पत्नी सुकन्या त्यांची मनापासून सेवा करत होती. अश्विनीकुमारांनी तिची निष्ठा पाहून ऋषींवर उपचार केले, आणि च्यवन पुन्हा तरुण आणि निरोगी झाले. कृतज्ञ च्यवनांनी त्यांना यज्ञात देवांबरोबर भाग मिळवून दिला; तोपर्यंत वैद्यांना तो मान नव्हता. आजही 'च्यवनप्राश' हे नाव त्यांची आठवण देते. रोग बरा करणारा देवांच्या पंक्तीत बसण्यास पात्र असतो.",
+        "hi": "सूर्यपुत्र अश्विनी कुमार देवताओं के वैद्य हैं। वृद्ध, दुर्बल च्यवन ऋषि की पत्नी सुकन्या मन से उनकी सेवा करती थीं। अश्विनी कुमारों ने उनकी निष्ठा देखकर ऋषि का उपचार किया, और च्यवन फिर युवा और स्वस्थ हो गए। कृतज्ञ च्यवन ने उन्हें यज्ञ में देवताओं के साथ भाग दिलाया; तब तक वैद्यों को यह सम्मान नहीं था। आज भी 'च्यवनप्राश' नाम उनकी याद दिलाता है। रोग दूर करने वाला देवताओं की पंक्ति में बैठने योग्य है।",
+        "en": "The Ashvins, sons of Surya, are the physicians of the gods. Moved by the devoted care Sukanya gave her old and frail husband, sage Chyavana, they healed him, and he became young and strong again. In gratitude Chyavana won them a share of the sacrifice beside the other gods, an honour healers had not had till then. The name 'Chyavanprash' still recalls him. Whoever cures illness deserves a seat among the gods."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "डॉक्टर औषध देतो, पण धीर देणारा शब्द त्याहूनही मोठा उपचार असतो.",
+        "hi": "डॉक्टर दवा देता है, पर ढाढ़स का एक शब्द उससे भी बड़ा इलाज होता है।",
+        "en": "A doctor gives medicine, but a word of comfort is an even greater cure."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्या डॉक्टरांना किंवा परिचारिकेला एक धन्यवादाचा संदेश पाठवा.",
+        "hi": "आज अपने डॉक्टर या नर्स को धन्यवाद का एक संदेश भेजिए।",
+        "en": "Today, send a thank-you message to your doctor or a nurse."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "जे खळांची व्यंकटी सांडो । तयां सत्कर्मीं रती वाढो ॥\nभूतां परस्परें पडो । मैत्र जीवांचें ॥"
+      },
+      "meaning": {
+        "mr": "दुष्टांचा दुष्टपणा नाहीसा होवो, त्यांना सत्कर्माची आवड लागो, आणि सर्व जीवांमध्ये परस्पर मैत्री निर्माण होवो.",
+        "hi": "दुष्टों की कुटिलता मिट जाए, उनमें सत्कर्म की रुचि बढ़े, और सब जीवों में आपसी मैत्री हो।",
+        "en": "May the crookedness of the wicked fall away, may they come to love good deeds, and may all beings be bound in friendship."
+      }
+    }
+  ]
+}

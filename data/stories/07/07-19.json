@@ -1,0 +1,62 @@
+{
+  "day": "07-19",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1969,
+      "title": {
+        "mr": "बँकांचे राष्ट्रीयीकरण",
+        "hi": "बैंकों का राष्ट्रीयकरण",
+        "en": "Bank nationalisation"
+      },
+      "text": {
+        "mr": "१९ जुलै १९६९ रोजी भारतातील चौदा मोठ्या खासगी बँकांचे राष्ट्रीयीकरण झाले. त्यानंतर बँकांच्या शाखा खेडोपाडी पोहोचल्या आणि शेतकरी, लहान व्यापारी यांना कर्ज मिळणे सोपे झाले.",
+        "hi": "19 जुलाई 1969 को भारत के चौदह बड़े निजी बैंकों का राष्ट्रीयकरण हुआ। इसके बाद बैंक शाखाएँ गाँव-गाँव पहुँचीं और किसानों, छोटे व्यापारियों को ऋण मिलना आसान हुआ।",
+        "en": "On 19 July 1969 fourteen of India's largest private banks were nationalised. Bank branches then spread into villages, and farmers and small traders found it easier to get credit."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कुबेराचा खजिना",
+        "hi": "कुबेर का खज़ाना",
+        "en": "Kubera, keeper of wealth"
+      },
+      "image": "https://bappaapp.com/art/kubera-treasure-god.webp",
+      "text": {
+        "mr": "कुबेर लंकेचा राजा होता आणि त्याच्याकडे पुष्पक विमान होते. त्याचा सावत्र भाऊ रावण बळाने लंका आणि पुष्पक घेऊन गेला. कुबेराने युद्ध न करता हिमालयात अलकापुरी वसवली आणि शिवाच्या कृपेने तो देवांचा खजिनदार झाला. रावणाने संपत्ती लुटली, पण टिकवली नाही; कुबेराने ती जपली आणि योग्य कामी वाटली. संपत्ती बळाने मिळू शकते, पण ती जपायला प्रामाणिकपणा लागतो.",
+        "hi": "कुबेर लंका के राजा थे और उनके पास पुष्पक विमान था। उनके सौतेले भाई रावण ने बलपूर्वक लंका और पुष्पक छीन लिए। कुबेर ने युद्ध किए बिना हिमालय में अलकापुरी बसाई और शिव की कृपा से देवताओं के कोषाध्यक्ष बने। रावण ने संपत्ति लूटी, पर टिकाई नहीं; कुबेर ने उसे सँभाला और सही काम में बाँटा। संपत्ति बल से मिल सकती है, पर उसे सँभालने को ईमानदारी चाहिए।",
+        "en": "Kubera once ruled Lanka and owned the flying chariot Pushpaka, until his half-brother Ravana seized both by force. Without fighting, Kubera built Alakapuri in the Himalayas and by Shiva's grace became treasurer of the gods. Ravana plundered wealth but could not keep it; Kubera guarded it and gave it to the right causes. Wealth can be taken by force, but keeping it takes honesty."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "बचत छोटी असली तरी सवय मोठी असते.",
+        "hi": "बचत छोटी हो तो भी आदत बड़ी होती है।",
+        "en": "Savings may be small; the habit is what is big."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज महिन्याच्या उत्पन्नातील एक छोटा भाग वेगळा बचतीसाठी बाजूला ठेवा.",
+        "hi": "आज महीने की आमदनी का एक छोटा हिस्सा अलग से बचत के लिए रखिए।",
+        "en": "Today, set aside a small part of this month's income as savings."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "eknath",
+      "text": {
+        "mr": "माझें माहेर पंढरी ।\nआहे भिवरेच्या तीरीं ॥"
+      },
+      "meaning": {
+        "mr": "भीमा नदीच्या काठी असलेले पंढरपूर हेच माझे माहेर आहे.",
+        "hi": "भीमा नदी के तट पर बसा पंढरपुर ही मेरा मायका है।",
+        "en": "Pandharpur, on the banks of the Bhima, is my mother's home."
+      }
+    }
+  ]
+}

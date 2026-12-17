@@ -1,0 +1,61 @@
+{
+  "day": "07-21",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "पावसाळ्यातील आरोग्य",
+        "hi": "बरसात में सेहत",
+        "en": "Health in the rains"
+      },
+      "text": {
+        "mr": "जुलैमध्ये पावसाचा जोर वाढला की डेंग्यू, मलेरिया, कावीळ आणि पोटाचे आजार वाढतात. साचलेले पाणी हे डासांचे घर असते. उकळलेले पाणी, ताजे गरम अन्न आणि घराभोवती स्वच्छता हे या दिवसांतील सर्वात मोठे औषध आहे.",
+        "hi": "जुलाई में बारिश तेज़ होती है तो डेंगू, मलेरिया, पीलिया और पेट की बीमारियाँ बढ़ती हैं। जमा पानी मच्छरों का घर होता है। उबला पानी, ताज़ा गरम भोजन और घर के आसपास सफ़ाई इन दिनों की सबसे बड़ी दवा है।",
+        "en": "As the July rains intensify, dengue, malaria, jaundice and stomach infections rise, and standing water breeds mosquitoes. Boiled water, fresh hot food and a clean neighbourhood are the best medicine of the season."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शाकंभरी",
+        "hi": "शाकंभरी",
+        "en": "Shakambhari, mother of greens"
+      },
+      "image": "https://bappaapp.com/art/parvati-lotus.webp",
+      "text": {
+        "mr": "एकदा शंभर वर्षे पाऊस पडला नाही. नद्या आटल्या, शेते करपली, लोक अन्नासाठी तडफडू लागले. ऋषींनी देवीची आराधना केली. तेव्हा देवी शंभर डोळ्यांनी प्रकट झाली; लोकांचे दुःख पाहून तिच्या डोळ्यांतून अश्रूंच्या धारा वाहिल्या आणि पृथ्वी पुन्हा भिजली. तिने आपल्या देहातून भाज्या, फळे आणि कंदमुळे निर्माण करून सर्वांना जगवले. म्हणून तिला शाकंभरी म्हणतात. हिरव्या भाज्या हे देवीचे वरदान आहे.",
+        "hi": "एक बार सौ वर्ष तक वर्षा नहीं हुई। नदियाँ सूखीं, खेत झुलसे, लोग अन्न के लिए तड़पने लगे। ऋषियों ने देवी की आराधना की। तब देवी सौ नेत्रों के साथ प्रकट हुईं; लोगों का दुःख देखकर उनकी आँखों से आँसुओं की धारा बही और धरती फिर भीग गई। उन्होंने अपने शरीर से सब्ज़ियाँ, फल और कंद-मूल उत्पन्न करके सबको जीवित रखा। इसीलिए उन्हें शाकंभरी कहते हैं। हरी सब्ज़ियाँ देवी का वरदान हैं।",
+        "en": "Once no rain fell for a hundred years. Rivers dried, fields burned and people starved. When the sages prayed, the Goddess appeared with a hundred eyes; seeing the suffering, she wept streams of tears until the earth was soaked again. From her own body she brought forth vegetables, fruit and roots to keep everyone alive, and so she is called Shakambhari, the bearer of greens. Green vegetables are the Goddess's gift."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आरोग्य ही खरी संपत्ती; ती रोजच्या सवयींनी कमावली जाते.",
+        "hi": "सेहत ही असली दौलत है; यह रोज़ की आदतों से कमाई जाती है।",
+        "en": "Health is true wealth, earned through daily habits."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घराभोवती कुठे पाणी साचले आहे का ते पाहा आणि ते काढून टाका.",
+        "hi": "आज घर के आसपास कहीं पानी जमा है क्या, देखिए और उसे हटाइए।",
+        "en": "Today, check around your home for standing water and clear it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "सत्य असत्यासीं मन केलें ग्वाही ।\nमानियेलें नाहीं बहुमता ॥"
+      },
+      "meaning": {
+        "mr": "सत्य आणि असत्य ठरवताना मी माझ्या मनालाच साक्षी केले; केवळ बहुमत आहे म्हणून काही मानले नाही.",
+        "hi": "सत्य और असत्य तय करने में मैंने अपने मन को साक्षी बनाया; केवल बहुमत के कारण कुछ नहीं माना।",
+        "en": "In judging true from false I made my own conscience the witness; I did not accept anything just because the many said so."
+      }
+    }
+  ]
+}

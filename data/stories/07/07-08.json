@@ -1,0 +1,63 @@
+{
+  "day": "07-08",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1910,
+      "title": {
+        "mr": "सावरकरांची ऐतिहासिक उडी",
+        "hi": "सावरकर की ऐतिहासिक छलाँग",
+        "en": "Savarkar's leap at Marseilles"
+      },
+      "text": {
+        "mr": "८ जुलै १९१० रोजी इंग्लंडहून भारतात नेले जात असताना स्वातंत्र्यवीर सावरकर यांनी मार्सेलिस बंदराजवळ बोटीच्या खिडकीतून समुद्रात उडी मारली आणि पोहून फ्रान्सचा किनारा गाठला. ते पुन्हा पकडले गेले, पण या धाडसाने हा प्रश्न आंतरराष्ट्रीय न्यायालयापर्यंत गेला.",
+        "hi": "8 जुलाई 1910 को इंग्लैंड से भारत ले जाए जाते समय स्वातंत्र्यवीर सावरकर ने मार्सेई बंदरगाह के पास जहाज़ की खिड़की से समुद्र में छलाँग लगाई और तैरकर फ़्रांस का तट पकड़ा। वे फिर पकड़े गए, पर इस साहस से मामला अंतरराष्ट्रीय न्यायालय तक गया।",
+        "en": "On 8 July 1910, while being shipped from England to India, Swatantryaveer Savarkar squeezed through a porthole near Marseilles and swam to the French shore. He was recaptured, but his daring took the matter to an international court."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "मत्स्यवेध",
+        "hi": "मत्स्यभेद",
+        "en": "Arjuna pierces the fish"
+      },
+      "image": "https://bappaapp.com/art/arjuna-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "द्रौपदीच्या स्वयंवरात कठीण पण ठेवला होता: वर फिरणाऱ्या माशाचा डोळा, खाली पाण्यातील प्रतिबिंब पाहून भेदायचा. अनेक बलाढ्य राजे धनुष्यही उचलू शकले नाहीत. ब्राह्मणवेशातील अर्जुन उठला. त्याने शांतपणे धनुष्य सज्ज केले, पाण्याकडे पाहिले आणि एकाच बाणात माशाचा डोळा भेदला. लक्ष्य उंचावर असले तरी नजर स्थिर असेल तर ते गाठता येते.",
+        "hi": "द्रौपदी के स्वयंवर में कठिन शर्त थी: ऊपर घूमती मछली की आँख, नीचे पानी में प्रतिबिंब देखकर भेदनी थी। कई बलशाली राजा धनुष भी न उठा सके। ब्राह्मण वेश में अर्जुन उठे। उन्होंने शांति से धनुष चढ़ाया, पानी में देखा और एक ही बाण में मछली की आँख भेद दी। लक्ष्य ऊँचा हो, पर नज़र स्थिर हो तो वह पाया जा सकता है।",
+        "en": "At Draupadi's swayamvara the challenge was to pierce the eye of a revolving fish overhead while looking only at its reflection in water below. Many mighty kings could not even lift the bow. Arjuna, disguised as a Brahmin, rose, strung the bow calmly, looked into the water and pierced the eye with a single arrow. However high the target, a steady gaze can reach it."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "धाडस म्हणजे भीती नसणे नव्हे, भीतीवर मात करणे.",
+        "hi": "साहस का अर्थ डर का न होना नहीं, डर पर जीत पाना है।",
+        "en": "Courage is not the absence of fear but the mastery of it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज ज्या गोष्टीची भीती वाटते तिच्याकडे एक छोटे पाऊल टाका.",
+        "hi": "आज जिस बात से डर लगता है, उसकी ओर एक छोटा कदम बढ़ाइए।",
+        "en": "Today, take one small step towards something that scares you."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "देहे त्यागितां कीर्ति मागें उरावी ।\nमना सज्जना हेचि क्रीया धरावी ॥"
+      },
+      "meaning": {
+        "mr": "देह गेल्यानंतरही मागे चांगली कीर्ती उरावी, हे सज्जन मना, असेच कर्म कर.",
+        "hi": "देह छूटने के बाद भी पीछे अच्छी कीर्ति बचे, हे सज्जन मन, ऐसा ही कर्म करो।",
+        "en": "Live so that good fame remains when the body is gone; O good mind, let this be your way."
+      }
+    }
+  ]
+}

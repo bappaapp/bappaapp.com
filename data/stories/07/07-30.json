@@ -1,0 +1,63 @@
+{
+  "day": "07-30",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2011,
+      "title": {
+        "mr": "आंतरराष्ट्रीय मैत्री दिन",
+        "hi": "अंतरराष्ट्रीय मित्रता दिवस",
+        "en": "International Day of Friendship"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी २०११ मध्ये ३० जुलै हा आंतरराष्ट्रीय मैत्री दिन जाहीर केला. भारतात ऑगस्टच्या पहिल्या रविवारी 'फ्रेंडशिप डे' साजरा करण्याची प्रथा आहे. देश, भाषा आणि धर्म यांच्या पलीकडे जाणारी मैत्री जगात शांती आणते.",
+        "hi": "संयुक्त राष्ट्र ने 2011 में 30 जुलाई को अंतरराष्ट्रीय मित्रता दिवस घोषित किया। भारत में अगस्त के पहले रविवार को 'फ़्रेंडशिप डे' मनाने की प्रथा है। देश, भाषा और धर्म से परे जाने वाली मित्रता दुनिया में शांति लाती है।",
+        "en": "In 2011 the UN declared 30 July the International Day of Friendship; in India Friendship Day is usually celebrated on the first Sunday of August. Friendship across nations, languages and faiths brings peace to the world."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सारथी मित्र",
+        "hi": "सारथी मित्र",
+        "en": "The friend who held the reins"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "युद्धात दिवसभर कृष्ण अर्जुनाचा रथ चालवत असे. संध्याकाळी सगळे योद्धे विश्रांती घेत, पण कृष्ण घोड्यांना नदीवर नेई, त्यांच्या जखमा धुवे, त्यांना चारा-पाणी देई. अर्जुनाने विचारले, 'तू द्वारकेचा राजा, आणि घोड्यांची सेवा?' कृष्ण हसला: 'मित्राच्या विजयासाठी जे लागेल ते माझे काम.' खरा मित्र मोठेपणा दाखवत नाही; तो शांतपणे तुमचा भार उचलतो.",
+        "hi": "युद्ध में दिन भर कृष्ण अर्जुन का रथ चलाते। शाम को सब योद्धा विश्राम करते, पर कृष्ण घोड़ों को नदी पर ले जाते, उनके घाव धोते, उन्हें चारा-पानी देते। अर्जुन ने पूछा, 'आप द्वारका के राजा, और घोड़ों की सेवा?' कृष्ण मुस्कुराए: 'मित्र की जीत के लिए जो चाहिए, वही मेरा काम है।' सच्चा मित्र बड़प्पन नहीं दिखाता; वह चुपचाप आपका बोझ उठाता है।",
+        "en": "All day in the war Krishna drove Arjuna's chariot. In the evening, while the warriors rested, he led the horses to the river, washed their wounds and fed and watered them. 'You are the king of Dwarka, and you tend horses?' asked Arjuna. Krishna smiled: 'Whatever my friend's victory needs is my work.' A true friend shows no airs; he quietly carries your load."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मैत्रीत हिशोब नसतो, असतो तो फक्त विश्वास.",
+        "hi": "दोस्ती में हिसाब नहीं होता, होता है तो सिर्फ़ भरोसा।",
+        "en": "Friendship keeps no accounts; it keeps only trust."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज बरेच दिवस न बोललेल्या जुन्या मित्राला फोन करा.",
+        "hi": "आज बहुत दिनों से बात न हुए किसी पुराने दोस्त को फ़ोन कीजिए।",
+        "en": "Today, call an old friend you haven't spoken to in a long while."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "अवघाचि संसार सुखाचा करीन ।\nआनंदें भरीन तिन्ही लोक ॥"
+      },
+      "meaning": {
+        "mr": "मी सगळा संसार सुखाचा करीन आणि तिन्ही लोक आनंदाने भरून टाकीन.",
+        "hi": "मैं सारे संसार को सुखमय कर दूँगा और तीनों लोकों को आनंद से भर दूँगा।",
+        "en": "I will make all of life a joy, and fill the three worlds with bliss."
+      }
+    }
+  ]
+}

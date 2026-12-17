@@ -1,0 +1,63 @@
+{
+  "day": "07-24",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1860,
+      "title": {
+        "mr": "आयकर दिन",
+        "hi": "आयकर दिवस",
+        "en": "Income Tax Day"
+      },
+      "text": {
+        "mr": "२४ जुलै १८६० रोजी भारतात पहिल्यांदा आयकर लागू करण्यात आला. त्याच्या स्मरणार्थ हा दिवस आयकर दिन म्हणून पाळला जातो. आपण प्रामाणिकपणे भरलेल्या करातूनच रस्ते, शाळा, रुग्णालये आणि देशाचे संरक्षण उभे राहते.",
+        "hi": "24 जुलाई 1860 को भारत में पहली बार आयकर लागू हुआ। उसकी याद में यह दिन आयकर दिवस के रूप में मनाया जाता है। हमारे ईमानदारी से भरे कर से ही सड़कें, स्कूल, अस्पताल और देश की रक्षा खड़ी होती है।",
+        "en": "Income tax was first introduced in India on 24 July 1860, and the day is marked as Income Tax Day. The roads, schools, hospitals and defence of the nation are built from taxes honestly paid."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "मधमाशीसारखा कर",
+        "hi": "मधुमक्खी जैसा कर",
+        "en": "Tax like the honeybee"
+      },
+      "image": "https://bappaapp.com/art/yudhishthira.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "युधिष्ठिराने विचारले, 'राजाने प्रजेकडून कर कसा घ्यावा?' उत्तर मिळाले, 'मधमाशी फुलातून मध घेते, पण फुलाला इजा करत नाही; फूल पुन्हा फुलते. वासरू दूध पिते, पण गाईला दुखवत नाही. राजानेही प्रजेला त्रास न देता थोडा थोडा कर घ्यावा, आणि तो प्रजेच्याच कल्याणासाठी खर्च करावा.' कर घेणारा मधमाशीसारखा आणि देणारा प्रामाणिक, तर राज्य मधाने भरते.",
+        "hi": "युधिष्ठिर ने पूछा, 'राजा प्रजा से कर कैसे ले?' उत्तर मिला, 'मधुमक्खी फूल से मधु लेती है, पर फूल को हानि नहीं पहुँचाती; फूल फिर खिलता है। बछड़ा दूध पीता है, पर गाय को कष्ट नहीं देता। राजा भी प्रजा को कष्ट दिए बिना थोड़ा-थोड़ा कर ले, और उसे प्रजा के ही कल्याण पर खर्च करे।' कर लेने वाला मधुमक्खी जैसा और देने वाला ईमानदार हो, तो राज्य मधु से भर जाता है।",
+        "en": "Yudhishthira asked how a king should take taxes from his people. The answer came: 'The bee takes honey from the flower without harming it, and the flower blooms again; the calf drinks milk without hurting the cow. So should a king take tax gently, little by little, and spend it on the people's welfare.' When the taker is like the bee and the giver is honest, the kingdom fills with honey."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "प्रामाणिक करदाता हा देशबांधणीचा शांत शिलेदार.",
+        "hi": "ईमानदार करदाता राष्ट्र-निर्माण का शांत सिपाही है।",
+        "en": "An honest taxpayer is a quiet soldier of nation-building."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणतीही खरेदी करताना पक्के बिल मागा.",
+        "hi": "आज कोई भी ख़रीदारी करते समय पक्का बिल माँगिए।",
+        "en": "Today, ask for a proper bill with every purchase."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "ऊंस डोंगा परी रस नोहे डोंगा ।\nकाय भुललासी वरलिया रंगा ॥"
+      },
+      "meaning": {
+        "mr": "ऊस वाकडा असला तरी त्याचा रस वाकडा नसतो; मग बाहेरच्या रंगाला का भुलतोस?",
+        "hi": "गन्ना टेढ़ा हो, पर उसका रस टेढ़ा नहीं होता; फिर बाहरी रंग पर क्यों मोहित होते हो?",
+        "en": "The sugarcane may be crooked, but its juice is not; why be fooled by the colour on the outside?"
+      }
+    }
+  ]
+}

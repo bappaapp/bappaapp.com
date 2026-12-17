@@ -1,0 +1,62 @@
+{
+  "day": "07-10",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1949,
+      "title": {
+        "mr": "सुनील गावसकर जन्मदिन",
+        "hi": "सुनील गावस्कर जन्मदिन",
+        "en": "Sunil Gavaskar's birthday"
+      },
+      "text": {
+        "mr": "मुंबईचे महान फलंदाज सुनील गावसकर यांचा जन्म १० जुलै १९४९ रोजी झाला. कसोटी क्रिकेटमध्ये दहा हजार धावा करणारे ते जगातील पहिले फलंदाज होते. हेल्मेटशिवाय जगातील वेगवान गोलंदाजांचा सामना करणाऱ्या 'सनी'ने भारतीय फलंदाजीला आत्मविश्वास दिला.",
+        "hi": "मुंबई के महान बल्लेबाज़ सुनील गावस्कर का जन्म 10 जुलाई 1949 को हुआ। टेस्ट क्रिकेट में दस हज़ार रन बनाने वाले वे दुनिया के पहले बल्लेबाज़ थे। बिना हेलमेट दुनिया के तेज़ गेंदबाज़ों का सामना करने वाले 'सनी' ने भारतीय बल्लेबाज़ी को आत्मविश्वास दिया।",
+        "en": "Mumbai's great batsman Sunil Gavaskar was born on 10 July 1949. He was the first player in the world to score ten thousand Test runs. Facing the world's fastest bowlers without a helmet, 'Sunny' gave Indian batting its confidence."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "एक गुरु, दोन शिष्य",
+        "hi": "एक गुरु, दो शिष्य",
+        "en": "One teacher, two pupils"
+      },
+      "image": "https://bappaapp.com/art/balarama-plough-mace.webp",
+      "text": {
+        "mr": "बलराम गदायुद्धाचे महान गुरु होते. भीम आणि दुर्योधन दोघेही त्यांच्याकडे शिकले. दुर्योधन रोज न चुकता, तंत्रशुद्ध सराव करायचा आणि बलरामांचा आवडता शिष्य झाला. भीमाकडे अफाट ताकद होती, पण तंत्र कमी. पुढे युद्धात भीम जिंकला, पण त्याने नियम मोडून दुर्योधनाच्या मांडीवर प्रहार केला, आणि बलराम संतापले. तंत्र, शक्ती आणि नियम; या तिन्हींचा समतोल असेल तोच खरा खेळाडू.",
+        "hi": "बलराम गदा युद्ध के महान गुरु थे। भीम और दुर्योधन दोनों ने उनसे सीखा। दुर्योधन रोज़ बिना चूके, तकनीकी रूप से शुद्ध अभ्यास करता और बलराम का प्रिय शिष्य बना। भीम के पास अपार बल था, पर तकनीक कम। आगे युद्ध में भीम जीते, पर उन्होंने नियम तोड़कर दुर्योधन की जाँघ पर प्रहार किया, और बलराम क्रोधित हुए। तकनीक, शक्ति और नियम; इन तीनों का संतुलन हो वही सच्चा खिलाड़ी है।",
+        "en": "Balarama was the great master of the mace, and both Bhima and Duryodhana learnt from him. Duryodhana practised faultlessly every day and became his favourite pupil; Bhima had immense strength but less technique. In the war Bhima won, but he broke the rules by striking Duryodhana's thigh, and Balarama was furious. Technique, strength and fair play: only one who balances all three is a true sportsman."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "तंत्र शिकायला वर्षे लागतात, पण तेच संकटात साथ देते.",
+        "hi": "तकनीक सीखने में बरसों लगते हैं, पर संकट में वही साथ देती है।",
+        "en": "Technique takes years to learn, but it is what holds up under pressure."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्या कामातील मूलभूत गोष्ट पुन्हा नीट सराव करा.",
+        "hi": "आज अपने काम की बुनियादी बात का फिर से ठीक से अभ्यास कीजिए।",
+        "en": "Today, practise one fundamental of your craft again, carefully."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "खेळ मांडियेला वाळवंटीं घाई ।\nनाचती वैष्णव भाई रे ॥"
+      },
+      "meaning": {
+        "mr": "चंद्रभागेच्या वाळवंटात भक्तीचा खेळ रंगला आहे; सारे वैष्णव बंधू आनंदाने नाचत आहेत.",
+        "hi": "चंद्रभागा की रेती पर भक्ति का खेल जमा है; सारे वैष्णव भाई आनंद से नाच रहे हैं।",
+        "en": "On the sands of the Chandrabhaga the game of devotion is on, and all the Vaishnav brothers dance."
+      }
+    }
+  ]
+}

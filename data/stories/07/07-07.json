@@ -1,0 +1,63 @@
+{
+  "day": "07-07",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1981,
+      "title": {
+        "mr": "महेंद्रसिंह धोनी जन्मदिन",
+        "hi": "महेंद्र सिंह धोनी जन्मदिन",
+        "en": "M. S. Dhoni's birthday"
+      },
+      "text": {
+        "mr": "शांत स्वभावाचा कर्णधार महेंद्रसिंह धोनी याचा जन्म ७ जुलै १९८१ रोजी रांचीत झाला. त्याच्या नेतृत्वाखाली भारताने २००७ चा टी-२० विश्वचषक, २०११ चा एकदिवसीय विश्वचषक आणि २०१३ ची चॅम्पियन्स ट्रॉफी जिंकली. तिकीट तपासनीस ते विश्वविजेता कर्णधार हा त्याचा प्रवास प्रेरणादायी आहे.",
+        "hi": "शांत स्वभाव के कप्तान महेंद्र सिंह धोनी का जन्म 7 जुलाई 1981 को रांची में हुआ। उनके नेतृत्व में भारत ने 2007 का टी-20 विश्व कप, 2011 का वनडे विश्व कप और 2013 की चैंपियंस ट्रॉफी जीती। टिकट कलेक्टर से विश्व विजेता कप्तान तक उनका सफ़र प्रेरणादायक है।",
+        "en": "M. S. Dhoni, the famously calm captain, was born in Ranchi on 7 July 1981. Under him India won the 2007 T20 World Cup, the 2011 World Cup and the 2013 Champions Trophy. His journey from railway ticket collector to world-winning captain inspires many."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शेपटीचे आसन",
+        "hi": "पूँछ का आसन",
+        "en": "Hanuman's seat of tail"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "बंदी म्हणून हनुमानाला रावणाच्या दरबारात आणले गेले. त्याला बसायला आसनही दिले नाही. हनुमान रागावला नाही, घाबरलाही नाही. त्याने शांतपणे आपली शेपटी वाढवली, तिचे वेटोळे करून रावणाच्या सिंहासनापेक्षा उंच आसन तयार केले आणि त्यावर बसून बोलू लागला. सगळा दरबार थक्क झाला. संकटातही शांत, आत्मविश्वासी राहणारा माणूस परिस्थितीवर आपली छाप सोडतो.",
+        "hi": "बंदी बनाकर हनुमान को रावण के दरबार में लाया गया। उन्हें बैठने को आसन भी नहीं दिया गया। हनुमान न क्रोधित हुए, न डरे। उन्होंने शांति से अपनी पूँछ बढ़ाई, उसे लपेटकर रावण के सिंहासन से भी ऊँचा आसन बनाया और उस पर बैठकर बोलने लगे। पूरा दरबार दंग रह गया। संकट में भी शांत, आत्मविश्वासी रहने वाला व्यक्ति परिस्थिति पर अपनी छाप छोड़ता है।",
+        "en": "Hanuman was brought as a captive into Ravana's court and offered no seat. Neither angry nor afraid, he calmly lengthened his tail, coiled it into a seat higher than Ravana's throne, sat on it and began to speak. The whole court was stunned. One who stays calm and confident under pressure leaves a mark on any situation."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "दबावाखाली शांत राहणे हीच खरी ताकद.",
+        "hi": "दबाव में शांत रहना ही असली ताकत है।",
+        "en": "Staying calm under pressure is real strength."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कठीण प्रसंगात उत्तर देण्यापूर्वी तीन खोल श्वास घ्या.",
+        "hi": "आज कठिन घड़ी में जवाब देने से पहले तीन गहरी साँसें लीजिए।",
+        "en": "Today, take three deep breaths before you respond in a difficult moment."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "राजस सुकुमार मदनाचा पुतळा ।\nरविशशिकळा लोपलिया ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाचे रूप इतके राजस आणि सुकुमार आहे की त्यापुढे सूर्य-चंद्राचे तेजही फिके पडते.",
+        "hi": "विट्ठल का रूप इतना राजसी और सुकोमल है कि उसके आगे सूर्य-चंद्र की आभा भी फीकी पड़ जाती है।",
+        "en": "So regal and tender is Vitthal's form that even the light of sun and moon fades before it."
+      }
+    }
+  ]
+}

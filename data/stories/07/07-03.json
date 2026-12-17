@@ -1,0 +1,62 @@
+{
+  "day": "07-03",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "आंतरराष्ट्रीय प्लास्टिक पिशवीमुक्त दिन",
+        "hi": "अंतरराष्ट्रीय प्लास्टिक थैली मुक्त दिवस",
+        "en": "International Plastic Bag Free Day"
+      },
+      "text": {
+        "mr": "दरवर्षी ३ जुलै हा प्लास्टिक पिशवीमुक्त दिवस म्हणून पाळला जातो. एकदा वापरून फेकलेली पिशवी शेकडो वर्षे नष्ट होत नाही; ती नाले तुंबवते, गाई-गुरांच्या पोटात जाते आणि समुद्र प्रदूषित करते. महाराष्ट्राने २०१८ पासून अनेक प्लास्टिक वस्तूंवर बंदी घातली आहे.",
+        "hi": "हर वर्ष 3 जुलाई को प्लास्टिक थैली मुक्त दिवस मनाया जाता है। एक बार इस्तेमाल कर फेंकी गई थैली सैकड़ों वर्ष नष्ट नहीं होती; वह नाले जाम करती है, पशुओं के पेट में जाती है और समुद्र को प्रदूषित करती है। महाराष्ट्र ने 2018 से कई प्लास्टिक वस्तुओं पर प्रतिबंध लगाया है।",
+        "en": "3 July is International Plastic Bag Free Day. A bag used once and thrown away lasts for centuries: it clogs drains, ends up in cattle's stomachs and pollutes the sea. Maharashtra has banned many single-use plastic items since 2018."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कृष्णाने वणवा गिळला",
+        "hi": "कृष्ण ने दावानल पिया",
+        "en": "Krishna swallows the forest fire"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "एकदा गोप-गाई यमुनेकाठच्या जंगलात असताना चहूबाजूंनी वणवा पेटला. धूर आणि ज्वाळांनी सगळे घाबरले आणि कृष्णाला हाक मारू लागले. कृष्ण म्हणाला, 'डोळे मिटा.' त्यांनी डोळे उघडले तेव्हा आग नाहीशी झाली होती; कृष्णाने ती गिळून टाकली होती. सगळे सुरक्षित घरी परतले. आज आपल्याला आग गिळता येत नाही, पण जंगल जपणे आणि ते जाळणारा कचरा न टाकणे आपल्या हाती आहे.",
+        "hi": "एक बार ग्वाल-बाल और गायें यमुना किनारे जंगल में थे कि चारों ओर दावानल भड़क उठा। धुएँ और लपटों से सब डर गए और कृष्ण को पुकारने लगे। कृष्ण बोले, 'आँखें बंद करो।' आँखें खोलीं तो आग गायब थी; कृष्ण ने उसे पी लिया था। सब सुरक्षित घर लौटे। आज हम आग नहीं पी सकते, पर जंगल बचाना और उसे जलाने वाला कचरा न फेंकना हमारे हाथ में है।",
+        "en": "Once, while the cowherds and their cows were in the forest by the Yamuna, a fire broke out on all sides. Terrified by the smoke and flames, they called out to Krishna. 'Close your eyes,' he said, and when they opened them the fire was gone: Krishna had swallowed it. Everyone returned home safe. We cannot swallow fires, but protecting forests and not dropping the litter that feeds them is in our hands."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सोय आजची, पण कचरा शतकांचा: ही प्लास्टिकची खरी किंमत.",
+        "hi": "सुविधा आज की, पर कचरा सदियों का: यही प्लास्टिक की असली कीमत है।",
+        "en": "Convenience for a day, waste for centuries: that is plastic's true cost."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज बाजारात जाताना घरूनच कापडी पिशवी आणि डबा घेऊन जा.",
+        "hi": "आज बाज़ार जाते समय घर से ही कपड़े का थैला और डिब्बा लेकर जाइए।",
+        "en": "Today, take a cloth bag and a container from home when you go shopping."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "अणुरेणुया थोकडा ।\nतुका आकाशाएवढा ॥"
+      },
+      "meaning": {
+        "mr": "तुकाराम अणुरेणूपेक्षाही लहान झाला, आणि तरीही आकाशाएवढा विशाल झाला. अहंकार सोडला की माणूस खरा मोठा होतो.",
+        "hi": "तुका अणु-रेणु से भी छोटा हुआ, और फिर भी आकाश जितना विशाल। अहंकार छूटते ही मनुष्य सच में बड़ा होता है।",
+        "en": "Tuka became smaller than an atom, and yet as vast as the sky. Let go of ego and you truly grow."
+      }
+    }
+  ]
+}

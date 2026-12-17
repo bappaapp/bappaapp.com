@@ -1,0 +1,61 @@
+{
+  "day": "07-05",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "गुरुपौर्णिमा",
+        "hi": "गुरु पूर्णिमा",
+        "en": "Guru Purnima"
+      },
+      "text": {
+        "mr": "आषाढ महिन्यातील पौर्णिमेला, साधारण जुलैमध्ये, गुरुपौर्णिमा साजरी होते. महर्षी व्यासांच्या जन्मदिनी ही पौर्णिमा येते म्हणून तिला व्यासपौर्णिमाही म्हणतात. आई-वडील, शिक्षक आणि जीवनात मार्ग दाखवणाऱ्या प्रत्येकाला वंदन करण्याचा हा दिवस आहे.",
+        "hi": "आषाढ़ मास की पूर्णिमा को, आमतौर पर जुलाई में, गुरु पूर्णिमा मनाई जाती है। महर्षि व्यास के जन्मदिन पर यह पूर्णिमा आती है, इसलिए इसे व्यास पूर्णिमा भी कहते हैं। माता-पिता, शिक्षक और जीवन में राह दिखाने वाले हर व्यक्ति को प्रणाम करने का यह दिन है।",
+        "en": "Guru Purnima falls on the full moon of Ashadha, usually in July. Because it is sage Vyasa's birthday it is also called Vyasa Purnima. It is a day to bow to parents, teachers and everyone who shows us the way."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "आरुणीचा बांध",
+        "hi": "आरुणि का बाँध",
+        "en": "Aruni becomes the dam"
+      },
+      "image": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "धौम्य ऋषींच्या आश्रमात मुसळधार पाऊस पडत होता. शेताचा बांध फुटला आणि पाणी वाहून जाऊ लागले. गुरूंनी शिष्य आरुणीला ते अडवायला पाठवले. माती टाकूनही पाणी थांबेना, तेव्हा आरुणी स्वतःच फुटलेल्या जागी आडवा झोपला. रात्रभर तो थंड पाण्यात तसाच पडून राहिला. सकाळी शोधत आलेल्या गुरूंनी त्याला उठवले, हृदयाशी धरले आणि आशीर्वाद दिला: 'सर्व विद्या तुला आपोआप येतील.' गुरूवरची निष्ठा हीच पहिली विद्या.",
+        "hi": "धौम्य ऋषि के आश्रम में मूसलाधार बारिश हो रही थी। खेत की मेड़ टूट गई और पानी बहने लगा। गुरु ने शिष्य आरुणि को उसे रोकने भेजा। मिट्टी डालने पर भी पानी न रुका, तब आरुणि स्वयं टूटी जगह पर लेट गया। रात भर वह ठंडे पानी में वैसे ही पड़ा रहा। सुबह खोजते आए गुरु ने उसे उठाया, हृदय से लगाया और आशीर्वाद दिया: 'सारी विद्याएँ तुम्हें अपने आप आ जाएँगी।' गुरु के प्रति निष्ठा ही पहली विद्या है।",
+        "en": "Heavy rain fell on sage Dhaumya's ashram and the field's embankment broke. The teacher sent his pupil Aruni to stop the water. When earth would not hold it, Aruni lay down in the breach himself and stayed there all night in the cold water. In the morning his teacher came looking, lifted him up, embraced him and blessed him: 'All knowledge will come to you of itself.' Devotion to the teacher is the first learning."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "गुरु दिवा देतो, पण वाट आपल्यालाच चालावी लागते.",
+        "hi": "गुरु दीपक देता है, पर रास्ता हमें ही चलना पड़ता है।",
+        "en": "The guru hands you the lamp, but you must walk the path yourself."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्या एखाद्या जुन्या शिक्षकाला फोन करून धन्यवाद द्या.",
+        "hi": "आज अपने किसी पुराने शिक्षक को फ़ोन करके धन्यवाद दीजिए।",
+        "en": "Today, call one of your old teachers and thank them."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "उजळावया आलों वाटा ।\nखरा खोटा निवाडा ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही वाट उजळून दाखवायला आलो आहोत, खरे आणि खोटे यांचा निवाडा करायला.",
+        "hi": "हम राह रोशन करने आए हैं, सच और झूठ का फ़ैसला करने।",
+        "en": "We have come to light up the path, and to sort the true from the false."
+      }
+    }
+  ]
+}

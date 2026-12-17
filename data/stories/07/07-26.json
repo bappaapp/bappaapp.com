@@ -1,0 +1,63 @@
+{
+  "day": "07-26",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1999,
+      "title": {
+        "mr": "कारगिल विजय दिन",
+        "hi": "कारगिल विजय दिवस",
+        "en": "Kargil Vijay Diwas"
+      },
+      "text": {
+        "mr": "२६ जुलै १९९९ रोजी भारतीय सैन्याने 'ऑपरेशन विजय' यशस्वीपणे पूर्ण करून कारगिलची शिखरे परत मिळवली. अत्यंत उंचावर, कडाक्याच्या थंडीत लढलेल्या या युद्धात पाचशेहून अधिक जवानांनी बलिदान दिले. त्यांच्या स्मरणार्थ हा दिवस साजरा होतो.",
+        "hi": "26 जुलाई 1999 को भारतीय सेना ने 'ऑपरेशन विजय' सफलतापूर्वक पूरा कर कारगिल की चोटियाँ वापस लीं। बेहद ऊँचाई पर, कड़ाके की ठंड में लड़े गए इस युद्ध में पाँच सौ से अधिक जवानों ने बलिदान दिया। उनकी स्मृति में यह दिन मनाया जाता है।",
+        "en": "On 26 July 1999 the Indian Army completed Operation Vijay and recaptured the heights of Kargil. More than five hundred soldiers gave their lives in this war fought at extreme altitude and in bitter cold. The day honours them."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नल-नीलांचा सेतू",
+        "hi": "नल-नील का सेतु",
+        "en": "Nala and Nila's bridge"
+      },
+      "image": "https://bappaapp.com/art/sugriva-vanara-king.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "लंकेला पोहोचण्यासाठी समुद्रावर सेतू बांधायचा होता. सुग्रीवाच्या सेनेतील नल आणि नील हे कुशल अभियंते होते. त्यांच्या मार्गदर्शनाखाली लाखो वानरांनी रात्रंदिवस दगड, झाडे आणि पर्वतांचे तुकडे आणले. कोणी मोठा, कोणी लहान, पण प्रत्येकाने आपले काम केले, आणि पाच दिवसांत सेतू पूर्ण झाला. एका सेनापतीने युद्ध जिंकले जात नाही; प्रत्येक सैनिकाच्या कष्टाने ते जिंकले जाते.",
+        "hi": "लंका पहुँचने के लिए समुद्र पर सेतु बनाना था। सुग्रीव की सेना में नल और नील कुशल अभियंता थे। उनके मार्गदर्शन में लाखों वानरों ने दिन-रात पत्थर, पेड़ और पर्वतों के टुकड़े लाए। कोई बड़ा, कोई छोटा, पर हर एक ने अपना काम किया, और पाँच दिनों में सेतु पूरा हुआ। एक सेनापति से युद्ध नहीं जीता जाता; हर सैनिक की मेहनत से जीता जाता है।",
+        "en": "To reach Lanka a bridge had to be built across the sea. In Sugriva's army Nala and Nila were skilled builders, and under their direction lakhs of vanaras carried stones, trees and pieces of mountains day and night. Big or small, each did their part, and the bridge was finished in five days. No war is won by a general alone; it is won by the labour of every soldier."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आपण शांत झोपतो कारण कोणीतरी सीमेवर जागा असतो.",
+        "hi": "हम चैन से सोते हैं क्योंकि कोई सीमा पर जाग रहा होता है।",
+        "en": "We sleep in peace because someone stands awake at the border."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या सैनिकाच्या किंवा माजी सैनिकाच्या कुटुंबाला भेटून किंवा फोन करून धन्यवाद द्या.",
+        "hi": "आज किसी सैनिक या पूर्व सैनिक के परिवार से मिलकर या फ़ोन करके धन्यवाद दीजिए।",
+        "en": "Today, visit or call the family of a soldier or veteran and thank them."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "वृक्षवल्ली आम्हां सोयरीं वनचरें ।\nपक्षीही सुस्वरें आळविती ॥"
+      },
+      "meaning": {
+        "mr": "झाडे, वेली आणि वनातले प्राणी हेच आमचे सगेसोयरे आहेत; पक्षीही गोड स्वरात आम्हाला साद घालतात.",
+        "hi": "पेड़, बेलें और वन के जीव ही हमारे सगे-संबंधी हैं; पक्षी भी मधुर स्वर में हमें पुकारते हैं।",
+        "en": "Trees, creepers and the creatures of the forest are our kin; even the birds call to us in sweet voices."
+      }
+    }
+  ]
+}

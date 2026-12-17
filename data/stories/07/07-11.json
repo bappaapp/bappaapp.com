@@ -1,0 +1,63 @@
+{
+  "day": "07-11",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1989,
+      "title": {
+        "mr": "जागतिक लोकसंख्या दिन",
+        "hi": "विश्व जनसंख्या दिवस",
+        "en": "World Population Day"
+      },
+      "text": {
+        "mr": "११ जुलै १९८७ रोजी जगाची लोकसंख्या पाच अब्ज झाली. त्यानंतर १९८९ मध्ये संयुक्त राष्ट्रांनी हा दिवस लोकसंख्या दिन म्हणून जाहीर केला. आज भारत जगातील सर्वाधिक लोकसंख्येचा देश आहे; प्रत्येक व्यक्तीला शिक्षण, आरोग्य आणि संधी देणे हे मोठे आव्हान आहे.",
+        "hi": "11 जुलाई 1987 को दुनिया की आबादी पाँच अरब हुई। इसके बाद 1989 में संयुक्त राष्ट्र ने इस दिन को जनसंख्या दिवस घोषित किया। आज भारत दुनिया का सबसे अधिक आबादी वाला देश है; हर व्यक्ति को शिक्षा, स्वास्थ्य और अवसर देना बड़ी चुनौती है।",
+        "en": "On 11 July 1987 the world's population reached five billion, and in 1989 the UN declared the day World Population Day. India is now the world's most populous country; giving every person education, health and opportunity is a great challenge."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "पृथ्वीची हाक",
+        "hi": "पृथ्वी की पुकार",
+        "en": "Earth's plea"
+      },
+      "image": "https://bappaapp.com/art/vishnu-four-arms.webp",
+      "scene": "https://bappaapp.com/art/scene-vaikuntha.webp",
+      "text": {
+        "mr": "द्वापरयुगाच्या शेवटी पृथ्वी अत्याचारी राजांच्या भाराने खचली. ती गाईचे रूप घेऊन रडत ब्रह्मदेवाकडे गेली. ब्रह्मदेव तिला घेऊन देवांसह क्षीरसागराकाठी गेले आणि विष्णूची प्रार्थना केली. विष्णूने आश्वासन दिले, 'मी कृष्ण म्हणून जन्म घेईन आणि तुझा भार हलका करीन.' पृथ्वीचा भार फक्त माणसांच्या संख्येने नाही, त्यांच्या लोभाने आणि अन्यायाने वाढतो.",
+        "hi": "द्वापर युग के अंत में पृथ्वी अत्याचारी राजाओं के भार से दब गई। वह गाय का रूप लेकर रोती हुई ब्रह्मा के पास गई। ब्रह्मा उसे लेकर देवताओं सहित क्षीरसागर के तट पर गए और विष्णु की प्रार्थना की। विष्णु ने आश्वासन दिया, 'मैं कृष्ण के रूप में जन्म लूँगा और तुम्हारा भार हल्का करूँगा।' पृथ्वी का भार केवल मनुष्यों की संख्या से नहीं, उनके लोभ और अन्याय से बढ़ता है।",
+        "en": "At the end of the Dvapara age the Earth sank under the weight of tyrant kings. Taking the form of a cow, she went weeping to Brahma, who led her and the gods to the shore of the ocean of milk to pray to Vishnu. Vishnu promised, 'I will be born as Krishna and lighten your load.' The Earth's burden grows not only with our numbers but with our greed and injustice."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "संख्या ताकद होते, जेव्हा प्रत्येक हाताला काम आणि प्रत्येक मनाला शिक्षण मिळते.",
+        "hi": "संख्या ताकत बनती है, जब हर हाथ को काम और हर मन को शिक्षा मिले।",
+        "en": "Numbers become strength when every hand has work and every mind has education."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज पाणी, वीज आणि अन्न यांचा वापर जेवढा गरजेचा तेवढाच करा.",
+        "hi": "आज पानी, बिजली और भोजन का उपयोग ज़रूरत भर ही कीजिए।",
+        "en": "Today, use water, power and food only as much as you need."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "चलां कल्पतरूंचे आरव । चेतनाचिंतामणींचें गाव ॥\nबोलते जे अर्णव । पीयूषाचे ॥"
+      },
+      "meaning": {
+        "mr": "संत म्हणजे चालती-फिरती कल्पवृक्षांची बने, जिवंत चिंतामणींची गावे आणि बोलणारे अमृताचे सागर.",
+        "hi": "संत चलते-फिरते कल्पवृक्षों के वन हैं, जीवित चिंतामणियों के गाँव और बोलते हुए अमृत के सागर।",
+        "en": "The saints are walking groves of wish-granting trees, villages of living wish-jewels, oceans of nectar that speak."
+      }
+    }
+  ]
+}

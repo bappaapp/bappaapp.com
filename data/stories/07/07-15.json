@@ -1,0 +1,62 @@
+{
+  "day": "07-15",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2015,
+      "title": {
+        "mr": "जागतिक युवा कौशल्य दिन",
+        "hi": "विश्व युवा कौशल दिवस",
+        "en": "World Youth Skills Day"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी १५ जुलै हा युवा कौशल्य दिन जाहीर केला आणि २०१५ पासून तो साजरा होतो. भारतात 'स्किल इंडिया' अभियानही १५ जुलै २०१५ रोजी सुरू झाले. पदवीसोबत हातात एखादे कौशल्य असेल तर रोजगाराचे दरवाजे जास्त उघडतात.",
+        "hi": "संयुक्त राष्ट्र ने 15 जुलाई को युवा कौशल दिवस घोषित किया और 2015 से यह मनाया जाता है। भारत में 'स्किल इंडिया' अभियान भी 15 जुलाई 2015 को शुरू हुआ। डिग्री के साथ हाथ में कोई हुनर हो तो रोज़गार के दरवाज़े ज़्यादा खुलते हैं।",
+        "en": "The UN declared 15 July World Youth Skills Day, observed since 2015; India's Skill India mission was also launched on 15 July 2015. A skill in hand alongside a degree opens many more doors to work."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सहदेवाचा प्रामाणिक सल्ला",
+        "hi": "सहदेव की ईमानदार सलाह",
+        "en": "Sahadeva's honest advice"
+      },
+      "image": "https://bappaapp.com/art/sahadeva.webp",
+      "text": {
+        "mr": "सहदेव ज्योतिष आणि कालगणनेत निष्णात होता. युद्धापूर्वी दुर्योधन, जो त्याचा शत्रू होता, त्याच्याकडे आला आणि विजयासाठी शुभ मुहूर्त विचारला. सहदेवाने क्षणाचाही विचार न करता खरा, सर्वोत्तम मुहूर्त सांगितला. भाऊ चकित झाले. सहदेव म्हणाला, 'माझे ज्ञान माझा धर्म आहे; विचारणारा कोण आहे यावर ते बदलत नाही.' कौशल्य प्रामाणिकपणे वापरले तरच ते सन्मान मिळवते.",
+        "hi": "सहदेव ज्योतिष और काल गणना में निपुण थे। युद्ध से पहले दुर्योधन, जो उनका शत्रु था, उनके पास आया और विजय के लिए शुभ मुहूर्त पूछा। सहदेव ने बिना झिझक सच्चा, सबसे अच्छा मुहूर्त बता दिया। भाई चकित रह गए। सहदेव बोले, 'मेरा ज्ञान मेरा धर्म है; पूछने वाला कौन है इससे वह नहीं बदलता।' कौशल ईमानदारी से उपयोग हो तभी सम्मान पाता है।",
+        "en": "Sahadeva was a master of astronomy and the reckoning of time. Before the war his enemy Duryodhana came and asked him for an auspicious hour to begin. Without hesitation Sahadeva gave him the true, best time. His brothers were astonished. 'My knowledge is my duty,' he said. 'It does not change with who asks.' A skill earns respect only when used honestly."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पदवी दरवाजा उघडते, कौशल्य घरात जागा मिळवून देते.",
+        "hi": "डिग्री दरवाज़ा खोलती है, हुनर घर में जगह दिलाता है।",
+        "en": "A degree opens the door; a skill earns you a place inside."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखादे छोटे व्यावहारिक कौशल्य शिका: एखादी दुरुस्ती, पाककृती किंवा संगणक ट्रिक.",
+        "hi": "आज कोई छोटा व्यावहारिक हुनर सीखिए: कोई मरम्मत, कोई रेसिपी या कंप्यूटर की कोई तरकीब।",
+        "en": "Today, learn one small practical skill: a repair, a recipe or a computer trick."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "चंद्रमे जे अलांछन । मार्तंड जे तापहीन ॥\nते सर्वांही सदा सज्जन । सोयरे होतु ॥"
+      },
+      "meaning": {
+        "mr": "जे डाग नसलेल्या चंद्रासारखे आणि दाह नसलेल्या सूर्यासारखे आहेत, असे सज्जन सर्वांचे सदैव आप्त होवोत.",
+        "hi": "जो बिना दाग के चंद्रमा और बिना ताप के सूर्य जैसे हैं, ऐसे सज्जन सबके सदा आत्मीय बनें।",
+        "en": "Moons without a stain, suns without scorching heat: may such good people be kin to everyone, always."
+      }
+    }
+  ]
+}

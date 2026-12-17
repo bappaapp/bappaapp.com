@@ -1,0 +1,63 @@
+{
+  "day": "07-06",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1901,
+      "title": {
+        "mr": "श्यामाप्रसाद मुखर्जी जयंती",
+        "hi": "श्यामा प्रसाद मुखर्जी जयंती",
+        "en": "Syama Prasad Mookerjee's birth anniversary"
+      },
+      "text": {
+        "mr": "शिक्षणतज्ज्ञ आणि नेते डॉ. श्यामाप्रसाद मुखर्जी यांचा जन्म ६ जुलै १९०१ रोजी कलकत्त्यात झाला. अवघ्या तेहतिसाव्या वर्षी ते कलकत्ता विद्यापीठाचे सर्वात तरुण कुलगुरू झाले. स्वतंत्र भारताच्या पहिल्या मंत्रिमंडळात ते उद्योगमंत्री होते.",
+        "hi": "शिक्षाविद् और नेता डॉ. श्यामा प्रसाद मुखर्जी का जन्म 6 जुलाई 1901 को कलकत्ता में हुआ। केवल तैंतीस वर्ष की आयु में वे कलकत्ता विश्वविद्यालय के सबसे युवा कुलपति बने। स्वतंत्र भारत के पहले मंत्रिमंडल में वे उद्योग मंत्री थे।",
+        "en": "Educationist and leader Dr Syama Prasad Mookerjee was born in Calcutta on 6 July 1901. At just thirty-three he became the youngest Vice-Chancellor of Calcutta University, and he served as Industries Minister in independent India's first cabinet."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "घटोत्कचाचे बलिदान",
+        "hi": "घटोत्कच का बलिदान",
+        "en": "Ghatotkacha's sacrifice"
+      },
+      "image": "https://bappaapp.com/art/bhima-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "भीम आणि हिडिंबेचा पुत्र घटोत्कच प्रचंड बलवान होता. युद्धाच्या चौदाव्या रात्री त्याने कौरव सैन्यात हाहाकार माजवला. त्याला थांबवण्यासाठी कर्णाला अर्जुनासाठी जपून ठेवलेली इंद्राची अमोघ शक्ती वापरावी लागली. घटोत्कच पडला, पण पडताना तो इतका मोठा झाला की त्याच्या देहाखाली शत्रूची एक तुकडीच दबली. त्याच्या बलिदानामुळे अर्जुनाचे प्राण वाचले. काही विजय दुसऱ्यांच्या बलिदानावर उभे असतात; ते कधी विसरू नयेत.",
+        "hi": "भीम और हिडिंबा का पुत्र घटोत्कच अत्यंत बलवान था। युद्ध की चौदहवीं रात उसने कौरव सेना में हाहाकार मचा दिया। उसे रोकने के लिए कर्ण को अर्जुन के लिए सँभालकर रखी इंद्र की अमोघ शक्ति चलानी पड़ी। घटोत्कच गिरा, पर गिरते हुए वह इतना विशाल हुआ कि उसके शरीर के नीचे शत्रु की एक टुकड़ी ही दब गई। उसके बलिदान से अर्जुन के प्राण बचे। कुछ जीत दूसरों के बलिदान पर खड़ी होती हैं; उन्हें कभी नहीं भूलना चाहिए।",
+        "en": "Ghatotkacha, son of Bhima and Hidimba, was immensely strong. On the fourteenth night of the war he wrought havoc in the Kaurava army, until Karna had to use Indra's unfailing weapon, which he had saved for Arjuna. Ghatotkacha fell, growing so huge as he fell that he crushed an enemy division beneath him. His sacrifice saved Arjuna's life. Some victories stand on others' sacrifices; never forget them."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शिक्षण संस्था ही देशाची खरी प्रयोगशाळा.",
+        "hi": "शिक्षण संस्थान ही देश की सच्ची प्रयोगशाला हैं।",
+        "en": "Places of learning are a nation's true laboratories."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्या यशामागे ज्यांनी त्याग केला त्यांचे स्मरण करून त्यांना कळवा.",
+        "hi": "आज अपनी सफलता के पीछे त्याग करने वालों को याद कीजिए और उन्हें बताइए।",
+        "en": "Today, remember someone who sacrificed for your success, and tell them so."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "वर्षत सकळमंगळीं । ईश्वरनिष्ठांची मांदियाळी ॥\nअनवरत भूमंडळीं । भेटतु भूतां ॥"
+      },
+      "meaning": {
+        "mr": "सर्व मंगलांचा वर्षाव करणारे ईश्वरभक्तांचे समूह पृथ्वीवर सतत सर्व जीवांना भेटत राहोत.",
+        "hi": "सब मंगल बरसाने वाले ईश्वरनिष्ठ भक्तों के समूह धरती पर निरंतर सब जीवों से मिलते रहें।",
+        "en": "May gatherings of the devout, showering every blessing, keep meeting all beings across the earth."
+      }
+    }
+  ]
+}

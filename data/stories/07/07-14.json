@@ -1,0 +1,63 @@
+{
+  "day": "07-14",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1856,
+      "title": {
+        "mr": "गोपाळ गणेश आगरकर जयंती",
+        "hi": "गोपाल गणेश आगरकर जयंती",
+        "en": "Gopal Ganesh Agarkar's birth anniversary"
+      },
+      "text": {
+        "mr": "सुधारक, विचारवंत आणि 'सुधारक' पत्राचे संपादक गोपाळ गणेश आगरकर यांचा जन्म १४ जुलै १८५६ रोजी झाला. 'इष्ट असेल ते बोलणार आणि शक्य असेल ते करणार' असे म्हणत त्यांनी बुद्धिवाद, स्त्रीशिक्षण आणि समाजसुधारणेचा आग्रह धरला. ते फर्ग्युसन महाविद्यालयाचे प्राचार्यही होते.",
+        "hi": "सुधारक, विचारक और 'सुधारक' पत्र के संपादक गोपाल गणेश आगरकर का जन्म 14 जुलाई 1856 को हुआ। 'जो उचित है वह कहूँगा और जो संभव है वह करूँगा' कहते हुए उन्होंने तर्कवाद, स्त्री शिक्षा और समाज सुधार का आग्रह किया। वे फ़र्ग्यूसन कॉलेज के प्राचार्य भी थे।",
+        "en": "Reformer and thinker Gopal Ganesh Agarkar, editor of the paper Sudharak, was born on 14 July 1856. 'I will say what is right and do what is possible,' he declared, championing reason, women's education and social reform. He was also principal of Fergusson College."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "श्वेतकेतू आणि मिठाचे पाणी",
+        "hi": "श्वेतकेतु और नमक का पानी",
+        "en": "Shvetaketu and the salt"
+      },
+      "image": "https://bappaapp.com/art/ganga-water-pot.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "बारा वर्षे शिकून आलेला श्वेतकेतू स्वतःला मोठा विद्वान समजू लागला. वडील उद्दालक यांनी त्याला पाण्यात मीठ टाकून सकाळी आणायला सांगितले. सकाळी ते म्हणाले, 'मीठ काढ.' ते दिसेना. 'वरून चाख.' खारट. 'मधून चाख.' खारट. 'तळाशी?' तेही खारट. वडील म्हणाले, 'जे दिसत नाही, तेही सगळीकडे असू शकते; तसाच आत्मा सर्वत्र आहे. तत्त्वमसि, ते तूच आहेस.' प्रयोग करून शिकवलेला धडा कधी विसरत नाही.",
+        "hi": "बारह वर्ष पढ़कर लौटा श्वेतकेतु स्वयं को बड़ा विद्वान समझने लगा। पिता उद्दालक ने उसे पानी में नमक डालकर सुबह लाने को कहा। सुबह वे बोले, 'नमक निकालो।' वह दिखा नहीं। 'ऊपर से चखो।' खारा। 'बीच से चखो।' खारा। 'तले से?' वह भी खारा। पिता बोले, 'जो दिखता नहीं, वह भी हर जगह हो सकता है; वैसे ही आत्मा सर्वत्र है। तत्त्वमसि, वह तुम ही हो।' प्रयोग से सिखाया पाठ कभी नहीं भूलता।",
+        "en": "After twelve years of study Shvetaketu came home thinking himself a great scholar. His father Uddalaka had him drop salt into water and bring it the next morning. 'Take out the salt,' he said. It could not be seen. 'Taste the top.' Salty. 'The middle?' Salty. 'The bottom?' Salty too. 'What cannot be seen can still be everywhere,' said his father. 'So is the Self in all things. Tat tvam asi: that you are.' A lesson taught by experiment is never forgotten."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "प्रश्न विचारणारा समाज पुढे जातो; प्रश्न दडपणारा मागे राहतो.",
+        "hi": "सवाल पूछने वाला समाज आगे बढ़ता है; सवाल दबाने वाला पीछे रह जाता है।",
+        "en": "A society that asks questions moves ahead; one that silences them falls behind."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांसोबत घरी एखादा साधा विज्ञान प्रयोग करून पाहा.",
+        "hi": "आज बच्चों के साथ घर पर कोई सरल विज्ञान प्रयोग करके देखिए।",
+        "en": "Today, try a simple science experiment at home with children."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "विठ्ठल आमुचें जीवन । आगमनिगमाचें स्थान ॥\nविठ्ठल सिद्धीचें साधन । विठ्ठल ध्यान विसावा ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठल हेच आमचे जीवन, सर्व वेद-शास्त्रांचे स्थान. विठ्ठलच साधना आणि विठ्ठलच ध्यानातील विसावा.",
+        "hi": "विट्ठल ही हमारा जीवन है, सारे वेद-शास्त्रों का धाम। विट्ठल ही साधना है और विट्ठल ही ध्यान का विश्राम।",
+        "en": "Vitthal is our very life, the home of all scripture. Vitthal is the means to every attainment, and the rest we find in meditation."
+      }
+    }
+  ]
+}

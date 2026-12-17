@@ -1,0 +1,63 @@
+{
+  "day": "07-18",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1918,
+      "title": {
+        "mr": "नेल्सन मंडेला दिन",
+        "hi": "नेल्सन मंडेला दिवस",
+        "en": "Nelson Mandela Day"
+      },
+      "text": {
+        "mr": "दक्षिण आफ्रिकेतील वर्णद्वेषाविरुद्ध लढणारे नेल्सन मंडेला यांचा जन्म १८ जुलै १९१८ रोजी झाला. सत्तावीस वर्षे तुरुंगात राहूनही त्यांनी सुटकेनंतर सूड नाही, तर समेटाचा मार्ग निवडला. भारताने त्यांना १९९० मध्ये 'भारतरत्न' देऊन गौरवले.",
+        "hi": "दक्षिण अफ़्रीका में रंगभेद के विरुद्ध लड़ने वाले नेल्सन मंडेला का जन्म 18 जुलाई 1918 को हुआ। सत्ताईस वर्ष जेल में रहकर भी उन्होंने रिहाई के बाद बदले का नहीं, मेल-मिलाप का रास्ता चुना। भारत ने उन्हें 1990 में 'भारत रत्न' से सम्मानित किया।",
+        "en": "Nelson Mandela, who fought apartheid in South Africa, was born on 18 July 1918. After twenty-seven years in prison he chose reconciliation over revenge. India honoured him with the Bharat Ratna in 1990."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सीतेची क्षमा",
+        "hi": "सीता की क्षमा",
+        "en": "Sita forgives"
+      },
+      "image": "https://bappaapp.com/art/sita-lotus.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "रावणवधानंतर हनुमान अशोकवनात सीतेकडे आला. इतके महिने सीतेला छळणाऱ्या राक्षसी तिथे घाबरून उभ्या होत्या. हनुमान म्हणाला, 'आई, आज्ञा द्या, मी यांना शिक्षा करतो.' सीता म्हणाली, 'त्या फक्त आपल्या राजाची आज्ञा पाळत होत्या. चूक कोणाकडून होत नाही? दुर्बळावर दया करणे हेच मोठेपण.' राक्षसींच्या डोळ्यांत पाणी आले. बदला घेण्याची ताकद असतानाही क्षमा करणे हीच खरी ताकद.",
+        "hi": "रावण वध के बाद हनुमान अशोक वाटिका में सीता के पास आए। इतने महीनों सीता को सताने वाली राक्षसियाँ वहाँ डरकर खड़ी थीं। हनुमान बोले, 'माता, आज्ञा दीजिए, मैं इन्हें दंड दूँ।' सीता बोलीं, 'वे केवल अपने राजा की आज्ञा मान रही थीं। भूल किससे नहीं होती? दुर्बल पर दया करना ही बड़प्पन है।' राक्षसियों की आँखें भर आईं। बदला लेने की ताकत होते हुए भी क्षमा करना ही सच्ची ताकत है।",
+        "en": "After Ravana's fall Hanuman came to Sita in the Ashoka grove, where the rakshasis who had tormented her for months stood trembling. 'Mother, give the word and I will punish them,' he said. Sita replied, 'They only obeyed their king. Who does not err? Mercy to the weak is true greatness.' The rakshasis wept. To forgive when you have the power to avenge is real strength."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "क्षमा दुर्बळाचे नाही, बलवानाचे भूषण.",
+        "hi": "क्षमा कमज़ोर का नहीं, बलवान का आभूषण है।",
+        "en": "Forgiveness is the ornament of the strong, not the weak."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज ज्याच्यावर राग आहे त्याला मनातल्या मनात माफ करून मोकळे व्हा.",
+        "hi": "आज जिस पर नाराज़गी है उसे मन ही मन माफ़ करके हल्के हो जाइए।",
+        "en": "Today, forgive in your heart someone you resent, and feel lighter."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्ही वैकुंठवासी । आलों याचि कारणासी ॥\nबोलिले जे ऋषी । साच भावें वर्ताया ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही वैकुंठवासी याच कारणासाठी पृथ्वीवर आलो आहोत: ऋषींनी जे सांगितले ते खऱ्या भावाने आचरणात आणण्यासाठी.",
+        "hi": "हम वैकुंठवासी इसी कारण धरती पर आए हैं: ऋषियों ने जो कहा, उसे सच्चे भाव से आचरण में लाने के लिए।",
+        "en": "We dwellers of Vaikuntha have come for this one purpose: to live out, sincerely, what the sages taught."
+      }
+    }
+  ]
+}

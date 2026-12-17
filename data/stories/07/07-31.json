@@ -1,0 +1,62 @@
+{
+  "day": "07-31",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1880,
+      "title": {
+        "mr": "मुन्शी प्रेमचंद जयंती",
+        "hi": "मुंशी प्रेमचंद जयंती",
+        "en": "Munshi Premchand's birth anniversary"
+      },
+      "text": {
+        "mr": "हिंदी-उर्दू कथासाहित्याचे सम्राट मुन्शी प्रेमचंद यांचा जन्म ३१ जुलै १८८० रोजी वाराणसीजवळील लमही गावात झाला. 'गोदान', 'ईदगाह', 'पंच परमेश्वर' यांसारख्या कथांमधून त्यांनी शेतकरी, गरीब आणि सामान्य माणसाचे जीवन प्रामाणिकपणे मांडले.",
+        "hi": "हिंदी-उर्दू कथा साहित्य के सम्राट मुंशी प्रेमचंद का जन्म 31 जुलाई 1880 को वाराणसी के पास लमही गाँव में हुआ। 'गोदान', 'ईदगाह', 'पंच परमेश्वर' जैसी रचनाओं में उन्होंने किसान, गरीब और आम आदमी का जीवन ईमानदारी से रखा।",
+        "en": "Munshi Premchand, the master of Hindi and Urdu fiction, was born on 31 July 1880 in Lamhi near Varanasi. In works such as Godaan, Idgah and Panch Parmeshwar he portrayed farmers, the poor and ordinary people with honesty."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "तुकोबांचा ऊस",
+        "hi": "तुकाराम का गन्ना",
+        "en": "Tukaram's sugarcane"
+      },
+      "image": "https://bappaapp.com/art/tukaram-sant.webp",
+      "text": {
+        "mr": "एकदा शेतकऱ्याने तुकाराम महाराजांना उसाची मोळी दिली. घरी येताना वाटेत भेटणाऱ्या प्रत्येक मुलाला त्यांनी एकेक ऊस दिला. घरी पोहोचले तेव्हा एकच ऊस उरला होता. पत्नी आवली रागावली आणि तोच ऊस त्यांच्या पाठीवर मारला; ऊस मोडून दोन तुकडे झाले. तुकोबा हसले: 'बरे झाले, आता आपल्या दोघांना एकेक तुकडा.' जे मिळाले ते वाटून खाणाऱ्याच्या मनात राग राहत नाही.",
+        "hi": "एक बार एक किसान ने तुकाराम महाराज को गन्ने का गट्ठर दिया। घर आते हुए रास्ते में मिले हर बच्चे को उन्होंने एक-एक गन्ना दे दिया। घर पहुँचे तो एक ही गन्ना बचा था। पत्नी आवली नाराज़ हुईं और वही गन्ना उनकी पीठ पर मारा; गन्ना टूटकर दो टुकड़े हो गया। तुकाराम हँसे: 'अच्छा हुआ, अब हम दोनों को एक-एक टुकड़ा।' जो मिला उसे बाँटकर खाने वाले के मन में क्रोध नहीं टिकता।",
+        "en": "A farmer once gave Sant Tukaram a bundle of sugarcane. On the way home he gave a stick to every child he met, and reached home with only one left. His wife Avali, angry, struck him on the back with it, and it broke in two. Tukaram laughed: 'Good, now there is a piece for each of us.' Anger finds no home in one who shares whatever comes."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "साध्या माणसाची गोष्ट प्रामाणिकपणे सांगितली की ती सगळ्यांची होते.",
+        "hi": "साधारण आदमी की कहानी ईमानदारी से कही जाए तो वह सबकी बन जाती है।",
+        "en": "Tell an ordinary person's story honestly and it becomes everyone's."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांसोबत प्रेमचंद यांची 'ईदगाह' ही कथा वाचा.",
+        "hi": "आज बच्चों के साथ प्रेमचंद की कहानी 'ईदगाह' पढ़िए।",
+        "en": "Today, read Premchand's story 'Idgah' with children."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "नाचूं कीर्तनाचे रंगीं ।\nज्ञानदीप लावूं जगीं ॥"
+      },
+      "meaning": {
+        "mr": "कीर्तनाच्या आनंदात नाचूया आणि जगात ज्ञानाचा दिवा लावूया.",
+        "hi": "कीर्तन के रंग में नाचें और संसार में ज्ञान का दीप जलाएँ।",
+        "en": "Let us dance in the joy of kirtan and light the lamp of knowledge in the world."
+      }
+    }
+  ]
+}

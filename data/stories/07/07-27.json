@@ -1,0 +1,62 @@
+{
+  "day": "07-27",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2015,
+      "title": {
+        "mr": "डॉ. ए. पी. जे. अब्दुल कलाम स्मृतिदिन",
+        "hi": "डॉ. ए. पी. जे. अब्दुल कलाम पुण्यतिथि",
+        "en": "Dr A. P. J. Abdul Kalam remembered"
+      },
+      "text": {
+        "mr": "'मिसाईल मॅन' आणि भारताचे अकरावे राष्ट्रपती डॉ. ए. पी. जे. अब्दुल कलाम यांचे २७ जुलै २०१५ रोजी शिलाँग येथे विद्यार्थ्यांशी बोलत असताना निधन झाले. रामेश्वरममधील साध्या कुटुंबातून आलेल्या कलामांनी 'स्वप्न ते नव्हे जे झोपेत पडते; स्वप्न ते जे तुम्हाला झोपू देत नाही' असा संदेश दिला.",
+        "hi": "'मिसाइल मैन' और भारत के ग्यारहवें राष्ट्रपति डॉ. ए. पी. जे. अब्दुल कलाम का 27 जुलाई 2015 को शिलांग में विद्यार्थियों से बात करते हुए निधन हुआ। रामेश्वरम के साधारण परिवार से आए कलाम ने संदेश दिया कि सपने वे हैं जो सोने नहीं देते।",
+        "en": "Dr A. P. J. Abdul Kalam, the 'Missile Man' and India's eleventh President, died in Shillong on 27 July 2015 while speaking to students. From a modest family in Rameswaram, he taught that true dreams are the ones that don't let you sleep."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "खांडववन आणि गांडीव",
+        "hi": "खांडव वन और गांडीव",
+        "en": "Agni and the Gandiva bow"
+      },
+      "image": "https://bappaapp.com/art/agni-fire-god.webp",
+      "text": {
+        "mr": "एकदा अग्निदेव अजीर्णाने त्रस्त होते; त्यांना खांडववनाचे सेवन करायचे होते, पण इंद्र पाऊस पाडून अडथळा आणत होता. अग्नीने कृष्ण आणि अर्जुनाची मदत मागितली. अर्जुन म्हणाला, 'मदत करीन, पण इंद्राशी लढायला योग्य धनुष्य हवे.' अग्नीने वरुणाकडून आणलेले गांडीव धनुष्य आणि अक्षय भाते त्याला दिले, आणि कृष्णाला सुदर्शन चक्र. योग्य साधने मिळाली की कौशल्य अद्भुत काम करते; कलामांनीही देशाला साधने बनवायला शिकवले.",
+        "hi": "एक बार अग्निदेव अजीर्ण से पीड़ित थे; उन्हें खांडव वन का सेवन करना था, पर इंद्र वर्षा करके बाधा डाल रहे थे। अग्नि ने कृष्ण और अर्जुन से सहायता माँगी। अर्जुन बोले, 'सहायता करूँगा, पर इंद्र से लड़ने योग्य धनुष चाहिए।' अग्नि ने वरुण से लाया गांडीव धनुष और अक्षय तरकश उन्हें दिया, और कृष्ण को सुदर्शन चक्र। सही साधन मिलें तो कौशल अद्भुत काम करता है; कलाम ने भी देश को साधन बनाना सिखाया।",
+        "en": "Agni, the fire god, suffered from indigestion and needed to consume the Khandava forest, but Indra kept putting him out with rain. Agni asked Krishna and Arjuna for help. 'I will help,' said Arjuna, 'but I need a bow fit to face Indra.' Agni gave him the Gandiva bow from Varuna with inexhaustible quivers, and gave Krishna the Sudarshana discus. With the right tools, skill works wonders; Kalam taught the nation to build its own."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वप्ने मोठी ठेवा, पण पाय नम्रतेचे.",
+        "hi": "सपने बड़े रखिए, पर कदम विनम्रता के।",
+        "en": "Keep your dreams big and your steps humble."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या विद्यार्थ्याला त्याच्या स्वप्नाबद्दल विचारा आणि पहिले पाऊल सुचवा.",
+        "hi": "आज किसी विद्यार्थी से उसके सपने के बारे में पूछिए और पहला कदम सुझाइए।",
+        "en": "Today, ask a student about their dream and suggest a first step."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "दिनाचा दयाळू मनाचा मवाळू ।\nस्नेहाळू कृपाळू जगीं दासपाळू ॥"
+      },
+      "meaning": {
+        "mr": "राम दीनांवर दया करणारा, मनाने कोमल, प्रेमळ आणि कृपाळू आहे; तो जगात आपल्या दासांचे पालन करतो.",
+        "hi": "राम दीनों पर दया करने वाले, मन से कोमल, स्नेही और कृपालु हैं; वे जगत में अपने दासों का पालन करते हैं।",
+        "en": "Rama is kind to the humble, gentle at heart, loving and gracious; in this world he looks after those who serve him."
+      }
+    }
+  ]
+}

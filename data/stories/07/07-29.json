@@ -1,0 +1,63 @@
+{
+  "day": "07-29",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2010,
+      "title": {
+        "mr": "आंतरराष्ट्रीय व्याघ्र दिन",
+        "hi": "अंतरराष्ट्रीय बाघ दिवस",
+        "en": "International Tiger Day"
+      },
+      "text": {
+        "mr": "२०१० मध्ये सेंट पीटर्सबर्ग येथील व्याघ्र परिषदेत २९ जुलै हा व्याघ्र दिन ठरवण्यात आला. आज जगातील सुमारे तीन-चतुर्थांश वाघ भारतात आहेत. महाराष्ट्रातील ताडोबा, पेंच आणि मेळघाट ही प्रसिद्ध व्याघ्र प्रकल्प आहेत.",
+        "hi": "2010 में सेंट पीटर्सबर्ग के बाघ सम्मेलन में 29 जुलाई को बाघ दिवस तय किया गया। आज दुनिया के लगभग तीन-चौथाई बाघ भारत में हैं। महाराष्ट्र के ताडोबा, पेंच और मेलघाट प्रसिद्ध बाघ परियोजनाएँ हैं।",
+        "en": "International Tiger Day was set as 29 July at the tiger summit in St Petersburg in 2010. About three-quarters of the world's tigers now live in India; Tadoba, Pench and Melghat are Maharashtra's well-known tiger reserves."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "वाट पाहणारा वाघ",
+        "hi": "प्रतीक्षा करने वाला बाघ",
+        "en": "The tiger who waited"
+      },
+      "image": "https://bappaapp.com/art/durga-ten-arms.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "लोककथा सांगते, पार्वती कठोर तपश्चर्येत बसली होती. एक भुकेला वाघ तिला खायला आला, पण तिचे तेज पाहून तो थांबला. तिचे तप संपेल तेव्हा खाऊ, म्हणून तो वाट पाहत बसला. वर्षे लोटली; वाघ तिथेच बसून राहिला आणि नकळत तिचाच ध्यानसाथी झाला. तप संपल्यावर देवीने त्याच्या धीराने प्रसन्न होऊन त्याला आपले वाहन केले. आज दुर्गेला सिंहवाहिनी तसेच व्याघ्रवाहिनी म्हणतात. धीराने केलेली प्रतीक्षा जीवनच बदलू शकते.",
+        "hi": "लोककथा कहती है, पार्वती कठोर तपस्या में बैठी थीं। एक भूखा बाघ उन्हें खाने आया, पर उनका तेज देखकर रुक गया। तप पूरा हो तब खाऊँगा, सोचकर वह प्रतीक्षा में बैठ गया। वर्ष बीत गए; बाघ वहीं बैठा रहा और अनजाने में उनका ध्यान-साथी बन गया। तप पूरा होने पर देवी ने उसके धैर्य से प्रसन्न होकर उसे अपना वाहन बना लिया। आज दुर्गा को सिंहवाहिनी और व्याघ्रवाहिनी कहते हैं। धैर्य से की गई प्रतीक्षा जीवन बदल सकती है।",
+        "en": "A folk tale tells that Parvati sat in deep penance when a hungry tiger came to eat her. Awed by her radiance, he decided to wait until her penance ended. Years passed; the tiger stayed, and without knowing it became her companion in meditation. When she finished, the Goddess, pleased by his patience, made him her mount. Durga is called the rider of the lion and of the tiger. Patient waiting can transform a life."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "वाघ वाचला तर जंगल वाचते, आणि जंगल वाचले तर पाणी.",
+        "hi": "बाघ बचा तो जंगल बचेगा, और जंगल बचा तो पानी।",
+        "en": "Save the tiger and you save the forest; save the forest and you save the water."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांसोबत भारतातील व्याघ्र प्रकल्पांबद्दल माहिती वाचा.",
+        "hi": "आज बच्चों के साथ भारत की बाघ परियोजनाओं के बारे में पढ़िए।",
+        "en": "Today, read with children about India's tiger reserves."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "जे का रंजले गांजले ।\nत्यासि म्हणे जो आपुले ॥\nतो चि साधु ओळखावा ।\nदेव तेथें चि जाणावा ॥"
+      },
+      "meaning": {
+        "mr": "जो दुःखी, पीडित लोकांना आपले म्हणतो तोच खरा साधू ओळखावा; देव तिथेच आहे असे जाणावे.",
+        "hi": "जो दुखी, पीड़ित लोगों को अपना कहता है वही सच्चा साधु है; भगवान वहीं हैं, यह जानो।",
+        "en": "Whoever calls the suffering and oppressed his own, know him as a true saint; know that God is right there."
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "day": "07-25",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "सह्याद्रीचे धबधबे",
+        "hi": "सह्याद्रि के झरने",
+        "en": "Waterfalls of the Sahyadri"
+      },
+      "text": {
+        "mr": "जुलैच्या शेवटी सह्याद्रीच्या डोंगररांगा हिरव्यागार होतात आणि कड्यांवरून असंख्य धबधबे कोसळतात. याच पाण्याने गोदावरी, कृष्णा, भीमा यांसारख्या नद्या भरतात आणि दख्खनचे पठार जगते. निसर्गाचा आनंद घेताना सुरक्षितता आणि स्वच्छता पाळणे ही आपली जबाबदारी.",
+        "hi": "जुलाई के अंत में सह्याद्रि की पर्वतमालाएँ हरी-भरी हो जाती हैं और चट्टानों से असंख्य झरने गिरते हैं। इसी पानी से गोदावरी, कृष्णा, भीमा जैसी नदियाँ भरती हैं और दक्कन का पठार जीता है। प्रकृति का आनंद लेते समय सुरक्षा और स्वच्छता रखना हमारी ज़िम्मेदारी है।",
+        "en": "By late July the Sahyadri ranges turn lush green and countless waterfalls pour off the cliffs. This water fills the Godavari, Krishna and Bhima and keeps the Deccan alive. Enjoy nature, but keep it safe and clean."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गौतम ऋषी आणि गोदावरी",
+        "hi": "गौतम ऋषि और गोदावरी",
+        "en": "Sage Gautama and the Godavari"
+      },
+      "image": "https://bappaapp.com/art/kamadhenu-cow.webp",
+      "text": {
+        "mr": "त्र्यंबकेश्वराजवळ गौतम ऋषींचा आश्रम होता. दुष्काळात त्यांच्या तपोबलामुळे तिथे धान्य पिकत होते. एके दिवशी एक गाय शेतात शिरली; ऋषींनी तिला हाकलण्यासाठी गवताची काडी फेकली आणि ती गाय मरण पावली. पश्चात्तापाने व्याकुळ ऋषींनी शिवाची आराधना केली आणि गंगेला खाली आणले. तीच नदी गोदावरी, जी ब्रह्मगिरीतून उगम पावून महाराष्ट्राला पोसते. आपल्या चुकीची भरपाई करण्यासाठी केलेले प्रयत्न कधी कधी संपूर्ण प्रदेशाला वरदान ठरतात.",
+        "hi": "त्र्यंबकेश्वर के पास गौतम ऋषि का आश्रम था। अकाल में उनके तपोबल से वहाँ अनाज उगता था। एक दिन एक गाय खेत में घुस आई; ऋषि ने उसे हटाने के लिए घास का तिनका फेंका और वह गाय मर गई। पश्चाताप से व्याकुल ऋषि ने शिव की आराधना की और गंगा को नीचे लाए। वही नदी गोदावरी है, जो ब्रह्मगिरि से निकलकर महाराष्ट्र को पोषती है। अपनी भूल की भरपाई के प्रयास कभी-कभी पूरे प्रदेश के लिए वरदान बन जाते हैं।",
+        "en": "Sage Gautama's ashram stood near Trimbakeshwar, where by the power of his penance grain grew even in drought. One day a cow strayed into his field; he tossed a blade of grass to shoo it away, and the cow fell dead. Stricken with remorse, he worshipped Shiva and brought Ganga down to earth. That river is the Godavari, which rises at Brahmagiri and nourishes Maharashtra. Efforts to make amends for a mistake can become a blessing for a whole land."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "डोंगर पाणी देतात, आपण त्यांना कचरा देऊ नये.",
+        "hi": "पहाड़ हमें पानी देते हैं, हम उन्हें कचरा न दें।",
+        "en": "The hills give us water; let us not give them our litter."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज सहलीला गेलात तर स्वतःचा सगळा कचरा परत घेऊन या.",
+        "hi": "आज घूमने जाएँ तो अपना सारा कचरा वापस लेकर आइए।",
+        "en": "If you go on an outing today, carry all your litter back home."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "दुरितांचें तिमिर जावो ।\nविश्व स्वधर्मसूर्यें पाहो ।\nजो जें वांछील तो तें लाहो ।\nप्राणिजात ॥"
+      },
+      "meaning": {
+        "mr": "पापाचा अंधार दूर होवो, सारे जग स्वधर्माच्या सूर्यप्रकाशात पाहो, आणि प्रत्येक जीवाला जे हवे ते मिळो.",
+        "hi": "पाप का अंधकार मिटे, सारा जगत स्वधर्म के सूर्य के प्रकाश में देखे, और हर प्राणी को वह मिले जो वह चाहता है।",
+        "en": "May the darkness of wrongdoing pass, may the world see by the sun of its own dharma, and may every being receive what it longs for."
+      }
+    }
+  ]
+}

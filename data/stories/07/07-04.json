@@ -1,0 +1,62 @@
+{
+  "day": "07-04",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1902,
+      "title": {
+        "mr": "स्वामी विवेकानंद स्मृतिदिन",
+        "hi": "स्वामी विवेकानंद पुण्यतिथि",
+        "en": "Swami Vivekananda remembered"
+      },
+      "text": {
+        "mr": "स्वामी विवेकानंद यांनी ४ जुलै १९०२ रोजी बेलूर मठात, अवघ्या एकोणचाळिसाव्या वर्षी देह ठेवला. शिकागोच्या धर्मपरिषदेतील भाषणाने त्यांनी जगाला भारताच्या विचारांची ओळख करून दिली. 'उठा, जागे व्हा आणि ध्येय गाठेपर्यंत थांबू नका' हा त्यांचा संदेश आजही तरुणांना जागवतो.",
+        "hi": "स्वामी विवेकानंद ने 4 जुलाई 1902 को बेलूर मठ में, केवल उनतालीस वर्ष की आयु में देह त्यागी। शिकागो धर्म संसद के भाषण से उन्होंने दुनिया को भारत के विचारों से परिचित कराया। 'उठो, जागो और लक्ष्य प्राप्ति तक रुको मत' उनका यह संदेश आज भी युवाओं को जगाता है।",
+        "en": "Swami Vivekananda left his body at Belur Math on 4 July 1902, aged only thirty-nine. His address at the Chicago Parliament of Religions introduced India's thought to the world. His call, 'Arise, awake, and stop not till the goal is reached', still stirs the young."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "समर्थांचे मारुती",
+        "hi": "समर्थ रामदास के हनुमान",
+        "en": "Samarth Ramdas and his Hanuman temples"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "text": {
+        "mr": "समर्थ रामदासांनी पाहिले की समाज दुबळा आणि घाबरलेला आहे. त्यांनी गावोगावी मारुतीची मंदिरे स्थापन केली आणि सोबत तालमी, आखाडे सुरू केले. रोज सूर्यनमस्कार, व्यायाम आणि रामनाम असा त्यांनी नियम घालून दिला. 'शक्तीने मिळती राज्ये, युक्तीने यत्न होतसे' असे ते सांगत. भक्तीला शरीराच्या आणि मनाच्या बळाची जोड हवी, हा हनुमानाचा आणि समर्थांचा धडा.",
+        "hi": "समर्थ रामदास ने देखा कि समाज कमज़ोर और डरा हुआ है। उन्होंने गाँव-गाँव मारुति (हनुमान) के मंदिर स्थापित किए और साथ में अखाड़े शुरू किए। रोज़ सूर्य नमस्कार, व्यायाम और रामनाम का नियम दिया। वे कहते, 'शक्ति से राज्य मिलते हैं, युक्ति से प्रयत्न सफल होते हैं।' भक्ति को शरीर और मन के बल का साथ चाहिए, यह हनुमान और समर्थ का पाठ है।",
+        "en": "Samarth Ramdas saw that society had grown weak and fearful. He founded Maruti (Hanuman) temples village after village, with wrestling grounds beside them, and laid down a daily rule of Surya Namaskar, exercise and Rama's name. 'Kingdoms are won by strength; efforts succeed by wisdom,' he taught. Devotion needs strength of body and mind beside it: that is the lesson of Hanuman and of Samarth."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "दुबळ्या शरीरात मोठी स्वप्ने टिकत नाहीत; आधी स्वतःला घडवा.",
+        "hi": "कमज़ोर शरीर में बड़े सपने नहीं टिकते; पहले खुद को गढ़िए।",
+        "en": "Big dreams do not survive in a weak body; build yourself first."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज सकाळी बारा सूर्यनमस्कार घाला किंवा अर्धा तास चाला.",
+        "hi": "आज सुबह बारह सूर्य नमस्कार कीजिए या आधा घंटा टहलिए।",
+        "en": "Today, do twelve Surya Namaskars or walk for half an hour."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना श्रेष्ठ धारिष्ट जीवीं धरावें । मना बोलणें नीच सोशीत जावें ॥\nस्वयें सर्वदा नम्र वाचे वदावें । मना सर्व लोकांसि रे नीववावें ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, मनात श्रेष्ठ धैर्य ठेव, लोकांचे कटू बोलणे सहन करत जा. स्वतः सदा नम्र बोलावे आणि सर्व लोकांना शांती द्यावी.",
+        "hi": "हे मन, भीतर श्रेष्ठ धैर्य रखो, लोगों की कटु बातें सहते जाओ। स्वयं सदा नम्र वाणी बोलो और सबको शांति दो।",
+        "en": "O mind, hold noble courage within and bear harsh words patiently. Always speak gently yourself, and bring peace to everyone."
+      }
+    }
+  ]
+}

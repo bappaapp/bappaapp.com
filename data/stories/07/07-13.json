@@ -1,0 +1,61 @@
+{
+  "day": "07-13",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "भातलावणीचे दिवस",
+        "hi": "धान रोपाई के दिन",
+        "en": "Paddy-planting days"
+      },
+      "text": {
+        "mr": "जुलैमध्ये पावसाने जोर धरला की कोकण आणि घाटमाथ्यावर भातलावणी सुरू होते. गुडघाभर चिखलात उभे राहून, गाणी म्हणत शेतकरी कुटुंबे एकेक रोप लावतात. आपल्या ताटातला भात या वाकलेल्या पाठींच्या कष्टातून येतो.",
+        "hi": "जुलाई में बारिश ज़ोर पकड़ती है तो कोंकण और घाट क्षेत्र में धान की रोपाई शुरू होती है। घुटनों तक कीचड़ में खड़े होकर, गीत गाते हुए किसान परिवार एक-एक पौधा रोपते हैं। हमारी थाली का चावल इन झुकी पीठों की मेहनत से आता है।",
+        "en": "When the rains gather strength in July, paddy transplanting begins in the Konkan and the ghats. Standing knee-deep in mud and singing as they work, farming families set each seedling by hand. The rice on our plates comes from these bent backs."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "लक्ष्मी शीलाच्या मागे जाते",
+        "hi": "लक्ष्मी शील के पीछे जाती हैं",
+        "en": "Lakshmi follows good character"
+      },
+      "image": "https://bappaapp.com/art/lakshmi-lotus-coins.webp",
+      "text": {
+        "mr": "असुरराज प्रह्लादाच्या राज्यात सुख-समृद्धी होती. इंद्र ब्राह्मणवेशात त्याच्याकडे आला आणि त्याची सेवा करून वर मागितला: 'तुझे शील मला दे.' प्रह्लादाने वचन पाळले. तेवढ्यात त्याच्या देहातून एक तेज बाहेर पडले: 'मी शील, आता इंद्राकडे जाते.' त्यामागे धर्म, सत्य, बल गेले, आणि शेवटी लक्ष्मीही निघाली. ती म्हणाली, 'जिथे शील, तिथेच मी राहते.' संपत्ती टिकवायची असेल तर आधी चारित्र्य टिकवा.",
+        "hi": "असुरराज प्रह्लाद के राज्य में सुख-समृद्धि थी। इंद्र ब्राह्मण वेश में उनके पास आए और सेवा करके वर माँगा: 'अपना शील मुझे दे दो।' प्रह्लाद ने वचन निभाया। तभी उनके शरीर से एक तेज निकला: 'मैं शील हूँ, अब इंद्र के पास जाता हूँ।' उसके पीछे धर्म, सत्य, बल गए, और अंत में लक्ष्मी भी निकलीं। वे बोलीं, 'जहाँ शील है, वहीं मैं रहती हूँ।' संपत्ति टिकानी हो तो पहले चरित्र टिकाइए।",
+        "en": "The kingdom of the asura king Prahlada was prosperous. Indra came disguised as a Brahmin, served him, and asked for a boon: 'Give me your good character.' Prahlada kept his word. A radiance left his body: 'I am Character, and I go to Indra.' Dharma, Truth and Strength followed it, and last of all Lakshmi left too, saying, 'Where good character goes, there I live.' To keep wealth, first keep your character."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "भाताचा प्रत्येक दाणा चिखलात उभ्या पायांची आठवण आहे.",
+        "hi": "चावल का हर दाना कीचड़ में खड़े पैरों की याद है।",
+        "en": "Every grain of rice remembers the feet that stood in the mud."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जेवणापूर्वी अन्न पिकवणाऱ्यांसाठी क्षणभर कृतज्ञता व्यक्त करा.",
+        "hi": "आज भोजन से पहले अन्न उगाने वालों के लिए पल भर आभार प्रकट कीजिए।",
+        "en": "Today, pause before your meal to thank those who grew it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "दया तिचें नांव भूतांचें पाळण ।\nआणिक निर्दाळण कंटकांचें ॥"
+      },
+      "meaning": {
+        "mr": "सर्व जीवांचे रक्षण करणे यालाच दया म्हणतात, आणि त्यांना त्रास देणाऱ्या कंटकांना दूर करणे हाही दयेचाच भाग आहे.",
+        "hi": "सब जीवों का पालन करना ही दया है, और उन्हें सताने वाले कांटों को हटाना भी दया का ही हिस्सा है।",
+        "en": "Compassion means caring for all beings, and also removing the thorns that harm them."
+      }
+    }
+  ]
+}

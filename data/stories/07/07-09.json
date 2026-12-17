@@ -1,0 +1,62 @@
+{
+  "day": "07-09",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1925,
+      "title": {
+        "mr": "गुरुदत्त जयंती",
+        "hi": "गुरु दत्त जयंती",
+        "en": "Guru Dutt's birth anniversary"
+      },
+      "text": {
+        "mr": "'प्यासा', 'कागज़ के फूल' आणि 'साहिब बीबी और ग़ुलाम' यांसारख्या अजरामर चित्रपटांचे निर्माते-दिग्दर्शक गुरुदत्त यांचा जन्म ९ जुलै १९२५ रोजी झाला. प्रकाश-सावलीचा कलात्मक वापर आणि संवेदनशील कथा यांमुळे त्यांचे चित्रपट आजही अभ्यासले जातात.",
+        "hi": "'प्यासा', 'काग़ज़ के फूल' और 'साहिब बीबी और ग़ुलाम' जैसी अमर फ़िल्मों के फ़िल्मकार गुरु दत्त का जन्म 9 जुलाई 1925 को हुआ। प्रकाश-छाया के कलात्मक प्रयोग और संवेदनशील कहानियों के कारण उनकी फ़िल्में आज भी पढ़ी-पढ़ाई जाती हैं।",
+        "en": "Guru Dutt, the filmmaker behind classics such as Pyaasa, Kaagaz Ke Phool and Sahib Bibi Aur Ghulam, was born on 9 July 1925. His artful use of light and shadow and his sensitive stories are still studied today."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नारद आणि हनुमानाचे गाणे",
+        "hi": "नारद और हनुमान का गायन",
+        "en": "Narada hears Hanuman sing"
+      },
+      "image": "https://bappaapp.com/art/narada-sage-vina.webp",
+      "text": {
+        "mr": "नारदांना आपल्या संगीताचा थोडा गर्व होता. एकदा ते हनुमानाला भेटले आणि त्याचे गाणे ऐकायची इच्छा दाखवली. हनुमान रामनाम गाऊ लागला. ते सूर इतके शुद्ध होते की शेजारची शिळा वितळू लागली. नारदांनी आपली वीणा त्या मऊ झालेल्या शिळेवर ठेवली. गाणे थांबताच शिळा पुन्हा कडक झाली आणि वीणा तिच्यात अडकली. हनुमान हसून म्हणाला, 'तुम्ही गाऊन शिळा वितळवा आणि वीणा घ्या.' नारद नम्र झाले. कला भक्तीतून आली की ती दगडालाही पाझर फोडते.",
+        "hi": "नारद को अपने संगीत का थोड़ा गर्व था। एक बार वे हनुमान से मिले और उनका गायन सुनने की इच्छा जताई। हनुमान रामनाम गाने लगे। स्वर इतने शुद्ध थे कि पास की शिला पिघलने लगी। नारद ने अपनी वीणा उस नरम शिला पर रख दी। गाना रुकते ही शिला फिर कठोर हो गई और वीणा उसमें अटक गई। हनुमान हँसकर बोले, 'आप गाकर शिला पिघलाइए और वीणा ले लीजिए।' नारद विनम्र हो गए। कला भक्ति से आए तो पत्थर भी पिघलता है।",
+        "en": "Narada was a little proud of his music. Meeting Hanuman, he asked to hear him sing. Hanuman sang Rama's name in notes so pure that a nearby rock began to melt, and Narada set his vina down on the softened stone. When the singing stopped, the rock hardened again with the vina stuck fast. 'Sing the rock soft and take it back,' Hanuman said with a smile, and Narada was humbled. Art born of devotion can melt even stone."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कलाकार आपल्या दुःखातूनही इतरांसाठी सौंदर्य घडवतो.",
+        "hi": "कलाकार अपने दुःख से भी दूसरों के लिए सौंदर्य रचता है।",
+        "en": "An artist turns even their own sorrow into beauty for others."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखादे जुने, अर्थपूर्ण गाणे शांतपणे पूर्ण ऐका.",
+        "hi": "आज कोई पुराना, अर्थपूर्ण गीत शांति से पूरा सुनिए।",
+        "en": "Today, listen quietly to one meaningful old song from start to finish."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "विठू माझा लेकुरवाळा ।\nसंगें गोपाळांचा मेळा ॥"
+      },
+      "meaning": {
+        "mr": "माझा विठ्ठल लेकरांनी वेढलेला आहे; त्याच्यासोबत नेहमी भक्तांचा मेळा असतो.",
+        "hi": "मेरे विट्ठल बच्चों से घिरे रहते हैं; उनके साथ सदा भक्तों का मेला रहता है।",
+        "en": "My Vitthal is surrounded by children; a gathering of devotees is always with him."
+      }
+    }
+  ]
+}

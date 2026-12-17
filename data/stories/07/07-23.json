@@ -1,0 +1,62 @@
+{
+  "day": "07-23",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1856,
+      "title": {
+        "mr": "लोकमान्य टिळक जयंती",
+        "hi": "लोकमान्य तिलक जयंती",
+        "en": "Lokmanya Tilak's birth anniversary"
+      },
+      "text": {
+        "mr": "'स्वराज्य हा माझा जन्मसिद्ध हक्क आहे आणि तो मी मिळवणारच' अशी गर्जना करणारे लोकमान्य बाळ गंगाधर टिळक यांचा जन्म २३ जुलै १८५६ रोजी रत्नागिरीत झाला. 'केसरी' आणि 'मराठा' ही वृत्तपत्रे, सार्वजनिक गणेशोत्सव आणि शिवजयंती उत्सव यांतून त्यांनी लोकांना एकत्र आणले. मंडालेच्या तुरुंगात त्यांनी 'गीतारहस्य' लिहिले.",
+        "hi": "'स्वराज्य मेरा जन्मसिद्ध अधिकार है और मैं उसे लेकर रहूँगा' का उद्घोष करने वाले लोकमान्य बाल गंगाधर तिलक का जन्म 23 जुलाई 1856 को रत्नागिरी में हुआ। 'केसरी' और 'मराठा' अख़बारों, सार्वजनिक गणेशोत्सव और शिवजयंती उत्सव से उन्होंने लोगों को एकजुट किया। मांडले जेल में उन्होंने 'गीता रहस्य' लिखा।",
+        "en": "Lokmanya Bal Gangadhar Tilak, who declared 'Swaraj is my birthright and I shall have it', was born in Ratnagiri on 23 July 1856. Through his papers Kesari and Mahratta and the public Ganeshotsav and Shiv Jayanti festivals he united the people. In Mandalay jail he wrote Gita Rahasya."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गणपती आणि कावेरी",
+        "hi": "गणेश और कावेरी",
+        "en": "Ganesha and the Kaveri"
+      },
+      "image": "https://bappaapp.com/art/ganesha-standing.webp",
+      "text": {
+        "mr": "अगस्त्य ऋषी आपल्या कमंडलूत पवित्र पाणी घेऊन दक्षिणेकडे निघाले होते. दक्षिणेत दुष्काळ होता, पण ऋषी ध्यानात मग्न. गणपतीने कावळ्याचे रूप घेतले आणि कमंडलूवर बसून तो उलटवला. पाणी वाहू लागले आणि त्यातून कावेरी नदी जन्माला आली. रागावलेले ऋषी कावळ्यामागे धावले, तेव्हा गणपती खऱ्या रूपात प्रकट झाला. ऋषी हसले. मोठ्या कल्याणासाठी कधी कधी कोणीतरी पुढाकार घ्यावा लागतो; टिळकांनी गणेशोत्सवातून तेच केले.",
+        "hi": "अगस्त्य ऋषि अपने कमंडल में पवित्र जल लेकर दक्षिण की ओर जा रहे थे। दक्षिण में अकाल था, पर ऋषि ध्यान में मग्न थे। गणेश ने कौए का रूप लिया और कमंडल पर बैठकर उसे उलट दिया। जल बहने लगा और उससे कावेरी नदी का जन्म हुआ। क्रोधित ऋषि कौए के पीछे दौड़े, तब गणेश अपने असली रूप में प्रकट हुए। ऋषि मुस्कुरा उठे। बड़े कल्याण के लिए कभी-कभी किसी को पहल करनी पड़ती है; तिलक ने गणेशोत्सव से यही किया।",
+        "en": "Sage Agastya was travelling south with sacred water in his pot. The south was in drought, but the sage was lost in meditation. Ganesha took the form of a crow, perched on the pot and tipped it over; the water flowed out and became the river Kaveri. When the angry sage chased the crow, Ganesha revealed himself, and Agastya smiled. Sometimes someone must take the first step for the greater good, as Tilak did with the public Ganeshotsav."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "हक्क मागावे लागतात, आणि ते मागण्याचे धैर्यही कमवावे लागते.",
+        "hi": "हक़ माँगने पड़ते हैं, और माँगने का साहस भी कमाना पड़ता है।",
+        "en": "Rights must be claimed, and the courage to claim them must be earned."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांना लोकमान्य टिळकांची एक गोष्ट सांगा, उदाहरणार्थ शेंगांची गोष्ट.",
+        "hi": "आज बच्चों को लोकमान्य तिलक की कोई कहानी सुनाइए, जैसे मूँगफली के छिलकों वाली कहानी।",
+        "en": "Today, tell children a story about Lokmanya Tilak, such as the one about the peanut shells."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "सुंदर तें ध्यान उभें विटेवरी ।\nकर कटावरी ठेवूनियां ॥"
+      },
+      "meaning": {
+        "mr": "विटेवर उभा, कमरेवर हात ठेवलेला विठ्ठल — त्याचे ते रूप किती सुंदर आहे!",
+        "hi": "ईंट पर खड़े, कमर पर हाथ रखे विट्ठल का रूप कितना सुंदर है।",
+        "en": "How beautiful is Vitthal's form, standing on the brick with his hands on his hips."
+      }
+    }
+  ]
+}

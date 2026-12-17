@@ -1,0 +1,63 @@
+{
+  "day": "07-28",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1925,
+      "title": {
+        "mr": "जागतिक हिपॅटायटिस दिन",
+        "hi": "विश्व हेपेटाइटिस दिवस",
+        "en": "World Hepatitis Day"
+      },
+      "text": {
+        "mr": "हिपॅटायटिस-बी विषाणूचा शोध लावणारे आणि त्याची लस विकसित करण्यात मोलाचे काम करणारे नोबेल विजेते डॉ. बारुख ब्लमबर्ग यांचा जन्म २८ जुलै १९२५ रोजी झाला. त्यांच्या स्मरणार्थ हा दिवस पाळला जातो. वेळेवर लस आणि तपासणी यकृताचे गंभीर आजार टाळू शकते.",
+        "hi": "हेपेटाइटिस-बी वायरस की खोज करने वाले और उसका टीका विकसित करने में अहम भूमिका निभाने वाले नोबेल विजेता डॉ. बारूक ब्लमबर्ग का जन्म 28 जुलाई 1925 को हुआ। उनकी स्मृति में यह दिन मनाया जाता है। समय पर टीका और जाँच लिवर की गंभीर बीमारियाँ रोक सकते हैं।",
+        "en": "Nobel laureate Dr Baruch Blumberg, who discovered the hepatitis B virus and helped develop its vaccine, was born on 28 July 1925, and the day is observed in his memory. Timely vaccination and testing can prevent serious liver disease."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कृष्णाची डोकेदुखी",
+        "hi": "कृष्ण का सिरदर्द",
+        "en": "Krishna's headache"
+      },
+      "image": "https://bappaapp.com/art/radha-garland.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "एकदा कृष्णाने डोकेदुखीचे नाटक केले आणि नारदांना सांगितले, 'माझ्या खऱ्या भक्ताच्या पायाची धूळ लावली तरच बरे होईल.' नारद द्वारकेत राण्यांकडे गेले; 'देवाच्या डोक्याला पायाची धूळ? पाप लागेल,' म्हणून सगळ्यांनी नकार दिला. मग नारद वृंदावनात गेले. राधा आणि गोपींनी क्षणाचाही विचार न करता पायाची धूळ बांधून दिली: 'कृष्ण बरा होणार असेल तर आम्हाला कोणतेही पाप चालेल.' निःस्वार्थ प्रेम स्वतःचा विचार करत नाही.",
+        "hi": "एक बार कृष्ण ने सिरदर्द का नाटक किया और नारद से कहा, 'मेरे सच्चे भक्त के पैरों की धूल लगे तभी ठीक होगा।' नारद द्वारका में रानियों के पास गए; 'भगवान के सिर पर पैरों की धूल? पाप लगेगा,' कहकर सबने मना कर दिया। फिर नारद वृंदावन गए। राधा और गोपियों ने पल भर भी सोचे बिना पैरों की धूल बाँध दी: 'कृष्ण ठीक हों तो हमें कोई भी पाप स्वीकार है।' निःस्वार्थ प्रेम अपने बारे में नहीं सोचता।",
+        "en": "Krishna once pretended to have a headache and told Narada, 'Only the dust from a true devotee's feet will cure it.' In Dwarka the queens refused: 'Dust from our feet on the Lord's head? It would be a sin.' In Vrindavan, Radha and the gopis tied up the dust from their feet without a moment's thought: 'If it heals Krishna, we will gladly bear any sin.' Selfless love does not think of itself."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "लस हे भीतीचे नाही, विज्ञानाच्या विश्वासाचे इंजेक्शन आहे.",
+        "hi": "टीका डर का नहीं, विज्ञान पर भरोसे का इंजेक्शन है।",
+        "en": "A vaccine is a shot of trust in science, not of fear."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील सर्वांचे लसीकरण कार्ड पाहा; कोणती लस राहिली असेल तर नोंद करा.",
+        "hi": "आज घर के सबके टीकाकरण कार्ड देखिए; कोई टीका बाकी हो तो नोट कीजिए।",
+        "en": "Today, check everyone's vaccination records at home and note any that are due."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "दळितां कांडितां ।\nतुज गाईन अनंता ॥"
+      },
+      "meaning": {
+        "mr": "दळण-कांडण करताना, म्हणजे रोजची कामे करतानाही, हे अनंता, मी तुझेच गुण गाईन.",
+        "hi": "चक्की पीसते और धान कूटते हुए, यानी रोज़ के काम करते हुए भी, हे अनंत, मैं तेरे ही गुण गाऊँगी।",
+        "en": "Even as I grind and pound the grain, at my daily chores, O Infinite One, I will sing of you."
+      }
+    }
+  ]
+}

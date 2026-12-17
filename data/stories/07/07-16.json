@@ -1,0 +1,61 @@
+{
+  "day": "07-16",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "जागतिक सर्प दिन",
+        "hi": "विश्व सर्प दिवस",
+        "en": "World Snake Day"
+      },
+      "text": {
+        "mr": "दरवर्षी १६ जुलै हा सर्प दिन म्हणून साजरा होतो. भारतात आढळणारे बहुतांश साप बिनविषारी आहेत आणि ते उंदीर खाऊन शेतकऱ्यांचे धान्य वाचवतात. साप दिसला तर मारू नका; सर्पमित्राला बोलवा. नागपंचमीची परंपराही सापांप्रती आदर शिकवते.",
+        "hi": "हर वर्ष 16 जुलाई को सर्प दिवस मनाया जाता है। भारत में मिलने वाले अधिकांश साँप विषहीन हैं और चूहे खाकर किसानों का अनाज बचाते हैं। साँप दिखे तो मारिए नहीं; सर्पमित्र को बुलाइए। नागपंचमी की परंपरा भी साँपों के प्रति आदर सिखाती है।",
+        "en": "16 July is World Snake Day. Most snakes in India are non-venomous, and by eating rats they save farmers' grain. If you see a snake, don't kill it; call a snake rescuer. The Nag Panchami tradition also teaches respect for snakes."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "आस्तिकाने थांबवलेला सर्पयज्ञ",
+        "hi": "आस्तीक ने रोका सर्प यज्ञ",
+        "en": "Astika stops the serpent sacrifice"
+      },
+      "image": "https://bappaapp.com/art/shesha-serpent.webp",
+      "text": {
+        "mr": "राजा परीक्षिताचा मृत्यू सर्पदंशाने झाला. त्याचा पुत्र जनमेजय संतापला आणि त्याने जगातील सगळे साप नष्ट करण्यासाठी सर्पयज्ञ सुरू केला. असंख्य साप अग्नीत ओढले जाऊ लागले. तेव्हा बालऋषी आस्तिक यज्ञस्थळी आला. त्याच्या ज्ञानाने आणि नम्रतेने प्रसन्न झालेल्या जनमेजयाने वर देऊ केला. आस्तिक म्हणाला, 'हा यज्ञ थांबवा.' राजाने वचन पाळले. एकाच्या चुकीसाठी संपूर्ण जातीला शिक्षा करणे हा न्याय नाही.",
+        "hi": "राजा परीक्षित की मृत्यु सर्पदंश से हुई। उनके पुत्र जनमेजय क्रोधित हुए और उन्होंने दुनिया के सारे साँप नष्ट करने के लिए सर्प यज्ञ शुरू किया। असंख्य साँप अग्नि में खिंचने लगे। तब बाल ऋषि आस्तीक यज्ञ स्थल पर आए। उनके ज्ञान और विनम्रता से प्रसन्न जनमेजय ने वर देना चाहा। आस्तीक बोले, 'यह यज्ञ रोक दीजिए।' राजा ने वचन निभाया। एक की भूल के लिए पूरी जाति को दंड देना न्याय नहीं है।",
+        "en": "King Parikshit died of a snakebite. Enraged, his son Janamejaya began a great sacrifice to destroy every snake in the world, and countless serpents were drawn into the fire. Then the boy sage Astika arrived. Pleased by his learning and humility, Janamejaya offered him a boon. 'Stop this sacrifice,' said Astika, and the king kept his word. Punishing a whole race for one's wrong is not justice."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "निसर्गातील प्रत्येक जिवाला आपली जागा आहे; भीती नव्हे, समज हवी.",
+        "hi": "प्रकृति में हर जीव की अपनी जगह है; डर नहीं, समझ चाहिए।",
+        "en": "Every creature has its place in nature; it calls for understanding, not fear."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जवळच्या सर्पमित्राचा किंवा वनविभागाचा संपर्क क्रमांक फोनमध्ये जतन करा.",
+        "hi": "आज पास के सर्पमित्र या वन विभाग का संपर्क नंबर फ़ोन में सहेजिए।",
+        "en": "Today, save the number of a local snake rescuer or the forest department in your phone."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "युगें अठ्ठावीस विटेवरी उभा ।\nवामांगीं रखुमाई दिसे दिव्य शोभा ॥"
+      },
+      "meaning": {
+        "mr": "अठ्ठावीस युगांपासून विठ्ठल विटेवर उभा आहे, आणि डाव्या बाजूला रखुमाई दिव्य शोभेने दिसते.",
+        "hi": "अट्ठाईस युगों से विट्ठल ईंट पर खड़े हैं, और बाईं ओर रखुमाई दिव्य शोभा से दिखती हैं।",
+        "en": "For twenty-eight ages Vitthal has stood on the brick, with Rukmini at his left, radiant and divine."
+      }
+    }
+  ]
+}

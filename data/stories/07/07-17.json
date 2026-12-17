@@ -1,0 +1,62 @@
+{
+  "day": "07-17",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "रामायण मास",
+        "hi": "रामायण मास",
+        "en": "The Ramayana month"
+      },
+      "text": {
+        "mr": "केरळात कर्कटक महिना, साधारण १७ जुलैपासून सुरू होणारा, 'रामायण मास' म्हणून पाळला जातो. पावसाळ्याच्या या दिवसांत घराघरांत रोज रामायणाचे पारायण होते. महाराष्ट्रातही पावसाळ्यात पोथीवाचनाची परंपरा आहे; कथा ऐकणे हे जुने कौटुंबिक बंधन आहे.",
+        "hi": "केरल में कर्कटकम महीना, जो आमतौर पर 17 जुलाई से शुरू होता है, 'रामायण मास' के रूप में मनाया जाता है। बारिश के इन दिनों घर-घर में रोज़ रामायण का पाठ होता है। महाराष्ट्र में भी बरसात में पोथी-वाचन की परंपरा है; कथा सुनना पुराना पारिवारिक बंधन है।",
+        "en": "In Kerala the month of Karkidakam, which usually begins around 17 July, is kept as the Ramayana month, with the epic read in homes every day of the rains. Maharashtra too has a tradition of monsoon readings; listening to stories together is an old family bond."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रामाचे स्मित",
+        "hi": "राम की मुस्कान",
+        "en": "Rama's smile"
+      },
+      "image": "https://bappaapp.com/art/rama-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-ayodhya.webp",
+      "text": {
+        "mr": "एका दिवशी सकाळी रामाला सांगितले गेले, 'उद्या तुमचा राज्याभिषेक.' संध्याकाळी कैकेयीने सांगितले, 'राज्य भरताला, आणि तुम्ही चौदा वर्षे वनवासात.' ज्यांनी त्याचा चेहरा दोन्ही वेळा पाहिला, ते म्हणतात, राज्याच्या बातमीने तो फुलला नव्हता आणि वनवासाच्या बातमीने कोमेजला नव्हता. शांतपणे त्याने वडिलांचे वचन पाळायचे ठरवले. सुख-दुःखात मन स्थिर ठेवणे, हेच रामाचे खरे राजेपण.",
+        "hi": "एक दिन सुबह राम से कहा गया, 'कल आपका राज्याभिषेक है।' शाम को कैकेयी ने कहा, 'राज्य भरत को, और आप चौदह वर्ष वनवास में।' जिन्होंने दोनों बार उनका चेहरा देखा, वे कहते हैं, राज्य की खबर से वह खिला नहीं था और वनवास की खबर से मुरझाया नहीं। शांति से उन्होंने पिता का वचन निभाने का निश्चय किया। सुख-दुःख में मन स्थिर रखना ही राम का सच्चा राजत्व है।",
+        "en": "One morning Rama was told, 'Tomorrow you will be crowned.' That evening Kaikeyi said, 'The kingdom goes to Bharata, and you to the forest for fourteen years.' Those who saw his face both times said it had neither brightened at the crown nor dimmed at the exile. Calmly he chose to keep his father's word. A mind steady in joy and sorrow was Rama's true kingship."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कथा ऐकणारे घर एकत्र राहते.",
+        "hi": "कथा सुनने वाला घर एकजुट रहता है।",
+        "en": "A home that listens to stories together stays together."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज रात्री घरातील सगळ्यांसोबत एक छोटी कथा वाचा किंवा सांगा.",
+        "hi": "आज रात घर के सबके साथ एक छोटी कथा पढ़िए या सुनाइए।",
+        "en": "Tonight, read or tell a short story with everyone at home."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "दिसामाजीं कांहीं तरी तें लिहावें ।\nप्रसंगीं अखंडित वाचीत जावें ॥"
+      },
+      "meaning": {
+        "mr": "दररोज काही ना काही लिहावे आणि जमेल तेव्हा सतत वाचत राहावे.",
+        "hi": "हर दिन कुछ न कुछ लिखो और जब भी अवसर मिले, लगातार पढ़ते रहो।",
+        "en": "Write something every day, and whenever you can, keep reading."
+      }
+    }
+  ]
+}
