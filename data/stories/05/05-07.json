@@ -1,0 +1,63 @@
+{
+  "day": "05-07",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1861,
+      "title": {
+        "mr": "रवींद्रनाथ टागोर जयंती",
+        "hi": "रवींद्रनाथ टैगोर जयंती",
+        "en": "Rabindranath Tagore's birth anniversary"
+      },
+      "text": {
+        "mr": "'गीतांजली' साठी १९१३ मध्ये नोबेल मिळवणारे पहिले आशियाई, गुरुदेव रवींद्रनाथ टागोर यांचा जन्म ७ मे १८६१ रोजी कोलकात्यात झाला. 'जन गण मन' त्यांनीच लिहिले.",
+        "hi": "'गीतांजलि' के लिए 1913 में नोबेल पाने वाले पहले एशियाई, गुरुदेव रवींद्रनाथ टैगोर का जन्म 7 मई 1861 को कोलकाता में हुआ। 'जन गण मन' उन्होंने ही लिखा।",
+        "en": "Gurudev Rabindranath Tagore, the first Asian Nobel laureate (for 'Gitanjali', 1913), was born in Kolkata on 7 May 1861. He wrote 'Jana Gana Mana'."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शिवाच्या डमरूतून अक्षरे",
+        "hi": "शिव के डमरू से अक्षर",
+        "en": "Letters from Shiva's drum"
+      },
+      "image": "https://bappaapp.com/art/shiva-standing-trishul.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "परंपरा सांगते, नटराज शिवाने नृत्याच्या शेवटी डमरू चौदा वेळा वाजवला. त्या नादातून चौदा ध्वनिसूत्रे निघाली, ज्यांना 'माहेश्वर सूत्रे' म्हणतात. पाणिनी ऋषींनी ती ऐकली आणि त्यावर संस्कृत व्याकरणाची रचना केली. नादातून भाषा जन्मली, आणि भाषेतून ज्ञान. प्रत्येक शब्द आदराने वापरावा, कारण तो नादब्रह्माचा अंश आहे.",
+        "hi": "परंपरा कहती है, नटराज शिव ने नृत्य के अंत में डमरू चौदह बार बजाया। उस नाद से चौदह ध्वनि-सूत्र निकले, जिन्हें 'माहेश्वर सूत्र' कहते हैं। पाणिनि ऋषि ने उन्हें सुना और उन पर संस्कृत व्याकरण की रचना की। नाद से भाषा जन्मी, और भाषा से ज्ञान। हर शब्द आदर से बोलना चाहिए, क्योंकि वह नादब्रह्म का अंश है।",
+        "en": "Tradition says that at the end of his dance, Shiva as Nataraja sounded his drum fourteen times. From those beats came fourteen sound-formulas, the Maheshvara Sutras. The sage Panini heard them and built Sanskrit grammar upon them. From sound came language, and from language knowledge. Use every word with respect, for it is a piece of the sacred sound."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जिथे मन निर्भय असते आणि मस्तक उंच, तिथे स्वातंत्र्य फुलते.",
+        "hi": "जहाँ मन निर्भय हो और मस्तक ऊँचा, वहाँ आज़ादी खिलती है।",
+        "en": "Where the mind is without fear and the head is held high, freedom blooms."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखादे गीत किंवा कविता मोठ्याने म्हणा.",
+        "hi": "आज कोई गीत या कविता ज़ोर से गाइए।",
+        "en": "Sing a song or recite a poem aloud today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "eknath",
+      "text": {
+        "mr": "माझें माहेर पंढरी ।\nआहे भिवरेच्या तीरीं ॥"
+      },
+      "meaning": {
+        "mr": "भीमा नदीच्या काठी असलेले पंढरपूर हेच माझे माहेर आहे.",
+        "hi": "भीमा नदी के तट पर बसा पंढरपुर ही मेरा मायका है।",
+        "en": "Pandharpur, on the banks of the Bhima, is my mother's home."
+      }
+    }
+  ]
+}

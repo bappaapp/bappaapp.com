@@ -1,0 +1,62 @@
+{
+  "day": "05-05",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1818,
+      "title": {
+        "mr": "कार्ल मार्क्स जन्मदिन",
+        "hi": "कार्ल मार्क्स जन्मदिवस",
+        "en": "Karl Marx's birthday"
+      },
+      "text": {
+        "mr": "जगभरातील कामगार चळवळींवर प्रभाव टाकणारे विचारवंत कार्ल मार्क्स यांचा जन्म ५ मे १८१८ रोजी जर्मनीत झाला.",
+        "hi": "दुनिया भर के मज़दूर आंदोलनों को प्रभावित करने वाले विचारक कार्ल मार्क्स का जन्म 5 मई 1818 को जर्मनी में हुआ।",
+        "en": "Karl Marx, the thinker whose ideas shaped labour movements around the world, was born in Germany on 5 May 1818."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नंदीने ओढला नांगर",
+        "hi": "नंदी ने खींचा हल",
+        "en": "Nandi and the plough"
+      },
+      "image": "https://bappaapp.com/art/nandi-bull-vahana.webp",
+      "text": {
+        "mr": "लोककथा सांगते, एका दुष्काळात शेतकरी हताश झाले होते; त्यांच्याकडे बैल नव्हते. तेव्हा शिवाने नंदीला पृथ्वीवर पाठवले. नंदीने शेतकऱ्यांसोबत दिवसभर नांगर ओढला, आणि पावसाने शेते फुलली. म्हणूनच बैलपोळ्याला आपण बैलांची पूजा करतो, त्यांना सजवतो आणि गोड खाऊ घालतो. जे आपल्यासाठी कष्ट करतात, त्यांचा सन्मान करणे हीच कृतज्ञता.",
+        "hi": "लोककथा कहती है, एक अकाल में किसान हताश थे; उनके पास बैल नहीं थे। तब शिव ने नंदी को धरती पर भेजा। नंदी ने किसानों के साथ दिन भर हल खींचा, और वर्षा से खेत लहलहा उठे। इसीलिए बैल पोला पर हम बैलों की पूजा करते हैं, उन्हें सजाते हैं और मीठा खिलाते हैं। जो हमारे लिए मेहनत करते हैं, उनका सम्मान करना ही कृतज्ञता है।",
+        "en": "Folklore says that once, in a drought, farmers had lost hope; they had no bullocks. Shiva sent Nandi to earth. Nandi pulled the plough with the farmers all day, and when the rain came the fields flourished. That is why at Bail Pola we worship our bullocks, decorate them and feed them sweets. Honouring those who labour for us is gratitude."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "श्रमाला प्रतिष्ठा देणारा समाजच प्रगती करतो.",
+        "hi": "श्रम को प्रतिष्ठा देने वाला समाज ही प्रगति करता है।",
+        "en": "Only a society that honours labour truly progresses."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आपले जेवण बनवण्यात ज्यांचे कष्ट आहेत, त्यांचा विचार करून जेवा.",
+        "hi": "आज अपने भोजन के पीछे जिनकी मेहनत है, उन्हें याद करके खाइए।",
+        "en": "Eat today thinking of everyone whose work went into your meal."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "दिसामाजीं कांहीं तरी तें लिहावें ।\nप्रसंगीं अखंडित वाचीत जावें ॥"
+      },
+      "meaning": {
+        "mr": "दररोज काही ना काही लिहावे आणि जमेल तेव्हा सतत वाचत राहावे.",
+        "hi": "हर दिन कुछ न कुछ लिखो और जब भी अवसर मिले, लगातार पढ़ते रहो।",
+        "en": "Write something every day, and whenever you can, keep reading."
+      }
+    }
+  ]
+}

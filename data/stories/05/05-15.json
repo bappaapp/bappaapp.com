@@ -1,0 +1,63 @@
+{
+  "day": "05-15",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1993,
+      "title": {
+        "mr": "आंतरराष्ट्रीय कुटुंब दिन",
+        "hi": "अंतरराष्ट्रीय परिवार दिवस",
+        "en": "International Day of Families"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी १९९३ मध्ये १५ मे हा आंतरराष्ट्रीय कुटुंब दिन म्हणून घोषित केला. कुटुंब हे माणसाचे पहिले घर आणि पहिली शाळा.",
+        "hi": "संयुक्त राष्ट्र ने 1993 में 15 मई को अंतरराष्ट्रीय परिवार दिवस घोषित किया। परिवार मनुष्य का पहला घर और पहली पाठशाला है।",
+        "en": "In 1993 the United Nations declared 15 May the International Day of Families. The family is our first home and our first school."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कैलासावरचे अनोखे कुटुंब",
+        "hi": "कैलाश का अनोखा परिवार",
+        "en": "The unusual family on Kailash"
+      },
+      "image": "https://bappaapp.com/art/shiva-standing-trishul.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "शिवाच्या कुटुंबाकडे पाहा: शिवाच्या गळ्यात साप, गणपतीचा उंदीर, कार्तिकेयाचा मोर, पार्वतीचा सिंह आणि शिवाचा नंदी. साप उंदराला खातो, मोर सापाला, सिंह बैलाला. तरीही कैलासावर सगळे एकत्र शांतपणे राहतात. एकमेकांचा स्वभाव वेगळा असूनही प्रेम आणि आदराने एकत्र राहणे, हेच कुटुंबाचे खरे रहस्य.",
+        "hi": "शिव के परिवार को देखिए: शिव के गले में साँप, गणेश का चूहा, कार्तिकेय का मोर, पार्वती का सिंह और शिव का नंदी। साँप चूहे को खाता है, मोर साँप को, सिंह बैल को। फिर भी कैलाश पर सब साथ शांति से रहते हैं। एक-दूसरे का स्वभाव अलग होते हुए भी प्रेम और आदर से साथ रहना, यही परिवार का सच्चा रहस्य है।",
+        "en": "Look at Shiva's family: a snake around Shiva's neck, Ganesha's mouse, Kartikeya's peacock, Parvati's lion and Shiva's bull Nandi. The snake eats mice, the peacock eats snakes, the lion hunts bulls. Yet on Kailash they all live together in peace. Living together with love and respect despite different natures: that is the real secret of a family."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कुटुंब म्हणजे जिथे आपल्याला न सांगता समजून घेतले जाते.",
+        "hi": "परिवार वह है जहाँ हमें बिना कहे समझा जाता है।",
+        "en": "Family is where you are understood without having to explain."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज सर्व कुटुंबासोबत एकत्र बसून जेवा, फोन दूर ठेवा.",
+        "hi": "आज पूरे परिवार के साथ बैठकर खाना खाइए, फ़ोन दूर रखिए।",
+        "en": "Eat together as a family today, with phones put away."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "दिनाचा दयाळू मनाचा मवाळू ।\nस्नेहाळू कृपाळू जगीं दासपाळू ॥"
+      },
+      "meaning": {
+        "mr": "राम दीनांवर दया करणारा, मनाने कोमल, प्रेमळ आणि कृपाळू आहे; तो जगात आपल्या दासांचे पालन करतो.",
+        "hi": "राम दीनों पर दया करने वाले, मन से कोमल, स्नेही और कृपालु हैं; वे जगत में अपने दासों का पालन करते हैं।",
+        "en": "Rama is kind to the humble, gentle at heart, loving and gracious; in this world he looks after those who serve him."
+      }
+    }
+  ]
+}

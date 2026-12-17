@@ -1,0 +1,63 @@
+{
+  "day": "05-14",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1657,
+      "title": {
+        "mr": "छत्रपती संभाजी महाराज जयंती",
+        "hi": "छत्रपति संभाजी महाराज जयंती",
+        "en": "Chhatrapati Sambhaji Maharaj's birth anniversary"
+      },
+      "text": {
+        "mr": "छत्रपती संभाजी महाराजांचा जन्म १४ मे १६५७ रोजी पुरंदर किल्ल्यावर झाला. लहान वयातच त्यांनी संस्कृतमध्ये 'बुधभूषण' हा ग्रंथ लिहिला.",
+        "hi": "छत्रपति संभाजी महाराज का जन्म 14 मई 1657 को पुरंदर क़िले पर हुआ। कम उम्र में ही उन्होंने संस्कृत में 'बुधभूषण' ग्रंथ लिखा।",
+        "en": "Chhatrapati Sambhaji Maharaj was born at Purandar fort on 14 May 1657. While still young he wrote the Sanskrit work 'Budhbhushan'."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "लव-कुशांनी अडवला अश्वमेधाचा घोडा",
+        "hi": "लव-कुश ने रोका अश्वमेध का घोड़ा",
+        "en": "Lava and Kusha stop the royal horse"
+      },
+      "image": "https://bappaapp.com/art/rama-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "रामाने अश्वमेध यज्ञ केला आणि यज्ञाचा घोडा मुक्तपणे फिरू दिला. वाल्मीकी आश्रमाजवळ लहान लव-कुशांनी तो घोडा पकडला: 'आम्हाला आव्हान मान्य!' त्यांना अडवायला आलेले मोठमोठे योद्धे हरले. शेवटी स्वतः राम आले, आणि सीतेने मुलांना त्यांची ओळख करून दिली. लहान वय असो, पण संस्कार आणि धैर्य असतील तर मोठे योद्धेही नमतात.",
+        "hi": "राम ने अश्वमेध यज्ञ किया और यज्ञ का घोड़ा खुला छोड़ा। वाल्मीकि आश्रम के पास नन्हे लव-कुश ने वह घोड़ा पकड़ लिया: 'हमें चुनौती स्वीकार है!' उन्हें रोकने आए बड़े-बड़े योद्धा हार गए। अंत में स्वयं राम आए, और सीता ने बच्चों का परिचय कराया। उम्र छोटी हो, पर संस्कार और साहस हों तो बड़े योद्धा भी झुकते हैं।",
+        "en": "Rama performed the horse sacrifice and let the royal horse roam freely. Near Valmiki's hermitage, the young boys Lava and Kusha caught it: 'We accept the challenge!' Great warriors sent to stop them were defeated. At last Rama himself came, and Sita revealed who the boys were. Young they may be, but with values and courage, even great warriors bow."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शिक्षण आणि शौर्य एकत्र आले की नेतृत्व घडते.",
+        "hi": "विद्या और शौर्य मिलें तो नेतृत्व बनता है।",
+        "en": "When learning meets valour, leaders are made."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "मुलांच्या धाडसाचे कौतुक करा आणि त्यांना योग्य दिशा द्या.",
+        "hi": "बच्चों के साहस की प्रशंसा कीजिए और उन्हें सही दिशा दीजिए।",
+        "en": "Praise children's courage and give it the right direction."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "वृक्षवल्ली आम्हां सोयरीं वनचरें ।\nपक्षीही सुस्वरें आळविती ॥"
+      },
+      "meaning": {
+        "mr": "झाडे, वेली आणि वनातले प्राणी हेच आमचे सगेसोयरे आहेत; पक्षीही गोड स्वरात आम्हाला साद घालतात.",
+        "hi": "पेड़, बेलें और वन के जीव ही हमारे सगे-संबंधी हैं; पक्षी भी मधुर स्वर में हमें पुकारते हैं।",
+        "en": "Trees, creepers and the creatures of the forest are our kin; even the birds call to us in sweet voices."
+      }
+    }
+  ]
+}

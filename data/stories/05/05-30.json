@@ -1,0 +1,63 @@
+{
+  "day": "05-30",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1826,
+      "title": {
+        "mr": "हिंदी पत्रकारिता दिन",
+        "hi": "हिंदी पत्रकारिता दिवस",
+        "en": "Hindi Journalism Day"
+      },
+      "text": {
+        "mr": "पहिले हिंदी वृत्तपत्र 'उदंत मार्तंड' ३० मे १८२६ रोजी कोलकात्याहून प्रकाशित झाले. पं. जुगलकिशोर शुक्ल यांनी ते सुरू केले. म्हणून हा दिवस हिंदी पत्रकारिता दिन.",
+        "hi": "पहला हिंदी समाचार पत्र 'उदंत मार्तंड' 30 मई 1826 को कोलकाता से प्रकाशित हुआ। पं. जुगलकिशोर शुक्ल ने इसे शुरू किया। इसलिए यह दिन हिंदी पत्रकारिता दिवस है।",
+        "en": "The first Hindi newspaper, 'Udant Martand', was published from Calcutta on 30 May 1826 by Pandit Jugal Kishore Shukla. The day is Hindi Journalism Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नारायण नारायण!",
+        "hi": "नारायण नारायण!",
+        "en": "Narayan, Narayan!"
+      },
+      "image": "https://bappaapp.com/art/narada-sage-vina.webp",
+      "scene": "https://bappaapp.com/art/scene-vaikuntha.webp",
+      "text": {
+        "mr": "नारद मुनी तिन्ही लोकांत फिरून बातम्या पोहोचवायचे. कधी त्यांच्या बातम्यांनी भांडणे लागायची, पण शेवटी प्रत्येक वेळी काहीतरी चांगलेच घडायचे: प्रह्लादाला भक्ती मिळाली, ध्रुवाला मंत्र, वाल्मीकींना रामकथा. त्यांचा हेतू नेहमी लोकांना देवाकडे वळवणे हाच असे. म्हणून त्यांना पहिला पत्रकार म्हणतात. बातमी कशी पोहोचवता यापेक्षा ती कोणत्या हेतूने पोहोचवता, हे महत्त्वाचे.",
+        "hi": "नारद मुनि तीनों लोकों में घूमकर ख़बरें पहुँचाते थे। कभी उनकी ख़बरों से झगड़े होते, पर अंत में हर बार कुछ अच्छा ही होता: प्रह्लाद को भक्ति मिली, ध्रुव को मंत्र, वाल्मीकि को रामकथा। उनका उद्देश्य हमेशा लोगों को भगवान की ओर मोड़ना होता था। इसीलिए उन्हें पहला पत्रकार कहते हैं। ख़बर कैसे पहुँचाते हैं, उससे ज़्यादा ज़रूरी है कि किस उद्देश्य से पहुँचाते हैं।",
+        "en": "Sage Narada travelled the three worlds carrying news. Sometimes his news stirred up quarrels, but in the end something good always came of it: Prahlad found devotion, Dhruva his mantra, Valmiki the story of Rama. His aim was always to turn people towards God, which is why he is called the first journalist. More than how you deliver news, what matters is the purpose behind it."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पत्रकारिता म्हणजे सत्याचा पहारा.",
+        "hi": "पत्रकारिता सच की पहरेदारी है।",
+        "en": "Journalism is the guardian of truth."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखादी बातमी दोन वेगवेगळ्या स्रोतांतून वाचा.",
+        "hi": "आज कोई ख़बर दो अलग-अलग स्रोतों से पढ़िए।",
+        "en": "Read one news story from two different sources today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्हां घरीं धन शब्दांचीं रत्नें । शब्दांचींच शस्त्रें यत्न करूं ॥\nशब्दचि आमुच्या जीवांचें जीवन । शब्दें वांटूं धन जनलोकां ॥"
+      },
+      "meaning": {
+        "mr": "आमच्या घरी शब्दांचीच रत्ने हेच धन आहे आणि शब्द हीच आमची शस्त्रे. शब्दच आमचे जीवन आहे, आणि हेच धन आम्ही लोकांत वाटतो.",
+        "hi": "हमारे घर में शब्दों के रत्न ही धन हैं और शब्द ही हमारे शस्त्र। शब्द ही हमारा जीवन है और यही धन हम लोगों में बाँटते हैं।",
+        "en": "In our house the only wealth is jewels of words, and words are our weapons too. Words are the life of our life, and this wealth we share with everyone."
+      }
+    }
+  ]
+}

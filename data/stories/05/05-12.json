@@ -1,0 +1,63 @@
+{
+  "day": "05-12",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1820,
+      "title": {
+        "mr": "आंतरराष्ट्रीय परिचारिका दिन",
+        "hi": "अंतरराष्ट्रीय नर्स दिवस",
+        "en": "International Nurses Day"
+      },
+      "text": {
+        "mr": "आधुनिक परिचर्येच्या जनक फ्लोरेन्स नाइटिंगेल यांचा जन्म १२ मे १८२० रोजी झाला. रात्री दिवा घेऊन जखमी सैनिकांची सेवा करणाऱ्या 'लेडी विथ द लॅम्प' च्या जन्मदिनी परिचारिका दिन साजरा होतो.",
+        "hi": "आधुनिक नर्सिंग की जननी फ़्लोरेंस नाइटिंगेल का जन्म 12 मई 1820 को हुआ। रात में दीया लेकर घायल सैनिकों की सेवा करने वाली 'लेडी विद द लैंप' के जन्मदिन पर नर्स दिवस मनाया जाता है।",
+        "en": "Florence Nightingale, founder of modern nursing, was born on 12 May 1820. The 'Lady with the Lamp', who tended wounded soldiers through the night, is honoured on International Nurses Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "द्रौपदीची चिंधी",
+        "hi": "द्रौपदी की चिंदी",
+        "en": "Draupadi's strip of silk"
+      },
+      "image": "https://bappaapp.com/art/draupadi.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "एकदा कृष्णाच्या बोटाला सुदर्शन चक्र सोडताना जखम झाली आणि रक्त वाहू लागले. सगळे औषध आणायला धावले, पण द्रौपदीने क्षणाचाही विचार न करता आपल्या भरजरी साडीचा पदर फाडला आणि बोटाला बांधला. कृष्ण म्हणाला, 'या एका चिंधीचे ऋण मी फेडीन.' पुढे भरसभेत द्रौपदीचे वस्त्रहरण होत असताना कृष्णाने तिचे वस्त्र अनंत केले. वेळेवर केलेली छोटी सेवा कधीच विसरली जात नाही.",
+        "hi": "एक बार सुदर्शन चक्र छोड़ते समय कृष्ण की उँगली कट गई और रक्त बहने लगा। सब दवा लाने दौड़े, पर द्रौपदी ने पल भर भी सोचे बिना अपनी ज़री की साड़ी का पल्लू फाड़ा और उँगली पर बाँध दिया। कृष्ण बोले, 'इस एक चिंदी का ऋण मैं चुकाऊँगा।' आगे भरी सभा में द्रौपदी का चीरहरण होते समय कृष्ण ने उनका वस्त्र अनंत कर दिया। समय पर की गई छोटी सेवा कभी भुलाई नहीं जाती।",
+        "en": "Once Krishna cut his finger releasing the Sudarshan discus, and it began to bleed. Everyone ran for medicine, but Draupadi, without a moment's thought, tore a strip from her silk sari and bound his finger. 'I will repay the debt of this one strip,' said Krishna. Later, when Draupadi was being disrobed in the court, Krishna made her sari endless. A small kindness, given at the right moment, is never forgotten."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सेवा हा दिवा आहे जो दुसऱ्याचा अंधार दूर करतो.",
+        "hi": "सेवा वह दीया है जो दूसरे का अँधेरा दूर करता है।",
+        "en": "Service is a lamp that drives away another's darkness."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "रुग्णालयात भेटलेल्या परिचारिकांचे मनापासून आभार माना.",
+        "hi": "अस्पताल में मिलने वाली नर्सों का दिल से आभार मानिए।",
+        "en": "Thank the nurses you meet, from the heart."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "ऊंस डोंगा परी रस नोहे डोंगा ।\nकाय भुललासी वरलिया रंगा ॥"
+      },
+      "meaning": {
+        "mr": "ऊस वाकडा असला तरी त्याचा रस वाकडा नसतो; मग बाहेरच्या रंगाला का भुलतोस?",
+        "hi": "गन्ना टेढ़ा हो, पर उसका रस टेढ़ा नहीं होता; फिर बाहरी रंग पर क्यों मोहित होते हो?",
+        "en": "The sugarcane may be crooked, but its juice is not; why be fooled by the colour on the outside?"
+      }
+    }
+  ]
+}

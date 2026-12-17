@@ -1,0 +1,63 @@
+{
+  "day": "05-06",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1922,
+      "title": {
+        "mr": "राजर्षी शाहू महाराज स्मृतिदिन",
+        "hi": "राजर्षि शाहू महाराज स्मृति दिवस",
+        "en": "Rajarshi Shahu Maharaj's death anniversary"
+      },
+      "text": {
+        "mr": "कोल्हापूरचे लोकराजा राजर्षी शाहू महाराज यांचे ६ मे १९२२ रोजी निधन झाले. १९०२ मध्ये मागासवर्गीयांसाठी आरक्षण सुरू करणारे आणि सक्तीच्या मोफत शिक्षणासाठी झटणारे ते द्रष्टे राजे होते.",
+        "hi": "कोल्हापुर के लोकराजा राजर्षि शाहू महाराज का 6 मई 1922 को निधन हुआ। 1902 में पिछड़े वर्गों के लिए आरक्षण शुरू करने वाले और अनिवार्य मुफ़्त शिक्षा के लिए काम करने वाले वे दूरदर्शी राजा थे।",
+        "en": "Rajarshi Shahu Maharaj, the people's king of Kolhapur, died on 6 May 1922. A visionary ruler, he introduced reservation for backward classes in 1902 and championed free compulsory education."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कुब्जेचा सन्मान",
+        "hi": "कुब्जा का सम्मान",
+        "en": "Krishna and Kubja"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "मथुरेत कृष्णाला वाटेत कुब्जा भेटली, कुबड असलेली एक दासी, जी राजासाठी चंदन घेऊन चालली होती. सगळे तिची थट्टा करत. कृष्णाने तिच्याशी प्रेमाने बोलला आणि चंदनाची मागणी केली. तिने आनंदाने दिले. कृष्णाने तिच्या पायावर पाय ठेवून हनुवटीला हलकेच वर उचलले, आणि तिची पाठ सरळ झाली. लोक जिला हिणवतात, तिच्यातले सौंदर्य पाहणारा तोच खरा देव.",
+        "hi": "मथुरा में कृष्ण को राह में कुब्जा मिली, कूबड़ वाली एक दासी, जो राजा के लिए चंदन लेकर जा रही थी। सब उसका मज़ाक उड़ाते थे। कृष्ण ने उससे प्रेम से बात की और चंदन माँगा। उसने ख़ुशी से दे दिया। कृष्ण ने उसके पैर पर पैर रखकर ठोड़ी को हल्के से ऊपर उठाया, और उसकी पीठ सीधी हो गई। लोग जिसे हीन समझते हैं, उसमें सुंदरता देखने वाला ही सच्चा भगवान है।",
+        "en": "In Mathura, Krishna met Kubja, a hunchbacked maid carrying sandal paste for the king. Everyone mocked her. Krishna spoke to her kindly and asked for some sandal paste, which she gave with joy. He gently pressed her feet with his and lifted her chin, and her back became straight. The one who sees beauty in those others scorn is truly divine."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "राजा म्हणजे रयतेचा सेवक.",
+        "hi": "राजा यानी प्रजा का सेवक।",
+        "en": "A king is the servant of his people."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या उपेक्षित व्यक्तीला संधी द्या.",
+        "hi": "आज किसी उपेक्षित व्यक्ति को अवसर दीजिए।",
+        "en": "Give someone overlooked a chance today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्ही वैकुंठवासी । आलों याचि कारणासी ॥\nबोलिले जे ऋषी । साच भावें वर्ताया ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही वैकुंठवासी याच कारणासाठी पृथ्वीवर आलो आहोत: ऋषींनी जे सांगितले ते खऱ्या भावाने आचरणात आणण्यासाठी.",
+        "hi": "हम वैकुंठवासी इसी कारण धरती पर आए हैं: ऋषियों ने जो कहा, उसे सच्चे भाव से आचरण में लाने के लिए।",
+        "en": "We dwellers of Vaikuntha have come for this one purpose: to live out, sincerely, what the sages taught."
+      }
+    }
+  ]
+}

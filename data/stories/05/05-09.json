@@ -1,0 +1,63 @@
+{
+  "day": "05-09",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1866,
+      "title": {
+        "mr": "गोपाळ कृष्ण गोखले जयंती",
+        "hi": "गोपाल कृष्ण गोखले जयंती",
+        "en": "Gopal Krishna Gokhale's birth anniversary"
+      },
+      "text": {
+        "mr": "महात्मा गांधींचे राजकीय गुरू नामदार गोपाळ कृष्ण गोखले यांचा जन्म ९ मे १८६६ रोजी कोतलूक येथे झाला. 'सर्व्हंट्स ऑफ इंडिया सोसायटी' ची स्थापना त्यांनी केली. याच दिवशी महाराणा प्रताप यांची जयंतीही मानली जाते.",
+        "hi": "महात्मा गांधी के राजनीतिक गुरु गोपाल कृष्ण गोखले का जन्म 9 मई 1866 को कोतलुक में हुआ। 'सर्वेंट्स ऑफ़ इंडिया सोसाइटी' की स्थापना उन्होंने की। इसी दिन महाराणा प्रताप की जयंती भी मानी जाती है।",
+        "en": "Gopal Krishna Gokhale, Mahatma Gandhi's political mentor, was born at Kotluk on 9 May 1866. He founded the Servants of India Society. Maharana Pratap's birth anniversary is also marked today."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अर्जुनाने मागितला कृष्ण",
+        "hi": "अर्जुन ने माँगे कृष्ण",
+        "en": "Arjuna chooses Krishna"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "युद्धापूर्वी दुर्योधन आणि अर्जुन दोघेही कृष्णाकडे मदत मागायला गेले. कृष्ण झोपला होता; दुर्योधन उशाशी बसला, अर्जुन पायाशी. जागा झाल्यावर कृष्णाने आधी अर्जुनाला पाहिले. तो म्हणाला, 'एकीकडे माझी विशाल नारायणी सेना, दुसरीकडे मी एकटा, शस्त्र न घेणारा.' अर्जुनाने क्षणाचाही विलंब न करता कृष्णाला मागितले, आणि दुर्योधन सेना मिळाल्याने खूश झाला. संख्येपेक्षा योग्य मार्गदर्शक मोठा.",
+        "hi": "युद्ध से पहले दुर्योधन और अर्जुन दोनों कृष्ण से मदद माँगने गए। कृष्ण सो रहे थे; दुर्योधन सिरहाने बैठा, अर्जुन पैताने। जागने पर कृष्ण ने पहले अर्जुन को देखा। वे बोले, 'एक ओर मेरी विशाल नारायणी सेना, दूसरी ओर मैं अकेला, शस्त्र न उठाने वाला।' अर्जुन ने पल भर की देर किए बिना कृष्ण को माँगा, और दुर्योधन सेना पाकर प्रसन्न हुआ। संख्या से बड़ा सही मार्गदर्शक होता है।",
+        "en": "Before the war, Duryodhana and Arjuna both went to ask Krishna for help. Krishna was asleep; Duryodhana sat by his head, Arjuna at his feet. On waking, Krishna saw Arjuna first. 'On one side, my vast army; on the other, me alone, taking up no weapon,' he said. Without a moment's hesitation Arjuna chose Krishna, and Duryodhana went away happy with the army. The right guide is worth more than numbers."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "देशसेवा ही पदासाठी नव्हे, प्रामाणिकपणासाठी असते.",
+        "hi": "देश सेवा पद के लिए नहीं, ईमानदारी के लिए होती है।",
+        "en": "Serving the nation is about integrity, not position."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आयुष्यातील एका मार्गदर्शकाला आज धन्यवाद द्या.",
+        "hi": "जीवन के किसी मार्गदर्शक को आज धन्यवाद दीजिए।",
+        "en": "Thank a mentor in your life today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "सत्य असत्यासीं मन केलें ग्वाही ।\nमानियेलें नाहीं बहुमता ॥"
+      },
+      "meaning": {
+        "mr": "सत्य आणि असत्य ठरवताना मी माझ्या मनालाच साक्षी केले; केवळ बहुमत आहे म्हणून काही मानले नाही.",
+        "hi": "सत्य और असत्य तय करने में मैंने अपने मन को साक्षी बनाया; केवल बहुमत के कारण कुछ नहीं माना।",
+        "en": "In judging true from false I made my own conscience the witness; I did not accept anything just because the many said so."
+      }
+    }
+  ]
+}

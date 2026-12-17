@@ -1,0 +1,62 @@
+{
+  "day": "05-28",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1883,
+      "title": {
+        "mr": "स्वातंत्र्यवीर सावरकर जयंती",
+        "hi": "स्वातंत्र्यवीर सावरकर जयंती",
+        "en": "Veer Savarkar's birth anniversary"
+      },
+      "text": {
+        "mr": "स्वातंत्र्यवीर विनायक दामोदर सावरकर यांचा जन्म २८ मे १८८३ रोजी नाशिकजवळील भगूर येथे झाला. क्रांतिकारक, कवी, लेखक आणि समाजसुधारक म्हणून त्यांनी विविध क्षेत्रांत कार्य केले.",
+        "hi": "स्वातंत्र्यवीर विनायक दामोदर सावरकर का जन्म 28 मई 1883 को नासिक के पास भगूर में हुआ। क्रांतिकारी, कवि, लेखक और समाज सुधारक के रूप में उन्होंने अनेक क्षेत्रों में काम किया।",
+        "en": "Vinayak Damodar Savarkar was born at Bhagur near Nashik on 28 May 1883. He worked in many fields: as a revolutionary, poet, writer and social reformer."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "परशुरामाची कोकणभूमी",
+        "hi": "परशुराम की कोंकण भूमि",
+        "en": "Parashurama and the Konkan"
+      },
+      "image": "https://bappaapp.com/art/parashurama-axe-bow.webp",
+      "text": {
+        "mr": "लोककथा सांगते, सह्याद्रीच्या शिखरावर उभे राहून परशुरामांनी आपला परशू समुद्रात फेकला. जिथपर्यंत परशू गेला, तिथपर्यंत समुद्र मागे हटला, आणि नवी सुपीक भूमी तयार झाली: नारळी-पोफळीच्या बागांची, लाल मातीची कोकणभूमी. म्हणून कोकणाला 'परशुरामभूमी' म्हणतात आणि चिपळूणजवळ परशुरामाचे मंदिर आहे. ध्येयाकडे पूर्ण शक्तीने फेकलेला प्रयत्न नवी भूमी निर्माण करतो.",
+        "hi": "लोककथा कहती है, सह्याद्रि के शिखर पर खड़े होकर परशुराम ने अपना परशु समुद्र में फेंका। जहाँ तक परशु गया, वहाँ तक समुद्र पीछे हट गया, और नई उपजाऊ भूमि बनी: नारियल-सुपारी के बाग़ों की, लाल मिट्टी की कोंकण भूमि। इसीलिए कोंकण को 'परशुराम भूमि' कहते हैं और चिपलूण के पास परशुराम का मंदिर है। लक्ष्य की ओर पूरी शक्ति से किया प्रयत्न नई भूमि रचता है।",
+        "en": "Folklore says Parashurama stood on a peak of the Sahyadri and hurled his axe into the sea. As far as the axe flew, the sea drew back, and new fertile land appeared: the Konkan, with its red earth and groves of coconut and areca. That is why the Konkan is called Parashurama's land, and his temple stands near Chiplun. Effort thrown with full strength towards a goal creates new ground."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "देशभक्ती ही केवळ भावना नव्हे, ती कृती आहे.",
+        "hi": "देशभक्ति केवल भावना नहीं, कर्म है।",
+        "en": "Patriotism is not just a feeling; it is action."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या क्रांतिकारकाचे चरित्र वाचायला सुरुवात करा.",
+        "hi": "आज किसी क्रांतिकारी की जीवनी पढ़ना शुरू कीजिए।",
+        "en": "Start reading the life story of a freedom fighter today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "मोगरा फुलला मोगरा फुलला ।\nफुलें वेचितां बहरु कळियांसी आला ॥"
+      },
+      "meaning": {
+        "mr": "मनात भक्तीचा मोगरा फुलला आहे; फुले वेचावी तितक्या नव्या कळ्या उमलतात. भक्तीचा आनंद वाटला की वाढतच जातो.",
+        "hi": "मन में भक्ति का मोगरा खिला है; फूल चुनते-चुनते कलियों में और बहार आ जाती है। भक्ति का आनंद बाँटने से बढ़ता ही है।",
+        "en": "The jasmine has bloomed; the more flowers you pick, the more buds burst open. The joy of devotion only grows as you share it."
+      }
+    }
+  ]
+}

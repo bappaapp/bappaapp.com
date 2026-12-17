@@ -1,0 +1,63 @@
+{
+  "day": "05-17",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1865,
+      "title": {
+        "mr": "जागतिक दूरसंचार दिन",
+        "hi": "विश्व दूरसंचार दिवस",
+        "en": "World Telecommunication Day"
+      },
+      "text": {
+        "mr": "आंतरराष्ट्रीय दूरसंचार संघाची (ITU) स्थापना १७ मे १८६५ रोजी पॅरिस येथे झाली. तारायंत्रापासून मोबाईलपर्यंत जगाला जोडणाऱ्या प्रवासाची आठवण हा दिवस करून देतो.",
+        "hi": "अंतरराष्ट्रीय दूरसंचार संघ (ITU) की स्थापना 17 मई 1865 को पेरिस में हुई। टेलीग्राफ़ से मोबाइल तक दुनिया को जोड़ने वाली यात्रा की याद यह दिन दिलाता है।",
+        "en": "The International Telecommunication Union was founded in Paris on 17 May 1865. The day recalls the journey from the telegraph to the mobile phone that connects the world."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "संजयाची दिव्यदृष्टी",
+        "hi": "संजय की दिव्य दृष्टि",
+        "en": "Sanjaya's divine sight"
+      },
+      "image": "https://bappaapp.com/art/vyasa-sage.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "अंध धृतराष्ट्राला कुरुक्षेत्रावरील युद्ध पाहायचे होते. व्यास महर्षींनी त्याचा सारथी संजय याला दिव्यदृष्टी दिली. हस्तिनापुरात बसून संजय रणभूमीवरचे सर्व काही पाहू आणि ऐकू लागला, अगदी कृष्णाने अर्जुनाला सांगितलेली गीताही. त्याने ते सारे जसेच्या तसे राजाला सांगितले. दूरचे पाहणे पुरेसे नाही; जे पाहिले ते प्रामाणिकपणे सांगणे हीच खरी जबाबदारी.",
+        "hi": "अंधे धृतराष्ट्र कुरुक्षेत्र का युद्ध देखना चाहते थे। महर्षि व्यास ने उनके सारथी संजय को दिव्य दृष्टि दी। हस्तिनापुर में बैठकर संजय रणभूमि का सब कुछ देखने और सुनने लगे, यहाँ तक कि कृष्ण द्वारा अर्जुन को कही गई गीता भी। उन्होंने सब कुछ ज्यों का त्यों राजा को सुनाया। दूर का देखना काफ़ी नहीं; जो देखा उसे ईमानदारी से बताना ही सच्ची ज़िम्मेदारी है।",
+        "en": "Blind King Dhritarashtra wished to follow the war at Kurukshetra. Sage Vyasa granted his charioteer Sanjaya divine sight. Sitting in Hastinapur, Sanjaya could see and hear everything on the battlefield, even the Gita Krishna spoke to Arjuna, and he reported it all to the king exactly as it happened. Seeing far is not enough; the real duty is to report honestly what you see."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "तंत्रज्ञान अंतर कमी करते, मने जवळ आणणे आपले काम.",
+        "hi": "तकनीक दूरियाँ घटाती है, मनों को पास लाना हमारा काम है।",
+        "en": "Technology shrinks distance; bringing hearts closer is our job."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज दूर राहणाऱ्या नातेवाईकाला व्हिडिओ कॉल करा.",
+        "hi": "आज दूर रहने वाले किसी रिश्तेदार को वीडियो कॉल कीजिए।",
+        "en": "Video-call a relative who lives far away today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "जे का रंजले गांजले ।\nत्यासि म्हणे जो आपुले ॥\nतो चि साधु ओळखावा ।\nदेव तेथें चि जाणावा ॥"
+      },
+      "meaning": {
+        "mr": "जो दुःखी, पीडित लोकांना आपले म्हणतो तोच खरा साधू ओळखावा; देव तिथेच आहे असे जाणावे.",
+        "hi": "जो दुखी, पीड़ित लोगों को अपना कहता है वही सच्चा साधु है; भगवान वहीं हैं, यह जानो।",
+        "en": "Whoever calls the suffering and oppressed his own, know him as a true saint; know that God is right there."
+      }
+    }
+  ]
+}

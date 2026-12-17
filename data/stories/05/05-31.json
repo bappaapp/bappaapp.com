@@ -1,0 +1,62 @@
+{
+  "day": "05-31",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1725,
+      "title": {
+        "mr": "पुण्यश्लोक अहिल्याबाई होळकर जयंती",
+        "hi": "पुण्यश्लोक अहिल्याबाई होल्कर जयंती",
+        "en": "Ahilyabai Holkar's birth anniversary"
+      },
+      "text": {
+        "mr": "मालव्याच्या लोककल्याणकारी राणी अहिल्याबाई होळकर यांचा जन्म ३१ मे १७२५ रोजी अहमदनगर जिल्ह्यातील चौंडी येथे झाला. काशी विश्वनाथासह देशभर मंदिरे, घाट आणि धर्मशाळा त्यांनी बांधल्या.",
+        "hi": "मालवा की लोककल्याणकारी रानी अहिल्याबाई होल्कर का जन्म 31 मई 1725 को अहमदनगर ज़िले के चौंडी में हुआ। काशी विश्वनाथ सहित देश भर में मंदिर, घाट और धर्मशालाएँ उन्होंने बनवाईं।",
+        "en": "Ahilyabai Holkar, the benevolent queen of Malwa, was born at Chondi in Ahmednagar district on 31 May 1725. She built and restored temples, ghats and rest houses across India, including Kashi Vishwanath."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "खंडोबा आणि बाणाई",
+        "hi": "खंडोबा और बाणाई",
+        "en": "Khandoba and Banai"
+      },
+      "image": "https://bappaapp.com/art/khandoba-with-mhalsa.webp",
+      "text": {
+        "mr": "होळकर घराण्याचे कुलदैवत जेजुरीचा खंडोबा. लोककथा सांगते, खंडोबाने धनगरांच्या मुलीशी, बाणाईशी, विवाह करण्यासाठी मेंढपाळाचा वेश घेतला आणि तिच्या वडिलांच्या मेंढरांची राखण केली. राजवैभव सोडून त्याने साध्या कष्टकऱ्यांसोबत राहणे पसंत केले. म्हणून धनगर, शेतकरी, सगळेच खंडोबाला आपला मानतात. देव साध्या माणसांच्या घरी सहज येतो.",
+        "hi": "होल्कर घराने के कुलदेवता जेजुरी के खंडोबा हैं। लोककथा कहती है, खंडोबा ने धनगर कन्या बाणाई से विवाह करने के लिए चरवाहे का वेश धरा और उसके पिता की भेड़ों की रखवाली की। राजवैभव छोड़कर उन्होंने साधारण मेहनतकश लोगों के साथ रहना चुना। इसीलिए धनगर, किसान, सब खंडोबा को अपना मानते हैं। भगवान साधारण लोगों के घर सहज आते हैं।",
+        "en": "Khandoba of Jejuri was the family deity of the Holkars. Folklore says that to marry Banai, a shepherd's daughter, Khandoba disguised himself as a shepherd and tended her father's flocks. Leaving royal splendour behind, he chose to live among simple working people. That is why shepherds and farmers alike call Khandoba their own. God comes easily to the homes of ordinary people."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सत्ता हाती असताना नम्र राहणे हीच खरी राजनीती.",
+        "hi": "सत्ता हाथ में होते हुए विनम्र रहना ही सच्ची राजनीति है।",
+        "en": "Staying humble while holding power is true statecraft."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तंबाखूचा कोणताही प्रकार सोडण्याचा निश्चय करा, किंवा कोणाला तरी त्यासाठी मदत करा.",
+        "hi": "आज तंबाकू का कोई भी रूप छोड़ने का संकल्प लीजिए, या किसी को इसमें मदद कीजिए।",
+        "en": "Resolve to quit tobacco today, or help someone else to."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना वासना दुष्ट कामा न ये रे । मना सर्वथा पापबुद्धी नको रे ॥\nमना धर्मता नीति सोडूं नको हो । मना अंतरीं सार वीचार राहो ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, दुष्ट वासना काही कामाच्या नाहीत, पापबुद्धी नकोच. धर्म आणि नीती सोडू नकोस, अंतरात सारासार विचार जागा ठेव.",
+        "hi": "हे मन, दुष्ट वासनाएँ किसी काम की नहीं, पापबुद्धि बिल्कुल न रखो। धर्म और नीति मत छोड़ो, भीतर सही-गलत का विवेक जगाए रखो।",
+        "en": "O mind, wicked desires are of no use; have nothing to do with sinful thoughts. Never give up righteousness and right conduct, and keep clear judgement alive within."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "05-22",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1772,
+      "title": {
+        "mr": "राजा राममोहन रॉय जयंती",
+        "hi": "राजा राममोहन राय जयंती",
+        "en": "Raja Ram Mohan Roy's birth anniversary"
+      },
+      "text": {
+        "mr": "आधुनिक भारताचे प्रबोधनकार राजा राममोहन रॉय यांचा जन्म २२ मे १७७२ रोजी झाला. सती प्रथेविरुद्ध त्यांनी लढा दिला आणि १८२९ मध्ये ती कायद्याने बंद झाली.",
+        "hi": "आधुनिक भारत के पुनर्जागरण पुरुष राजा राममोहन राय का जन्म 22 मई 1772 को हुआ। सती प्रथा के विरुद्ध उन्होंने संघर्ष किया और 1829 में वह क़ानूनन बंद हुई।",
+        "en": "Raja Ram Mohan Roy, a pioneer of modern India's renaissance, was born on 22 May 1772. He campaigned against sati, which was outlawed in 1829."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "'उद्या' कोणी पाहिला?",
+        "hi": "'कल' किसने देखा?",
+        "en": "Who has seen tomorrow?"
+      },
+      "image": "https://bappaapp.com/art/yudhishthira.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "एके दिवशी एक गरीब याचक युधिष्ठिराकडे मदत मागायला आला. कामात गुंतलेला युधिष्ठिर म्हणाला, 'उद्या ये.' हे ऐकताच भीम उठला आणि जोरजोरात नगारा वाजवू लागला. 'काय झाले?' युधिष्ठिराने विचारले. भीम म्हणाला, 'उत्सव साजरा करतोय! आपल्या राजाने मृत्यूवर विजय मिळवला; त्याला खात्री आहे की तो उद्या जिवंत असेल.' युधिष्ठिराला चूक कळली आणि त्याने याचकाला लगेच मदत केली. चांगले काम उद्यावर ढकलू नये.",
+        "hi": "एक दिन एक ग़रीब याचक युधिष्ठिर से मदद माँगने आया। काम में व्यस्त युधिष्ठिर बोले, 'कल आना।' यह सुनते ही भीम उठे और ज़ोर-ज़ोर से नगाड़ा बजाने लगे। 'क्या हुआ?' युधिष्ठिर ने पूछा। भीम बोले, 'उत्सव मना रहा हूँ! हमारे राजा ने मृत्यु पर विजय पा ली; उन्हें पक्का पता है कि वे कल जीवित रहेंगे।' युधिष्ठिर को भूल समझ आई और उन्होंने याचक की तुरंत मदद की। अच्छा काम कल पर नहीं टालना चाहिए।",
+        "en": "One day a poor man came to Yudhishthira for help. Busy with other work, Yudhishthira said, 'Come tomorrow.' At this Bhima got up and began beating the great drum. 'What's going on?' asked Yudhishthira. 'A celebration!' said Bhima. 'Our king has conquered death; he's sure he'll be alive tomorrow.' Yudhishthira saw his mistake and helped the man at once. Never put off a good deed till tomorrow."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "रूढी चुकीची असेल तर ती बदलण्याचे धैर्य हवे.",
+        "hi": "रूढ़ि ग़लत हो तो उसे बदलने का साहस चाहिए।",
+        "en": "If a custom is wrong, we need the courage to change it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणाला मदत करायची असेल तर ती आजच करा.",
+        "hi": "आज किसी की मदद करनी हो तो आज ही कीजिए।",
+        "en": "If you mean to help someone, do it today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "असाध्य तें साध्य करितां सायास ।\nकारण अभ्यास तुका म्हणे ॥"
+      },
+      "meaning": {
+        "mr": "प्रयत्न केले तर असाध्य गोष्टही साध्य होते; त्याचे कारण सतत अभ्यास, असे तुकाराम म्हणतात.",
+        "hi": "प्रयास करने से असाध्य भी साध्य हो जाता है; इसका कारण निरंतर अभ्यास है, ऐसा तुकाराम कहते हैं।",
+        "en": "With effort even the impossible is achieved; the reason is steady practice, says Tuka."
+      }
+    }
+  ]
+}

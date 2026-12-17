@@ -1,0 +1,63 @@
+{
+  "day": "05-27",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1964,
+      "title": {
+        "mr": "पंडित नेहरू पुण्यतिथी",
+        "hi": "पंडित नेहरू पुण्यतिथि",
+        "en": "Pandit Nehru's death anniversary"
+      },
+      "text": {
+        "mr": "स्वतंत्र भारताचे पहिले पंतप्रधान पंडित जवाहरलाल नेहरू यांचे २७ मे १९६४ रोजी निधन झाले. मुलांवरील प्रेमामुळे 'चाचा नेहरू' म्हणून ते ओळखले जातात.",
+        "hi": "स्वतंत्र भारत के पहले प्रधानमंत्री पंडित जवाहरलाल नेहरू का 27 मई 1964 को निधन हुआ। बच्चों से प्रेम के कारण वे 'चाचा नेहरू' कहलाते हैं।",
+        "en": "Pandit Jawaharlal Nehru, free India's first Prime Minister, died on 27 May 1964. His love for children earned him the name 'Chacha Nehru'."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "माखनचोर",
+        "hi": "माखन चोर",
+        "en": "The butter thief"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "गोकुळात बाळकृष्ण मित्रांसोबत घराघरांत शिरून शिंक्यावर टांगलेले लोणी चोरायचा. एकमेकांच्या खांद्यावर चढून मडके फोडायचे आणि लोणी माकडांनाही वाटायचे. गवळणी यशोदेकडे तक्रार करायच्या, पण त्याचे निरागस हसू पाहून सगळ्यांचा राग विरघळायचा. कृष्ण चोरायचा, पण वाटून खायचा. बालपणीची मस्ती आणि वाटून खाण्याची सवय, दोन्ही जपण्यासारखी.",
+        "hi": "गोकुल में बाल कृष्ण दोस्तों के साथ घर-घर घुसकर छींके पर टँगा माखन चुराते। एक-दूसरे के कंधों पर चढ़कर मटकी फोड़ते और माखन बंदरों को भी बाँटते। ग्वालिनें यशोदा से शिकायत करतीं, पर उनकी भोली मुस्कान देखकर सबका ग़ुस्सा पिघल जाता। कृष्ण चुराते, पर बाँटकर खाते। बचपन की मस्ती और बाँटकर खाने की आदत, दोनों सहेजने लायक हैं।",
+        "en": "In Gokul, little Krishna and his friends would slip into houses to steal the butter hung from the rafters, climbing on each other's shoulders to break the pots and sharing the butter even with the monkeys. The milkmaids complained to Yashoda, but one look at his innocent smile melted their anger. Krishna stole, but he always shared. Childhood mischief and the habit of sharing are both worth keeping."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मुले ही देशाचे उद्याचे शिल्पकार.",
+        "hi": "बच्चे ही देश के कल के शिल्पकार हैं।",
+        "en": "Children are the builders of tomorrow's nation."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांसोबत मनसोक्त खेळा.",
+        "hi": "आज बच्चों के साथ जी भरकर खेलिए।",
+        "en": "Play with the children to your heart's content today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "गणाधीश जो ईश सर्वां गुणांचा । मुळारंभ आरंभ तो निर्गुणाचा ॥\nनमूं शारदा मूळ चत्वार वाचा । गमूं पंथ आनंत या राघवाचा ॥"
+      },
+      "meaning": {
+        "mr": "मनाच्या श्लोकांचा पहिला श्लोक: सर्व गुणांचा स्वामी, निर्गुणाचाही आरंभ असलेल्या गणेशाला आणि वाणीची मूळ शारदेला नमन करून रामाचा अनंत मार्ग चालू.",
+        "hi": "मनाचे श्लोक का पहला श्लोक: सब गुणों के स्वामी, निर्गुण के भी आरंभ गणेश को और वाणी की मूल शारदा को नमन कर, राम के अनंत पथ पर चलें।",
+        "en": "The first of the Manache Shlok: bowing to Ganesha, lord of all virtues and beginning of the formless, and to Sharada, source of speech, let us walk Rama's endless path."
+      }
+    }
+  ]
+}

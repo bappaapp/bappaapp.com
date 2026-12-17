@@ -1,0 +1,63 @@
+{
+  "day": "05-21",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1991,
+      "title": {
+        "mr": "दहशतवादविरोधी दिन",
+        "hi": "आतंकवाद विरोधी दिवस",
+        "en": "Anti-Terrorism Day"
+      },
+      "text": {
+        "mr": "माजी पंतप्रधान राजीव गांधी यांची २१ मे १९९१ रोजी श्रीपेरुंबुदूर येथे दहशतवादी हल्ल्यात हत्या झाली. त्यांच्या स्मृतिदिनी दहशतवाद आणि हिंसाचाराविरुद्ध शपथ घेतली जाते.",
+        "hi": "पूर्व प्रधानमंत्री राजीव गांधी की 21 मई 1991 को श्रीपेरंबुदूर में आतंकी हमले में हत्या हुई। उनकी पुण्यतिथि पर आतंकवाद और हिंसा के विरुद्ध शपथ ली जाती है।",
+        "en": "Former Prime Minister Rajiv Gandhi was assassinated in a terrorist attack at Sriperumbudur on 21 May 1991. On this day India pledges to stand against terrorism and violence."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रावणाचा अंत",
+        "hi": "रावण का अंत",
+        "en": "The fall of Ravana"
+      },
+      "image": "https://bappaapp.com/art/ravana-ten-heads.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "राम-रावण युद्ध अनेक दिवस चालले. रामाने रावणाची मस्तके कापली तरी ती पुन्हा उगवत. तेव्हा बिभीषणाने रहस्य सांगितले: रावणाच्या नाभीत अमृत आहे. अगस्त्य ऋषींनी दिलेले 'आदित्य हृदय' स्तोत्र म्हणून रामाने ब्रह्मास्त्र नाभीवर सोडले, आणि अहंकारी रावण कोसळला. मरताना रावणाने लक्ष्मणाला राजनीतीचे धडे दिले. वाईटाचा अंत होतो, पण त्यातूनही शिकण्यासारखे असते.",
+        "hi": "राम-रावण युद्ध कई दिन चला। राम रावण के सिर काटते, फिर भी वे फिर उग आते। तब विभीषण ने रहस्य बताया: रावण की नाभि में अमृत है। अगस्त्य ऋषि का दिया 'आदित्य हृदय' स्तोत्र पढ़कर राम ने नाभि पर ब्रह्मास्त्र चलाया, और अहंकारी रावण गिर पड़ा। मरते समय रावण ने लक्ष्मण को राजनीति के पाठ पढ़ाए। बुराई का अंत होता है, पर उससे भी सीखने को कुछ होता है।",
+        "en": "The battle between Rama and Ravana lasted many days. Every time Rama cut off one of Ravana's heads, it grew back. Then Vibhishana revealed the secret: Ravana kept nectar in his navel. Reciting the Aditya Hridayam hymn taught by Sage Agastya, Rama aimed the Brahmastra at his navel, and proud Ravana fell. As he lay dying, Ravana taught Lakshmana lessons in statecraft. Evil ends, yet even from it there is something to learn."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "हिंसेने प्रश्न सुटत नाहीत, ते वाढतात.",
+        "hi": "हिंसा से प्रश्न सुलझते नहीं, बढ़ते हैं।",
+        "en": "Violence doesn't solve problems; it multiplies them."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "संशयास्पद वस्तू किंवा हालचाल दिसल्यास लगेच पोलिसांना कळवा.",
+        "hi": "संदिग्ध वस्तु या गतिविधि दिखे तो तुरंत पुलिस को सूचित कीजिए।",
+        "en": "If you see something suspicious, inform the police at once."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "बोले तैसा चाले ।\nत्याचीं वंदीन पाउलें ॥"
+      },
+      "meaning": {
+        "mr": "जो जसे बोलतो तसेच वागतो, त्याच्या पावलांना मी वंदन करीन.",
+        "hi": "जो जैसा बोलता है वैसा ही चलता है, उसके चरणों को मैं वंदन करूँगा।",
+        "en": "Whoever walks as he talks, I bow to his feet."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "05-02",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1921,
+      "title": {
+        "mr": "सत्यजित रे जन्मदिन",
+        "hi": "सत्यजीत राय जन्मदिवस",
+        "en": "Satyajit Ray's birthday"
+      },
+      "text": {
+        "mr": "'पथेर पांचाली' चे दिग्दर्शक सत्यजित रे यांचा जन्म २ मे १९२१ रोजी कोलकात्यात झाला. १९९२ मध्ये त्यांना मानद ऑस्कर आणि भारतरत्न मिळाले.",
+        "hi": "'पथेर पांचाली' के निर्देशक सत्यजीत राय का जन्म 2 मई 1921 को कोलकाता में हुआ। 1992 में उन्हें मानद ऑस्कर और भारत रत्न मिले।",
+        "en": "Satyajit Ray, director of 'Pather Panchali', was born in Kolkata on 2 May 1921. In 1992 he received an honorary Oscar and the Bharat Ratna."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गणपतीचे मोठे कान",
+        "hi": "गणेश के बड़े कान",
+        "en": "Ganesha's big ears"
+      },
+      "image": "https://bappaapp.com/art/ganesha-standing.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "एकदा मुलांनी आजोबांना विचारले, 'बाप्पाचे कान इतके मोठे आणि डोळे इतके लहान का?' आजोबा हसले: 'मोठे कान म्हणजे जास्त ऐका. लहान डोळे म्हणजे बारकाईने पाहा. लहान तोंड म्हणजे कमी बोला. मोठे पोट म्हणजे चांगले-वाईट सगळे पचवा. आणि सोंड म्हणजे परिस्थितीनुसार वाकता यायला हवे.' बाप्पाचे रूप हेच एक शिकवणीचे पुस्तक आहे.",
+        "hi": "एक बार बच्चों ने दादाजी से पूछा, 'बप्पा के कान इतने बड़े और आँखें इतनी छोटी क्यों?' दादाजी मुस्कुराए: 'बड़े कान यानी ज़्यादा सुनो। छोटी आँखें यानी बारीकी से देखो। छोटा मुँह यानी कम बोलो। बड़ा पेट यानी अच्छा-बुरा सब पचाओ। और सूँड़ यानी परिस्थिति के अनुसार झुकना आना चाहिए।' बप्पा का रूप ही एक सीख की किताब है।",
+        "en": "The children once asked their grandfather, 'Why does Bappa have such big ears and such small eyes?' Grandfather smiled: 'Big ears: listen more. Small eyes: look closely. A small mouth: speak less. A big belly: digest the good and the bad alike. And the trunk: learn to bend as the situation needs.' Ganesha's form is a whole book of lessons."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "साधी गोष्ट मनापासून सांगितली की ती जगाला भिडते.",
+        "hi": "सीधी-सादी कहानी मन से कही जाए तो दुनिया को छूती है।",
+        "en": "A simple story, told from the heart, moves the world."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज बोलण्यापेक्षा जास्त ऐका.",
+        "hi": "आज बोलने से ज़्यादा सुनिए।",
+        "en": "Listen more than you speak today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "विठ्ठल आमुचें जीवन । आगमनिगमाचें स्थान ॥\nविठ्ठल सिद्धीचें साधन । विठ्ठल ध्यान विसावा ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठल हेच आमचे जीवन, सर्व वेद-शास्त्रांचे स्थान. विठ्ठलच साधना आणि विठ्ठलच ध्यानातील विसावा.",
+        "hi": "विट्ठल ही हमारा जीवन है, सारे वेद-शास्त्रों का धाम। विट्ठल ही साधना है और विट्ठल ही ध्यान का विश्राम।",
+        "en": "Vitthal is our very life, the home of all scripture. Vitthal is the means to every attainment, and the rest we find in meditation."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "05-04",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1799,
+      "title": {
+        "mr": "टिपू सुलतानाचा मृत्यू",
+        "hi": "टीपू सुल्तान की मृत्यु",
+        "en": "Tipu Sultan falls at Srirangapatna"
+      },
+      "text": {
+        "mr": "४ मे १७९९ रोजी श्रीरंगपट्टणच्या लढाईत म्हैसूरचे शासक टिपू सुलतान इंग्रजांशी लढताना मारले गेले. युद्धात रॉकेटचा प्रभावी वापर करण्यासाठी ते ओळखले जातात.",
+        "hi": "4 मई 1799 को श्रीरंगपट्टनम की लड़ाई में मैसूर के शासक टीपू सुल्तान अंग्रेज़ों से लड़ते हुए मारे गए। युद्ध में रॉकेट के प्रभावी उपयोग के लिए वे जाने जाते हैं।",
+        "en": "On 4 May 1799 Tipu Sultan, ruler of Mysore, was killed fighting the British at Srirangapatna. He is known for his effective use of rockets in war."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "वाली आणि सुग्रीवाचे द्वंद्व",
+        "hi": "बाली और सुग्रीव का द्वंद्व",
+        "en": "Vali and Sugriva"
+      },
+      "image": "https://bappaapp.com/art/sugriva-vanara-king.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "वाली आणि सुग्रीव हे भाऊ एके काळी एकमेकांवर जिवापाड प्रेम करत. एका असुराशी लढताना वाली गुहेत शिरला आणि बराच काळ बाहेर आला नाही. वाली मेला असे समजून सुग्रीवाने गुहेचे तोंड दगडाने बंद केले आणि राज्य सांभाळले. परत आलेल्या वालीला विश्वासघात वाटला, आणि गैरसमजातून दोघांत आयुष्यभराचे वैर निर्माण झाले. एक गैरसमज वेळेत दूर न केल्यास नाती उद्ध्वस्त होतात.",
+        "hi": "बाली और सुग्रीव भाई एक समय एक-दूसरे से बहुत प्रेम करते थे। एक असुर से लड़ते हुए बाली गुफा में घुसा और बहुत समय तक बाहर नहीं आया। बाली मर गया, ऐसा समझकर सुग्रीव ने गुफा का मुँह पत्थर से बंद कर दिया और राज्य सँभाला। लौटे बाली को विश्वासघात लगा, और ग़लतफ़हमी से दोनों में जीवन भर का बैर हो गया। एक ग़लतफ़हमी समय पर दूर न हो तो रिश्ते टूट जाते हैं।",
+        "en": "The brothers Vali and Sugriva once loved each other dearly. Fighting a demon, Vali chased it into a cave and did not come out for a long time. Believing Vali dead, Sugriva sealed the cave with a boulder and took up the throne. When Vali returned, he saw betrayal, and a misunderstanding turned into lifelong enmity. A misunderstanding not cleared up in time can wreck a relationship."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शौर्य इतिहासात कोरले जाते.",
+        "hi": "शौर्य इतिहास में अंकित होता है।",
+        "en": "Valour is carved into history."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "मनात असलेला एखादा गैरसमज आज बोलून दूर करा.",
+        "hi": "मन में बैठी कोई ग़लतफ़हमी आज बात करके दूर कीजिए।",
+        "en": "Talk through a misunderstanding today and clear it up."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "युगें अठ्ठावीस विटेवरी उभा ।\nवामांगीं रखुमाई दिसे दिव्य शोभा ॥"
+      },
+      "meaning": {
+        "mr": "अठ्ठावीस युगांपासून विठ्ठल विटेवर उभा आहे, आणि डाव्या बाजूला रखुमाई दिव्य शोभेने दिसते.",
+        "hi": "अट्ठाईस युगों से विट्ठल ईंट पर खड़े हैं, और बाईं ओर रखुमाई दिव्य शोभा से दिखती हैं।",
+        "en": "For twenty-eight ages Vitthal has stood on the brick, with Rukmini at his left, radiant and divine."
+      }
+    }
+  ]
+}

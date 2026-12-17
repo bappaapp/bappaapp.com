@@ -1,0 +1,63 @@
+{
+  "day": "05-13",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1952,
+      "title": {
+        "mr": "संसदेचे पहिले सत्र",
+        "hi": "संसद का पहला सत्र",
+        "en": "Parliament's first session"
+      },
+      "text": {
+        "mr": "पहिल्या सार्वत्रिक निवडणुकांनंतर भारतीय संसदेच्या दोन्ही सभागृहांचे पहिले सत्र १३ मे १९५२ रोजी भरले. लोकशाहीच्या प्रवासाचा हा महत्त्वाचा टप्पा होता.",
+        "hi": "पहले आम चुनावों के बाद भारतीय संसद के दोनों सदनों का पहला सत्र 13 मई 1952 को हुआ। लोकतंत्र की यात्रा का यह महत्वपूर्ण पड़ाव था।",
+        "en": "After the first general elections, both houses of India's Parliament met for their first session on 13 May 1952, a milestone on the road of democracy."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शरशय्येवरील उपदेश",
+        "hi": "शरशय्या पर उपदेश",
+        "en": "Bhishma's teachings from the bed of arrows"
+      },
+      "image": "https://bappaapp.com/art/bhishma-vow.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "युद्ध संपल्यावर युधिष्ठिर दुःखी होता; राज्य कसे चालवायचे याचा त्याला संभ्रम होता. कृष्ण त्याला शरशय्येवर पडलेल्या भीष्मांकडे घेऊन गेला. वेदना सहन करत भीष्मांनी राजधर्म, न्याय, दान आणि प्रजेचे कल्याण यांवर दीर्घ उपदेश केला. तोच महाभारतातील 'शांतिपर्व'. अनुभवी लोकांचे ज्ञान ही राष्ट्राची खरी संपत्ती; ते ऐकायला वेळ द्या.",
+        "hi": "युद्ध समाप्त होने पर युधिष्ठिर दुखी थे; राज्य कैसे चलाएँ, इसका उन्हें भ्रम था। कृष्ण उन्हें शरशय्या पर पड़े भीष्म के पास ले गए। पीड़ा सहते हुए भीष्म ने राजधर्म, न्याय, दान और प्रजा के कल्याण पर लंबा उपदेश दिया। वही महाभारत का 'शांतिपर्व' है। अनुभवी लोगों का ज्ञान राष्ट्र की सच्ची संपत्ति है; उसे सुनने का समय दीजिए।",
+        "en": "After the war Yudhishthira was grief-stricken and unsure how to rule. Krishna took him to Bhishma, lying on his bed of arrows. Through his pain Bhishma taught at length about a ruler's duty, justice, charity and the welfare of the people; this is the Shanti Parva of the Mahabharata. The wisdom of experienced people is a nation's real wealth; make time to hear it."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "लोकशाही म्हणजे मतभेदांसह एकत्र राहण्याची कला.",
+        "hi": "लोकतंत्र यानी मतभेदों के साथ मिलकर रहने की कला।",
+        "en": "Democracy is the art of living together despite differences."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आजी-आजोबांकडून त्यांच्या तरुणपणीचा एक अनुभव ऐका.",
+        "hi": "आज दादा-दादी से उनकी जवानी का कोई अनुभव सुनिए।",
+        "en": "Ask a grandparent to share a memory from their youth today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "दुरितांचें तिमिर जावो ।\nविश्व स्वधर्मसूर्यें पाहो ।\nजो जें वांछील तो तें लाहो ।\nप्राणिजात ॥"
+      },
+      "meaning": {
+        "mr": "पापाचा अंधार दूर होवो, सारे जग स्वधर्माच्या सूर्यप्रकाशात पाहो, आणि प्रत्येक जीवाला जे हवे ते मिळो.",
+        "hi": "पाप का अंधकार मिटे, सारा जगत स्वधर्म के सूर्य के प्रकाश में देखे, और हर प्राणी को वह मिले जो वह चाहता है।",
+        "en": "May the darkness of wrongdoing pass, may the world see by the sun of its own dharma, and may every being receive what it longs for."
+      }
+    }
+  ]
+}

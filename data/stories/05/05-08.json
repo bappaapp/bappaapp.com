@@ -1,0 +1,63 @@
+{
+  "day": "05-08",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1828,
+      "title": {
+        "mr": "जागतिक रेड क्रॉस दिन",
+        "hi": "विश्व रेड क्रॉस दिवस",
+        "en": "World Red Cross Day"
+      },
+      "text": {
+        "mr": "रेड क्रॉसचे संस्थापक आणि पहिले नोबेल शांतता पुरस्कार विजेते हेन्री ड्युनांट यांचा जन्म ८ मे १८२८ रोजी झाला. युद्धात जखमी झालेल्या प्रत्येकाला, तो कोणत्याही बाजूचा असो, मदत मिळावी हा त्यांचा विचार होता.",
+        "hi": "रेड क्रॉस के संस्थापक और पहले नोबेल शांति पुरस्कार विजेता हेनरी ड्यूनांट का जन्म 8 मई 1828 को हुआ। युद्ध में घायल हर व्यक्ति को, चाहे वह किसी भी पक्ष का हो, मदद मिले, यह उनका विचार था।",
+        "en": "Henry Dunant, founder of the Red Cross and winner of the first Nobel Peace Prize, was born on 8 May 1828. His idea: every wounded person in war should be helped, whichever side they are on."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "राजा शिबी आणि कबुतर",
+        "hi": "राजा शिबि और कबूतर",
+        "en": "King Shibi and the dove"
+      },
+      "image": "https://bappaapp.com/art/indra-vajra.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "राजा शिबीच्या दयाळूपणाची परीक्षा घ्यायला इंद्र बहिरी ससाणा झाला आणि अग्नी कबुतर. घाबरलेले कबुतर शिबीच्या मांडीवर येऊन लपले. ससाणा म्हणाला, 'ते माझे अन्न आहे.' शिबी म्हणाला, 'शरणागताला देणार नाही; त्याच्या वजनाइतके माझे मांस घे.' त्याने तराजूत स्वतःचे मांस ठेवले, पण कबुतर जड होत गेले. शेवटी शिबी स्वतःच तराजूत बसला. देव प्रकट झाले आणि त्याला पूर्ववत केले. दुसऱ्याच्या रक्षणासाठी स्वतःला अर्पण करणे हीच सर्वोच्च दया.",
+        "hi": "राजा शिबि की दयालुता की परीक्षा लेने इंद्र बाज़ बने और अग्नि कबूतर। डरा हुआ कबूतर शिबि की गोद में आकर छिप गया। बाज़ बोला, 'यह मेरा भोजन है।' शिबि बोले, 'शरणागत को नहीं दूँगा; उसके वज़न जितना मेरा मांस ले लो।' उन्होंने तराज़ू में अपना मांस रखा, पर कबूतर भारी होता गया। अंत में शिबि स्वयं तराज़ू में बैठ गए। देवता प्रकट हुए और उन्हें पहले जैसा कर दिया। दूसरे की रक्षा के लिए स्वयं को अर्पित करना ही सर्वोच्च दया है।",
+        "en": "To test King Shibi's compassion, Indra became a hawk and Agni a dove. The frightened dove hid in Shibi's lap. 'That is my food,' said the hawk. Shibi replied, 'I will not give up one who seeks refuge; take my flesh instead, equal to its weight.' He put his own flesh on the scales, but the dove kept growing heavier. At last Shibi sat in the scale himself. The gods appeared and made him whole again. Giving yourself to protect another is the highest compassion."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "दयेला शत्रू-मित्र नसतो.",
+        "hi": "दया में शत्रु-मित्र नहीं होता।",
+        "en": "Compassion knows no friend or foe."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "प्रथमोपचाराची एक गोष्ट आज शिका.",
+        "hi": "आज प्राथमिक उपचार की एक बात सीखिए।",
+        "en": "Learn one first-aid skill today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "किंबहुना सर्वसुखीं । पूर्ण होऊनि तिहीं लोकीं ॥\nभजिजो आदिपुरुषीं । अखंडित ॥"
+      },
+      "meaning": {
+        "mr": "फार काय सांगावे, तिन्ही लोक सर्व सुखांनी परिपूर्ण होऊन आदिपुरुषाची अखंड भक्ती करोत.",
+        "hi": "अधिक क्या कहें, तीनों लोक सब सुखों से भरपूर होकर आदिपुरुष की अखंड भक्ति करें।",
+        "en": "In short, may the three worlds be filled with every happiness and worship the Primal Being without end."
+      }
+    }
+  ]
+}

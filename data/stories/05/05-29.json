@@ -1,0 +1,63 @@
+{
+  "day": "05-29",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1953,
+      "title": {
+        "mr": "एव्हरेस्टवर पहिले पाऊल",
+        "hi": "एवरेस्ट पर पहला क़दम",
+        "en": "Everest is climbed"
+      },
+      "text": {
+        "mr": "२९ मे १९५३ रोजी तेनझिंग नोर्गे आणि एडमंड हिलरी यांनी जगातील सर्वोच्च शिखर, माउंट एव्हरेस्ट, पहिल्यांदा सर केले.",
+        "hi": "29 मई 1953 को तेनज़िंग नोर्गे और एडमंड हिलेरी ने दुनिया की सबसे ऊँची चोटी, माउंट एवरेस्ट, पहली बार फ़तह की।",
+        "en": "On 29 May 1953 Tenzing Norgay and Edmund Hillary became the first to reach the summit of Mount Everest, the highest point on earth."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "हिमालयकन्या पार्वती",
+        "hi": "हिमालय की पुत्री पार्वती",
+        "en": "Parvati, daughter of the mountains"
+      },
+      "image": "https://bappaapp.com/art/parvati-lotus.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "पर्वतराज हिमालय आणि मेना यांच्या घरी पार्वतीचा जन्म झाला. लहानपणापासून ती डोंगरांत फिरायची, झऱ्यांशी खेळायची आणि ध्यानस्थ शिवाची पूजा करायची. डोंगरासारखी अढळ निष्ठा तिच्या स्वभावात होती. म्हणूनच तिला 'शैलपुत्री', 'गिरिजा' अशी नावे आहेत. पर्वत शिकवतात: वादळे येतील, पण पाय घट्ट रोवून उभे राहा.",
+        "hi": "पर्वतराज हिमालय और मेना के घर पार्वती का जन्म हुआ। बचपन से वे पहाड़ों में घूमतीं, झरनों से खेलतीं और ध्यानमग्न शिव की पूजा करतीं। पहाड़ जैसी अटल निष्ठा उनके स्वभाव में थी। इसीलिए उन्हें 'शैलपुत्री', 'गिरिजा' जैसे नाम मिले। पर्वत सिखाते हैं: तूफ़ान आएँगे, पर पैर जमाकर खड़े रहो।",
+        "en": "Parvati was born to Himavan, king of the mountains, and his wife Mena. From childhood she roamed the hills, played by the streams and worshipped Shiva lost in meditation. A mountain's steadfastness was in her nature, which is why she is called Shailaputri and Girija, daughter of the mountain. Mountains teach us: storms will come, but stand with your feet firmly planted."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शिखर गाठायला एकट्याचे बळ नव्हे, सोबत्याचा विश्वास लागतो.",
+        "hi": "शिखर तक पहुँचने के लिए अकेले का बल नहीं, साथी का भरोसा चाहिए।",
+        "en": "Reaching a summit takes a partner's trust, not just one person's strength."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखादे अवघड काम मित्राच्या मदतीने पूर्ण करा.",
+        "hi": "आज कोई कठिन काम किसी मित्र की मदद से पूरा कीजिए।",
+        "en": "Finish a hard task today with a friend's help."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आनंदाचे डोहीं आनंद तरंग ।\nआनंदचि अंग आनंदाचें ॥"
+      },
+      "meaning": {
+        "mr": "आनंदाच्या डोहात आनंदाच्याच लहरी उठतात; भक्तीत रंगलेल्याचे सारे अंगच आनंदमय होते.",
+        "hi": "आनंद के सरोवर में आनंद की ही लहरें उठती हैं; भक्ति में रंगे व्यक्ति का पूरा अस्तित्व आनंदमय हो जाता है।",
+        "en": "In a pool of joy rise only waves of joy; the one steeped in devotion becomes joy through and through."
+      }
+    }
+  ]
+}

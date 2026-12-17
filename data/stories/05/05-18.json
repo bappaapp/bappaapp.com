@@ -1,0 +1,63 @@
+{
+  "day": "05-18",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1974,
+      "title": {
+        "mr": "पहिली अणुचाचणी: 'स्मायलिंग बुद्ध'",
+        "hi": "पहला परमाणु परीक्षण: 'स्माइलिंग बुद्धा'",
+        "en": "India's first nuclear test"
+      },
+      "text": {
+        "mr": "१८ मे १९७४ रोजी राजस्थानमधील पोखरण येथे भारताने पहिली अणुचाचणी केली. 'स्मायलिंग बुद्ध' या सांकेतिक नावाने ती ओळखली जाते. आज आंतरराष्ट्रीय संग्रहालय दिनही आहे.",
+        "hi": "18 मई 1974 को राजस्थान के पोखरण में भारत ने पहला परमाणु परीक्षण किया। 'स्माइलिंग बुद्धा' कूट नाम से इसे जाना जाता है। आज अंतरराष्ट्रीय संग्रहालय दिवस भी है।",
+        "en": "On 18 May 1974 India carried out its first nuclear test at Pokhran, Rajasthan, code-named 'Smiling Buddha'. Today is also International Museum Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "ब्रह्मास्त्राचा संयम",
+        "hi": "ब्रह्मास्त्र का संयम",
+        "en": "Restraint with the Brahmastra"
+      },
+      "image": "https://bappaapp.com/art/arjuna-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "युद्ध संपल्यावर संतप्त अश्वत्थाम्याने ब्रह्मास्त्र सोडले. जगाचा नाश टाळण्यासाठी अर्जुनानेही ब्रह्मास्त्र सोडले, म्हणजे दोन्ही अस्त्रे आकाशात थांबली. व्यास आणि नारदांनी दोघांना अस्त्रे परत घ्यायला सांगितले. अर्जुनाने संयमाने आपले अस्त्र परत घेतले, पण अश्वत्थाम्याला ते जमले नाही, कारण ते परत घेण्याचे ज्ञान त्याने कधी शिकलेच नव्हते. शक्ती वापरण्याइतकेच तिला आवरता येणे महत्त्वाचे.",
+        "hi": "युद्ध के बाद क्रोधित अश्वत्थामा ने ब्रह्मास्त्र छोड़ा। संसार का विनाश रोकने के लिए अर्जुन ने भी ब्रह्मास्त्र छोड़ा, यानी दोनों अस्त्र आकाश में थम गए। व्यास और नारद ने दोनों से अस्त्र वापस लेने को कहा। अर्जुन ने संयम से अपना अस्त्र लौटा लिया, पर अश्वत्थामा न कर सके, क्योंकि उसे लौटाने का ज्ञान उन्होंने कभी सीखा ही नहीं था। शक्ति चलाने जितना ही उसे रोक पाना ज़रूरी है।",
+        "en": "After the war, an enraged Ashwatthama unleashed the Brahmastra. To stop the world being destroyed, Arjuna released his own, and the two weapons hung in the sky. Vyasa and Narada asked both to withdraw them. Arjuna calmly recalled his, but Ashwatthama could not; he had never learned how. Knowing how to hold back power matters as much as knowing how to use it."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शक्तीसोबत जबाबदारीही येते.",
+        "hi": "शक्ति के साथ ज़िम्मेदारी भी आती है।",
+        "en": "With power comes responsibility."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "जवळच्या संग्रहालयाला भेट देण्याचा बेत करा.",
+        "hi": "पास के किसी संग्रहालय को देखने की योजना बनाइए।",
+        "en": "Plan a visit to a museum near you."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "अवघाचि संसार सुखाचा करीन ।\nआनंदें भरीन तिन्ही लोक ॥"
+      },
+      "meaning": {
+        "mr": "मी सगळा संसार सुखाचा करीन आणि तिन्ही लोक आनंदाने भरून टाकीन.",
+        "hi": "मैं सारे संसार को सुखमय कर दूँगा और तीनों लोकों को आनंद से भर दूँगा।",
+        "en": "I will make all of life a joy, and fill the three worlds with bliss."
+      }
+    }
+  ]
+}

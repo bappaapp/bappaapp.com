@@ -1,0 +1,62 @@
+{
+  "day": "05-26",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1945,
+      "title": {
+        "mr": "विलासराव देशमुख जयंती",
+        "hi": "विलासराव देशमुख जयंती",
+        "en": "Vilasrao Deshmukh's birth anniversary"
+      },
+      "text": {
+        "mr": "महाराष्ट्राचे माजी मुख्यमंत्री विलासराव देशमुख यांचा जन्म २६ मे १९४५ रोजी लातूर जिल्ह्यातील बाभळगाव येथे झाला. सरपंचपदापासून मुख्यमंत्रिपदापर्यंतचा त्यांचा प्रवास प्रेरणादायी आहे.",
+        "hi": "महाराष्ट्र के पूर्व मुख्यमंत्री विलासराव देशमुख का जन्म 26 मई 1945 को लातूर ज़िले के बाभलगाँव में हुआ। सरपंच से मुख्यमंत्री तक की उनकी यात्रा प्रेरणादायी है।",
+        "en": "Vilasrao Deshmukh, former Chief Minister of Maharashtra, was born at Babhalgaon in Latur district on 26 May 1945. His journey from village head to Chief Minister is an inspiring one."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "एकनाथांनी गाढवाला पाजले गंगाजल",
+        "hi": "एकनाथ ने गधे को पिलाया गंगाजल",
+        "en": "Eknath and the thirsty donkey"
+      },
+      "image": "https://bappaapp.com/art/ganga-water-pot.webp",
+      "text": {
+        "mr": "संत एकनाथ काशीहून गंगाजलाची कावड घेऊन रामेश्वरला अभिषेकासाठी निघाले होते. वाटेत रखरखीत वाळवंटात एक गाढव तहानेने तडफडताना दिसले. सोबतचे म्हणाले, 'हे पवित्र जल देवासाठी आहे!' एकनाथांनी क्षणाचाही विचार न करता ते पाणी गाढवाला पाजले आणि म्हणाले, 'सर्व जीवांत तोच रामेश्वर आहे; माझा अभिषेक इथेच पूर्ण झाला.' तहानलेल्याला पाणी देणे हीच खरी पूजा.",
+        "hi": "संत एकनाथ काशी से गंगाजल की कावड़ लेकर रामेश्वरम अभिषेक के लिए जा रहे थे। राह में सूखे रेगिस्तान में एक गधा प्यास से तड़पता दिखा। साथी बोले, 'यह पवित्र जल भगवान के लिए है!' एकनाथ ने पल भर भी सोचे बिना वह पानी गधे को पिला दिया और बोले, 'सब जीवों में वही रामेश्वर है; मेरा अभिषेक यहीं पूरा हुआ।' प्यासे को पानी देना ही सच्ची पूजा है।",
+        "en": "Sant Eknath was carrying Ganga water from Kashi to Rameshwaram to bathe the deity. On the way, in a parched wasteland, he saw a donkey dying of thirst. His companions protested, 'That holy water is for God!' Without a moment's hesitation Eknath gave it to the donkey and said, 'The same Lord of Rameshwaram lives in every creature; my offering is complete right here.' Giving water to the thirsty is true worship."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "लहान गावातूनही मोठी स्वप्ने पूर्ण होतात.",
+        "hi": "छोटे गाँव से भी बड़े सपने पूरे होते हैं।",
+        "en": "Big dreams come true even from small villages."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "उन्हाळ्यात घराबाहेर पक्षी-प्राण्यांसाठी पाण्याचे भांडे ठेवा.",
+        "hi": "गर्मी में घर के बाहर पक्षियों-जानवरों के लिए पानी का बर्तन रखिए।",
+        "en": "Keep a bowl of water outside for birds and animals this summer."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "नाहीं निर्मळ जीवन । काय करील साबण ॥\nतैसी चित्तशुद्धी नाहीं । तेथें बोध करील काई ॥"
+      },
+      "meaning": {
+        "mr": "मनच निर्मळ नसेल तर साबण काय करणार? तसेच चित्त शुद्ध नसेल तर उपदेशाचा काही उपयोग होत नाही.",
+        "hi": "जब मन ही निर्मल न हो तो साबुन क्या करेगा? वैसे ही चित्त शुद्ध न हो तो उपदेश का कोई असर नहीं होता।",
+        "en": "If the heart itself is not clean, what can soap do? In the same way, where the mind is not pure, no teaching can take root."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "05-23",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1984,
+      "title": {
+        "mr": "बचेंद्री पाल एव्हरेस्टवर",
+        "hi": "बचेंद्री पाल एवरेस्ट पर",
+        "en": "Bachendri Pal on Everest"
+      },
+      "text": {
+        "mr": "२३ मे १९८४ रोजी बचेंद्री पाल माउंट एव्हरेस्ट सर करणाऱ्या पहिल्या भारतीय महिला ठरल्या. हिमस्खलनात जखमी होऊनही त्यांनी चढाई सोडली नाही.",
+        "hi": "23 मई 1984 को बचेंद्री पाल माउंट एवरेस्ट फ़तह करने वाली पहली भारतीय महिला बनीं। हिमस्खलन में घायल होने पर भी उन्होंने चढ़ाई नहीं छोड़ी।",
+        "en": "On 23 May 1984 Bachendri Pal became the first Indian woman to climb Mount Everest. Injured in an avalanche on the way, she still did not give up the climb."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कार्तिकेय पळणी डोंगरावर",
+        "hi": "कार्तिकेय पलनी पहाड़ी पर",
+        "en": "Kartikeya on Palani hill"
+      },
+      "image": "https://bappaapp.com/art/kartikeya-vel-spear.webp",
+      "text": {
+        "mr": "ज्ञानफळाच्या स्पर्धेत गणपतीने आई-वडिलांना प्रदक्षिणा घालून फळ जिंकले, तेव्हा पृथ्वीप्रदक्षिणा करून परतलेला कार्तिकेय रुसला. तो सर्व सोडून दक्षिणेत एका डोंगरावर जाऊन बसला. शिव-पार्वती त्याला समजवायला आले आणि म्हणाले, 'पळम् नी!', म्हणजे 'तूच फळ आहेस!' म्हणून त्या डोंगराचे नाव पळणी. हरल्याने आपले मोल कमी होत नाही; आपणच आई-वडिलांसाठी सर्वात मौल्यवान असतो.",
+        "hi": "ज्ञानफल की होड़ में गणेश ने माता-पिता की परिक्रमा कर फल जीत लिया, तब पृथ्वी परिक्रमा कर लौटे कार्तिकेय रूठ गए। वे सब छोड़कर दक्षिण में एक पहाड़ी पर जा बैठे। शिव-पार्वती उन्हें मनाने आए और बोले, 'पळम् नी!', यानी 'तुम ही फल हो!' इसीलिए उस पहाड़ी का नाम पलनी है। हारने से हमारा मूल्य कम नहीं होता; हम ही माता-पिता के लिए सबसे अनमोल हैं।",
+        "en": "When Ganesha won the fruit of wisdom by circling his parents, Kartikeya, back from racing round the whole world, was hurt. He left everything and went to sit on a hill in the south. Shiva and Parvati came to console him, saying 'Pazham nee!', 'You yourself are the fruit!' That is how the hill got its name, Palani. Losing doesn't lessen your worth; to your parents, you are the treasure."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शिखर गाठणारे थांबत नाहीत; ते फक्त श्वास घेतात आणि पुढे चालतात.",
+        "hi": "शिखर तक पहुँचने वाले रुकते नहीं; बस साँस लेते हैं और आगे बढ़ते हैं।",
+        "en": "Those who reach the summit don't stop; they catch their breath and keep climbing."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जिना चढा; लिफ्ट टाळा.",
+        "hi": "आज सीढ़ियाँ चढ़िए; लिफ़्ट छोड़िए।",
+        "en": "Take the stairs today; skip the lift."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "रूप पाहतां लोचनीं ।\nसुख जालें वो साजणी ॥"
+      },
+      "meaning": {
+        "mr": "सखे, विठ्ठलाचे रूप डोळ्यांनी पाहिले आणि मन सुखाने भरून गेले.",
+        "hi": "सखी, विट्ठल का रूप आँखों से देखा और मन सुख से भर गया।",
+        "en": "Friend, when my eyes beheld his form, my heart filled with joy."
+      }
+    }
+  ]
+}

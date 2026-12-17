@@ -1,0 +1,63 @@
+{
+  "day": "05-01",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1960,
+      "title": {
+        "mr": "महाराष्ट्र दिन आणि कामगार दिन",
+        "hi": "महाराष्ट्र दिवस और मज़दूर दिवस",
+        "en": "Maharashtra Day and Labour Day"
+      },
+      "text": {
+        "mr": "संयुक्त महाराष्ट्र चळवळीनंतर १ मे १९६० रोजी मराठी भाषिकांचे महाराष्ट्र राज्य अस्तित्वात आले. या लढ्यात १०६ हुतात्म्यांनी बलिदान दिले. आज जगभर कामगार दिनही साजरा होतो.",
+        "hi": "संयुक्त महाराष्ट्र आंदोलन के बाद 1 मई 1960 को मराठी भाषियों का महाराष्ट्र राज्य बना। इस संघर्ष में 106 लोगों ने बलिदान दिया। आज दुनिया भर में मज़दूर दिवस भी मनाया जाता है।",
+        "en": "After the Samyukta Maharashtra movement, the state of Maharashtra was formed for Marathi speakers on 1 May 1960. 106 people gave their lives in that struggle. Today is also Labour Day around the world."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रुक्मिणी वेगळी का उभी?",
+        "hi": "रुक्मिणी अलग क्यों खड़ी हैं?",
+        "en": "Why Rukmini stands apart"
+      },
+      "image": "https://bappaapp.com/art/vitthal-with-rukmini.webp",
+      "scene": "https://bappaapp.com/art/scene-pandharpur.webp",
+      "text": {
+        "mr": "पंढरपुरात विठ्ठल आणि रुक्मिणीची मंदिरे वेगवेगळी आहेत. लोककथा सांगते, एकदा रुक्मिणी रुसून द्वारकेहून दिंडीरवनात येऊन बसली. तिला शोधत विठ्ठल पंढरपुरात आले, आणि तिथेच पुंडलिकाच्या भक्तीमुळे विटेवर उभे राहिले. रुक्मिणीही जवळच स्वतंत्र स्थानी उभी राहिली. आजही वारकरी आधी विठ्ठलाचे आणि मग रखुमाईचे दर्शन घेतात. नात्यात रुसवे येतात, पण प्रेम दोघांनाही एकाच गावात ठेवते.",
+        "hi": "पंढरपुर में विट्ठल और रुक्मिणी के मंदिर अलग-अलग हैं। लोककथा कहती है, एक बार रुक्मिणी रूठकर द्वारका से दिंडीरवन आ बैठीं। उन्हें खोजते हुए विट्ठल पंढरपुर आए, और वहीं पुंडलीक की भक्ति के कारण ईंट पर खड़े हो गए। रुक्मिणी भी पास ही अलग स्थान पर खड़ी हो गईं। आज भी वारकरी पहले विट्ठल और फिर रखुमाई के दर्शन करते हैं। रिश्तों में रूठना होता है, पर प्रेम दोनों को एक ही नगर में रखता है।",
+        "en": "In Pandharpur, Vitthal and Rukmini have separate temples. Folklore says Rukmini once left Dwarka in a sulk and sat in the Dindirvan forest. Searching for her, Vitthal came to Pandharpur and, moved by Pundalik's devotion, stayed standing on the brick. Rukmini stood nearby in a shrine of her own. Pilgrims still visit Vitthal first and then Rakhumai. Quarrels happen in every relationship, but love keeps both in the same town."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मंगल देशा, पवित्र देशा, महाराष्ट्र देशा.",
+        "hi": "मंगल देश, पवित्र देश, महाराष्ट्र देश।",
+        "en": "Blessed land, sacred land, the land of Maharashtra."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आपल्या घरी काम करणाऱ्या प्रत्येकाचे मनापासून आभार माना.",
+        "hi": "आज अपने घर काम करने वाले हर व्यक्ति का दिल से आभार मानिए।",
+        "en": "Thank everyone who works in your home today, from the heart."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "दया तिचें नांव भूतांचें पाळण ।\nआणिक निर्दाळण कंटकांचें ॥"
+      },
+      "meaning": {
+        "mr": "सर्व जीवांचे रक्षण करणे यालाच दया म्हणतात, आणि त्यांना त्रास देणाऱ्या कंटकांना दूर करणे हाही दयेचाच भाग आहे.",
+        "hi": "सब जीवों का पालन करना ही दया है, और उन्हें सताने वाले कांटों को हटाना भी दया का ही हिस्सा है।",
+        "en": "Compassion means caring for all beings, and also removing the thorns that harm them."
+      }
+    }
+  ]
+}

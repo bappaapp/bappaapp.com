@@ -1,0 +1,62 @@
+{
+  "day": "05-20",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1498,
+      "title": {
+        "mr": "वास्को द गामा कालिकतला",
+        "hi": "वास्को डी गामा कालीकट पहुँचे",
+        "en": "Vasco da Gama reaches Calicut"
+      },
+      "text": {
+        "mr": "पोर्तुगीज खलाशी वास्को द गामा २० मे १४९८ रोजी केरळमधील कालिकत येथे पोहोचला. युरोपातून भारताकडे येणारा सागरी मार्ग यामुळे खुला झाला. आज जागतिक मधमाशी दिनही आहे.",
+        "hi": "पुर्तगाली नाविक वास्को डी गामा 20 मई 1498 को केरल के कालीकट पहुँचे। इससे यूरोप से भारत आने वाला समुद्री मार्ग खुला। आज विश्व मधुमक्खी दिवस भी है।",
+        "en": "The Portuguese navigator Vasco da Gama reached Calicut in Kerala on 20 May 1498, opening the sea route from Europe to India. Today is also World Bee Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "भ्रामरी देवी",
+        "hi": "भ्रामरी देवी",
+        "en": "Bhramari, the goddess of bees"
+      },
+      "image": "https://bappaapp.com/art/durga-ten-arms.webp",
+      "text": {
+        "mr": "अरुण नावाच्या असुराला वर होता की कोणत्याही दोन किंवा चार पायांच्या प्राण्याकडून तो मरणार नाही. देवांनी देवीची प्रार्थना केली. देवीने भ्रामरी रूप घेतले आणि तिच्यातून असंख्य मधमाशा, भुंगे बाहेर पडले, सहा पायांचे! त्यांनी असुराला वेढले आणि त्याचा अंत केला. निसर्गातील सर्वात लहान जीवही एकत्र आले तर अजिंक्य ठरतात.",
+        "hi": "अरुण नाम के असुर को वर था कि दो या चार पैरों वाला कोई प्राणी उसे नहीं मार सकेगा। देवताओं ने देवी की प्रार्थना की। देवी ने भ्रामरी रूप लिया और उनसे असंख्य मधुमक्खियाँ, भौंरे निकले, छह पैरों वाले! उन्होंने असुर को घेर लिया और उसका अंत किया। प्रकृति के सबसे छोटे जीव भी एक हो जाएँ तो अजेय होते हैं।",
+        "en": "The demon Aruna had a boon that no creature with two or four legs could kill him. The gods prayed to the Goddess. She took the form of Bhramari, and from her poured countless bees and bumblebees, six-legged! They swarmed the demon and ended him. Even nature's smallest creatures become invincible when they act together."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मधमाशीसारखे जगा: कष्ट करा, गोडवा द्या, आणि कोणाची फुले उद्ध्वस्त करू नका.",
+        "hi": "मधुमक्खी की तरह जियो: मेहनत करो, मिठास दो, और किसी के फूल नष्ट मत करो।",
+        "en": "Live like a bee: work hard, give sweetness, and harm no one's flowers."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज अंगणात किंवा कुंडीत फुलझाड लावा; मधमाशांना घर मिळेल.",
+        "hi": "आज आँगन या गमले में फूल का पौधा लगाइए; मधुमक्खियों को घर मिलेगा।",
+        "en": "Plant a flowering plant today; the bees will thank you."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना सज्जना भक्तिपंथेंचि जावें ।\nतरी श्रीहरी पाविजे तो स्वभावें ॥\nजनीं निंद्य तें सर्व सोडूनि द्यावें ।\nजनीं वंद्य तें सर्व भावें करावें ॥"
+      },
+      "meaning": {
+        "mr": "हे सज्जन मना, भक्तीच्या मार्गाने चाल, म्हणजे श्रीहरी सहज भेटतो. लोकांत जे निंद्य ते सोडून दे आणि जे वंदनीय ते मनापासून कर.",
+        "hi": "हे सज्जन मन, भक्ति के मार्ग पर चलो, तब श्रीहरि सहज मिलते हैं। जो निंदनीय है उसे छोड़ दो, और जो वंदनीय है उसे मन से करो।",
+        "en": "O good mind, walk the path of devotion and Shri Hari is reached naturally. Give up all that people rightly condemn, and wholeheartedly do what deserves respect."
+      }
+    }
+  ]
+}

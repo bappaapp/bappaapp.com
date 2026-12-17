@@ -1,0 +1,63 @@
+{
+  "day": "05-24",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1844,
+      "title": {
+        "mr": "पहिला तारसंदेश",
+        "hi": "पहला टेलीग्राफ़ संदेश",
+        "en": "The first telegraph message"
+      },
+      "text": {
+        "mr": "सॅम्युएल मोर्स यांनी २४ मे १८४४ रोजी वॉशिंग्टनहून बाल्टिमोरला पहिला तारसंदेश पाठवला: 'What hath God wrought' (देवाने काय घडवले!). लांब अंतरावर क्षणात संदेश जाऊ लागले.",
+        "hi": "सैमुअल मोर्स ने 24 मई 1844 को वॉशिंगटन से बाल्टीमोर पहला टेलीग्राफ़ संदेश भेजा: 'What hath God wrought' (ईश्वर ने क्या रचा!)। लंबी दूरी पर पल भर में संदेश जाने लगे।",
+        "en": "On 24 May 1844 Samuel Morse sent the first telegraph message from Washington to Baltimore: 'What hath God wrought'. Messages could now cross great distances in an instant."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रुक्मिणीचे पत्र",
+        "hi": "रुक्मिणी का पत्र",
+        "en": "Rukmini's letter"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "विदर्भाची राजकन्या रुक्मिणी मनोमन कृष्णावर प्रेम करायची, पण तिचा भाऊ रुक्मी तिचा विवाह शिशुपालाशी लावणार होता. तिने एका विश्वासू ब्राह्मणाकरवी कृष्णाला पत्र पाठवले: 'मी तुमचीच आहे; देवीच्या मंदिरात पूजेला येईन, तिथून मला घेऊन जा.' कृष्णाने ते पत्र वाचले आणि तत्काळ रथ घेऊन निघाला. धैर्याने लिहिलेले चार शब्द आयुष्याची दिशा बदलू शकतात.",
+        "hi": "विदर्भ की राजकुमारी रुक्मिणी मन ही मन कृष्ण से प्रेम करती थीं, पर उनका भाई रुक्मी उनका विवाह शिशुपाल से करने वाला था। उन्होंने एक विश्वासपात्र ब्राह्मण के हाथ कृष्ण को पत्र भेजा: 'मैं आपकी ही हूँ; देवी मंदिर में पूजा को आऊँगी, वहाँ से मुझे ले जाइए।' कृष्ण ने पत्र पढ़ा और तुरंत रथ लेकर चल पड़े। साहस से लिखे चार शब्द जीवन की दिशा बदल सकते हैं।",
+        "en": "Princess Rukmini of Vidarbha loved Krishna in her heart, but her brother Rukmi meant to marry her to Shishupala. Through a trusted brahmin she sent Krishna a letter: 'I am yours alone; I will come to worship at the goddess's temple. Take me from there.' Krishna read it and set out at once in his chariot. A few words written with courage can change the course of a life."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "योग्य शब्द योग्य वेळी पोहोचले की इतिहास घडतो.",
+        "hi": "सही शब्द सही समय पर पहुँचें तो इतिहास बनता है।",
+        "en": "The right words, arriving at the right time, make history."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्याला हाताने लिहिलेले पत्र किंवा चिठ्ठी द्या.",
+        "hi": "आज किसी को हाथ से लिखा पत्र या चिट्ठी दीजिए।",
+        "en": "Give someone a handwritten note today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "प्रभातें मनीं राम चिंतीत जावा ।\nपुढें वैखरी राम आधीं वदावा ॥"
+      },
+      "meaning": {
+        "mr": "सकाळी उठताच मनात रामाचे चिंतन करावे आणि बोलायला सुरुवात करताना आधी रामनाम घ्यावे.",
+        "hi": "सुबह उठते ही मन में राम का स्मरण करें और बोलना शुरू करने से पहले राम का नाम लें।",
+        "en": "At dawn, let the mind dwell on Rama; before speaking a word, say Rama's name first."
+      }
+    }
+  ]
+}

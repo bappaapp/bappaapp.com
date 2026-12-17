@@ -1,0 +1,63 @@
+{
+  "day": "05-25",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1886,
+      "title": {
+        "mr": "रासबिहारी बोस जयंती",
+        "hi": "रासबिहारी बोस जयंती",
+        "en": "Rash Behari Bose's birth anniversary"
+      },
+      "text": {
+        "mr": "क्रांतिकारक रासबिहारी बोस यांचा जन्म २५ मे १८८६ रोजी बंगालमध्ये झाला. जपानमध्ये राहून त्यांनी इंडियन इंडिपेंडन्स लीग स्थापन केली आणि आझाद हिंद सेनेच्या उभारणीत मोलाची भूमिका बजावली.",
+        "hi": "क्रांतिकारी रासबिहारी बोस का जन्म 25 मई 1886 को बंगाल में हुआ। जापान में रहकर उन्होंने इंडियन इंडिपेंडेंस लीग बनाई और आज़ाद हिंद फ़ौज के निर्माण में अहम भूमिका निभाई।",
+        "en": "Revolutionary Rash Behari Bose was born in Bengal on 25 May 1886. Living in Japan, he founded the Indian Independence League and played a key part in building the Azad Hind Fauj."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "हनुमानाची पहिली भेट",
+        "hi": "हनुमान की पहली भेंट",
+        "en": "Hanuman meets Rama"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "ऋष्यमूक पर्वताजवळ दोन धनुर्धारी तरुण येताना पाहून सुग्रीव घाबरला; वालीने पाठवले असतील तर? त्याने हनुमानाला पाठवले. हनुमानाने ब्राह्मणाचा वेश घेतला आणि अतिशय नम्र, शुद्ध भाषेत रामाशी संवाद साधला. राम लक्ष्मणाला म्हणाले, 'ज्याने वेद जाणले असतील तोच असा बोलू शकतो.' पहिल्याच भेटीत हनुमानाने रामाचे मन जिंकले. पहिली छाप बोलण्यातून पडते.",
+        "hi": "ऋष्यमूक पर्वत के पास दो धनुर्धारी युवकों को आते देख सुग्रीव डर गए; कहीं बाली ने तो नहीं भेजा? उन्होंने हनुमान को भेजा। हनुमान ने ब्राह्मण का वेश धरा और अत्यंत विनम्र, शुद्ध भाषा में राम से बात की। राम ने लक्ष्मण से कहा, 'जिसने वेद जाने हों, वही ऐसा बोल सकता है।' पहली ही भेंट में हनुमान ने राम का मन जीत लिया। पहली छाप बोली से पड़ती है।",
+        "en": "Seeing two young archers approaching Rishyamuka hill, Sugriva feared Vali had sent them, and he sent Hanuman to find out. Disguised as a brahmin, Hanuman spoke to Rama with great courtesy and flawless speech. Rama said to Lakshmana, 'Only one who knows the Vedas could speak like this.' At their very first meeting, Hanuman won Rama's heart. First impressions are made by how we speak."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "देशाबाहेर राहूनही देशासाठी लढता येते.",
+        "hi": "देश से बाहर रहकर भी देश के लिए लड़ा जा सकता है।",
+        "en": "You can fight for your country even from far away."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज प्रत्येक संवादात नम्र आणि स्पष्ट बोला.",
+        "hi": "आज हर बातचीत में विनम्र और स्पष्ट बोलिए।",
+        "en": "Be polite and clear in every conversation today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्ही जातो आपुल्या गावा ।\nआमुचा राम राम घ्यावा ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही आता आपल्या गावाला जात आहोत; आमचा राम राम — निरोपाचा नमस्कार — स्वीकारावा.",
+        "hi": "हम अब अपने गाँव जा रहे हैं; हमारा राम-राम — विदाई का नमस्कार — स्वीकार करें।",
+        "en": "We are going now to our own village; please accept our Ram Ram, our farewell."
+      }
+    }
+  ]
+}

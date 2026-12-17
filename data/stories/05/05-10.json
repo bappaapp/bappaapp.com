@@ -1,0 +1,62 @@
+{
+  "day": "05-10",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1857,
+      "title": {
+        "mr": "१८५७ च्या उठावाला प्रारंभ",
+        "hi": "1857 की क्रांति का आरंभ",
+        "en": "The 1857 uprising begins"
+      },
+      "text": {
+        "mr": "१० मे १८५७ रोजी मेरठमधील भारतीय सैनिकांनी इंग्रजांविरुद्ध बंड पुकारले आणि दिल्लीकडे कूच केले. हा उठाव भारताचा पहिला स्वातंत्र्यसंग्राम म्हणून ओळखला जातो.",
+        "hi": "10 मई 1857 को मेरठ के भारतीय सैनिकों ने अंग्रेज़ों के विरुद्ध विद्रोह किया और दिल्ली की ओर कूच किया। यह विद्रोह भारत का पहला स्वतंत्रता संग्राम कहलाता है।",
+        "en": "On 10 May 1857 Indian soldiers at Meerut rose against the British and marched on Delhi. The uprising is remembered as India's First War of Independence."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "भीम आणि बकासुर",
+        "hi": "भीम और बकासुर",
+        "en": "Bhima and Bakasura"
+      },
+      "image": "https://bappaapp.com/art/bhima-gada.webp",
+      "text": {
+        "mr": "लाक्षागृहातून वाचलेले पांडव एकचक्रा नगरीत एका ब्राह्मणाच्या घरी वेषांतर करून राहत होते. त्या गावाला बकासुर नावाचा राक्षस रोज एक माणूस आणि गाडाभर अन्न मागायचा. त्या दिवशी आश्रयदात्या कुटुंबाची पाळी होती, आणि घरात आकांत होता. कुंती म्हणाली, 'माझा भीम जाईल.' भीमाने आधी सगळे अन्न खाल्ले आणि मग बकासुराला हरवले. ज्याने आश्रय दिला, त्याच्या संकटात धावून जाणे हे कर्तव्य.",
+        "hi": "लाक्षागृह से बचे पांडव एकचक्रा नगरी में एक ब्राह्मण के घर वेश बदलकर रहते थे। उस गाँव से बकासुर नाम का राक्षस रोज़ एक मनुष्य और गाड़ी भर अन्न माँगता था। उस दिन आश्रय देने वाले परिवार की बारी थी, और घर में विलाप था। कुंती बोलीं, 'मेरा भीम जाएगा।' भीम ने पहले सारा अन्न खाया और फिर बकासुर को हराया। जिसने आश्रय दिया, उसके संकट में दौड़कर जाना कर्तव्य है।",
+        "en": "After escaping the house of lac, the Pandavas lived in disguise in a brahmin's home at Ekachakra. A demon, Bakasura, demanded from the village a cartload of food and a person every day. That day it was their host's turn, and the household wept. Kunti said, 'My Bhima will go.' Bhima first ate all the food, then defeated Bakasura. When someone has sheltered you, running to help them in trouble is your duty."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वातंत्र्याची ठिणगी कधीच विझत नाही.",
+        "hi": "आज़ादी की चिंगारी कभी नहीं बुझती।",
+        "en": "The spark of freedom never goes out."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "ज्यांनी आपल्याला कठीण काळात आधार दिला, त्यांची आज विचारपूस करा.",
+        "hi": "जिन्होंने कठिन समय में सहारा दिया, आज उनका हालचाल पूछिए।",
+        "en": "Check in today on someone who supported you in hard times."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "जें जें आपणासि ठावें । तें तें इतरांसि शिकवावें ॥\nशहाणे करूनि सोडावे । सकळ जन ॥"
+      },
+      "meaning": {
+        "mr": "आपल्याला जे जे माहीत आहे ते ते इतरांना शिकवावे आणि सर्व लोकांना शहाणे करून सोडावे.",
+        "hi": "जो-जो तुम्हें आता है, वह-वह दूसरों को सिखाओ और सब लोगों को समझदार बनाओ।",
+        "en": "Whatever you know, teach it to others, and leave everyone wiser."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "05-11",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1998,
+      "title": {
+        "mr": "राष्ट्रीय तंत्रज्ञान दिन",
+        "hi": "राष्ट्रीय प्रौद्योगिकी दिवस",
+        "en": "National Technology Day"
+      },
+      "text": {
+        "mr": "११ मे १९९८ रोजी पोखरण येथे यशस्वी अणुचाचण्या झाल्या. त्याच दिवशी 'हंसा-३' विमानाने उड्डाण केले आणि 'त्रिशूल' क्षेपणास्त्राची चाचणी झाली. म्हणून हा दिवस राष्ट्रीय तंत्रज्ञान दिन.",
+        "hi": "11 मई 1998 को पोखरण में सफल परमाणु परीक्षण हुए। उसी दिन 'हंसा-3' विमान ने उड़ान भरी और 'त्रिशूल' मिसाइल का परीक्षण हुआ। इसलिए यह दिन राष्ट्रीय प्रौद्योगिकी दिवस है।",
+        "en": "On 11 May 1998 India carried out successful nuclear tests at Pokhran. The same day the Hansa-3 aircraft flew and the Trishul missile was tested. The day is National Technology Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सुदर्शन चक्राचा जन्म",
+        "hi": "सुदर्शन चक्र का जन्म",
+        "en": "How the Sudarshan discus was made"
+      },
+      "image": "https://bappaapp.com/art/vishnu-four-arms.webp",
+      "scene": "https://bappaapp.com/art/scene-vaikuntha.webp",
+      "text": {
+        "mr": "सूर्याचे तेज कमी करण्यासाठी विश्वकर्म्याने सूर्याला आपल्या यंत्रावर घासले, तेव्हा तेजस्वी कण खाली पडले. त्या कणांपासून त्याने अद्भुत शस्त्रे घडवली: शिवाचा त्रिशूल, कार्तिकेयाची शक्ती, आणि विष्णूचे सुदर्शन चक्र. सुदर्शन कधीही निष्पापावर चालत नाही आणि काम पूर्ण करून परत विष्णूंच्या बोटावर येते. तंत्रज्ञान तेव्हाच वरदान ठरते, जेव्हा ते धर्माच्या हाती असते.",
+        "hi": "सूर्य का तेज कम करने के लिए विश्वकर्मा ने सूर्य को अपने यंत्र पर घिसा, तब तेजस्वी कण नीचे गिरे। उन कणों से उन्होंने अद्भुत शस्त्र गढ़े: शिव का त्रिशूल, कार्तिकेय की शक्ति, और विष्णु का सुदर्शन चक्र। सुदर्शन कभी निर्दोष पर नहीं चलता और काम पूरा कर विष्णु की उँगली पर लौट आता है। प्रौद्योगिकी तभी वरदान है, जब वह धर्म के हाथ में हो।",
+        "en": "When Vishwakarma trimmed the sun's brilliance on his lathe, glowing fragments fell away. From them he forged wondrous weapons: Shiva's trident, Kartikeya's spear and Vishnu's Sudarshan discus. The discus never strikes the innocent and returns to Vishnu's finger once its work is done. Technology is a blessing only in righteous hands."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "विज्ञान आणि आत्मविश्वास मिळून राष्ट्र सामर्थ्यवान होते.",
+        "hi": "विज्ञान और आत्मविश्वास मिलकर राष्ट्र को सामर्थ्यवान बनाते हैं।",
+        "en": "Science and self-belief together make a nation strong."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील ज्येष्ठांना एखादे नवे ॲप वापरायला शिकवा.",
+        "hi": "आज घर के बुज़ुर्गों को कोई नया ऐप चलाना सिखाइए।",
+        "en": "Teach an elder at home to use a new app today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "सुंदर तें ध्यान उभें विटेवरी ।\nकर कटावरी ठेवूनियां ॥"
+      },
+      "meaning": {
+        "mr": "विटेवर उभा, कमरेवर हात ठेवलेला विठ्ठल — त्याचे ते रूप किती सुंदर आहे!",
+        "hi": "ईंट पर खड़े, कमर पर हाथ रखे विट्ठल का रूप कितना सुंदर है।",
+        "en": "How beautiful is Vitthal's form, standing on the brick with his hands on his hips."
+      }
+    }
+  ]
+}

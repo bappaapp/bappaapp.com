@@ -1,0 +1,62 @@
+{
+  "day": "05-03",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1913,
+      "title": {
+        "mr": "'राजा हरिश्चंद्र' प्रदर्शित",
+        "hi": "'राजा हरिश्चंद्र' प्रदर्शित",
+        "en": "'Raja Harishchandra' opens"
+      },
+      "text": {
+        "mr": "दादासाहेब फाळके यांचा 'राजा हरिश्चंद्र' हा भारताचा पहिला पूर्ण लांबीचा चित्रपट ३ मे १९१३ रोजी मुंबईच्या कोरोनेशन चित्रपटगृहात लोकांसाठी प्रदर्शित झाला. आज जागतिक पत्रकारिता स्वातंत्र्य दिनही आहे.",
+        "hi": "दादासाहेब फाल्के की 'राजा हरिश्चंद्र', भारत की पहली फ़ीचर फ़िल्म, 3 मई 1913 को मुंबई के कोरोनेशन सिनेमा में जनता के लिए प्रदर्शित हुई। आज विश्व प्रेस स्वतंत्रता दिवस भी है।",
+        "en": "Dadasaheb Phalke's 'Raja Harishchandra', India's first full-length feature film, opened to the public at Bombay's Coronation Cinema on 3 May 1913. Today is also World Press Freedom Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "होलिका आणि अग्नी",
+        "hi": "होलिका और अग्नि",
+        "en": "Holika and the fire"
+      },
+      "image": "https://bappaapp.com/art/agni-fire-god.webp",
+      "text": {
+        "mr": "प्रह्लादाला मारण्याचे सगळे उपाय फसले, तेव्हा हिरण्यकशिपूची बहीण होलिका पुढे आली. तिला अग्नीने न जाळणारे वस्त्र मिळाले होते. ती प्रह्लादाला मांडीवर घेऊन चितेत बसली. पण अग्नीने न्याय केला: वारा सुटला, वस्त्र उडून प्रह्लादावर पडले, आणि होलिका जळून गेली. म्हणून होळीला आपण वाईटाचे दहन करतो. वरदानही दुष्ट हेतूसाठी वापरले तर उलटते.",
+        "hi": "प्रह्लाद को मारने के सारे उपाय विफल हुए, तब हिरण्यकशिपु की बहन होलिका आगे आई। उसे अग्नि से न जलने वाला वस्त्र मिला था। वह प्रह्लाद को गोद में लेकर चिता पर बैठी। पर अग्नि ने न्याय किया: हवा चली, वस्त्र उड़कर प्रह्लाद पर जा गिरा, और होलिका जल गई। इसीलिए होली पर हम बुराई का दहन करते हैं। वरदान भी बुरे इरादे से उपयोग हो तो उल्टा पड़ता है।",
+        "en": "When every plan to kill Prahlad had failed, Hiranyakashipu's sister Holika stepped in. She had a cloak that fire could not burn. She sat on a pyre with Prahlad in her lap. But Agni did justice: a wind rose, the cloak blew onto Prahlad, and Holika burned. That is why we burn evil on Holi. Even a blessing turns back on you if used for wicked ends."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मुक्त पत्रकारिता हा लोकशाहीचा श्वास आहे.",
+        "hi": "स्वतंत्र पत्रकारिता लोकतंत्र की साँस है।",
+        "en": "A free press is the breath of democracy."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "बातमी पुढे पाठवण्याआधी ती खरी आहे का, ते तपासा.",
+        "hi": "ख़बर आगे भेजने से पहले जाँचिए कि वह सच है या नहीं।",
+        "en": "Check a piece of news is true before you forward it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "चंद्रमे जे अलांछन । मार्तंड जे तापहीन ॥\nते सर्वांही सदा सज्जन । सोयरे होतु ॥"
+      },
+      "meaning": {
+        "mr": "जे डाग नसलेल्या चंद्रासारखे आणि दाह नसलेल्या सूर्यासारखे आहेत, असे सज्जन सर्वांचे सदैव आप्त होवोत.",
+        "hi": "जो बिना दाग के चंद्रमा और बिना ताप के सूर्य जैसे हैं, ऐसे सज्जन सबके सदा आत्मीय बनें।",
+        "en": "Moons without a stain, suns without scorching heat: may such good people be kin to everyone, always."
+      }
+    }
+  ]
+}

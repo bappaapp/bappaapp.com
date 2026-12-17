@@ -1,0 +1,63 @@
+{
+  "day": "05-19",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1934,
+      "title": {
+        "mr": "रस्किन बाँड जन्मदिन",
+        "hi": "रस्किन बॉन्ड जन्मदिवस",
+        "en": "Ruskin Bond's birthday"
+      },
+      "text": {
+        "mr": "डोंगर, झाडे आणि लहान गावांच्या गोष्टी लिहिणारे लेखक रस्किन बाँड यांचा जन्म १९ मे १९३४ रोजी कसौली येथे झाला. मसुरीच्या डोंगरांत राहून त्यांनी मुलांसाठी अनेक कथा लिहिल्या.",
+        "hi": "पहाड़ों, पेड़ों और छोटे गाँवों की कहानियाँ लिखने वाले लेखक रस्किन बॉन्ड का जन्म 19 मई 1934 को कसौली में हुआ। मसूरी के पहाड़ों में रहकर उन्होंने बच्चों के लिए अनेक कहानियाँ लिखीं।",
+        "en": "Ruskin Bond, who writes of hills, trees and small towns, was born at Kasauli on 19 May 1934. Living in the hills of Mussoorie, he has written countless stories for children."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सोनेरी हरीण",
+        "hi": "सोने का हिरण",
+        "en": "The golden deer"
+      },
+      "image": "https://bappaapp.com/art/sita-lotus.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "पंचवटीत एके सकाळी सीतेने एक चमकणारे सोनेरी हरीण पाहिले आणि रामाला ते आणून द्यायला सांगितले. लक्ष्मण म्हणाला, 'असे हरीण निसर्गात नसते; हे कपट असू शकते.' पण सीतेच्या हट्टाने राम हरणामागे गेले. तो मारीच राक्षस होता, आणि याच क्षणाने सीताहरणाची कथा सुरू झाली. जे खूप चमकते ते नेहमी खरे नसते; आकर्षणापेक्षा विवेक ऐका.",
+        "hi": "पंचवटी में एक सुबह सीता ने एक चमकता सुनहरा हिरण देखा और राम से उसे लाने को कहा। लक्ष्मण बोले, 'ऐसा हिरण प्रकृति में नहीं होता; यह छल हो सकता है।' पर सीता की ज़िद पर राम हिरण के पीछे गए। वह मारीच राक्षस था, और इसी क्षण से सीता हरण की कथा शुरू हुई। जो बहुत चमकता है, वह हमेशा सच नहीं होता; आकर्षण से ज़्यादा विवेक की सुनिए।",
+        "en": "One morning at Panchavati, Sita saw a shimmering golden deer and asked Rama to catch it for her. Lakshmana said, 'No such deer exists in nature; this could be a trick.' But at Sita's insistence Rama went after it. It was the demon Maricha, and from that moment the story of Sita's abduction began. Not everything that glitters is real; listen to judgement, not attraction."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "साधे जगणे आणि झाडांवर प्रेम करणे यात खरा आनंद आहे.",
+        "hi": "सादा जीवन और पेड़ों से प्रेम, इसी में सच्चा आनंद है।",
+        "en": "True joy lies in simple living and loving trees."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज ऑनलाइन ऑफर पाहून घाईत खरेदी करू नका; एक दिवस थांबा.",
+        "hi": "आज ऑनलाइन ऑफ़र देखकर जल्दबाज़ी में ख़रीदारी मत कीजिए; एक दिन रुकिए।",
+        "en": "Don't rush to buy that online deal today; wait a day."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "नाचूं कीर्तनाचे रंगीं ।\nज्ञानदीप लावूं जगीं ॥"
+      },
+      "meaning": {
+        "mr": "कीर्तनाच्या आनंदात नाचूया आणि जगात ज्ञानाचा दिवा लावूया.",
+        "hi": "कीर्तन के रंग में नाचें और संसार में ज्ञान का दीप जलाएँ।",
+        "en": "Let us dance in the joy of kirtan and light the lamp of knowledge in the world."
+      }
+    }
+  ]
+}
