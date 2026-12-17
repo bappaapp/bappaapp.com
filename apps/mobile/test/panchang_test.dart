@@ -22,6 +22,12 @@ const _strings = {
   'tithi.8': 'अष्टमी',
   'tithi.purnima': 'पौर्णिमा',
   'nakshatra.25': 'पूर्वा भाद्रपदा',
+  'time.late_night': 'रात्री {time}',
+  'time.dawn': 'पहाटे {time}',
+  'time.morning': 'सकाळी {time}',
+  'time.afternoon': 'दुपारी {time}',
+  'time.evening': 'सायं. {time}',
+  'time.night': 'रात्री {time}',
 };
 
 Map<String, Object?> _panchang(
@@ -107,6 +113,21 @@ Future<(AppState, List<Uri>)> _start(
 void main() {
   final today = isoDate(DateTime.now());
 
+  test('12-hour times name the part of the day', () {
+    final mr = Strings('mr', _strings);
+    expect(clock12(mr, 0, 15), 'रात्री 12:15');
+    expect(clock12(mr, 5, 40), 'पहाटे 5:40');
+    expect(clock12(mr, 12, 0), 'दुपारी 12:00');
+    expect(clock12(mr, 23, 27), 'रात्री 11:27');
+    expect(clock12Of(mr, '13:57', to: '15:19'), 'दुपारी 1:57–3:19');
+    expect(clock12Of(mr, '15:30', to: '16:52'), 'दुपारी 3:30 – सायं. 4:52');
+    final en = Strings('en', const {});
+    expect(clock12(en, 7, 5), '7:05 AM');
+    expect(clock12(en, 0, 5), '12:05 AM');
+    expect(clock12Of(en, '13:57', to: '15:19'), '1:57–3:19 PM');
+    expect(clock12Of(en, '10:30', to: '12:00'), '10:30 AM – 12:00 PM');
+  });
+
   testWidgets('home shows today\'s panchang and caches it', (tester) async {
     final end = DateTime.now().add(const Duration(days: 1));
     final (state, calls) = await _start(
@@ -116,12 +137,11 @@ void main() {
     expect(calls.single.queryParameters, {'date': today, 'region': 'MH'});
     expect(find.text('मार्गशीर्ष शुद्ध अष्टमी'), findsOneWidget);
     expect(find.text('पूर्वा भाद्रपदा'), findsOneWidget);
-    final hm =
-        '${end.hour.toString().padLeft(2, '0')}:'
-        '${end.minute.toString().padLeft(2, '0')}';
+    final hm = clock12(state.strings, end.hour, end.minute);
     expect(find.text('उद्या $hm पर्यंत'), findsOneWidget);
-    expect(find.text('07:05'), findsOneWidget);
-    expect(find.text('13:57–15:19'), findsOneWidget);
+    expect(find.text('सकाळी 7:05'), findsOneWidget);
+    expect(find.text('सायं. 6:04'), findsOneWidget);
+    expect(find.text('दुपारी 1:57–3:19'), findsOneWidget);
     expect(
       jsonDecode(state.prefs.getString('panchang')!)['date'],
       today,

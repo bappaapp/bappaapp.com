@@ -174,12 +174,20 @@ class PanchangCard extends StatelessWidget {
           const SizedBox(height: 12),
           Row(
             children: [
-              _Time(Icons.wb_twilight_rounded, 'panchang.sunrise', p.sunrise),
-              _Time(Icons.nights_stay_rounded, 'panchang.sunset', p.sunset),
+              _Time(
+                Icons.wb_twilight_rounded,
+                'panchang.sunrise',
+                clock12Of(app.strings, p.sunrise),
+              ),
+              _Time(
+                Icons.nights_stay_rounded,
+                'panchang.sunset',
+                clock12Of(app.strings, p.sunset),
+              ),
               _Time(
                 Icons.do_not_disturb_on_outlined,
                 'panchang.rahu_kaal',
-                '${p.rahuStart}–${p.rahuEnd}',
+                clock12Of(app.strings, p.rahuStart, to: p.rahuEnd),
                 flex: 4,
               ),
             ],
@@ -203,9 +211,7 @@ class _Limb extends StatelessWidget {
     final end = endsAt?.toLocal();
     String? until;
     if (end != null) {
-      final time =
-          '${end.hour.toString().padLeft(2, '0')}:'
-          '${end.minute.toString().padLeft(2, '0')}';
+      final time = clock12(app.strings, end.hour, end.minute);
       until = app.t(
         isoDate(end) == date ? 'panchang.until' : 'panchang.until_tomorrow',
         vars: {'time': time},
@@ -270,11 +276,16 @@ class _Time extends StatelessWidget {
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(fontSize: 11, color: Colors.white70),
                 ),
-                Text(
-                  value,
-                  style: const TextStyle(
-                    fontSize: 14,
-                    fontWeight: FontWeight.w700,
+                FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: AlignmentDirectional.centerStart,
+                  child: Text(
+                    value,
+                    maxLines: 1,
+                    style: const TextStyle(
+                      fontSize: 14,
+                      fontWeight: FontWeight.w700,
+                    ),
                   ),
                 ),
               ],

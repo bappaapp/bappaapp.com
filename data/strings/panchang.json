@@ -704,6 +704,36 @@
     "hi": "युवा",
     "mr": "युवा"
   },
+  "time.afternoon": {
+    "en": "{time} PM",
+    "hi": "दोपहर {time}",
+    "mr": "दुपारी {time}"
+  },
+  "time.dawn": {
+    "en": "{time} AM",
+    "hi": "भोर {time}",
+    "mr": "पहाटे {time}"
+  },
+  "time.evening": {
+    "en": "{time} PM",
+    "hi": "शाम {time}",
+    "mr": "सायं. {time}"
+  },
+  "time.late_night": {
+    "en": "{time} AM",
+    "hi": "रात {time}",
+    "mr": "रात्री {time}"
+  },
+  "time.morning": {
+    "en": "{time} AM",
+    "hi": "सुबह {time}",
+    "mr": "सकाळी {time}"
+  },
+  "time.night": {
+    "en": "{time} PM",
+    "hi": "रात {time}",
+    "mr": "रात्री {time}"
+  },
   "tithi.1": {
     "en": "Pratipada",
     "hi": "प्रतिपदा",

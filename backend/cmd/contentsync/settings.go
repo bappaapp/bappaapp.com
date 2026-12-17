@@ -27,7 +27,7 @@ var pulledConfigs = []string{"home_layout", "master.library", "master.sants"}
 var pulledStrings = map[string][]string{
 	"library":  {"library.", "remedy.cat.", "deity."},
 	"stories":  {"stories.", "sant."},
-	"panchang": {"panchang.", "tithi.", "paksha.", "nakshatra.", "yoga.", "karana.", "masa.", "ritu.", "samvatsara."},
+	"panchang": {"panchang.", "tithi.", "paksha.", "nakshatra.", "yoga.", "karana.", "masa.", "ritu.", "samvatsara.", "time."},
 }
 
 const configVariant = "default"
