@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app_state.dart';
 import '../screens/async_view.dart';
 import '../screens/content_detail_screen.dart';
+import '../ui/art.dart';
 import '../ui/theme.dart';
 import '../ui/widgets.dart';
 
@@ -224,7 +225,10 @@ class ShelfScreen extends StatelessWidget {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            GradientBadge(
+                            _DeityBadge(
+                              deity: key == null
+                                  ? null
+                                  : app.config?.deity(key),
                               glyph: key == null ? null : name.characters.first,
                               icon: key == null ? Icons.apps_rounded : null,
                               gradient: key == null
@@ -356,7 +360,12 @@ class ShelfItemsScreen extends StatelessWidget {
                                 padding: const EdgeInsets.all(14),
                                 child: Row(
                                   children: [
-                                    GradientBadge(
+                                    _DeityBadge(
+                                      deity: app.config?.deity(
+                                        it.deity.isEmpty
+                                            ? it.category
+                                            : it.deity,
+                                      ),
                                       glyph: it.title.characters.first,
                                       gradient: Gradients.forKey(
                                         it.category.isEmpty
@@ -403,6 +412,54 @@ class ShelfItemsScreen extends StatelessWidget {
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// A [GradientBadge] that shows the deity's face when the library has their
+/// picture, and the glyph or icon while it loads or when it has none.
+class _DeityBadge extends StatelessWidget {
+  const _DeityBadge({
+    required this.deity,
+    this.glyph,
+    this.icon,
+    required this.gradient,
+    required this.size,
+  });
+
+  final Deity? deity;
+  final String? glyph;
+  final IconData? icon;
+  final Gradient gradient;
+  final double size;
+
+  @override
+  Widget build(BuildContext context) {
+    final plain = GradientBadge(
+      glyph: glyph,
+      icon: icon,
+      gradient: gradient,
+      size: size,
+    );
+    final url = deity?.imageUrl;
+    if (url == null) return plain;
+    return Container(
+      key: Key('deity-badge-${deity!.key}'),
+      width: size,
+      height: size,
+      clipBehavior: Clip.antiAlias,
+      decoration: BoxDecoration(
+        gradient: gradient,
+        borderRadius: BorderRadius.circular(size * 0.32),
+      ),
+      child: ArtImage(
+        faceOf(url),
+        width: size,
+        height: size,
+        fit: BoxFit.cover,
+        alignment: Alignment.topCenter,
+        fallback: plain,
       ),
     );
   }
