@@ -1,0 +1,914 @@
+[
+ {
+  "file": "abhimanyu.png",
+  "size": [
+   731,
+   1526
+  ],
+  "description": "Abhimanyu, full figure cut-out, modern realistic style.",
+  "tags": [
+   "abhimanyu",
+   "abhimanyu",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "abhimanyu",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   731,
+   1526
+  ],
+  "base_anchor": [
+   365,
+   1526
+  ],
+  "center_anchor": [
+   365,
+   763
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "arjuna-bow-arrow.png",
+  "size": [
+   994,
+   1510
+  ],
+  "description": "Arjuna, full figure cut-out with bow and arrow, modern realistic style.",
+  "tags": [
+   "arjuna",
+   "arjuna bow arrow",
+   "bow",
+   "pandava",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "arjuna",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   994,
+   1510
+  ],
+  "base_anchor": [
+   497,
+   1510
+  ],
+  "center_anchor": [
+   497,
+   755
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "bharata-ramayana.png",
+  "size": [
+   496,
+   1526
+  ],
+  "description": "Bharata, full figure cut-out, modern realistic style.",
+  "tags": [
+   "bharata",
+   "bharata ramayana",
+   "ramayana",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "bharata",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   496,
+   1526
+  ],
+  "base_anchor": [
+   248,
+   1526
+  ],
+  "center_anchor": [
+   248,
+   763
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "bhima-gada.png",
+  "size": [
+   723,
+   1525
+  ],
+  "description": "Bhima, full figure cut-out with mace, modern realistic style.",
+  "tags": [
+   "bhima",
+   "bhima gada",
+   "gada",
+   "pandava",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "bhima",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   723,
+   1525
+  ],
+  "base_anchor": [
+   361,
+   1525
+  ],
+  "center_anchor": [
+   361,
+   762
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "bhishma-vow.png",
+  "size": [
+   663,
+   1484
+  ],
+  "description": "Bhishma, full figure cut-out, modern realistic style.",
+  "tags": [
+   "bhishma",
+   "bhishma vow",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "bhishma",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   663,
+   1484
+  ],
+  "base_anchor": [
+   331,
+   1484
+  ],
+  "center_anchor": [
+   331,
+   742
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "dnyaneshwar-sant.png",
+  "size": [
+   927,
+   1452
+  ],
+  "description": "Sant Dnyaneshwar, full figure cut-out, modern realistic style.",
+  "tags": [
+   "dnyaneshwar",
+   "dnyaneshwar sant",
+   "jnaneshwar",
+   "sant",
+   "marathi saint",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "dnyaneshwar",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   927,
+   1452
+  ],
+  "base_anchor": [
+   463,
+   1452
+  ],
+  "center_anchor": [
+   463,
+   726
+  ],
+  "category": "gods/sages",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "draupadi.png",
+  "size": [
+   578,
+   1519
+  ],
+  "description": "Draupadi, full figure cut-out, modern realistic style.",
+  "tags": [
+   "draupadi",
+   "draupadi",
+   "panchali",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "draupadi",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   578,
+   1519
+  ],
+  "base_anchor": [
+   289,
+   1519
+  ],
+  "center_anchor": [
+   289,
+   759
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "drona-acharya.png",
+  "size": [
+   628,
+   1479
+  ],
+  "description": "Drona the acharya, full figure cut-out, modern realistic style.",
+  "tags": [
+   "drona",
+   "drona acharya",
+   "acharya",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "drona",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   628,
+   1479
+  ],
+  "base_anchor": [
+   314,
+   1479
+  ],
+  "center_anchor": [
+   314,
+   739
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "duryodhana-gada.png",
+  "size": [
+   702,
+   1488
+  ],
+  "description": "Duryodhana, full figure cut-out with mace, modern realistic style.",
+  "tags": [
+   "duryodhana",
+   "duryodhana gada",
+   "gada",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "duryodhana",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   702,
+   1488
+  ],
+  "base_anchor": [
+   351,
+   1488
+  ],
+  "center_anchor": [
+   351,
+   744
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "ekalavya-archer.png",
+  "size": [
+   917,
+   1473
+  ],
+  "description": "Ekalavya the self-taught archer, full figure cut-out, modern realistic style.",
+  "tags": [
+   "ekalavya",
+   "ekalavya archer",
+   "archer",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "ekalavya",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   917,
+   1473
+  ],
+  "base_anchor": [
+   458,
+   1473
+  ],
+  "center_anchor": [
+   458,
+   736
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "jatayu-vulture.png",
+  "size": [
+   931,
+   1470
+  ],
+  "description": "Jatayu the vulture, full figure cut-out, modern realistic style.",
+  "tags": [
+   "jatayu",
+   "jatayu vulture",
+   "vulture",
+   "ramayana",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "jatayu",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   931,
+   1470
+  ],
+  "base_anchor": [
+   465,
+   1470
+  ],
+  "center_anchor": [
+   465,
+   735
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "karna-bow.png",
+  "size": [
+   706,
+   1502
+  ],
+  "description": "Karna, full figure cut-out with bow, modern realistic style.",
+  "tags": [
+   "karna",
+   "karna bow",
+   "bow",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "karna",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   706,
+   1502
+  ],
+  "base_anchor": [
+   353,
+   1502
+  ],
+  "center_anchor": [
+   353,
+   751
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "kumbhakarna-rakshasa.png",
+  "size": [
+   839,
+   1520
+  ],
+  "description": "Kumbhakarna, full figure cut-out, modern realistic style.",
+  "tags": [
+   "kumbhakarna",
+   "kumbhakarna rakshasa",
+   "rakshasa",
+   "ramayana",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "kumbhakarna",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   839,
+   1520
+  ],
+  "base_anchor": [
+   419,
+   1520
+  ],
+  "center_anchor": [
+   419,
+   760
+  ],
+  "category": "gods/asuras",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "lakshmana-bow.png",
+  "size": [
+   727,
+   1499
+  ],
+  "description": "Lakshmana, full figure cut-out with bow, modern realistic style.",
+  "tags": [
+   "lakshmana",
+   "lakshmana bow",
+   "ramayana",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "lakshmana",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   727,
+   1499
+  ],
+  "base_anchor": [
+   363,
+   1499
+  ],
+  "center_anchor": [
+   363,
+   749
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "nakula-swordsman.png",
+  "size": [
+   819,
+   1467
+  ],
+  "description": "Nakula, full figure cut-out, modern realistic style.",
+  "tags": [
+   "nakula",
+   "nakula swordsman",
+   "pandava",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "nakula",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   819,
+   1467
+  ],
+  "base_anchor": [
+   409,
+   1467
+  ],
+  "center_anchor": [
+   409,
+   733
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "ravana-ten-heads.png",
+  "size": [
+   1004,
+   1509
+  ],
+  "description": "Ravana, full figure cut-out, modern realistic style.",
+  "tags": [
+   "ravana",
+   "ravana ten heads",
+   "lanka",
+   "ramayana",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "ravana",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   1004,
+   1509
+  ],
+  "base_anchor": [
+   502,
+   1509
+  ],
+  "center_anchor": [
+   502,
+   754
+  ],
+  "category": "gods/asuras",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "sahadeva.png",
+  "size": [
+   585,
+   1509
+  ],
+  "description": "Sahadeva, full figure cut-out, modern realistic style.",
+  "tags": [
+   "sahadeva",
+   "sahadeva",
+   "pandava",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "sahadeva",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   585,
+   1509
+  ],
+  "base_anchor": [
+   292,
+   1509
+  ],
+  "center_anchor": [
+   292,
+   754
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "shabari-berries.png",
+  "size": [
+   430,
+   1497
+  ],
+  "description": "Shabari the ascetic woman with her bowl of berries, full figure cut-out, modern realistic style.",
+  "tags": [
+   "shabari",
+   "shabari berries",
+   "berries",
+   "ramayana",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "shabari",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   430,
+   1497
+  ],
+  "base_anchor": [
+   215,
+   1497
+  ],
+  "center_anchor": [
+   215,
+   748
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "sugriva-vanara-king.png",
+  "size": [
+   872,
+   1513
+  ],
+  "description": "Sugriva, vanara king, full figure cut-out, modern realistic style.",
+  "tags": [
+   "sugriva",
+   "sugriva vanara king",
+   "vanara",
+   "ramayana",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "sugriva",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   872,
+   1513
+  ],
+  "base_anchor": [
+   436,
+   1513
+  ],
+  "center_anchor": [
+   436,
+   756
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "tukaram-sant.png",
+  "size": [
+   560,
+   1443
+  ],
+  "description": "Sant Tukaram with tanpura and cymbals, full figure cut-out, modern realistic style.",
+  "tags": [
+   "tukaram",
+   "tukaram sant",
+   "sant",
+   "warkari",
+   "marathi saint",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "tukaram",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   560,
+   1443
+  ],
+  "base_anchor": [
+   280,
+   1443
+  ],
+  "center_anchor": [
+   280,
+   721
+  ],
+  "category": "gods/sages",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "valmiki-sage.png",
+  "size": [
+   541,
+   1525
+  ],
+  "description": "Valmiki the sage, full figure cut-out, modern realistic style.",
+  "tags": [
+   "valmiki",
+   "valmiki sage",
+   "sage",
+   "ramayana",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "valmiki",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   541,
+   1525
+  ],
+  "base_anchor": [
+   270,
+   1525
+  ],
+  "center_anchor": [
+   270,
+   762
+  ],
+  "category": "gods/sages",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "vibhishana-rakshasa.png",
+  "size": [
+   621,
+   1522
+  ],
+  "description": "Vibhishana, full figure cut-out, modern realistic style.",
+  "tags": [
+   "vibhishana",
+   "vibhishana rakshasa",
+   "rakshasa",
+   "ramayana",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "vibhishana",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   621,
+   1522
+  ],
+  "base_anchor": [
+   310,
+   1522
+  ],
+  "center_anchor": [
+   310,
+   761
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "vyasa-sage.png",
+  "size": [
+   535,
+   1521
+  ],
+  "description": "Vyasa the sage with palm-leaf manuscript, full figure cut-out, modern realistic style.",
+  "tags": [
+   "vyasa",
+   "vyasa sage",
+   "sage",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "vyasa",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   535,
+   1521
+  ],
+  "base_anchor": [
+   267,
+   1521
+  ],
+  "center_anchor": [
+   267,
+   760
+  ],
+  "category": "gods/sages",
+  "wave": "wave4-story-cast"
+ },
+ {
+  "file": "yudhishthira.png",
+  "size": [
+   615,
+   1520
+  ],
+  "description": "Yudhishthira, full figure cut-out, modern realistic style.",
+  "tags": [
+   "yudhishthira",
+   "yudhishthira",
+   "pandava",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "yudhishthira",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   615,
+   1520
+  ],
+  "base_anchor": [
+   307,
+   1520
+  ],
+  "center_anchor": [
+   307,
+   760
+  ],
+  "category": "gods/epic",
+  "wave": "wave4-story-cast"
+ }
+]

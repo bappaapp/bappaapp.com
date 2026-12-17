@@ -1,0 +1,437 @@
+[
+ {
+  "file": "scene-ashram.png",
+  "size": [
+   1672,
+   941
+  ],
+  "description": "A forest ashram with thatched huts and a sacred fire, 16:9 scene plate.",
+  "tags": [
+   "scene",
+   "scene ashram",
+   "ashram",
+   "hermitage",
+   "forest",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "scene",
+  "pose": "scene",
+  "orientation": "landscape",
+  "facing": "front",
+  "transparent": false,
+  "visible_bbox": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "base_anchor": [
+   836,
+   941
+  ],
+  "center_anchor": [
+   836,
+   470
+  ],
+  "category": "gods/scenes",
+  "wave": "wave6-scenes"
+ },
+ {
+  "file": "scene-ayodhya.png",
+  "size": [
+   1672,
+   941
+  ],
+  "description": "Ayodhya, the city on the Sarayu with temple spires and ghats, 16:9 scene plate.",
+  "tags": [
+   "scene",
+   "scene ayodhya",
+   "ayodhya",
+   "city",
+   "sarayu",
+   "ramayana",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "scene",
+  "pose": "scene",
+  "orientation": "landscape",
+  "facing": "front",
+  "transparent": false,
+  "visible_bbox": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "base_anchor": [
+   836,
+   941
+  ],
+  "center_anchor": [
+   836,
+   470
+  ],
+  "category": "gods/scenes",
+  "wave": "wave6-scenes"
+ },
+ {
+  "file": "scene-danda-forest.png",
+  "size": [
+   1672,
+   941
+  ],
+  "description": "Dandaka forest, dense forest with a stream and ruins, 16:9 scene plate.",
+  "tags": [
+   "scene",
+   "scene danda forest",
+   "danda forest",
+   "dandaka",
+   "forest",
+   "ramayana",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "scene",
+  "pose": "scene",
+  "orientation": "landscape",
+  "facing": "front",
+  "transparent": false,
+  "visible_bbox": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "base_anchor": [
+   836,
+   941
+  ],
+  "center_anchor": [
+   836,
+   470
+  ],
+  "category": "gods/scenes",
+  "wave": "wave6-scenes"
+ },
+ {
+  "file": "scene-kailash.png",
+  "size": [
+   1672,
+   941
+  ],
+  "description": "Kailash, Shiva's snow mountain, 16:9 scene plate at sunrise.",
+  "tags": [
+   "scene",
+   "scene kailash",
+   "kailash",
+   "mountain",
+   "shiva",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "scene",
+  "pose": "scene",
+  "orientation": "landscape",
+  "facing": "front",
+  "transparent": false,
+  "visible_bbox": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "base_anchor": [
+   836,
+   941
+  ],
+  "center_anchor": [
+   836,
+   470
+  ],
+  "category": "gods/scenes",
+  "wave": "wave6-scenes"
+ },
+ {
+  "file": "scene-kurukshetra.png",
+  "size": [
+   1672,
+   941
+  ],
+  "description": "Kurukshetra, the battlefield at dawn with a war chariot and armies, 16:9 scene plate.",
+  "tags": [
+   "scene",
+   "scene kurukshetra",
+   "kurukshetra",
+   "battlefield",
+   "mahabharata",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "scene",
+  "pose": "scene",
+  "orientation": "landscape",
+  "facing": "front",
+  "transparent": false,
+  "visible_bbox": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "base_anchor": [
+   836,
+   941
+  ],
+  "center_anchor": [
+   836,
+   470
+  ],
+  "category": "gods/scenes",
+  "wave": "wave6-scenes"
+ },
+ {
+  "file": "scene-lanka.png",
+  "size": [
+   1672,
+   941
+  ],
+  "description": "Lanka, Ravana's golden fortress city on the sea cliffs, 16:9 scene plate.",
+  "tags": [
+   "scene",
+   "scene lanka",
+   "lanka",
+   "ravana",
+   "fortress",
+   "ramayana",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "scene",
+  "pose": "scene",
+  "orientation": "landscape",
+  "facing": "front",
+  "transparent": false,
+  "visible_bbox": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "base_anchor": [
+   836,
+   941
+  ],
+  "center_anchor": [
+   836,
+   470
+  ],
+  "category": "gods/scenes",
+  "wave": "wave6-scenes"
+ },
+ {
+  "file": "scene-palace-hall.png",
+  "size": [
+   1672,
+   941
+  ],
+  "description": "An Indian palace hall with carved pillars, jali screens and a throne, 16:9 scene plate.",
+  "tags": [
+   "scene",
+   "scene palace hall",
+   "palace hall",
+   "durbar",
+   "throne",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "scene",
+  "pose": "scene",
+  "orientation": "landscape",
+  "facing": "front",
+  "transparent": false,
+  "visible_bbox": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "base_anchor": [
+   836,
+   941
+  ],
+  "center_anchor": [
+   836,
+   470
+  ],
+  "category": "gods/scenes",
+  "wave": "wave6-scenes"
+ },
+ {
+  "file": "scene-pandharpur.png",
+  "size": [
+   1672,
+   941
+  ],
+  "description": "Pandharpur, the Vitthal temple and Chandrabhaga ghats at sunset, 16:9 scene plate.",
+  "tags": [
+   "scene",
+   "scene pandharpur",
+   "pandharpur",
+   "vitthal",
+   "chandrabhaga",
+   "ghats",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "scene",
+  "pose": "scene",
+  "orientation": "landscape",
+  "facing": "front",
+  "transparent": false,
+  "visible_bbox": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "base_anchor": [
+   836,
+   941
+  ],
+  "center_anchor": [
+   836,
+   470
+  ],
+  "category": "gods/scenes",
+  "wave": "wave6-scenes"
+ },
+ {
+  "file": "scene-samudra-manthan.png",
+  "size": [
+   1672,
+   941
+  ],
+  "description": "The churning of the ocean, Mandara mountain and Vasuki under the moon, 16:9 scene plate.",
+  "tags": [
+   "scene",
+   "scene samudra manthan",
+   "samudra manthan",
+   "churning of the ocean",
+   "mandara",
+   "vasuki",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "scene",
+  "pose": "scene",
+  "orientation": "landscape",
+  "facing": "front",
+  "transparent": false,
+  "visible_bbox": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "base_anchor": [
+   836,
+   941
+  ],
+  "center_anchor": [
+   836,
+   470
+  ],
+  "category": "gods/scenes",
+  "wave": "wave6-scenes"
+ },
+ {
+  "file": "scene-vaikuntha.png",
+  "size": [
+   1672,
+   941
+  ],
+  "description": "Vaikuntha, Vishnu's golden abode above the clouds, 16:9 scene plate.",
+  "tags": [
+   "scene",
+   "scene vaikuntha",
+   "vaikuntha",
+   "vishnu",
+   "heaven",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "scene",
+  "pose": "scene",
+  "orientation": "landscape",
+  "facing": "front",
+  "transparent": false,
+  "visible_bbox": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "base_anchor": [
+   836,
+   941
+  ],
+  "center_anchor": [
+   836,
+   470
+  ],
+  "category": "gods/scenes",
+  "wave": "wave6-scenes"
+ },
+ {
+  "file": "scene-vrindavan.png",
+  "size": [
+   1672,
+   941
+  ],
+  "description": "Vrindavan, groves and the Yamuna with a small shrine, 16:9 scene plate.",
+  "tags": [
+   "scene",
+   "scene vrindavan",
+   "vrindavan",
+   "yamuna",
+   "krishna",
+   "grove",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "scene",
+  "pose": "scene",
+  "orientation": "landscape",
+  "facing": "front",
+  "transparent": false,
+  "visible_bbox": [
+   0,
+   0,
+   1672,
+   941
+  ],
+  "base_anchor": [
+   836,
+   941
+  ],
+  "center_anchor": [
+   836,
+   470
+  ],
+  "category": "gods/scenes",
+  "wave": "wave6-scenes"
+ }
+]

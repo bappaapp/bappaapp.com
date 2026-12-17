@@ -1,0 +1,31 @@
+{
+ "description": "Parashurama, the warrior-sage avatar, battle axe on shoulder and bow",
+ "tags": [
+  "parashurama",
+  "parashurama axe bow",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "parashurama",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  735,
+  1530
+ ],
+ "base_anchor": [
+  367,
+  1530
+ ],
+ "center_anchor": [
+  367,
+  765
+ ],
+ "category": "gods/vishnu",
+ "wave": "wave2-avatars"
+}

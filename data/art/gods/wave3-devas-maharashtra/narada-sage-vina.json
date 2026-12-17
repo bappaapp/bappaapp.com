@@ -1,0 +1,34 @@
+{
+ "description": "Narada the sage with his vina, full figure cut-out, modern realistic style.",
+ "tags": [
+  "narada",
+  "narada sage vina",
+  "sage",
+  "vina",
+  "hindu deity",
+  "transparent",
+  "hindu",
+  "deity"
+ ],
+ "subject": "narada",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  673,
+  1519
+ ],
+ "base_anchor": [
+  336,
+  1519
+ ],
+ "center_anchor": [
+  336,
+  759
+ ],
+ "category": "gods/sages",
+ "wave": "wave3-devas-maharashtra"
+}

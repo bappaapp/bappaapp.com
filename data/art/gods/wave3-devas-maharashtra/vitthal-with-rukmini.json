@@ -1,0 +1,35 @@
+{
+ "description": "Vitthal of Pandharpur standing with Rukmini, full figure cut-out, modern realistic style.",
+ "tags": [
+  "vitthal",
+  "vitthal with rukmini",
+  "vithoba",
+  "rukmini",
+  "pandharpur",
+  "hindu deity",
+  "transparent",
+  "hindu",
+  "deity"
+ ],
+ "subject": "vitthal",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  958,
+  1510
+ ],
+ "base_anchor": [
+  479,
+  1510
+ ],
+ "center_anchor": [
+  479,
+  755
+ ],
+ "category": "gods/vishnu",
+ "wave": "wave3-devas-maharashtra"
+}

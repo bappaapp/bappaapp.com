@@ -1,0 +1,31 @@
+{
+ "description": "Goddess Ganga standing with a water pot spilling a stream of water and a white lotus",
+ "tags": [
+  "ganga",
+  "ganga water pot",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "ganga",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  751,
+  1517
+ ],
+ "base_anchor": [
+  375,
+  1517
+ ],
+ "center_anchor": [
+  375,
+  758
+ ],
+ "category": "gods/devi",
+ "wave": "wave1-core-gods"
+}

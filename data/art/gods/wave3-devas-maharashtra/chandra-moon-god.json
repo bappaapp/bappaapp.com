@@ -1,0 +1,35 @@
+{
+ "description": "Chandra, the moon god, full figure cut-out with crescent crown, lotus and water pot, modern realistic style.",
+ "tags": [
+  "chandra",
+  "chandra moon god",
+  "moon god",
+  "soma",
+  "crescent",
+  "hindu deity",
+  "transparent",
+  "hindu",
+  "deity"
+ ],
+ "subject": "chandra",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  607,
+  1517
+ ],
+ "base_anchor": [
+  303,
+  1517
+ ],
+ "center_anchor": [
+  303,
+  758
+ ],
+ "category": "gods/devas",
+ "wave": "wave3-devas-maharashtra"
+}

@@ -10,7 +10,8 @@
         "skin": "#C68642",
         "beard": true,
         "tilak": "vaishnav"
-      }
+      },
+      "image_url": "https://bappaapp.com/art/tukaram-sant.webp"
     },
     {
       "key": "dnyaneshwar",
@@ -21,7 +22,8 @@
         "shawl_color": "#F28C28",
         "skin": "#D9A066",
         "tilak": "vaishnav"
-      }
+      },
+      "image_url": "https://bappaapp.com/art/dnyaneshwar-sant.webp"
     },
     {
       "key": "namdev",

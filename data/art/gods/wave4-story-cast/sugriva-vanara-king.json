@@ -1,0 +1,33 @@
+{
+ "description": "Sugriva, vanara king, full figure cut-out, modern realistic style.",
+ "tags": [
+  "sugriva",
+  "sugriva vanara king",
+  "vanara",
+  "ramayana",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "sugriva",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  872,
+  1513
+ ],
+ "base_anchor": [
+  436,
+  1513
+ ],
+ "center_anchor": [
+  436,
+  756
+ ],
+ "category": "gods/epic",
+ "wave": "wave4-story-cast"
+}

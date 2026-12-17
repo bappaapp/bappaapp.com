@@ -21,7 +21,7 @@ import (
 )
 
 // pulledConfigs are written by pull even before a file exists for them.
-var pulledConfigs = []string{"home_layout", "master.library", "master.sants"}
+var pulledConfigs = []string{"home_layout", "master.darshan", "master.library", "master.sants"}
 
 // pulledStrings maps a strings file to the key prefixes pull fills it with.
 var pulledStrings = map[string][]string{

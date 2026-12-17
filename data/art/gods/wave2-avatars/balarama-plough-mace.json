@@ -1,0 +1,31 @@
+{
+ "description": "Balarama with plough and mace, blue silk",
+ "tags": [
+  "balarama",
+  "balarama plough mace",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "balarama",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  754,
+  1529
+ ],
+ "base_anchor": [
+  377,
+  1529
+ ],
+ "center_anchor": [
+  377,
+  764
+ ],
+ "category": "gods/vishnu",
+ "wave": "wave2-avatars"
+}

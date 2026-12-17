@@ -1,0 +1,34 @@
+{
+ "description": "An Indian palace hall with carved pillars, jali screens and a throne, 16:9 scene plate.",
+ "tags": [
+  "scene",
+  "scene palace hall",
+  "palace hall",
+  "durbar",
+  "throne",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "scene",
+ "pose": "scene",
+ "orientation": "landscape",
+ "facing": "front",
+ "transparent": false,
+ "visible_bbox": [
+  0,
+  0,
+  1672,
+  941
+ ],
+ "base_anchor": [
+  836,
+  941
+ ],
+ "center_anchor": [
+  836,
+  470
+ ],
+ "category": "gods/scenes",
+ "wave": "wave6-scenes"
+}

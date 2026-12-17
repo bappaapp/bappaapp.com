@@ -1,0 +1,31 @@
+{
+ "description": "Goddess Parvati standing with a lotus, green and gold sari",
+ "tags": [
+  "parvati",
+  "parvati lotus",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "parvati",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  550,
+  1526
+ ],
+ "base_anchor": [
+  275,
+  1526
+ ],
+ "center_anchor": [
+  275,
+  763
+ ],
+ "category": "gods/devi",
+ "wave": "wave1-core-gods"
+}

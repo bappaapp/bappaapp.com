@@ -1,0 +1,31 @@
+{
+ "description": "Goddess Saraswati standing with veena, manuscript, rosary and white lotus, cream sari",
+ "tags": [
+  "saraswati",
+  "saraswati veena",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "saraswati",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  722,
+  1518
+ ],
+ "base_anchor": [
+  361,
+  1518
+ ],
+ "center_anchor": [
+  361,
+  759
+ ],
+ "category": "gods/devi",
+ "wave": "wave1-core-gods"
+}

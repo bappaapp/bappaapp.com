@@ -1,0 +1,31 @@
+{
+ "description": "Krishna as charioteer holding reins and whip, gold armour",
+ "tags": [
+  "krishna",
+  "krishna charioteer reins",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "krishna",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  891,
+  1518
+ ],
+ "base_anchor": [
+  445,
+  1518
+ ],
+ "center_anchor": [
+  445,
+  759
+ ],
+ "category": "gods/vishnu",
+ "wave": "wave2-avatars"
+}

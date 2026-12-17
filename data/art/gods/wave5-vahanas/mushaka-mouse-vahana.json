@@ -1,0 +1,34 @@
+{
+ "description": "Mushaka, Ganesha's mouse, full figure cut-out with crown and saddle cloth, modern realistic style.",
+ "tags": [
+  "mushaka",
+  "mushaka mouse vahana",
+  "mouse",
+  "vahana",
+  "ganesha",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "mushaka",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  979,
+  1305
+ ],
+ "base_anchor": [
+  489,
+  1305
+ ],
+ "center_anchor": [
+  489,
+  652
+ ],
+ "category": "gods/shiva",
+ "wave": "wave5-vahanas"
+}

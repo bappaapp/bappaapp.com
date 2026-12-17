@@ -1,0 +1,35 @@
+{
+ "description": "Mahalakshmi of Kolhapur, full figure cut-out, modern realistic style.",
+ "tags": [
+  "mahalakshmi",
+  "mahalakshmi kolhapur",
+  "ambabai",
+  "kolhapur",
+  "maharashtra",
+  "hindu goddess",
+  "transparent",
+  "hindu",
+  "deity"
+ ],
+ "subject": "mahalakshmi",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  760,
+  1532
+ ],
+ "base_anchor": [
+  380,
+  1532
+ ],
+ "center_anchor": [
+  380,
+  766
+ ],
+ "category": "gods/devi",
+ "wave": "wave3-devas-maharashtra"
+}

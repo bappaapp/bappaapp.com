@@ -1,0 +1,34 @@
+{
+ "description": "Uluka, Kubera's owl, full figure cut-out with gold necklace, modern realistic style.",
+ "tags": [
+  "uluka",
+  "uluka owl vahana",
+  "owl",
+  "vahana",
+  "kubera",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "uluka",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  949,
+  1438
+ ],
+ "base_anchor": [
+  474,
+  1438
+ ],
+ "center_anchor": [
+  474,
+  719
+ ],
+ "category": "gods/devas",
+ "wave": "wave5-vahanas"
+}

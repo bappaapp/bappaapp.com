@@ -1,7 +1,8 @@
 import 'models.dart';
 
-/// One of the day's stories: a suvichar, a motivational thought or a sant's
-/// abhang, with its text in each language it was written in.
+/// One of the day's stories: a dinvishesh, a katha, a suvichar, a
+/// motivational thought or a sant's abhang, with its text in each language
+/// it was written in.
 class Story {
   const Story({
     required this.kind,
@@ -10,6 +11,8 @@ class Story {
     this.meaning = const {},
     this.title = const {},
     this.year,
+    this.image,
+    this.scene,
   });
 
   factory Story.fromJson(Map<String, dynamic> j) => Story(
@@ -19,7 +22,11 @@ class Story {
     meaning: Map<String, String>.from(j['meaning'] as Map? ?? const {}),
     title: Map<String, String>.from(j['title'] as Map? ?? const {}),
     year: (j['year'] as num?)?.toInt(),
+    image: _url(j['image']),
+    scene: _url(j['scene']),
   );
+
+  static String? _url(Object? v) => v is String && v.isNotEmpty ? v : null;
 
   final String kind;
 
@@ -27,14 +34,21 @@ class Story {
   final String sant;
   final Map<String, String> text, meaning;
 
-  /// What a dinvishesh marks, such as "राष्ट्रीय गणित दिवस".
+  /// What a dinvishesh or a katha is about, such as "राष्ट्रीय गणित दिवस".
   final Map<String, String> title;
 
   /// When a dinvishesh happened, if it was one year.
   final int? year;
 
+  /// An https cut-out of who the story is about; a katha always has one.
+  final String? image;
+
+  /// An https backdrop for the story.
+  final String? scene;
+
   bool get isAbhang => kind == 'abhang';
   bool get isDinvishesh => kind == 'dinvishesh';
+  bool get isKatha => kind == 'katha';
 
   /// The title in [lang], through [fallbacks]; empty when there is none.
   String titleFor(String lang, [List<String> fallbacks = defaultFallbacks]) =>

@@ -1,0 +1,31 @@
+{
+ "description": "Varaha, the boar avatar of Vishnu, boar-headed four-armed deity",
+ "tags": [
+  "varaha",
+  "varaha boar avatar",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "varaha",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  775,
+  1493
+ ],
+ "base_anchor": [
+  387,
+  1493
+ ],
+ "center_anchor": [
+  387,
+  746
+ ],
+ "category": "gods/vishnu",
+ "wave": "wave2-avatars"
+}

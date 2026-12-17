@@ -1,0 +1,31 @@
+{
+ "description": "Goddess Sita standing with a lotus, red and gold sari",
+ "tags": [
+  "sita",
+  "sita lotus",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "sita",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  449,
+  1516
+ ],
+ "base_anchor": [
+  224,
+  1516
+ ],
+ "center_anchor": [
+  224,
+  758
+ ],
+ "category": "gods/devi",
+ "wave": "wave1-core-gods"
+}

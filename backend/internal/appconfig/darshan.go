@@ -29,6 +29,8 @@ type DarshanDeity struct {
 	Symbol string `json:"symbol,omitempty"`
 	// ImageURL is an https photo the app shows instead, when set.
 	ImageURL string `json:"image_url,omitempty"`
+	// SceneURL is an https backdrop behind the deity in the story.
+	SceneURL string `json:"scene_url,omitempty"`
 	// Aarti is the slug of a content item to open from the darshan.
 	Aarti string `json:"aarti,omitempty"`
 	// Colors: primary, accent and background, each #RRGGBB.
@@ -79,9 +81,9 @@ func (c DarshanCatalog) validate() error {
 				return fmt.Errorf("deity %s: colors.%s must look like #RRGGBB", d.Key, name)
 			}
 		}
-		if d.ImageURL != "" {
-			if u, err := url.Parse(d.ImageURL); err != nil || u.Scheme != "https" || u.Host == "" {
-				return fmt.Errorf("deity %s: image_url must be an https URL", d.Key)
+		for field, v := range map[string]string{"image_url": d.ImageURL, "scene_url": d.SceneURL} {
+			if v != "" && !IsHTTPS(v) {
+				return fmt.Errorf("deity %s: %s must be an https URL", d.Key, field)
 			}
 		}
 	}
@@ -103,4 +105,10 @@ func (c DarshanCatalog) validate() error {
 		}
 	}
 	return nil
+}
+
+// IsHTTPS reports whether v is an absolute https URL.
+func IsHTTPS(v string) bool {
+	u, err := url.Parse(v)
+	return err == nil && u.Scheme == "https" && u.Host != ""
 }

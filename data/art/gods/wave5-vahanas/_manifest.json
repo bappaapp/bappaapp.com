@@ -1,0 +1,351 @@
+[
+ {
+  "file": "airavata-elephant.png",
+  "size": [
+   974,
+   1425
+  ],
+  "description": "Airavata, Indra's white elephant, full figure cut-out with gold ornaments, modern realistic style.",
+  "tags": [
+   "airavata",
+   "airavata elephant",
+   "elephant",
+   "indra",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "airavata",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   974,
+   1425
+  ],
+  "base_anchor": [
+   487,
+   1425
+  ],
+  "center_anchor": [
+   487,
+   712
+  ],
+  "category": "gods/devas",
+  "wave": "wave5-vahanas"
+ },
+ {
+  "file": "garuda-eagle-vahana.png",
+  "size": [
+   931,
+   1524
+  ],
+  "description": "Garuda, eagle-headed devotee of Vishnu, full figure cut-out, modern realistic style.",
+  "tags": [
+   "garuda",
+   "garuda eagle vahana",
+   "eagle",
+   "vahana",
+   "vishnu",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "garuda",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   931,
+   1524
+  ],
+  "base_anchor": [
+   465,
+   1524
+  ],
+  "center_anchor": [
+   465,
+   762
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave5-vahanas"
+ },
+ {
+  "file": "hamsa-swan-vahana.png",
+  "size": [
+   948,
+   1470
+  ],
+  "description": "Hamsa, Brahma and Saraswati's swan, full figure cut-out, modern realistic style.",
+  "tags": [
+   "hamsa",
+   "hamsa swan vahana",
+   "swan",
+   "vahana",
+   "brahma",
+   "saraswati",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "hamsa",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   948,
+   1470
+  ],
+  "base_anchor": [
+   474,
+   1470
+  ],
+  "center_anchor": [
+   474,
+   735
+  ],
+  "category": "gods/devas",
+  "wave": "wave5-vahanas"
+ },
+ {
+  "file": "kamadhenu-cow.png",
+  "size": [
+   1005,
+   1462
+  ],
+  "description": "Kamadhenu, the wish-fulfilling cow, full figure cut-out with gold-tipped horns, modern realistic style.",
+  "tags": [
+   "kamadhenu",
+   "kamadhenu cow",
+   "cow",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "kamadhenu",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   1005,
+   1462
+  ],
+  "base_anchor": [
+   502,
+   1462
+  ],
+  "center_anchor": [
+   502,
+   731
+  ],
+  "category": "gods/devas",
+  "wave": "wave5-vahanas"
+ },
+ {
+  "file": "mayura-peacock-vahana.png",
+  "size": [
+   964,
+   1499
+  ],
+  "description": "Mayura, Kartikeya's peacock, full figure cut-out, modern realistic style.",
+  "tags": [
+   "mayura",
+   "mayura peacock vahana",
+   "peacock",
+   "vahana",
+   "kartikeya",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "mayura",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   964,
+   1499
+  ],
+  "base_anchor": [
+   482,
+   1499
+  ],
+  "center_anchor": [
+   482,
+   749
+  ],
+  "category": "gods/shiva",
+  "wave": "wave5-vahanas"
+ },
+ {
+  "file": "mushaka-mouse-vahana.png",
+  "size": [
+   979,
+   1305
+  ],
+  "description": "Mushaka, Ganesha's mouse, full figure cut-out with crown and saddle cloth, modern realistic style.",
+  "tags": [
+   "mushaka",
+   "mushaka mouse vahana",
+   "mouse",
+   "vahana",
+   "ganesha",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "mushaka",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   979,
+   1305
+  ],
+  "base_anchor": [
+   489,
+   1305
+  ],
+  "center_anchor": [
+   489,
+   652
+  ],
+  "category": "gods/shiva",
+  "wave": "wave5-vahanas"
+ },
+ {
+  "file": "nandi-bull-vahana.png",
+  "size": [
+   991,
+   1490
+  ],
+  "description": "Nandi, Shiva's bull, full figure cut-out with bells and red cloth, modern realistic style.",
+  "tags": [
+   "nandi",
+   "nandi bull vahana",
+   "bull",
+   "vahana",
+   "shiva",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "nandi",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   991,
+   1490
+  ],
+  "base_anchor": [
+   495,
+   1490
+  ],
+  "center_anchor": [
+   495,
+   745
+  ],
+  "category": "gods/shiva",
+  "wave": "wave5-vahanas"
+ },
+ {
+  "file": "shesha-serpent.png",
+  "size": [
+   941,
+   1508
+  ],
+  "description": "Shesha, the serpent on whom Vishnu rests, full figure cut-out, modern realistic style.",
+  "tags": [
+   "shesha",
+   "shesha serpent",
+   "adi sesha",
+   "serpent",
+   "vishnu",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "shesha",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   941,
+   1508
+  ],
+  "base_anchor": [
+   470,
+   1508
+  ],
+  "center_anchor": [
+   470,
+   754
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave5-vahanas"
+ },
+ {
+  "file": "uluka-owl-vahana.png",
+  "size": [
+   949,
+   1438
+  ],
+  "description": "Uluka, Kubera's owl, full figure cut-out with gold necklace, modern realistic style.",
+  "tags": [
+   "uluka",
+   "uluka owl vahana",
+   "owl",
+   "vahana",
+   "kubera",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "uluka",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   949,
+   1438
+  ],
+  "base_anchor": [
+   474,
+   1438
+  ],
+  "center_anchor": [
+   474,
+   719
+  ],
+  "category": "gods/devas",
+  "wave": "wave5-vahanas"
+ }
+]

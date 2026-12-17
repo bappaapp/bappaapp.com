@@ -1,0 +1,33 @@
+{
+ "description": "Vibhishana, full figure cut-out, modern realistic style.",
+ "tags": [
+  "vibhishana",
+  "vibhishana rakshasa",
+  "rakshasa",
+  "ramayana",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "vibhishana",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  621,
+  1522
+ ],
+ "base_anchor": [
+  310,
+  1522
+ ],
+ "center_anchor": [
+  310,
+  761
+ ],
+ "category": "gods/epic",
+ "wave": "wave4-story-cast"
+}

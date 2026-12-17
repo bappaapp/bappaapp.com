@@ -1,0 +1,31 @@
+{
+ "description": "Goddess Kali standing with sword, trishul and bowl, dark skin, red sari, dignified",
+ "tags": [
+  "kali",
+  "kali sword trishul",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "kali",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  832,
+  1529
+ ],
+ "base_anchor": [
+  416,
+  1529
+ ],
+ "center_anchor": [
+  416,
+  764
+ ],
+ "category": "gods/devi",
+ "wave": "wave1-core-gods"
+}

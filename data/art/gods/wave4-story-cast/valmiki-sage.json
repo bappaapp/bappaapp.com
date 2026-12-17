@@ -1,0 +1,33 @@
+{
+ "description": "Valmiki the sage, full figure cut-out, modern realistic style.",
+ "tags": [
+  "valmiki",
+  "valmiki sage",
+  "sage",
+  "ramayana",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "valmiki",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  541,
+  1525
+ ],
+ "base_anchor": [
+  270,
+  1525
+ ],
+ "center_anchor": [
+  270,
+  762
+ ],
+ "category": "gods/sages",
+ "wave": "wave4-story-cast"
+}

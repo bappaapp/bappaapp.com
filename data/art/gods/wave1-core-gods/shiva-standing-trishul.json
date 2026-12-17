@@ -1,0 +1,31 @@
+{
+ "description": "Lord Shiva standing, trishul and damaru, jata hair with crescent and Ganga, tiger skin, rudraksha",
+ "tags": [
+  "shiva",
+  "shiva standing trishul",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "shiva",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  741,
+  1510
+ ],
+ "base_anchor": [
+  370,
+  1510
+ ],
+ "center_anchor": [
+  370,
+  755
+ ],
+ "category": "gods/shiva",
+ "wave": "wave1-core-gods"
+}

@@ -1,0 +1,32 @@
+{
+ "description": "Abhimanyu, full figure cut-out, modern realistic style.",
+ "tags": [
+  "abhimanyu",
+  "abhimanyu",
+  "mahabharata",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "abhimanyu",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  731,
+  1526
+ ],
+ "base_anchor": [
+  365,
+  1526
+ ],
+ "center_anchor": [
+  365,
+  763
+ ],
+ "category": "gods/epic",
+ "wave": "wave4-story-cast"
+}

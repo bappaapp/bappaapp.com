@@ -1,0 +1,32 @@
+{
+ "description": "Bhishma, full figure cut-out, modern realistic style.",
+ "tags": [
+  "bhishma",
+  "bhishma vow",
+  "mahabharata",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "bhishma",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  663,
+  1484
+ ],
+ "base_anchor": [
+  331,
+  1484
+ ],
+ "center_anchor": [
+  331,
+  742
+ ],
+ "category": "gods/epic",
+ "wave": "wave4-story-cast"
+}

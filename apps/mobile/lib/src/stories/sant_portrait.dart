@@ -1,6 +1,8 @@
 import 'package:bappa_core/bappa_core.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../ui/art.dart';
+
 /// A sant's portrait in a circle: artwork when the config has an image,
 /// otherwise a simple painted likeness from the sant's look (headwear,
 /// shawl, beard, tilak), eyes closed in devotion, before a golden halo.
@@ -23,11 +25,7 @@ class SantPortrait extends StatelessWidget {
         dimension: size,
         child: url == null
             ? drawing
-            : Image.network(
-                url,
-                fit: BoxFit.cover,
-                errorBuilder: (_, _, _) => drawing,
-              ),
+            : ArtImage(faceOf(url), fit: BoxFit.cover, fallback: drawing),
       ),
     );
   }

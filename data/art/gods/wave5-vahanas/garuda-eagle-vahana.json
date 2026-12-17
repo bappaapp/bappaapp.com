@@ -1,0 +1,34 @@
+{
+ "description": "Garuda, eagle-headed devotee of Vishnu, full figure cut-out, modern realistic style.",
+ "tags": [
+  "garuda",
+  "garuda eagle vahana",
+  "eagle",
+  "vahana",
+  "vishnu",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "garuda",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  931,
+  1524
+ ],
+ "base_anchor": [
+  465,
+  1524
+ ],
+ "center_anchor": [
+  465,
+  762
+ ],
+ "category": "gods/vishnu",
+ "wave": "wave5-vahanas"
+}

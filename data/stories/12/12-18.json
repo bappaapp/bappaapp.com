@@ -17,6 +17,21 @@
       }
     },
     {
+      "kind": "katha",
+      "title": {
+        "mr": "शबरीची बोरे",
+        "hi": "शबरी के बेर",
+        "en": "Shabari's berries"
+      },
+      "image": "https://bappaapp.com/art/shabari-berries.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "मतंग ऋषींनी शबरीला सांगितले होते की एक दिवस श्रीराम तुझ्या आश्रमात येतील. त्या एका वचनावर ती वर्षानुवर्षे रोज वाट झाडत, फुले वेचत आणि बोरे गोळा करत राहिली. कथा सांगते की ती प्रत्येक बोर चाखून फक्त गोड बोरेच रामासाठी ठेवत असे. राम आले तेव्हा त्यांनी ती उष्टी बोरे प्रेमाने खाल्ली. देवाला विधी नव्हे, तर भाव प्रिय असतो.",
+        "hi": "मतंग ऋषि ने शबरी से कहा था कि एक दिन श्रीराम तुम्हारे आश्रम आएँगे। उसी एक वचन पर वह बरसों तक रोज़ रास्ता बुहारती, फूल चुनती और बेर इकट्ठे करती रही। कथा कहती है कि वह हर बेर चखकर केवल मीठे बेर ही राम के लिए रखती थी। राम आए तो उन्होंने वे जूठे बेर प्रेम से खाए। भगवान को विधि नहीं, भाव प्रिय है।",
+        "en": "Sage Matanga told Shabari that one day Shri Rama would come to her hermitage. On that one promise she swept the path, gathered flowers and picked berries every day for years. The story goes that she tasted each berry and kept only the sweet ones for Rama. When he came, he ate them with love. God cares for the feeling, not the ritual."
+      }
+    },
+    {
       "kind": "suvichar",
       "text": {
         "mr": "दुसऱ्याच्या सुखात आपले सुख शोधा.",

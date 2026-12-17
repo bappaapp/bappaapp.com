@@ -1,0 +1,31 @@
+{
+ "description": "Kurma, the tortoise avatar of Vishnu, an ancient crowned tortoise",
+ "tags": [
+  "kurma",
+  "kurma tortoise avatar",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "kurma",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  1014,
+  1258
+ ],
+ "base_anchor": [
+  507,
+  1258
+ ],
+ "center_anchor": [
+  507,
+  629
+ ],
+ "category": "gods/vishnu",
+ "wave": "wave2-avatars"
+}

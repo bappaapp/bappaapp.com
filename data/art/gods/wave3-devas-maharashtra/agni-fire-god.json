@@ -1,0 +1,33 @@
+{
+ "description": "Agni, the fire god, full figure cut-out, modern realistic style.",
+ "tags": [
+  "agni",
+  "agni fire god",
+  "fire god",
+  "hindu deity",
+  "transparent",
+  "hindu",
+  "deity"
+ ],
+ "subject": "agni",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  631,
+  1492
+ ],
+ "base_anchor": [
+  315,
+  1492
+ ],
+ "center_anchor": [
+  315,
+  746
+ ],
+ "category": "gods/devas",
+ "wave": "wave3-devas-maharashtra"
+}

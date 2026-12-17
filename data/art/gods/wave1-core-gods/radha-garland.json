@@ -1,0 +1,31 @@
+{
+ "description": "Radha standing with a lotus and flower garland, pink sari",
+ "tags": [
+  "radha",
+  "radha garland",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "radha",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  503,
+  1499
+ ],
+ "base_anchor": [
+  251,
+  1499
+ ],
+ "center_anchor": [
+  251,
+  749
+ ],
+ "category": "gods/devi",
+ "wave": "wave1-core-gods"
+}

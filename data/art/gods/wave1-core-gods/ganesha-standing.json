@@ -1,0 +1,31 @@
+{
+ "description": "Lord Ganesha standing, elephant head, four arms with axe, noose, goad and modak",
+ "tags": [
+  "ganesha",
+  "ganesha standing",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "ganesha",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  911,
+  1509
+ ],
+ "base_anchor": [
+  455,
+  1509
+ ],
+ "center_anchor": [
+  455,
+  754
+ ],
+ "category": "gods/shiva",
+ "wave": "wave1-core-gods"
+}

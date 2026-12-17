@@ -17,6 +17,21 @@
       }
     },
     {
+      "kind": "katha",
+      "title": {
+        "mr": "एकलव्याची गुरुभक्ती",
+        "hi": "एकलव्य की गुरुभक्ति",
+        "en": "Ekalavya's devotion"
+      },
+      "image": "https://bappaapp.com/art/ekalavya-archer.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "निषाद राजाचा मुलगा एकलव्य धनुर्विद्या शिकण्यासाठी द्रोणाचार्यांकडे गेला, पण त्यांनी त्याला शिष्य म्हणून स्वीकारले नाही. तो खचला नाही. जंगलात द्रोणाचार्यांची मातीची मूर्ती घडवून तिलाच गुरू मानले आणि रोज सराव करत तो अर्जुनाइतकाच निष्णात धनुर्धर झाला. गुरुदक्षिणा म्हणून द्रोणाचार्यांनी उजव्या हाताचा अंगठा मागितला, तेव्हा त्याने क्षणाचाही विचार न करता तो अर्पण केला. श्रद्धा आणि सातत्य माणसाला कुठेही पोहोचवतात.",
+        "hi": "निषाद राजा का पुत्र एकलव्य धनुर्विद्या सीखने द्रोणाचार्य के पास गया, पर उन्होंने उसे शिष्य नहीं बनाया। वह निराश नहीं हुआ। जंगल में द्रोणाचार्य की मिट्टी की मूर्ति बनाकर उसी को गुरु माना और रोज़ अभ्यास करते हुए अर्जुन जैसा कुशल धनुर्धर बन गया। गुरुदक्षिणा में द्रोणाचार्य ने दाहिने हाथ का अंगूठा माँगा, तो उसने बिना एक पल सोचे उसे अर्पित कर दिया। श्रद्धा और लगन इंसान को कहीं भी पहुँचा देती हैं।",
+        "en": "Ekalavya, son of a Nishada chief, went to Dronacharya to learn archery, but Drona would not take him as a pupil. He did not give up. In the forest he made a clay image of Drona, took it as his guru and practised every day until he was as fine an archer as Arjuna. When Drona asked for his right thumb as guru-dakshina, he gave it without a moment's thought. Faith and steady practice can take you anywhere."
+      }
+    },
+    {
       "kind": "suvichar",
       "text": {
         "mr": "प्रयत्नांती परमेश्वर.",

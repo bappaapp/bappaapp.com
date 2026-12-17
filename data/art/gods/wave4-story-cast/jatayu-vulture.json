@@ -1,0 +1,33 @@
+{
+ "description": "Jatayu the vulture, full figure cut-out, modern realistic style.",
+ "tags": [
+  "jatayu",
+  "jatayu vulture",
+  "vulture",
+  "ramayana",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "jatayu",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  931,
+  1470
+ ],
+ "base_anchor": [
+  465,
+  1470
+ ],
+ "center_anchor": [
+  465,
+  735
+ ],
+ "category": "gods/epic",
+ "wave": "wave4-story-cast"
+}

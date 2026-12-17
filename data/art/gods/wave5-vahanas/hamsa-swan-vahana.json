@@ -1,0 +1,35 @@
+{
+ "description": "Hamsa, Brahma and Saraswati's swan, full figure cut-out, modern realistic style.",
+ "tags": [
+  "hamsa",
+  "hamsa swan vahana",
+  "swan",
+  "vahana",
+  "brahma",
+  "saraswati",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "hamsa",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  948,
+  1470
+ ],
+ "base_anchor": [
+  474,
+  1470
+ ],
+ "center_anchor": [
+  474,
+  735
+ ],
+ "category": "gods/devas",
+ "wave": "wave5-vahanas"
+}

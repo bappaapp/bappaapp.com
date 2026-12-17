@@ -1,0 +1,32 @@
+{
+ "description": "Lakshmana, full figure cut-out with bow, modern realistic style.",
+ "tags": [
+  "lakshmana",
+  "lakshmana bow",
+  "ramayana",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "lakshmana",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  727,
+  1499
+ ],
+ "base_anchor": [
+  363,
+  1499
+ ],
+ "center_anchor": [
+  363,
+  749
+ ],
+ "category": "gods/epic",
+ "wave": "wave4-story-cast"
+}

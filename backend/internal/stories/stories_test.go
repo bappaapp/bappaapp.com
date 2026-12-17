@@ -12,6 +12,7 @@ import (
 func TestDayValidate(t *testing.T) {
 	good := Day{Day: "12-16", Status: "published", Stories: []Story{
 		{Kind: "dinvishesh", Year: 1971, Title: map[string]string{"mr": "विजय दिवस"}, Text: map[string]string{"mr": "मजकूर"}},
+		{Kind: "katha", Title: map[string]string{"mr": "एकलव्य"}, Image: "https://bappaapp.com/art/ekalavya-archer.webp", Scene: "https://bappaapp.com/art/scene-ashram.webp", Text: map[string]string{"mr": "कथा"}},
 		{Kind: "suvichar", Text: map[string]string{"mr": "सुविचार", "en": "A thought"}},
 		{Kind: "abhang", Sant: "tukaram", Text: map[string]string{"mr": "ओळ"}, Meaning: map[string]string{"en": "meaning"}},
 	}}
@@ -35,6 +36,14 @@ func TestDayValidate(t *testing.T) {
 			d.Stories = append(d.Stories, Story{Kind: "dinvishesh", Title: map[string]string{"mr": ""}, Text: map[string]string{"mr": "x"}})
 		},
 		"bad year": func(d *Day) { d.Stories[0].Year = -5 },
+		"katha no image": func(d *Day) {
+			d.Stories = append(d.Stories, Story{Kind: "katha", Title: map[string]string{"mr": "क"}, Text: map[string]string{"mr": "x"}})
+		},
+		"katha no title": func(d *Day) {
+			d.Stories = append(d.Stories, Story{Kind: "katha", Image: "https://a.b/c.webp", Text: map[string]string{"mr": "x"}})
+		},
+		"http image":     func(d *Day) { d.Stories[0].Image = "http://bappaapp.com/art/x.webp" },
+		"relative scene": func(d *Day) { d.Stories[0].Scene = "/art/scene-ashram.webp" },
 	} {
 		d := good
 		d.Stories = []Story{

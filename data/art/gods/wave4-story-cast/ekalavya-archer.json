@@ -1,0 +1,33 @@
+{
+ "description": "Ekalavya the self-taught archer, full figure cut-out, modern realistic style.",
+ "tags": [
+  "ekalavya",
+  "ekalavya archer",
+  "archer",
+  "mahabharata",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "ekalavya",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  917,
+  1473
+ ],
+ "base_anchor": [
+  458,
+  1473
+ ],
+ "center_anchor": [
+  458,
+  736
+ ],
+ "category": "gods/epic",
+ "wave": "wave4-story-cast"
+}

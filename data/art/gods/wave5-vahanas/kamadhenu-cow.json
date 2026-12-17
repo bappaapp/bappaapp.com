@@ -1,0 +1,32 @@
+{
+ "description": "Kamadhenu, the wish-fulfilling cow, full figure cut-out with gold-tipped horns, modern realistic style.",
+ "tags": [
+  "kamadhenu",
+  "kamadhenu cow",
+  "cow",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "kamadhenu",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  1005,
+  1462
+ ],
+ "base_anchor": [
+  502,
+  1462
+ ],
+ "center_anchor": [
+  502,
+  731
+ ],
+ "category": "gods/devas",
+ "wave": "wave5-vahanas"
+}

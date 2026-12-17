@@ -7,6 +7,7 @@ class DarshanDeity {
     required this.meaningKey,
     this.symbol = 'ॐ',
     this.imageUrl,
+    this.sceneUrl,
     this.aarti,
     this.colors = const {},
   });
@@ -18,6 +19,7 @@ class DarshanDeity {
     meaningKey: j['meaning_key'] as String,
     symbol: (j['symbol'] as String?) ?? 'ॐ',
     imageUrl: _nonEmpty(j['image_url']),
+    sceneUrl: _nonEmpty(j['scene_url']),
     aarti: _nonEmpty(j['aarti']),
     colors: Map<String, String>.from(j['colors'] as Map? ?? const {}),
   );
@@ -32,6 +34,9 @@ class DarshanDeity {
 
   /// An https photo to show instead of the drawn halo.
   final String? imageUrl;
+
+  /// An https backdrop to show behind the deity in the story.
+  final String? sceneUrl;
 
   /// Slug of the aarti to open from the darshan.
   final String? aarti;
@@ -52,6 +57,7 @@ class DarshanDeity {
     'meaning_key': meaningKey,
     'symbol': symbol,
     'image_url': ?imageUrl,
+    'scene_url': ?sceneUrl,
     'aarti': ?aarti,
     'colors': colors,
   };

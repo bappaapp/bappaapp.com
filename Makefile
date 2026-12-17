@@ -1,4 +1,4 @@
-.PHONY: help db-up db-down api test test-backend test-dart analyze smoke admin mobile mobile-web data-pull data-check data-push prod-token
+.PHONY: help db-up db-down api test test-backend test-dart analyze smoke admin mobile mobile-web data-pull data-check data-push prod-token art
 
 help:
 	@echo "db-up        start Postgres (localhost:5434)"
@@ -14,6 +14,7 @@ help:
 	@echo "data-check     list data/ files that differ from the API"
 	@echo "data-push      upload changed data/ files (API=https://bappaapp.com BAPPA_TOKEN=...)"
 	@echo "prod-token     print a production admin token (SSH=user@server EMAIL=you@gmail.com)"
+	@echo "art            rebuild the served pictures in apps/mobile/web/art from data/art (needs Pillow)"
 
 # Google Sign-In clients (public IDs), as in k8s/backend.yaml.
 GOOGLE_CLIENT_IDS ?= 119437797362-j3morgchncnm1pgpv2dfi1mgsiidgpmi.apps.googleusercontent.com,119437797362-ap9npoc2qs34529veku2r12hjggtiinb.apps.googleusercontent.com
@@ -77,3 +78,6 @@ data-push:
 prod-token:
 	@test -n "$(SSH)" -a -n "$(EMAIL)" || (echo "usage: make prod-token SSH=user@server EMAIL=you@gmail.com" >&2 && exit 1)
 	@ssh $(SSH) 'sudo KUBECONFIG=/etc/kubernetes/admin.conf kubectl exec -n bappaapp deploy/backend -- /app/api admin-token $(EMAIL)'
+
+art:
+	python3 scripts/build_art.py

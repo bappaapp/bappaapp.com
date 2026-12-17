@@ -9,8 +9,12 @@ data/
     <shelf>/                  aarti, stotra, mantra, remedy (the item's type)
       <category>/             a deity (ganesh, swami_samarth, ...) or a topic (cold_cough, ...)
         <slug>.json           one item
+  art/
+    gods/                     the picture library: original PNGs, each with a JSON sidecar
+    faces.json                hand-set head crops for story circles
   config/
     master.library.json       the shelves and their categories: order, icons, colours
+    master.darshan.json       the darshan deity of each weekday and festival, with pictures
   strings/
     library.json              names shown in the app: shelves, categories, deities
 ```
@@ -85,3 +89,25 @@ make data-push API=https://bappaapp.com
 ```
 
 Keep the token to yourself: it can change anything in the admin API.
+
+## Pictures
+
+The library in `art/gods` is not uploaded. `make art` builds what bappaapp.com
+serves from it into `apps/mobile/web/art/` (shipped with the web build):
+`<name>.webp` and, for figures, `<name>-face.webp` for the story circles. If a
+circle crops the head badly, set the crop in `art/faces.json` and run
+`make art` again.
+
+Use a picture by its URL, `https://bappaapp.com/art/<name>.webp`: a deity's
+`image_url` and `scene_url` in `master.darshan.json`, a sant's `image_url`,
+or a story's `image` and `scene`. A `katha` story needs a title and an image:
+
+```json
+{
+  "kind": "katha",
+  "title": {"mr": "एकलव्याची गुरुभक्ती", "hi": "...", "en": "..."},
+  "image": "https://bappaapp.com/art/ekalavya-archer.webp",
+  "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+  "text": {"mr": "...", "hi": "...", "en": "..."}
+}
+```

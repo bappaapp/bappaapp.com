@@ -1,0 +1,33 @@
+{
+ "description": "Sahadeva, full figure cut-out, modern realistic style.",
+ "tags": [
+  "sahadeva",
+  "sahadeva",
+  "pandava",
+  "mahabharata",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "sahadeva",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  585,
+  1509
+ ],
+ "base_anchor": [
+  292,
+  1509
+ ],
+ "center_anchor": [
+  292,
+  754
+ ],
+ "category": "gods/epic",
+ "wave": "wave4-story-cast"
+}

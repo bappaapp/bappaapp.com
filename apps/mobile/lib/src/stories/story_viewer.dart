@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app_state.dart';
 import '../darshan/darshan_art.dart';
 import '../env.dart';
+import '../ui/art.dart';
 import '../ui/dates.dart';
 import '../ui/share.dart';
 import '../ui/theme.dart';
@@ -91,6 +92,7 @@ class _StoryViewerState extends State<StoryViewer>
     null => const Duration(seconds: 8),
     'abhang' => const Duration(seconds: 12),
     'dinvishesh' => const Duration(seconds: 11),
+    'katha' => const Duration(seconds: 14),
     _ => const Duration(seconds: 7),
   };
 
@@ -131,8 +133,14 @@ class _StoryViewerState extends State<StoryViewer>
     final app = AppScope.read(context);
     final story = _story;
     _pause();
-    setState(() => _sharing = story);
     try {
+      // The pictures must be in memory before the frame is captured.
+      await Future.wait([
+        for (final url in artOf(story))
+          precacheImage(NetworkImage(url), context, onError: (_, _) {}),
+      ]).timeout(const Duration(seconds: 8), onTimeout: () => []);
+      if (!mounted) return;
+      setState(() => _sharing = story);
       await WidgetsBinding.instance.endOfFrame;
       // Let painted pictures and fonts settle into the frame first.
       await Future<void>.delayed(const Duration(milliseconds: 50));
@@ -217,50 +225,55 @@ class _StoryViewerState extends State<StoryViewer>
             decoration: BoxDecoration(
               gradient: _StoryViewerState.backgroundOf(story),
             ),
-            child: SafeArea(
-              child: Column(
-                children: [
-                  _Bars(
-                    count: widget.stories.length,
-                    index: _index,
-                    progress: _progress,
-                  ),
-                  _Header(story: story, onClose: _close),
-                  Expanded(
-                    child: AnimatedSwitcher(
-                      duration: const Duration(milliseconds: 250),
-                      child: KeyedSubtree(
-                        key: ValueKey(_index),
-                        child: _Content(story: story, app: app),
-                      ),
+            child: _WithScene(
+              story: story,
+              child: SafeArea(
+                child: Column(
+                  children: [
+                    _Bars(
+                      count: widget.stories.length,
+                      index: _index,
+                      progress: _progress,
                     ),
-                  ),
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: 12, top: 4),
-                    child: Builder(
-                      builder: (buttonContext) => FilledButton.tonalIcon(
-                        key: const Key('story-share'),
-                        onPressed: () => _share(buttonContext),
-                        style: FilledButton.styleFrom(
-                          backgroundColor: Colors.white.withValues(alpha: 0.18),
-                          foregroundColor: Colors.white,
-                          padding: const EdgeInsets.symmetric(
-                            horizontal: 22,
-                            vertical: 12,
-                          ),
-                        ),
-                        icon: const Icon(Icons.share_rounded, size: 20),
-                        label: Text(
-                          app.t('stories.share'),
-                          style: const TextStyle(
-                            fontWeight: FontWeight.w700,
-                            fontSize: 15,
-                          ),
+                    _Header(story: story, onClose: _close),
+                    Expanded(
+                      child: AnimatedSwitcher(
+                        duration: const Duration(milliseconds: 250),
+                        child: KeyedSubtree(
+                          key: ValueKey(_index),
+                          child: _Content(story: story, app: app),
                         ),
                       ),
                     ),
-                  ),
-                ],
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 12, top: 4),
+                      child: Builder(
+                        builder: (buttonContext) => FilledButton.tonalIcon(
+                          key: const Key('story-share'),
+                          onPressed: () => _share(buttonContext),
+                          style: FilledButton.styleFrom(
+                            backgroundColor: Colors.white.withValues(
+                              alpha: 0.18,
+                            ),
+                            foregroundColor: Colors.white,
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 22,
+                              vertical: 12,
+                            ),
+                          ),
+                          icon: const Icon(Icons.share_rounded, size: 20),
+                          label: Text(
+                            app.t('stories.share'),
+                            style: const TextStyle(
+                              fontWeight: FontWeight.w700,
+                              fontSize: 15,
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
               ),
             ),
           ),
@@ -269,11 +282,21 @@ class _StoryViewerState extends State<StoryViewer>
     );
   }
 
+  /// The network pictures [s] shows: its scene, figure and circle.
+  static List<String> artOf(DayStory s) {
+    final image = s.darshan?.deity.imageUrl ?? s.story?.image;
+    return [
+      ?sceneOf(s),
+      if (image != null) ...[image, faceOf(image)],
+    ];
+  }
+
   static Gradient backgroundOf(DayStory s) {
     final d = s.darshan;
     if (d != null) return d.deity.gradient;
     if (s.panchang != null) return panchangGradient;
     return switch (s.story!.kind) {
+      'katha' => kathaGradient,
       'dinvishesh' => const LinearGradient(
         begin: Alignment.topCenter,
         end: Alignment.bottomCenter,
@@ -405,6 +428,7 @@ class _Content extends StatelessWidget {
     final s = story.story!;
     if (s.isAbhang) return _abhang(context, s);
     if (s.isDinvishesh) return _dinvishesh(context, s);
+    if (s.isKatha) return _katha(context, s);
     return _thought(context, s);
   }
 
@@ -428,8 +452,18 @@ class _Content extends StatelessWidget {
 
   Widget _darshan(BuildContext context, Darshan d) {
     final deity = d.deity;
+    final url = deity.imageUrl;
+    final halo = DarshanHalo(deity: deity, size: 220);
     return _scroll([
-      DarshanHalo(deity: deity, size: 220),
+      if (url == null)
+        halo
+      else
+        ArtFigure(
+          url: url,
+          height: fit ? 250 : 330,
+          glow: deity.accent,
+          fallback: halo,
+        ),
       const SizedBox(height: 20),
       if (d.festival != null)
         Padding(
@@ -531,6 +565,60 @@ class _Content extends StatelessWidget {
           fontSize: 17,
           height: 1.6,
           color: Colors.white.withValues(alpha: 0.9),
+        ),
+      ),
+    ]);
+  }
+
+  Widget _katha(BuildContext context, Story s) {
+    final lang = app.lang ?? 'mr';
+    final image = s.image;
+    return _scroll([
+      if (image != null)
+        ArtFigure(
+          url: image,
+          height: fit ? 160 : 300,
+          glow: Palette.marigold,
+          fallback: const Icon(
+            Icons.auto_stories_rounded,
+            color: Palette.marigold,
+            size: 96,
+          ),
+        ),
+      const SizedBox(height: 14),
+      Text(
+        s.titleFor(lang),
+        textAlign: TextAlign.center,
+        style: _white.copyWith(
+          fontFamily: displayFont,
+          fontSize: 28,
+          height: 1.3,
+          fontWeight: FontWeight.w700,
+          shadows: const [Shadow(color: Colors.black54, blurRadius: 8)],
+        ),
+      ),
+      const SizedBox(height: 12),
+      Container(
+        width: 56,
+        height: 2,
+        color: Palette.marigold.withValues(alpha: 0.8),
+      ),
+      const SizedBox(height: 14),
+      Container(
+        padding: const EdgeInsets.fromLTRB(18, 14, 18, 16),
+        decoration: BoxDecoration(
+          color: Colors.black.withValues(alpha: 0.38),
+          borderRadius: BorderRadius.circular(18),
+          border: Border.all(color: Colors.white.withValues(alpha: 0.12)),
+        ),
+        child: Text(
+          s.textFor(lang),
+          textAlign: TextAlign.center,
+          style: _white.copyWith(
+            fontSize: fit ? 14.5 : 16.5,
+            height: fit ? 1.5 : 1.6,
+            color: Colors.white.withValues(alpha: 0.95),
+          ),
         ),
       ),
     ]);
@@ -712,56 +800,83 @@ class StoryShareCard extends StatelessWidget {
           decoration: BoxDecoration(
             gradient: _StoryViewerState.backgroundOf(story),
           ),
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(0, 64, 0, 44),
-            child: Column(
-              children: [
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    StoryCircle(story: story, seen: true, size: 30),
-                    const SizedBox(width: 8),
-                    Flexible(
-                      child: Text(
-                        app.t(story.labelKey(app)),
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(
-                          color: Colors.white,
-                          fontWeight: FontWeight.w700,
-                          fontSize: 15,
+          child: _WithScene(
+            story: story,
+            child: Padding(
+              padding: const EdgeInsets.fromLTRB(0, 64, 0, 44),
+              child: Column(
+                children: [
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      StoryCircle(story: story, seen: true, size: 30),
+                      const SizedBox(width: 8),
+                      Flexible(
+                        child: Text(
+                          app.t(story.labelKey(app)),
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: const TextStyle(
+                            color: Colors.white,
+                            fontWeight: FontWeight.w700,
+                            fontSize: 15,
+                          ),
                         ),
                       ),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 2),
-                Text(
-                  longDate(app.strings, now),
-                  style: const TextStyle(color: Colors.white70, fontSize: 12),
-                ),
-                Expanded(
-                  child: _Content(story: story, app: app, fit: true),
-                ),
-                const Text(
-                  appName,
-                  style: TextStyle(
-                    fontFamily: displayFont,
-                    fontWeight: FontWeight.w700,
-                    fontSize: 22,
-                    color: Palette.marigold,
-                    height: 1.1,
+                    ],
                   ),
-                ),
-                const Text(
-                  'bappaapp.com',
-                  style: TextStyle(color: Colors.white70, fontSize: 11),
-                ),
-              ],
+                  const SizedBox(height: 2),
+                  Text(
+                    longDate(app.strings, now),
+                    style: const TextStyle(color: Colors.white70, fontSize: 12),
+                  ),
+                  Expanded(
+                    child: _Content(story: story, app: app, fit: true),
+                  ),
+                  const Text(
+                    appName,
+                    style: TextStyle(
+                      fontFamily: displayFont,
+                      fontWeight: FontWeight.w700,
+                      fontSize: 22,
+                      color: Palette.marigold,
+                      height: 1.1,
+                    ),
+                  ),
+                  const Text(
+                    'bappaapp.com',
+                    style: TextStyle(color: Colors.white70, fontSize: 11),
+                  ),
+                ],
+              ),
             ),
           ),
         ),
       ),
+    );
+  }
+}
+
+/// The story's scene plate, if it has one: the deity's, or the story's.
+String? sceneOf(DayStory s) => s.darshan?.deity.sceneUrl ?? s.story?.scene;
+
+/// [child] over the story's scene, when it has one.
+class _WithScene extends StatelessWidget {
+  const _WithScene({required this.story, required this.child});
+
+  final DayStory story;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) {
+    final scene = sceneOf(story);
+    if (scene == null) return child;
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        SceneBackdrop(url: scene),
+        child,
+      ],
     );
   }
 }

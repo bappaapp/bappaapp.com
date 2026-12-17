@@ -1,0 +1,33 @@
+{
+ "description": "Vyasa the sage with palm-leaf manuscript, full figure cut-out, modern realistic style.",
+ "tags": [
+  "vyasa",
+  "vyasa sage",
+  "sage",
+  "mahabharata",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "vyasa",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  535,
+  1521
+ ],
+ "base_anchor": [
+  267,
+  1521
+ ],
+ "center_anchor": [
+  267,
+  760
+ ],
+ "category": "gods/sages",
+ "wave": "wave4-story-cast"
+}

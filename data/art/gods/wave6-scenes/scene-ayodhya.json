@@ -1,0 +1,35 @@
+{
+ "description": "Ayodhya, the city on the Sarayu with temple spires and ghats, 16:9 scene plate.",
+ "tags": [
+  "scene",
+  "scene ayodhya",
+  "ayodhya",
+  "city",
+  "sarayu",
+  "ramayana",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "scene",
+ "pose": "scene",
+ "orientation": "landscape",
+ "facing": "front",
+ "transparent": false,
+ "visible_bbox": [
+  0,
+  0,
+  1672,
+  941
+ ],
+ "base_anchor": [
+  836,
+  941
+ ],
+ "center_anchor": [
+  836,
+  470
+ ],
+ "category": "gods/scenes",
+ "wave": "wave6-scenes"
+}

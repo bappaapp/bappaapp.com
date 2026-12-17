@@ -4,6 +4,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app_state.dart';
 import '../darshan/darshan_art.dart';
 import '../darshan/deity_art.dart';
+import '../ui/art.dart';
 import '../ui/theme.dart';
 import '../ui/widgets.dart';
 import '../panchang/moon_phase.dart';
@@ -169,7 +170,7 @@ class StoryCircle extends StatelessWidget {
   static Widget _picture(AppState app, DayStory it, double size) {
     final d = it.darshan;
     if (d != null) {
-      return DecoratedBox(
+      final drawn = DecoratedBox(
         decoration: BoxDecoration(gradient: d.deity.gradient),
         child: DeityArt.has(d.deity.key)
             ? DeityArt(
@@ -191,6 +192,12 @@ class StoryCircle extends StatelessWidget {
                 ),
               ),
       );
+      final url = d.deity.imageUrl;
+      if (url == null) return drawn;
+      return DecoratedBox(
+        decoration: BoxDecoration(gradient: d.deity.gradient),
+        child: ArtImage(faceOf(url), fit: BoxFit.cover, fallback: drawn),
+      );
     }
     final p = it.panchang;
     if (p != null) {
@@ -204,6 +211,21 @@ class StoryCircle extends StatelessWidget {
     final s = it.story!;
     if (s.isAbhang) {
       return SantPortrait(sant: app.santCatalog?.byKey(s.sant), size: size);
+    }
+    final image = s.image;
+    if (s.isKatha && image != null) {
+      return DecoratedBox(
+        decoration: const BoxDecoration(gradient: kathaGradient),
+        child: ArtImage(
+          faceOf(image),
+          fit: BoxFit.cover,
+          fallback: Icon(
+            Icons.auto_stories_rounded,
+            color: Palette.marigold,
+            size: size * 0.46,
+          ),
+        ),
+      );
     }
     if (s.isDinvishesh) {
       final now = DateTime.now();
@@ -242,3 +264,10 @@ class StoryCircle extends StatelessWidget {
 
 /// The panchang story's colours: the same kumkum as the home panchang card.
 const panchangGradient = Gradients.kumkum;
+
+/// Behind a katha: the deep blue-green of an epic's night.
+const kathaGradient = LinearGradient(
+  begin: Alignment.topCenter,
+  end: Alignment.bottomCenter,
+  colors: [Color(0xFF1F4A4A), Color(0xFF13262B), Color(0xFF0B1316)],
+);

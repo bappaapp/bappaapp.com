@@ -1,0 +1,34 @@
+{
+ "description": "Vaikuntha, Vishnu's golden abode above the clouds, 16:9 scene plate.",
+ "tags": [
+  "scene",
+  "scene vaikuntha",
+  "vaikuntha",
+  "vishnu",
+  "heaven",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "scene",
+ "pose": "scene",
+ "orientation": "landscape",
+ "facing": "front",
+ "transparent": false,
+ "visible_bbox": [
+  0,
+  0,
+  1672,
+  941
+ ],
+ "base_anchor": [
+  836,
+  941
+ ],
+ "center_anchor": [
+  836,
+  470
+ ],
+ "category": "gods/scenes",
+ "wave": "wave6-scenes"
+}

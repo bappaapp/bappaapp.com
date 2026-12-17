@@ -1,0 +1,31 @@
+{
+ "description": "Goddess Lakshmi standing with four arms, lotuses and gold coins, red and gold sari",
+ "tags": [
+  "lakshmi",
+  "lakshmi lotus coins",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "lakshmi",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  674,
+  1536
+ ],
+ "base_anchor": [
+  337,
+  1536
+ ],
+ "center_anchor": [
+  337,
+  768
+ ],
+ "category": "gods/devi",
+ "wave": "wave1-core-gods"
+}

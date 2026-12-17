@@ -1,0 +1,31 @@
+{
+ "description": "Narasimha, the lion-man avatar of Vishnu, four arms with claws",
+ "tags": [
+  "narasimha",
+  "narasimha lion avatar",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "narasimha",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  791,
+  1512
+ ],
+ "base_anchor": [
+  395,
+  1512
+ ],
+ "center_anchor": [
+  395,
+  756
+ ],
+ "category": "gods/vishnu",
+ "wave": "wave2-avatars"
+}

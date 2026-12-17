@@ -38,6 +38,19 @@ void main() {
     expect(Story.fromJson({'kind': 'suvichar'}).titleFor('mr'), '');
   });
 
+  test('a katha has a picture and a scene', () {
+    final s = Story.fromJson({
+      'kind': 'katha',
+      'title': {'mr': 'एकलव्य'},
+      'image': 'https://bappaapp.com/art/ekalavya-archer.webp',
+      'scene': '',
+      'text': {'mr': 'कथा'},
+    });
+    expect(s.isKatha, isTrue);
+    expect(s.image, 'https://bappaapp.com/art/ekalavya-archer.webp');
+    expect(s.scene, isNull);
+  });
+
   test('sants come from the bootstrap', () {
     final b = Bootstrap.fromJson({
       'lang': 'mr',

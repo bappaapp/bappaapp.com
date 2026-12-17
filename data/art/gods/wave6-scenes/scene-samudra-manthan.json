@@ -1,0 +1,35 @@
+{
+ "description": "The churning of the ocean, Mandara mountain and Vasuki under the moon, 16:9 scene plate.",
+ "tags": [
+  "scene",
+  "scene samudra manthan",
+  "samudra manthan",
+  "churning of the ocean",
+  "mandara",
+  "vasuki",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "scene",
+ "pose": "scene",
+ "orientation": "landscape",
+ "facing": "front",
+ "transparent": false,
+ "visible_bbox": [
+  0,
+  0,
+  1672,
+  941
+ ],
+ "base_anchor": [
+  836,
+  941
+ ],
+ "center_anchor": [
+  836,
+  470
+ ],
+ "category": "gods/scenes",
+ "wave": "wave6-scenes"
+}

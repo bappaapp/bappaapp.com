@@ -1,0 +1,506 @@
+[
+ {
+  "file": "brahma-four-faces.png",
+  "size": [
+   808,
+   1520
+  ],
+  "description": "Lord Brahma standing, four faces and four arms, ivory dhoti, holding Vedas, kamandalu, rosary and lotus",
+  "tags": [
+   "brahma",
+   "brahma four faces",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "brahma",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   808,
+   1520
+  ],
+  "base_anchor": [
+   404,
+   1520
+  ],
+  "center_anchor": [
+   404,
+   760
+  ],
+  "category": "gods/devas",
+  "wave": "wave1-core-gods"
+ },
+ {
+  "file": "durga-ten-arms.png",
+  "size": [
+   900,
+   1508
+  ],
+  "description": "Goddess Durga standing with ten arms and ten weapons, red and gold sari",
+  "tags": [
+   "durga",
+   "durga ten arms",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "durga",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   900,
+   1508
+  ],
+  "base_anchor": [
+   450,
+   1508
+  ],
+  "center_anchor": [
+   450,
+   754
+  ],
+  "category": "gods/devi",
+  "wave": "wave1-core-gods"
+ },
+ {
+  "file": "ganesha-standing.png",
+  "size": [
+   911,
+   1509
+  ],
+  "description": "Lord Ganesha standing, elephant head, four arms with axe, noose, goad and modak",
+  "tags": [
+   "ganesha",
+   "ganesha standing",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "ganesha",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   911,
+   1509
+  ],
+  "base_anchor": [
+   455,
+   1509
+  ],
+  "center_anchor": [
+   455,
+   754
+  ],
+  "category": "gods/shiva",
+  "wave": "wave1-core-gods"
+ },
+ {
+  "file": "ganga-water-pot.png",
+  "size": [
+   751,
+   1517
+  ],
+  "description": "Goddess Ganga standing with a water pot spilling a stream of water and a white lotus",
+  "tags": [
+   "ganga",
+   "ganga water pot",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "ganga",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   751,
+   1517
+  ],
+  "base_anchor": [
+   375,
+   1517
+  ],
+  "center_anchor": [
+   375,
+   758
+  ],
+  "category": "gods/devi",
+  "wave": "wave1-core-gods"
+ },
+ {
+  "file": "hanuman-gada.png",
+  "size": [
+   829,
+   1525
+  ],
+  "description": "Lord Hanuman standing with golden mace, saffron dhoti, Rama emblem on chest",
+  "tags": [
+   "hanuman",
+   "hanuman gada",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "hanuman",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   829,
+   1525
+  ],
+  "base_anchor": [
+   414,
+   1525
+  ],
+  "center_anchor": [
+   414,
+   762
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave1-core-gods"
+ },
+ {
+  "file": "kali-sword-trishul.png",
+  "size": [
+   832,
+   1529
+  ],
+  "description": "Goddess Kali standing with sword, trishul and bowl, dark skin, red sari, dignified",
+  "tags": [
+   "kali",
+   "kali sword trishul",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "kali",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   832,
+   1529
+  ],
+  "base_anchor": [
+   416,
+   1529
+  ],
+  "center_anchor": [
+   416,
+   764
+  ],
+  "category": "gods/devi",
+  "wave": "wave1-core-gods"
+ },
+ {
+  "file": "kartikeya-vel-spear.png",
+  "size": [
+   608,
+   1497
+  ],
+  "description": "Lord Kartikeya standing in armour holding the vel spear and a bow",
+  "tags": [
+   "kartikeya",
+   "kartikeya vel spear",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "kartikeya",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   608,
+   1497
+  ],
+  "base_anchor": [
+   304,
+   1497
+  ],
+  "center_anchor": [
+   304,
+   748
+  ],
+  "category": "gods/shiva",
+  "wave": "wave1-core-gods"
+ },
+ {
+  "file": "lakshmi-lotus-coins.png",
+  "size": [
+   674,
+   1536
+  ],
+  "description": "Goddess Lakshmi standing with four arms, lotuses and gold coins, red and gold sari",
+  "tags": [
+   "lakshmi",
+   "lakshmi lotus coins",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "lakshmi",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   674,
+   1536
+  ],
+  "base_anchor": [
+   337,
+   1536
+  ],
+  "center_anchor": [
+   337,
+   768
+  ],
+  "category": "gods/devi",
+  "wave": "wave1-core-gods"
+ },
+ {
+  "file": "parvati-lotus.png",
+  "size": [
+   550,
+   1526
+  ],
+  "description": "Goddess Parvati standing with a lotus, green and gold sari",
+  "tags": [
+   "parvati",
+   "parvati lotus",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "parvati",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   550,
+   1526
+  ],
+  "base_anchor": [
+   275,
+   1526
+  ],
+  "center_anchor": [
+   275,
+   763
+  ],
+  "category": "gods/devi",
+  "wave": "wave1-core-gods"
+ },
+ {
+  "file": "radha-garland.png",
+  "size": [
+   503,
+   1499
+  ],
+  "description": "Radha standing with a lotus and flower garland, pink sari",
+  "tags": [
+   "radha",
+   "radha garland",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "radha",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   503,
+   1499
+  ],
+  "base_anchor": [
+   251,
+   1499
+  ],
+  "center_anchor": [
+   251,
+   749
+  ],
+  "category": "gods/devi",
+  "wave": "wave1-core-gods"
+ },
+ {
+  "file": "saraswati-veena.png",
+  "size": [
+   722,
+   1518
+  ],
+  "description": "Goddess Saraswati standing with veena, manuscript, rosary and white lotus, cream sari",
+  "tags": [
+   "saraswati",
+   "saraswati veena",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "saraswati",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   722,
+   1518
+  ],
+  "base_anchor": [
+   361,
+   1518
+  ],
+  "center_anchor": [
+   361,
+   759
+  ],
+  "category": "gods/devi",
+  "wave": "wave1-core-gods"
+ },
+ {
+  "file": "shiva-standing-trishul.png",
+  "size": [
+   741,
+   1510
+  ],
+  "description": "Lord Shiva standing, trishul and damaru, jata hair with crescent and Ganga, tiger skin, rudraksha",
+  "tags": [
+   "shiva",
+   "shiva standing trishul",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "shiva",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   741,
+   1510
+  ],
+  "base_anchor": [
+   370,
+   1510
+  ],
+  "center_anchor": [
+   370,
+   755
+  ],
+  "category": "gods/shiva",
+  "wave": "wave1-core-gods"
+ },
+ {
+  "file": "sita-lotus.png",
+  "size": [
+   449,
+   1516
+  ],
+  "description": "Goddess Sita standing with a lotus, red and gold sari",
+  "tags": [
+   "sita",
+   "sita lotus",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "sita",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   449,
+   1516
+  ],
+  "base_anchor": [
+   224,
+   1516
+  ],
+  "center_anchor": [
+   224,
+   758
+  ],
+  "category": "gods/devi",
+  "wave": "wave1-core-gods"
+ },
+ {
+  "file": "vishnu-four-arms.png",
+  "size": [
+   716,
+   1480
+  ],
+  "description": "Lord Vishnu standing, four arms, yellow silk, holding conch, discus, mace and lotus",
+  "tags": [
+   "vishnu",
+   "vishnu four arms",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "vishnu",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   716,
+   1480
+  ],
+  "base_anchor": [
+   358,
+   1480
+  ],
+  "center_anchor": [
+   358,
+   740
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave1-core-gods"
+ }
+]

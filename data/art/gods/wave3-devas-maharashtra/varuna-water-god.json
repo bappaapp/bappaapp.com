@@ -1,0 +1,33 @@
+{
+ "description": "Varuna, lord of the waters, full figure cut-out, modern realistic style.",
+ "tags": [
+  "varuna",
+  "varuna water god",
+  "water god",
+  "hindu deity",
+  "transparent",
+  "hindu",
+  "deity"
+ ],
+ "subject": "varuna",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  844,
+  1517
+ ],
+ "base_anchor": [
+  422,
+  1517
+ ],
+ "center_anchor": [
+  422,
+  758
+ ],
+ "category": "gods/devas",
+ "wave": "wave3-devas-maharashtra"
+}

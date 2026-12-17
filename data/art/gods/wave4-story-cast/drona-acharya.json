@@ -1,0 +1,33 @@
+{
+ "description": "Drona the acharya, full figure cut-out, modern realistic style.",
+ "tags": [
+  "drona",
+  "drona acharya",
+  "acharya",
+  "mahabharata",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "drona",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  628,
+  1479
+ ],
+ "base_anchor": [
+  314,
+  1479
+ ],
+ "center_anchor": [
+  314,
+  739
+ ],
+ "category": "gods/epic",
+ "wave": "wave4-story-cast"
+}

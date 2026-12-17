@@ -17,6 +17,21 @@
       }
     },
     {
+      "kind": "katha",
+      "title": {
+        "mr": "अर्जुनाचे लक्ष्य",
+        "hi": "अर्जुन का लक्ष्य",
+        "en": "Arjuna's aim"
+      },
+      "image": "https://bappaapp.com/art/arjuna-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "द्रोणाचार्यांनी झाडावर लाकडी पक्षी टांगला आणि प्रत्येक शिष्याला विचारले, \"तुला काय दिसते?\" कुणी झाड सांगितले, कुणी फांद्या, कुणी आपले भाऊ. अर्जुन म्हणाला, \"गुरुदेव, मला फक्त पक्ष्याचा डोळा दिसतो.\" द्रोणाचार्यांनी त्यालाच बाण सोडू दिला आणि बाण थेट डोळ्यात लागला. ध्येयावर पूर्ण लक्ष असेल तर यश नक्की मिळते.",
+        "hi": "द्रोणाचार्य ने पेड़ पर लकड़ी का एक पक्षी टाँगा और हर शिष्य से पूछा, \"तुम्हें क्या दिखता है?\" किसी ने पेड़ बताया, किसी ने डालियाँ, किसी ने अपने भाई। अर्जुन बोला, \"गुरुदेव, मुझे केवल पक्षी की आँख दिखती है।\" द्रोणाचार्य ने उसी को बाण चलाने दिया और बाण सीधा आँख में लगा। लक्ष्य पर पूरा ध्यान हो तो सफलता निश्चित है।",
+        "en": "Dronacharya hung a wooden bird in a tree and asked each pupil, \"What do you see?\" One saw the tree, one the branches, one his brothers. Arjuna said, \"Gurudev, I see only the bird's eye.\" Drona let him alone take the shot, and the arrow struck the eye. Keep your whole mind on the goal, and you will reach it."
+      }
+    },
+    {
       "kind": "suvichar",
       "text": {
         "mr": "जसे बीज तसे फळ, जसे विचार तसे आयुष्य.",

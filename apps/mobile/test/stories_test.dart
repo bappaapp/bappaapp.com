@@ -10,6 +10,7 @@ import 'package:bappa_mobile/src/panchang/moon_phase.dart';
 import 'package:bappa_mobile/src/stories/sant_portrait.dart';
 import 'package:bappa_mobile/src/stories/stories_row.dart';
 import 'package:bappa_mobile/src/stories/story_viewer.dart';
+import 'package:bappa_mobile/src/ui/art.dart';
 import 'package:bappa_mobile/src/ui/share.dart';
 import 'package:bappa_mobile/src/ui/dates.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -23,6 +24,7 @@ const _strings = {
   'darshan.meaning.ganesh': 'सर्व विघ्ने दूर करणाऱ्या गणपतीला नमस्कार.',
   'stories.darshan': 'दर्शन',
   'stories.suvichar': 'सुविचार',
+  'stories.katha': 'कथा',
   'stories.share': 'शेअर करा',
   'stories.panchang': 'पंचांग',
   'masa.9': 'मार्गशीर्ष',
@@ -44,6 +46,8 @@ Map<String, Object?> _darshan(String date) => {
     'mantra': 'ॐ गं गणपतये नमः',
     'meaning_key': 'darshan.meaning.ganesh',
     'symbol': 'श्री',
+    'image_url': 'https://bappaapp.com/art/ganesha-standing.webp',
+    'scene_url': 'https://bappaapp.com/art/scene-kailash.webp',
   },
 };
 
@@ -53,6 +57,13 @@ const _stories = [
     'year': 1887,
     'title': {'mr': 'राष्ट्रीय गणित दिवस'},
     'text': {'mr': 'रामानुजन यांचा जन्मदिवस'},
+  },
+  {
+    'kind': 'katha',
+    'title': {'mr': 'एकलव्याची गुरुभक्ती'},
+    'image': 'https://bappaapp.com/art/ekalavya-archer.webp',
+    'scene': 'https://bappaapp.com/art/scene-danda-forest.webp',
+    'text': {'mr': 'एकलव्याने मातीच्या मूर्तीला गुरू मानले.'},
   },
   {
     'kind': 'suvichar',
@@ -222,6 +233,44 @@ void main() {
     await tester.pumpAndSettle();
   });
 
+  testWidgets('a katha shows its picture, scene, title and story', (
+    tester,
+  ) async {
+    await _start(tester);
+    await tester.scrollUntilVisible(
+      find.byKey(const Key('story-katha')),
+      120,
+      scrollable: find.descendant(
+        of: find.byType(StoriesRow),
+        matching: find.byType(Scrollable),
+      ),
+    );
+    await tester.tap(find.byKey(const Key('story-katha')));
+    await _settle(tester);
+    expect(find.text('एकलव्याची गुरुभक्ती'), findsOneWidget);
+    expect(
+      find.text('एकलव्याने मातीच्या मूर्तीला गुरू मानले.'),
+      findsOneWidget,
+    );
+    expect(find.byType(ArtFigure), findsOneWidget);
+    expect(find.byType(SceneBackdrop), findsOneWidget);
+    expect(tester.takeException(), isNull);
+    await tester.tap(find.byKey(const Key('story-close')));
+    await tester.pumpAndSettle();
+  });
+
+  test('a library picture has a face crop beside it', () {
+    expect(
+      faceOf('https://bappaapp.com/art/karna-bow.webp'),
+      'https://bappaapp.com/art/karna-bow-face.webp',
+    );
+    expect(
+      faceOf('https://bappaapp.com/art/karna-bow-face.webp'),
+      'https://bappaapp.com/art/karna-bow-face.webp',
+    );
+    expect(faceOf('https://x.org/a.jpg'), 'https://x.org/a.jpg');
+  });
+
   testWidgets('every darshan deity has a drawing that paints', (tester) async {
     const keys = [
       'ganesh',
@@ -254,6 +303,7 @@ void main() {
       'darshan',
       'panchang',
       'dinvishesh',
+      'katha',
       'suvichar',
       'motivation',
       'abhang',
@@ -315,6 +365,10 @@ void main() {
     await tester.tap(find.byKey(const Key('story-darshan')));
     await _settle(tester);
     expect(find.text('ॐ गं गणपतये नमः'), findsOneWidget);
+    // The picture and scene from the config; offline here, so the
+    // drawing stands in for the picture.
+    expect(find.byType(ArtFigure), findsOneWidget);
+    expect(find.byType(SceneBackdrop), findsOneWidget);
     expect(find.byKey(const Key('story-open-darshan')), findsNothing);
 
     await tester.tap(find.byKey(const Key('story-close')));

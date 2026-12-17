@@ -1,0 +1,31 @@
+{
+ "description": "Krishna as cowherd playing the flute, peacock feather, calf beside him",
+ "tags": [
+  "krishna",
+  "krishna cowherd flute",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "krishna",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  676,
+  1525
+ ],
+ "base_anchor": [
+  338,
+  1525
+ ],
+ "center_anchor": [
+  338,
+  762
+ ],
+ "category": "gods/vishnu",
+ "wave": "wave2-avatars"
+}

@@ -17,6 +17,21 @@
       }
     },
     {
+      "kind": "katha",
+      "title": {
+        "mr": "भरताची पादुका-भक्ती",
+        "hi": "भरत की पादुका-भक्ति",
+        "en": "Bharata and the sandals"
+      },
+      "image": "https://bappaapp.com/art/bharata-ramayana.webp",
+      "scene": "https://bappaapp.com/art/scene-ayodhya.webp",
+      "text": {
+        "mr": "श्रीराम वनवासाला गेल्यावर भरताने अयोध्येचे राज्य स्वीकारले नाही. तो रामाला परत आणायला चित्रकूटला गेला. पित्याच्या वचनासाठी राम परत आले नाहीत, तेव्हा भरताने त्यांच्या पादुका मागून घेतल्या. त्या सिंहासनावर ठेवून चौदा वर्षे तो नंदिग्रामातून रामाचा सेवक म्हणून राज्य चालवत राहिला. सत्तेपेक्षा प्रेम आणि कर्तव्य मोठे असते.",
+        "hi": "श्रीराम के वनवास जाने पर भरत ने अयोध्या का राज्य स्वीकार नहीं किया। वह राम को वापस लाने चित्रकूट गया। पिता के वचन के लिए राम नहीं लौटे, तो भरत ने उनकी पादुकाएँ माँग लीं। उन्हें सिंहासन पर रखकर चौदह वर्ष वह नंदीग्राम से राम के सेवक के रूप में राज्य चलाता रहा। सत्ता से बड़ा प्रेम और कर्तव्य है।",
+        "en": "When Shri Rama went into exile, Bharata would not take the throne of Ayodhya. He went to Chitrakoot to bring Rama back. Rama, keeping his father's word, would not return, so Bharata asked for his sandals. He set them on the throne and for fourteen years ruled from Nandigram as Rama's servant. Love and duty are greater than power."
+      }
+    },
+    {
       "kind": "suvichar",
       "text": {
         "mr": "वेळ आणि शब्द जपून वापरा; ते परत येत नाहीत.",

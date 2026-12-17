@@ -1,0 +1,33 @@
+{
+ "description": "Draupadi, full figure cut-out, modern realistic style.",
+ "tags": [
+  "draupadi",
+  "draupadi",
+  "panchali",
+  "mahabharata",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "draupadi",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  578,
+  1519
+ ],
+ "base_anchor": [
+  289,
+  1519
+ ],
+ "center_anchor": [
+  289,
+  759
+ ],
+ "category": "gods/epic",
+ "wave": "wave4-story-cast"
+}

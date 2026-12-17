@@ -1,0 +1,33 @@
+{
+ "description": "Nakula, full figure cut-out, modern realistic style.",
+ "tags": [
+  "nakula",
+  "nakula swordsman",
+  "pandava",
+  "mahabharata",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "nakula",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  819,
+  1467
+ ],
+ "base_anchor": [
+  409,
+  1467
+ ],
+ "center_anchor": [
+  409,
+  733
+ ],
+ "category": "gods/epic",
+ "wave": "wave4-story-cast"
+}

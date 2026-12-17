@@ -1,0 +1,33 @@
+{
+ "description": "Vayu, the wind god, full figure cut-out, modern realistic style.",
+ "tags": [
+  "vayu",
+  "vayu wind god",
+  "wind god",
+  "hindu deity",
+  "transparent",
+  "hindu",
+  "deity"
+ ],
+ "subject": "vayu",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  788,
+  1514
+ ],
+ "base_anchor": [
+  394,
+  1514
+ ],
+ "center_anchor": [
+  394,
+  757
+ ],
+ "category": "gods/devas",
+ "wave": "wave3-devas-maharashtra"
+}

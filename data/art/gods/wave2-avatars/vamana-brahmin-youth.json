@@ -1,0 +1,31 @@
+{
+ "description": "Vamana, the dwarf brahmin avatar of Vishnu, young brahmin with umbrella and water pot",
+ "tags": [
+  "vamana",
+  "vamana brahmin youth",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "vamana",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  700,
+  1499
+ ],
+ "base_anchor": [
+  350,
+  1499
+ ],
+ "center_anchor": [
+  350,
+  749
+ ],
+ "category": "gods/vishnu",
+ "wave": "wave2-avatars"
+}

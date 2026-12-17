@@ -1,0 +1,34 @@
+{
+ "description": "Kailash, Shiva's snow mountain, 16:9 scene plate at sunrise.",
+ "tags": [
+  "scene",
+  "scene kailash",
+  "kailash",
+  "mountain",
+  "shiva",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "scene",
+ "pose": "scene",
+ "orientation": "landscape",
+ "facing": "front",
+ "transparent": false,
+ "visible_bbox": [
+  0,
+  0,
+  1672,
+  941
+ ],
+ "base_anchor": [
+  836,
+  941
+ ],
+ "center_anchor": [
+  836,
+  470
+ ],
+ "category": "gods/scenes",
+ "wave": "wave6-scenes"
+}

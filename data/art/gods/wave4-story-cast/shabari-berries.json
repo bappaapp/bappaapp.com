@@ -1,0 +1,33 @@
+{
+ "description": "Shabari the ascetic woman with her bowl of berries, full figure cut-out, modern realistic style.",
+ "tags": [
+  "shabari",
+  "shabari berries",
+  "berries",
+  "ramayana",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "shabari",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  430,
+  1497
+ ],
+ "base_anchor": [
+  215,
+  1497
+ ],
+ "center_anchor": [
+  215,
+  748
+ ],
+ "category": "gods/epic",
+ "wave": "wave4-story-cast"
+}

@@ -1,0 +1,31 @@
+{
+ "description": "Lord Kartikeya standing in armour holding the vel spear and a bow",
+ "tags": [
+  "kartikeya",
+  "kartikeya vel spear",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "kartikeya",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  608,
+  1497
+ ],
+ "base_anchor": [
+  304,
+  1497
+ ],
+ "center_anchor": [
+  304,
+  748
+ ],
+ "category": "gods/shiva",
+ "wave": "wave1-core-gods"
+}

@@ -1,0 +1,31 @@
+{
+ "description": "Goddess Durga standing with ten arms and ten weapons, red and gold sari",
+ "tags": [
+  "durga",
+  "durga ten arms",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "durga",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  900,
+  1508
+ ],
+ "base_anchor": [
+  450,
+  1508
+ ],
+ "center_anchor": [
+  450,
+  754
+ ],
+ "category": "gods/devi",
+ "wave": "wave1-core-gods"
+}

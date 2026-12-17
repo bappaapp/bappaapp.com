@@ -1,0 +1,31 @@
+{
+ "description": "Lord Hanuman standing with golden mace, saffron dhoti, Rama emblem on chest",
+ "tags": [
+  "hanuman",
+  "hanuman gada",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "hanuman",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  829,
+  1525
+ ],
+ "base_anchor": [
+  414,
+  1525
+ ],
+ "center_anchor": [
+  414,
+  762
+ ],
+ "category": "gods/vishnu",
+ "wave": "wave1-core-gods"
+}

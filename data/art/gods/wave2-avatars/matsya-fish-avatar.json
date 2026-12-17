@@ -1,0 +1,31 @@
+{
+ "description": "Matsya, the fish avatar of Vishnu, a great crowned fish with sacred thread",
+ "tags": [
+  "matsya",
+  "matsya fish avatar",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "matsya",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  877,
+  1524
+ ],
+ "base_anchor": [
+  438,
+  1524
+ ],
+ "center_anchor": [
+  438,
+  762
+ ],
+ "category": "gods/vishnu",
+ "wave": "wave2-avatars"
+}

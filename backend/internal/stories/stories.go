@@ -1,6 +1,7 @@
 // Package stories serves the home screen's daily stories: what makes the
-// day special in history (dinvishesh), a suvichar, a motivational thought
-// and a sant's abhang for each calendar day (MM-DD),
+// day special in history (dinvishesh), a katha from the Puranas and epics,
+// a suvichar, a motivational thought and a sant's abhang for each calendar
+// day (MM-DD),
 // so the same set comes round each year. Today's darshan, the first story
 // in the app, comes from the darshan endpoint.
 package stories
@@ -11,6 +12,7 @@ import (
 	"errors"
 	"fmt"
 	"net/http"
+	"net/url"
 	"regexp"
 	"slices"
 	"strings"
@@ -26,7 +28,7 @@ import (
 )
 
 // Kinds are the stories a day can have, in the order the app plays them.
-var Kinds = []string{"dinvishesh", "suvichar", "motivation", "abhang"}
+var Kinds = []string{"dinvishesh", "katha", "suvichar", "motivation", "abhang"}
 
 var (
 	dayRe  = regexp.MustCompile(`^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$`)
@@ -38,7 +40,8 @@ var (
 // Story is one story, with its text in each language it has.
 type Story struct {
 	Kind string `json:"kind"`
-	// Title names what a dinvishesh marks, such as "राष्ट्रीय गणित दिवस".
+	// Title names what a dinvishesh marks, such as "राष्ट्रीय गणित दिवस",
+	// or a katha, such as "एकलव्याची गुरुभक्ती".
 	Title map[string]string `json:"title,omitempty"`
 	// Year is when a dinvishesh happened, if it was one year.
 	Year int `json:"year,omitempty"`
@@ -49,6 +52,12 @@ type Story struct {
 	// Meaning explains an abhang in other languages; the text stays as the
 	// sant wrote it.
 	Meaning map[string]string `json:"meaning,omitempty"`
+	// Image is an https picture of who the story is about, a cut-out with a
+	// transparent background (such as https://bappaapp.com/art/karna-bow.webp);
+	// required for a katha.
+	Image string `json:"image,omitempty"`
+	// Scene is an https backdrop for the story, such as scene-kurukshetra.
+	Scene string `json:"scene,omitempty"`
 }
 
 // Day is the stories of one calendar day.
@@ -76,8 +85,12 @@ func (d Day) validate() error {
 			return fmt.Errorf("story %d: an abhang needs its sant", i+1)
 		case s.Sant != "" && !keyRe.MatchString(s.Sant):
 			return fmt.Errorf("story %d: sant must be a key like tukaram", i+1)
-		case s.Kind == "dinvishesh" && len(s.Title) == 0:
-			return fmt.Errorf("story %d: a dinvishesh needs a title", i+1)
+		case (s.Kind == "dinvishesh" || s.Kind == "katha") && len(s.Title) == 0:
+			return fmt.Errorf("story %d: a %s needs a title", i+1, s.Kind)
+		case s.Kind == "katha" && s.Image == "":
+			return fmt.Errorf("story %d: a katha needs an image", i+1)
+		case !isHTTPS(s.Image) || !isHTTPS(s.Scene):
+			return fmt.Errorf("story %d: image and scene must be https URLs", i+1)
 		case s.Year < 0 || s.Year > 2200:
 			return fmt.Errorf("story %d: year must be a year like 1887", i+1)
 		case len(s.Text) == 0:
@@ -92,6 +105,15 @@ func (d Day) validate() error {
 		}
 	}
 	return nil
+}
+
+// isHTTPS reports whether v is empty or an absolute https URL.
+func isHTTPS(v string) bool {
+	if v == "" {
+		return true
+	}
+	u, err := url.Parse(v)
+	return err == nil && u.Scheme == "https" && u.Host != ""
 }
 
 type Handler struct{ db *pgxpool.Pool }

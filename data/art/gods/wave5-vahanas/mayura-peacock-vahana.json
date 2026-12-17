@@ -1,0 +1,34 @@
+{
+ "description": "Mayura, Kartikeya's peacock, full figure cut-out, modern realistic style.",
+ "tags": [
+  "mayura",
+  "mayura peacock vahana",
+  "peacock",
+  "vahana",
+  "kartikeya",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "mayura",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  964,
+  1499
+ ],
+ "base_anchor": [
+  482,
+  1499
+ ],
+ "center_anchor": [
+  482,
+  749
+ ],
+ "category": "gods/shiva",
+ "wave": "wave5-vahanas"
+}

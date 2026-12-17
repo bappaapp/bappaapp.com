@@ -17,6 +17,21 @@
       }
     },
     {
+      "kind": "katha",
+      "title": {
+        "mr": "समुद्रमंथन",
+        "hi": "समुद्र मंथन",
+        "en": "The churning of the ocean"
+      },
+      "image": "https://bappaapp.com/art/kurma-tortoise-avatar.webp",
+      "scene": "https://bappaapp.com/art/scene-samudra-manthan.webp",
+      "text": {
+        "mr": "अमृतासाठी देव आणि असुरांनी मंदार पर्वताची रवी आणि वासुकी नागाची दोरी करून क्षीरसागर घुसळला. पर्वत समुद्रात बुडू लागला, तेव्हा श्रीविष्णूंनी कूर्म (कासव) अवतार घेऊन तो आपल्या पाठीवर तोलून धरला. मंथनातून आधी हलाहल विष निघाले, ते भगवान शंकरांनी प्राशन केले. मग रत्ने निघाली आणि शेवटी अमृत. चांगल्या फळाआधी कठीण काळ येतो; धीर सोडू नका.",
+        "hi": "अमृत के लिए देवों और असुरों ने मंदार पर्वत की मथानी और वासुकि नाग की रस्सी बनाकर क्षीरसागर मथा। पर्वत समुद्र में डूबने लगा, तब श्रीविष्णु ने कूर्म (कछुआ) अवतार लेकर उसे अपनी पीठ पर थाम लिया। मंथन से पहले हलाहल विष निकला, जिसे भगवान शंकर ने पी लिया। फिर रत्न निकले और अंत में अमृत। अच्छे फल से पहले कठिन समय आता है; धैर्य मत छोड़ो।",
+        "en": "To win amrit, the devas and asuras churned the ocean of milk, with Mount Mandara as the churning rod and the serpent Vasuki as the rope. When the mountain began to sink, Shri Vishnu took the Kurma (tortoise) form and held it up on his back. First came the poison halahala, which Lord Shiva drank; then treasures, and at last the amrit. Hard times come before the reward; keep your patience."
+      }
+    },
+    {
       "kind": "suvichar",
       "text": {
         "mr": "सेवा हीच खरी पूजा.",

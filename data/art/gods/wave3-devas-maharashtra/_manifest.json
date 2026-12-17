@@ -1,0 +1,547 @@
+[
+ {
+  "file": "agni-fire-god.png",
+  "size": [
+   631,
+   1492
+  ],
+  "description": "Agni, the fire god, full figure cut-out, modern realistic style.",
+  "tags": [
+   "agni",
+   "agni fire god",
+   "fire god",
+   "hindu deity",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "agni",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   631,
+   1492
+  ],
+  "base_anchor": [
+   315,
+   1492
+  ],
+  "center_anchor": [
+   315,
+   746
+  ],
+  "category": "gods/devas",
+  "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "chandra-moon-god.png",
+  "size": [
+   607,
+   1517
+  ],
+  "description": "Chandra, the moon god, full figure cut-out with crescent crown, lotus and water pot, modern realistic style.",
+  "tags": [
+   "chandra",
+   "chandra moon god",
+   "moon god",
+   "soma",
+   "crescent",
+   "hindu deity",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "chandra",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   607,
+   1517
+  ],
+  "base_anchor": [
+   303,
+   1517
+  ],
+  "center_anchor": [
+   303,
+   758
+  ],
+  "category": "gods/devas",
+  "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "dattatreya-three-heads.png",
+  "size": [
+   915,
+   1479
+  ],
+  "description": "Dattatreya with three heads and four dogs, full figure cut-out, modern realistic style.",
+  "tags": [
+   "dattatreya",
+   "dattatreya three heads",
+   "three heads",
+   "hindu deity",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "dattatreya",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   915,
+   1479
+  ],
+  "base_anchor": [
+   457,
+   1479
+  ],
+  "center_anchor": [
+   457,
+   739
+  ],
+  "category": "gods/sages",
+  "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "indra-vajra.png",
+  "size": [
+   748,
+   1525
+  ],
+  "description": "Indra, king of the devas, full figure cut-out with his vajra, modern realistic style.",
+  "tags": [
+   "indra",
+   "indra vajra",
+   "deva",
+   "king of gods",
+   "vajra",
+   "hindu deity",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "indra",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   748,
+   1525
+  ],
+  "base_anchor": [
+   374,
+   1525
+  ],
+  "center_anchor": [
+   374,
+   762
+  ],
+  "category": "gods/devas",
+  "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "khandoba-with-mhalsa.png",
+  "size": [
+   969,
+   1482
+  ],
+  "description": "Khandoba with Mhalsa, full figure cut-out, modern realistic style.",
+  "tags": [
+   "khandoba",
+   "khandoba with mhalsa",
+   "mhalsa",
+   "maharashtra",
+   "hindu deity",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "khandoba",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   969,
+   1482
+  ],
+  "base_anchor": [
+   484,
+   1482
+  ],
+  "center_anchor": [
+   484,
+   741
+  ],
+  "category": "gods/shiva",
+  "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "kubera-treasure-god.png",
+  "size": [
+   741,
+   1526
+  ],
+  "description": "Kubera, lord of wealth, full figure cut-out, modern realistic style.",
+  "tags": [
+   "kubera",
+   "kubera treasure god",
+   "wealth god",
+   "hindu deity",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "kubera",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   741,
+   1526
+  ],
+  "base_anchor": [
+   370,
+   1526
+  ],
+  "center_anchor": [
+   370,
+   763
+  ],
+  "category": "gods/devas",
+  "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "mahalakshmi-kolhapur.png",
+  "size": [
+   760,
+   1532
+  ],
+  "description": "Mahalakshmi of Kolhapur, full figure cut-out, modern realistic style.",
+  "tags": [
+   "mahalakshmi",
+   "mahalakshmi kolhapur",
+   "ambabai",
+   "kolhapur",
+   "maharashtra",
+   "hindu goddess",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "mahalakshmi",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   760,
+   1532
+  ],
+  "base_anchor": [
+   380,
+   1532
+  ],
+  "center_anchor": [
+   380,
+   766
+  ],
+  "category": "gods/devi",
+  "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "narada-sage-vina.png",
+  "size": [
+   673,
+   1519
+  ],
+  "description": "Narada the sage with his vina, full figure cut-out, modern realistic style.",
+  "tags": [
+   "narada",
+   "narada sage vina",
+   "sage",
+   "vina",
+   "hindu deity",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "narada",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   673,
+   1519
+  ],
+  "base_anchor": [
+   336,
+   1519
+  ],
+  "center_anchor": [
+   336,
+   759
+  ],
+  "category": "gods/sages",
+  "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "surya-sun-god.png",
+  "size": [
+   677,
+   1519
+  ],
+  "description": "Surya, the sun god, full figure cut-out in radiant armour, modern realistic style.",
+  "tags": [
+   "surya",
+   "surya sun god",
+   "sun god",
+   "aditya",
+   "hindu deity",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "surya",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   677,
+   1519
+  ],
+  "base_anchor": [
+   338,
+   1519
+  ],
+  "center_anchor": [
+   338,
+   759
+  ],
+  "category": "gods/devas",
+  "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "tulja-bhavani.png",
+  "size": [
+   962,
+   1530
+  ],
+  "description": "Tulja Bhavani of Tuljapur, full figure cut-out, modern realistic style.",
+  "tags": [
+   "tulja",
+   "tulja bhavani",
+   "bhavani",
+   "maharashtra",
+   "hindu goddess",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "tulja",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   962,
+   1530
+  ],
+  "base_anchor": [
+   481,
+   1530
+  ],
+  "center_anchor": [
+   481,
+   765
+  ],
+  "category": "gods/devi",
+  "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "varuna-water-god.png",
+  "size": [
+   844,
+   1517
+  ],
+  "description": "Varuna, lord of the waters, full figure cut-out, modern realistic style.",
+  "tags": [
+   "varuna",
+   "varuna water god",
+   "water god",
+   "hindu deity",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "varuna",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   844,
+   1517
+  ],
+  "base_anchor": [
+   422,
+   1517
+  ],
+  "center_anchor": [
+   422,
+   758
+  ],
+  "category": "gods/devas",
+  "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "vayu-wind-god.png",
+  "size": [
+   788,
+   1514
+  ],
+  "description": "Vayu, the wind god, full figure cut-out, modern realistic style.",
+  "tags": [
+   "vayu",
+   "vayu wind god",
+   "wind god",
+   "hindu deity",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "vayu",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   788,
+   1514
+  ],
+  "base_anchor": [
+   394,
+   1514
+  ],
+  "center_anchor": [
+   394,
+   757
+  ],
+  "category": "gods/devas",
+  "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "vitthal-with-rukmini.png",
+  "size": [
+   958,
+   1510
+  ],
+  "description": "Vitthal of Pandharpur standing with Rukmini, full figure cut-out, modern realistic style.",
+  "tags": [
+   "vitthal",
+   "vitthal with rukmini",
+   "vithoba",
+   "rukmini",
+   "pandharpur",
+   "hindu deity",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "vitthal",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   958,
+   1510
+  ],
+  "base_anchor": [
+   479,
+   1510
+  ],
+  "center_anchor": [
+   479,
+   755
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "yama-death-god.png",
+  "size": [
+   754,
+   1517
+  ],
+  "description": "Yama, lord of death, full figure cut-out with his danda and buffalo, modern realistic style.",
+  "tags": [
+   "yama",
+   "yama death god",
+   "death god",
+   "danda",
+   "hindu deity",
+   "transparent",
+   "hindu",
+   "deity"
+  ],
+  "subject": "yama",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   754,
+   1517
+  ],
+  "base_anchor": [
+   377,
+   1517
+  ],
+  "center_anchor": [
+   377,
+   758
+  ],
+  "category": "gods/devas",
+  "wave": "wave3-devas-maharashtra"
+ }
+]

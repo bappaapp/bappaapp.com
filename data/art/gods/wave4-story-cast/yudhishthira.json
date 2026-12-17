@@ -1,0 +1,33 @@
+{
+ "description": "Yudhishthira, full figure cut-out, modern realistic style.",
+ "tags": [
+  "yudhishthira",
+  "yudhishthira",
+  "pandava",
+  "mahabharata",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "yudhishthira",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  615,
+  1520
+ ],
+ "base_anchor": [
+  307,
+  1520
+ ],
+ "center_anchor": [
+  307,
+  760
+ ],
+ "category": "gods/epic",
+ "wave": "wave4-story-cast"
+}

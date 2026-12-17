@@ -17,6 +17,21 @@
       }
     },
     {
+      "kind": "katha",
+      "title": {
+        "mr": "गीतेचा उपदेश",
+        "hi": "गीता का उपदेश",
+        "en": "The Gita on the battlefield"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "कुरुक्षेत्रावर समोर आपलेच आप्तस्वकीय पाहून अर्जुनाचे मन खचले आणि त्याने गांडीव खाली ठेवले. तेव्हा सारथी बनलेल्या श्रीकृष्णांनी त्याला गीता सांगितली: \"कर्मण्येवाधिकारस्ते मा फलेषु कदाचन\" — तुझा अधिकार फक्त कर्मावर आहे, फळावर नाही. मोह सोडून आपले कर्तव्य कर. हे ऐकून अर्जुन पुन्हा उभा राहिला. फळाची चिंता न करता आपले काम मनापासून करा.",
+        "hi": "कुरुक्षेत्र में सामने अपने ही सगे-संबंधियों को देखकर अर्जुन का मन टूट गया और उसने गांडीव नीचे रख दिया। तब सारथी बने श्रीकृष्ण ने उसे गीता सुनाई: \"कर्मण्येवाधिकारस्ते मा फलेषु कदाचन\" — तुम्हारा अधिकार केवल कर्म पर है, फल पर नहीं। मोह छोड़कर अपना कर्तव्य करो। यह सुनकर अर्जुन फिर उठ खड़ा हुआ। फल की चिंता किए बिना अपना काम पूरे मन से करो।",
+        "en": "At Kurukshetra, seeing his own kin ranged against him, Arjuna lost heart and laid down his bow. Then Shri Krishna, his charioteer, gave him the Gita: \"Karmanye vadhikaraste ma phaleshu kadachana\" — your right is to the work alone, never to its fruits. Set aside attachment and do your duty. Arjuna rose again. Do your work with all your heart, and leave the results."
+      }
+    },
+    {
       "kind": "suvichar",
       "text": {
         "mr": "शांत मन हेच खरे सामर्थ्य आहे.",

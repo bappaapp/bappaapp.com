@@ -1,0 +1,31 @@
+{
+ "description": "Lord Rama standing with bow and quiver, green and gold",
+ "tags": [
+  "rama",
+  "rama bow arrow",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "rama",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  583,
+  1499
+ ],
+ "base_anchor": [
+  291,
+  1499
+ ],
+ "center_anchor": [
+  291,
+  749
+ ],
+ "category": "gods/vishnu",
+ "wave": "wave2-avatars"
+}

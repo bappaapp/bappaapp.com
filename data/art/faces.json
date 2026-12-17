@@ -1,0 +1,10 @@
+{
+  "airavata-elephant": {"cx": 0.62, "top": 0.0, "side": 0.3},
+  "arjuna-bow-arrow": {"cx": 0.42, "top": 0.08, "side": 0.17},
+  "ekalavya-archer": {"cx": 0.33, "top": 0.1, "side": 0.16},
+  "kalki-white-horse-sword": {"cx": 0.45, "top": 0.06, "side": 0.16},
+  "khandoba-with-mhalsa": {"cx": 0.36, "top": 0.05, "side": 0.17},
+  "mayura-peacock-vahana": {"cx": 0.22, "top": 0.0, "side": 0.2},
+  "vamana-brahmin-youth": {"cx": 0.41, "top": 0.09, "side": 0.16},
+  "vayu-wind-god": {"cx": 0.28, "top": 0.13, "side": 0.16}
+}

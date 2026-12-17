@@ -1,6 +1,7 @@
 import 'package:bappa_core/bappa_core.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../ui/art.dart';
 import '../ui/theme.dart';
 import '../ui/widgets.dart';
 import 'deity_art.dart';
@@ -90,21 +91,25 @@ class DarshanHalo extends StatelessWidget {
               ),
               border: Border.all(color: deity.accent, width: size * 0.012),
             ),
-            child: deity.imageUrl == null
-                ? (DeityArt.has(deity.key)
-                      ? DeityArt(
-                          deityKey: deity.key,
-                          size: inner,
-                          accent: deity.accent,
-                        )
-                      : symbol)
-                : Image.network(
-                    deity.imageUrl!,
-                    width: inner,
-                    height: inner,
-                    fit: BoxFit.cover,
-                    errorBuilder: (_, _, _) => symbol,
-                  ),
+            child: () {
+              final drawn = DeityArt.has(deity.key)
+                  ? DeityArt(
+                      deityKey: deity.key,
+                      size: inner,
+                      accent: deity.accent,
+                    )
+                  : symbol;
+              final url = deity.imageUrl;
+              return url == null
+                  ? drawn
+                  : ArtImage(
+                      faceOf(url),
+                      width: inner,
+                      height: inner,
+                      fit: BoxFit.cover,
+                      fallback: drawn,
+                    );
+            }(),
           ),
         ],
       ),

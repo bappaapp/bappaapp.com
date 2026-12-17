@@ -1,0 +1,33 @@
+{
+ "description": "Ravana, full figure cut-out, modern realistic style.",
+ "tags": [
+  "ravana",
+  "ravana ten heads",
+  "lanka",
+  "ramayana",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "ravana",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  1004,
+  1509
+ ],
+ "base_anchor": [
+  502,
+  1509
+ ],
+ "center_anchor": [
+  502,
+  754
+ ],
+ "category": "gods/asuras",
+ "wave": "wave4-story-cast"
+}

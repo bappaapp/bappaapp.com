@@ -1,0 +1,31 @@
+{
+ "description": "Lord Brahma standing, four faces and four arms, ivory dhoti, holding Vedas, kamandalu, rosary and lotus",
+ "tags": [
+  "brahma",
+  "brahma four faces",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "brahma",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  808,
+  1520
+ ],
+ "base_anchor": [
+  404,
+  1520
+ ],
+ "center_anchor": [
+  404,
+  760
+ ],
+ "category": "gods/devas",
+ "wave": "wave1-core-gods"
+}

@@ -1,0 +1,33 @@
+{
+ "description": "Kumbhakarna, full figure cut-out, modern realistic style.",
+ "tags": [
+  "kumbhakarna",
+  "kumbhakarna rakshasa",
+  "rakshasa",
+  "ramayana",
+  "hindu",
+  "transparent",
+  "deity"
+ ],
+ "subject": "kumbhakarna",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  839,
+  1520
+ ],
+ "base_anchor": [
+  419,
+  1520
+ ],
+ "center_anchor": [
+  419,
+  760
+ ],
+ "category": "gods/asuras",
+ "wave": "wave4-story-cast"
+}

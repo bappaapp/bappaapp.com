@@ -1,0 +1,398 @@
+[
+ {
+  "file": "balarama-plough-mace.png",
+  "size": [
+   754,
+   1529
+  ],
+  "description": "Balarama with plough and mace, blue silk",
+  "tags": [
+   "balarama",
+   "balarama plough mace",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "balarama",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   754,
+   1529
+  ],
+  "base_anchor": [
+   377,
+   1529
+  ],
+  "center_anchor": [
+   377,
+   764
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave2-avatars"
+ },
+ {
+  "file": "kalki-white-horse-sword.png",
+  "size": [
+   971,
+   1484
+  ],
+  "description": "Kalki on a white horse with raised sword, gold and steel armour",
+  "tags": [
+   "kalki",
+   "kalki white horse sword",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "kalki",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   971,
+   1484
+  ],
+  "base_anchor": [
+   485,
+   1484
+  ],
+  "center_anchor": [
+   485,
+   742
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave2-avatars"
+ },
+ {
+  "file": "krishna-charioteer-reins.png",
+  "size": [
+   891,
+   1518
+  ],
+  "description": "Krishna as charioteer holding reins and whip, gold armour",
+  "tags": [
+   "krishna",
+   "krishna charioteer reins",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "krishna",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   891,
+   1518
+  ],
+  "base_anchor": [
+   445,
+   1518
+  ],
+  "center_anchor": [
+   445,
+   759
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave2-avatars"
+ },
+ {
+  "file": "krishna-cowherd-flute.png",
+  "size": [
+   676,
+   1525
+  ],
+  "description": "Krishna as cowherd playing the flute, peacock feather, calf beside him",
+  "tags": [
+   "krishna",
+   "krishna cowherd flute",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "krishna",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   676,
+   1525
+  ],
+  "base_anchor": [
+   338,
+   1525
+  ],
+  "center_anchor": [
+   338,
+   762
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave2-avatars"
+ },
+ {
+  "file": "kurma-tortoise-avatar.png",
+  "size": [
+   1014,
+   1258
+  ],
+  "description": "Kurma, the tortoise avatar of Vishnu, an ancient crowned tortoise",
+  "tags": [
+   "kurma",
+   "kurma tortoise avatar",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "kurma",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   1014,
+   1258
+  ],
+  "base_anchor": [
+   507,
+   1258
+  ],
+  "center_anchor": [
+   507,
+   629
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave2-avatars"
+ },
+ {
+  "file": "matsya-fish-avatar.png",
+  "size": [
+   877,
+   1524
+  ],
+  "description": "Matsya, the fish avatar of Vishnu, a great crowned fish with sacred thread",
+  "tags": [
+   "matsya",
+   "matsya fish avatar",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "matsya",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   877,
+   1524
+  ],
+  "base_anchor": [
+   438,
+   1524
+  ],
+  "center_anchor": [
+   438,
+   762
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave2-avatars"
+ },
+ {
+  "file": "narasimha-lion-avatar.png",
+  "size": [
+   791,
+   1512
+  ],
+  "description": "Narasimha, the lion-man avatar of Vishnu, four arms with claws",
+  "tags": [
+   "narasimha",
+   "narasimha lion avatar",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "narasimha",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   791,
+   1512
+  ],
+  "base_anchor": [
+   395,
+   1512
+  ],
+  "center_anchor": [
+   395,
+   756
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave2-avatars"
+ },
+ {
+  "file": "parashurama-axe-bow.png",
+  "size": [
+   735,
+   1530
+  ],
+  "description": "Parashurama, the warrior-sage avatar, battle axe on shoulder and bow",
+  "tags": [
+   "parashurama",
+   "parashurama axe bow",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "parashurama",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   735,
+   1530
+  ],
+  "base_anchor": [
+   367,
+   1530
+  ],
+  "center_anchor": [
+   367,
+   765
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave2-avatars"
+ },
+ {
+  "file": "rama-bow-arrow.png",
+  "size": [
+   583,
+   1499
+  ],
+  "description": "Lord Rama standing with bow and quiver, green and gold",
+  "tags": [
+   "rama",
+   "rama bow arrow",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "rama",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   583,
+   1499
+  ],
+  "base_anchor": [
+   291,
+   1499
+  ],
+  "center_anchor": [
+   291,
+   749
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave2-avatars"
+ },
+ {
+  "file": "vamana-brahmin-youth.png",
+  "size": [
+   700,
+   1499
+  ],
+  "description": "Vamana, the dwarf brahmin avatar of Vishnu, young brahmin with umbrella and water pot",
+  "tags": [
+   "vamana",
+   "vamana brahmin youth",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "vamana",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   700,
+   1499
+  ],
+  "base_anchor": [
+   350,
+   1499
+  ],
+  "center_anchor": [
+   350,
+   749
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave2-avatars"
+ },
+ {
+  "file": "varaha-boar-avatar.png",
+  "size": [
+   775,
+   1493
+  ],
+  "description": "Varaha, the boar avatar of Vishnu, boar-headed four-armed deity",
+  "tags": [
+   "varaha",
+   "varaha boar avatar",
+   "hindu",
+   "transparent",
+   "deity"
+  ],
+  "subject": "varaha",
+  "pose": "standing",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   775,
+   1493
+  ],
+  "base_anchor": [
+   387,
+   1493
+  ],
+  "center_anchor": [
+   387,
+   746
+  ],
+  "category": "gods/vishnu",
+  "wave": "wave2-avatars"
+ }
+]

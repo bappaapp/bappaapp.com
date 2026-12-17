@@ -1,0 +1,33 @@
+{
+ "description": "Dattatreya with three heads and four dogs, full figure cut-out, modern realistic style.",
+ "tags": [
+  "dattatreya",
+  "dattatreya three heads",
+  "three heads",
+  "hindu deity",
+  "transparent",
+  "hindu",
+  "deity"
+ ],
+ "subject": "dattatreya",
+ "pose": "standing",
+ "orientation": "portrait",
+ "facing": "front",
+ "transparent": true,
+ "visible_bbox": [
+  0,
+  0,
+  915,
+  1479
+ ],
+ "base_anchor": [
+  457,
+  1479
+ ],
+ "center_anchor": [
+  457,
+  739
+ ],
+ "category": "gods/sages",
+ "wave": "wave3-devas-maharashtra"
+}
