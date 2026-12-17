@@ -24,6 +24,20 @@ void main() {
     expect(s.meaningFor('hi'), 'कितना सुंदर');
   });
 
+  test('a dinvishesh has a title and a year', () {
+    final s = Story.fromJson({
+      'kind': 'dinvishesh',
+      'year': 1887,
+      'title': {'mr': 'राष्ट्रीय गणित दिवस', 'en': 'National Mathematics Day'},
+      'text': {'mr': 'रामानुजन'},
+    });
+    expect(s.isDinvishesh, isTrue);
+    expect(s.year, 1887);
+    expect(s.titleFor('en'), 'National Mathematics Day');
+    expect(s.titleFor('hi'), 'राष्ट्रीय गणित दिवस');
+    expect(Story.fromJson({'kind': 'suvichar'}).titleFor('mr'), '');
+  });
+
   test('sants come from the bootstrap', () {
     final b = Bootstrap.fromJson({
       'lang': 'mr',

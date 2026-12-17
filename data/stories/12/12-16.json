@@ -3,6 +3,20 @@
   "status": "published",
   "stories": [
     {
+      "kind": "dinvishesh",
+      "year": 1971,
+      "title": {
+        "mr": "विजय दिवस",
+        "hi": "विजय दिवस",
+        "en": "Vijay Diwas"
+      },
+      "text": {
+        "mr": "१६ डिसेंबर १९७१ रोजी ढाका येथे सुमारे ९३,००० पाकिस्तानी सैनिकांनी भारतीय सेना आणि मुक्तिवाहिनीपुढे शरणागती पत्करली. या विजयाने बांगलादेशाचा जन्म झाला. देशासाठी लढलेल्या वीरांना आज आपण नमन करतो.",
+        "hi": "16 दिसंबर 1971 को ढाका में लगभग 93,000 पाकिस्तानी सैनिकों ने भारतीय सेना और मुक्ति वाहिनी के सामने आत्मसमर्पण किया। इसी विजय से बांग्लादेश का जन्म हुआ। आज हम देश के लिए लड़ने वाले वीरों को नमन करते हैं।",
+        "en": "On 16 December 1971, about 93,000 Pakistani soldiers surrendered in Dhaka to the Indian Army and the Mukti Bahini. The victory gave birth to Bangladesh. Today we honour the soldiers who fought for it."
+      }
+    },
+    {
       "kind": "suvichar",
       "text": {
         "mr": "प्रयत्नांती परमेश्वर.",

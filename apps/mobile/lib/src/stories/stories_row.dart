@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
 import '../darshan/darshan_art.dart';
+import '../darshan/deity_art.dart';
 import '../ui/theme.dart';
 import '../ui/widgets.dart';
 import 'sant_portrait.dart';
@@ -157,23 +158,51 @@ class StoryCircle extends StatelessWidget {
     if (d != null) {
       return DecoratedBox(
         decoration: BoxDecoration(gradient: d.deity.gradient),
-        child: Center(
-          child: Text(
-            d.deity.symbol,
-            style: TextStyle(
-              fontFamily: displayFont,
-              fontSize:
-                  size * (d.deity.symbol.characters.length > 2 ? 0.26 : 0.38),
-              color: d.deity.accent,
-              height: 1.2,
-            ),
-          ),
-        ),
+        child: DeityArt.has(d.deity.key)
+            ? DeityArt(
+                deityKey: d.deity.key,
+                size: size,
+                accent: d.deity.accent,
+              )
+            : Center(
+                child: Text(
+                  d.deity.symbol,
+                  style: TextStyle(
+                    fontFamily: displayFont,
+                    fontSize:
+                        size *
+                        (d.deity.symbol.characters.length > 2 ? 0.26 : 0.38),
+                    color: d.deity.accent,
+                    height: 1.2,
+                  ),
+                ),
+              ),
       );
     }
     final s = it.story!;
     if (s.isAbhang) {
       return SantPortrait(sant: app.santCatalog?.byKey(s.sant), size: size);
+    }
+    if (s.isDinvishesh) {
+      final now = DateTime.now();
+      return DecoratedBox(
+        decoration: const BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: [Color(0xFF3B5BA5), Color(0xFF1A1F3D)],
+          ),
+        ),
+        child: Center(
+          child: CalendarLeaf(
+            day: now.day,
+            month: app.strings.has('month.${now.month}')
+                ? app.t('month.${now.month}')
+                : '${now.month}',
+            width: size * 0.5,
+          ),
+        ),
+      );
     }
     final motivation = s.kind == 'motivation';
     return DecoratedBox(

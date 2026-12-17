@@ -3,6 +3,20 @@
   "status": "published",
   "stories": [
     {
+      "kind": "dinvishesh",
+      "year": 1887,
+      "title": {
+        "mr": "राष्ट्रीय गणित दिवस",
+        "hi": "राष्ट्रीय गणित दिवस",
+        "en": "National Mathematics Day"
+      },
+      "text": {
+        "mr": "थोर गणितज्ञ श्रीनिवास रामानुजन यांचा जन्म २२ डिसेंबर १८८७ रोजी तमिळनाडूतील इरोड येथे झाला. औपचारिक शिक्षण फारसे नसतानाही त्यांनी हजारो सूत्रे शोधली. त्यांच्या स्मरणार्थ आजचा दिवस राष्ट्रीय गणित दिवस म्हणून साजरा होतो.",
+        "hi": "महान गणितज्ञ श्रीनिवास रामानुजन का जन्म 22 दिसंबर 1887 को तमिलनाडु के इरोड में हुआ। ज़्यादा औपचारिक शिक्षा न होते हुए भी उन्होंने हज़ारों सूत्र खोजे। उनकी याद में आज राष्ट्रीय गणित दिवस मनाया जाता है।",
+        "en": "The great mathematician Srinivasa Ramanujan was born on 22 December 1887 in Erode, Tamil Nadu. With little formal training he discovered thousands of results. India marks his birthday as National Mathematics Day."
+      }
+    },
+    {
       "kind": "suvichar",
       "text": {
         "mr": "सेवा हीच खरी पूजा.",

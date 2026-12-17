@@ -1,5 +1,6 @@
-// Package stories serves the home screen's daily stories: a suvichar, a
-// motivational thought and a sant's abhang for each calendar day (MM-DD),
+// Package stories serves the home screen's daily stories: what makes the
+// day special in history (dinvishesh), a suvichar, a motivational thought
+// and a sant's abhang for each calendar day (MM-DD),
 // so the same set comes round each year. Today's darshan, the first story
 // in the app, comes from the darshan endpoint.
 package stories
@@ -25,7 +26,7 @@ import (
 )
 
 // Kinds are the stories a day can have, in the order the app plays them.
-var Kinds = []string{"suvichar", "motivation", "abhang"}
+var Kinds = []string{"dinvishesh", "suvichar", "motivation", "abhang"}
 
 var (
 	dayRe  = regexp.MustCompile(`^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$`)
@@ -37,6 +38,10 @@ var (
 // Story is one story, with its text in each language it has.
 type Story struct {
 	Kind string `json:"kind"`
+	// Title names what a dinvishesh marks, such as "राष्ट्रीय गणित दिवस".
+	Title map[string]string `json:"title,omitempty"`
+	// Year is when a dinvishesh happened, if it was one year.
+	Year int `json:"year,omitempty"`
 	// Sant is the saint the words are by (a key in master.sants); required
 	// for an abhang, optional for a suvichar.
 	Sant string            `json:"sant,omitempty"`
@@ -71,10 +76,14 @@ func (d Day) validate() error {
 			return fmt.Errorf("story %d: an abhang needs its sant", i+1)
 		case s.Sant != "" && !keyRe.MatchString(s.Sant):
 			return fmt.Errorf("story %d: sant must be a key like tukaram", i+1)
+		case s.Kind == "dinvishesh" && len(s.Title) == 0:
+			return fmt.Errorf("story %d: a dinvishesh needs a title", i+1)
+		case s.Year < 0 || s.Year > 2200:
+			return fmt.Errorf("story %d: year must be a year like 1887", i+1)
 		case len(s.Text) == 0:
 			return fmt.Errorf("story %d: text is required", i+1)
 		}
-		for _, m := range []map[string]string{s.Text, s.Meaning} {
+		for _, m := range []map[string]string{s.Text, s.Meaning, s.Title} {
 			for lang, t := range m {
 				if !langRe.MatchString(lang) || strings.TrimSpace(t) == "" {
 					return fmt.Errorf("story %d: texts are {\"<lang>\": \"<text>\"} with no empty text", i+1)

@@ -3,6 +3,20 @@
   "status": "published",
   "stories": [
     {
+      "kind": "dinvishesh",
+      "year": 1903,
+      "title": {
+        "mr": "माणसाचे पहिले विमानउड्डाण",
+        "hi": "मनुष्य की पहली विमान उड़ान",
+        "en": "The first powered flight"
+      },
+      "text": {
+        "mr": "१७ डिसेंबर १९०३ रोजी अमेरिकेतील किटी हॉक येथे राइट बंधूंनी इंजिन असलेले विमान पहिल्यांदा उडवले. ऑर्व्हिल राइटचे पहिले उड्डाण फक्त १२ सेकंदांचे होते, पण त्याने जगाला आकाशाची वाट दाखवली.",
+        "hi": "17 दिसंबर 1903 को अमेरिका के किटी हॉक में राइट बंधुओं ने पहली बार इंजन वाला विमान उड़ाया। ऑरविल राइट की पहली उड़ान सिर्फ़ 12 सेकंड की थी, पर उसने दुनिया को आसमान का रास्ता दिखा दिया।",
+        "en": "On 17 December 1903, at Kitty Hawk in the United States, the Wright brothers flew an engine-powered aeroplane for the first time. Orville Wright's first flight lasted just 12 seconds, yet it opened the skies to the world."
+      }
+    },
+    {
       "kind": "suvichar",
       "text": {
         "mr": "जसे बीज तसे फळ, जसे विचार तसे आयुष्य.",

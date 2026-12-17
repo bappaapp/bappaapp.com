@@ -3,6 +3,20 @@
   "status": "published",
   "stories": [
     {
+      "kind": "dinvishesh",
+      "year": 1956,
+      "title": {
+        "mr": "संत गाडगे महाराज पुण्यतिथी",
+        "hi": "संत गाडगे महाराज पुण्यतिथि",
+        "en": "Sant Gadge Maharaj's death anniversary"
+      },
+      "text": {
+        "mr": "हातात खराटा घेऊन गावोगाव स्वच्छता करणारे आणि कीर्तनातून अंधश्रद्धेवर प्रहार करणारे संत गाडगे महाराज २० डिसेंबर १९५६ रोजी अनंतात विलीन झाले. \"भुकेलेल्यांना अन्न, तहानलेल्यांना पाणी\" हीच त्यांची खरी पूजा होती.",
+        "hi": "हाथ में झाड़ू लेकर गाँव-गाँव सफ़ाई करने वाले और कीर्तन से अंधविश्वास पर चोट करने वाले संत गाडगे महाराज 20 दिसंबर 1956 को ब्रह्मलीन हुए। \"भूखे को अन्न, प्यासे को पानी\" ही उनकी सच्ची पूजा थी।",
+        "en": "Sant Gadge Maharaj, who went from village to village with a broom to clean it and used his kirtans to fight superstition, passed away on 20 December 1956. Food for the hungry and water for the thirsty was his true worship."
+      }
+    },
+    {
       "kind": "suvichar",
       "text": {
         "mr": "कृतज्ञता हे प्रार्थनेचे सर्वात सुंदर रूप आहे.",

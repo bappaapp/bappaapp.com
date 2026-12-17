@@ -8,6 +8,8 @@ class Story {
     this.sant = '',
     this.text = const {},
     this.meaning = const {},
+    this.title = const {},
+    this.year,
   });
 
   factory Story.fromJson(Map<String, dynamic> j) => Story(
@@ -15,6 +17,8 @@ class Story {
     sant: j['sant'] as String? ?? '',
     text: Map<String, String>.from(j['text'] as Map? ?? const {}),
     meaning: Map<String, String>.from(j['meaning'] as Map? ?? const {}),
+    title: Map<String, String>.from(j['title'] as Map? ?? const {}),
+    year: (j['year'] as num?)?.toInt(),
   );
 
   final String kind;
@@ -23,7 +27,18 @@ class Story {
   final String sant;
   final Map<String, String> text, meaning;
 
+  /// What a dinvishesh marks, such as "राष्ट्रीय गणित दिवस".
+  final Map<String, String> title;
+
+  /// When a dinvishesh happened, if it was one year.
+  final int? year;
+
   bool get isAbhang => kind == 'abhang';
+  bool get isDinvishesh => kind == 'dinvishesh';
+
+  /// The title in [lang], through [fallbacks]; empty when there is none.
+  String titleFor(String lang, [List<String> fallbacks = defaultFallbacks]) =>
+      _pick(title, lang, fallbacks) ?? '';
 
   /// The text to show for [lang]. An abhang stays in the words it was
   /// written in; other stories fall back through [fallbacks].

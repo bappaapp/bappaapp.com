@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:bappa_core/bappa_core.dart';
 import 'package:bappa_mobile/src/app.dart';
 import 'package:bappa_mobile/src/app_state.dart';
+import 'package:bappa_mobile/src/darshan/deity_art.dart';
 import 'package:bappa_mobile/src/stories/sant_portrait.dart';
 import 'package:bappa_mobile/src/stories/story_viewer.dart';
 import 'package:bappa_mobile/src/ui/dates.dart';
@@ -35,6 +36,12 @@ Map<String, Object?> _darshan(String date) => {
 };
 
 const _stories = [
+  {
+    'kind': 'dinvishesh',
+    'year': 1887,
+    'title': {'mr': 'राष्ट्रीय गणित दिवस'},
+    'text': {'mr': 'रामानुजन यांचा जन्मदिवस'},
+  },
   {
     'kind': 'suvichar',
     'text': {'mr': 'आजचा सुविचार', 'en': 'Thought of the day'},
@@ -113,11 +120,53 @@ Future<void> _settle(WidgetTester tester) async {
 }
 
 void main() {
+  testWidgets('a dinvishesh shows its year, title and story', (tester) async {
+    await _start(tester);
+    await tester.tap(find.byKey(const Key('story-dinvishesh')));
+    await _settle(tester);
+    expect(find.text('1887'), findsOneWidget);
+    expect(find.text('राष्ट्रीय गणित दिवस'), findsOneWidget);
+    expect(find.text('रामानुजन यांचा जन्मदिवस'), findsOneWidget);
+    expect(find.byType(CalendarLeaf), findsWidgets);
+    await tester.tap(find.byKey(const Key('story-close')));
+    await tester.pumpAndSettle();
+  });
+
+  testWidgets('every darshan deity has a drawing that paints', (tester) async {
+    const keys = [
+      'ganesh',
+      'shiv',
+      'vitthal',
+      'datta',
+      'devi',
+      'hanuman',
+      'surya',
+    ];
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Wrap(
+          children: [for (final k in keys) DeityArt(deityKey: k, size: 120)],
+        ),
+      ),
+    );
+    expect(tester.takeException(), isNull);
+    for (final k in keys) {
+      expect(DeityArt.has(k), isTrue, reason: k);
+    }
+    expect(DeityArt.has('unknown'), isFalse);
+  });
+
   testWidgets('the row shows darshan first, then the day\'s stories', (
     tester,
   ) async {
     await _start(tester);
-    for (final id in ['darshan', 'suvichar', 'motivation', 'abhang']) {
+    for (final id in [
+      'darshan',
+      'dinvishesh',
+      'suvichar',
+      'motivation',
+      'abhang',
+    ]) {
       expect(find.byKey(Key('story-$id')), findsOneWidget, reason: id);
     }
     expect(find.text('संत तुकाराम'), findsOneWidget, reason: 'sant label');

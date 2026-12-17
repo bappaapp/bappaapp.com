@@ -69,6 +69,7 @@ class _StoryViewerState extends State<StoryViewer>
   static Duration _lengthOf(DayStory s) => switch (s.story?.kind) {
     null => const Duration(seconds: 8),
     'abhang' => const Duration(seconds: 12),
+    'dinvishesh' => const Duration(seconds: 11),
     _ => const Duration(seconds: 7),
   };
 
@@ -164,6 +165,11 @@ class _StoryViewerState extends State<StoryViewer>
     final d = s.darshan;
     if (d != null) return d.deity.gradient;
     return switch (s.story!.kind) {
+      'dinvishesh' => const LinearGradient(
+        begin: Alignment.topCenter,
+        end: Alignment.bottomCenter,
+        colors: [Color(0xFF233A6B), Color(0xFF1A1F3D), Color(0xFF120E1C)],
+      ),
       'motivation' => const LinearGradient(
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,
@@ -278,6 +284,7 @@ class _Content extends StatelessWidget {
     if (d != null) return _darshan(context, d);
     final s = story.story!;
     if (s.isAbhang) return _abhang(context, s);
+    if (s.isDinvishesh) return _dinvishesh(context, s);
     return _thought(context, s);
   }
 
@@ -335,6 +342,64 @@ class _Content extends StatelessWidget {
           fontSize: 15,
           height: 1.5,
           color: Colors.white.withValues(alpha: 0.85),
+        ),
+      ),
+    ]);
+  }
+
+  Widget _dinvishesh(BuildContext context, Story s) {
+    final lang = app.lang ?? 'mr';
+    final now = DateTime.now();
+    return _scroll([
+      CalendarLeaf(
+        day: now.day,
+        month: app.strings.has('month.${now.month}')
+            ? app.t('month.${now.month}')
+            : '${now.month}',
+      ),
+      const SizedBox(height: 22),
+      if (s.year != null)
+        Container(
+          margin: const EdgeInsets.only(bottom: 10),
+          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 4),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(20),
+            border: Border.all(color: Palette.marigold, width: 1.4),
+          ),
+          child: Text(
+            '${s.year}',
+            style: const TextStyle(
+              color: Palette.marigold,
+              fontWeight: FontWeight.w700,
+              fontSize: 15,
+              letterSpacing: 1.5,
+            ),
+          ),
+        ),
+      Text(
+        s.titleFor(lang),
+        textAlign: TextAlign.center,
+        style: _white.copyWith(
+          fontFamily: displayFont,
+          fontSize: 29,
+          height: 1.3,
+          fontWeight: FontWeight.w700,
+        ),
+      ),
+      const SizedBox(height: 14),
+      Container(
+        width: 56,
+        height: 2,
+        color: Palette.marigold.withValues(alpha: 0.7),
+      ),
+      const SizedBox(height: 16),
+      Text(
+        s.textFor(lang),
+        textAlign: TextAlign.center,
+        style: _white.copyWith(
+          fontSize: 17,
+          height: 1.6,
+          color: Colors.white.withValues(alpha: 0.9),
         ),
       ),
     ]);
@@ -423,5 +488,71 @@ class _Content extends StatelessWidget {
         ),
       ],
     ]);
+  }
+}
+
+/// A tear-off calendar leaf: the month on a red band, the day large below.
+class CalendarLeaf extends StatelessWidget {
+  const CalendarLeaf({
+    super.key,
+    required this.day,
+    required this.month,
+    this.width = 120,
+  });
+
+  final int day;
+  final String month;
+  final double width;
+
+  @override
+  Widget build(BuildContext context) {
+    final w = width;
+    return Container(
+      width: w,
+      decoration: BoxDecoration(
+        color: const Color(0xFFFFF8EC),
+        borderRadius: BorderRadius.circular(w * 0.12),
+        boxShadow: [
+          BoxShadow(
+            color: Colors.black.withValues(alpha: 0.35),
+            blurRadius: w * 0.2,
+            offset: Offset(0, w * 0.06),
+          ),
+        ],
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Container(
+            width: double.infinity,
+            color: Palette.kumkum,
+            padding: EdgeInsets.symmetric(vertical: w * 0.06),
+            alignment: Alignment.center,
+            child: Text(
+              month,
+              maxLines: 1,
+              style: TextStyle(
+                color: Colors.white,
+                fontWeight: FontWeight.w700,
+                fontSize: w * 0.14,
+              ),
+            ),
+          ),
+          Padding(
+            padding: EdgeInsets.symmetric(vertical: w * 0.04),
+            child: Text(
+              '$day',
+              style: TextStyle(
+                color: Palette.ink,
+                fontFamily: displayFont,
+                fontSize: w * 0.46,
+                height: 1.2,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
   }
 }

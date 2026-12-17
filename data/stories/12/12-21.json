@@ -3,6 +3,20 @@
   "status": "published",
   "stories": [
     {
+      "kind": "dinvishesh",
+      "year": 2024,
+      "title": {
+        "mr": "जागतिक ध्यान दिवस",
+        "hi": "विश्व ध्यान दिवस",
+        "en": "World Meditation Day"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी २०२४ मध्ये २१ डिसेंबर हा जागतिक ध्यान दिवस म्हणून जाहीर केला; भारत या प्रस्तावाच्या पुढाकारात होता. आज काही मिनिटे शांत बसून श्वासावर लक्ष ठेवा — मन स्थिर होईल.",
+        "hi": "संयुक्त राष्ट्र ने 2024 में 21 दिसंबर को विश्व ध्यान दिवस घोषित किया; भारत इस प्रस्ताव की पहल करने वालों में था। आज कुछ मिनट शांत बैठकर साँस पर ध्यान दें — मन स्थिर होगा।",
+        "en": "In 2024 the United Nations declared 21 December World Meditation Day, with India among the countries that proposed it. Sit quietly for a few minutes today and watch your breath; the mind settles."
+      }
+    },
+    {
       "kind": "suvichar",
       "text": {
         "mr": "वेळ आणि शब्द जपून वापरा; ते परत येत नाहीत.",

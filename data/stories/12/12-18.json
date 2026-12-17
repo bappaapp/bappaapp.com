@@ -3,6 +3,20 @@
   "status": "published",
   "stories": [
     {
+      "kind": "dinvishesh",
+      "year": 1756,
+      "title": {
+        "mr": "गुरु घासीदास जयंती",
+        "hi": "गुरु घासीदास जयंती",
+        "en": "Guru Ghasidas Jayanti"
+      },
+      "text": {
+        "mr": "छत्तीसगडमधील संत गुरु घासीदास यांचा जन्म १८ डिसेंबर १७५६ रोजी झाला. त्यांनी सतनाम पंथाची स्थापना केली आणि \"मनखे मनखे एक समान\" — सर्व माणसे समान आहेत — हा संदेश दिला.",
+        "hi": "छत्तीसगढ़ के संत गुरु घासीदास का जन्म 18 दिसंबर 1756 को हुआ। उन्होंने सतनाम पंथ की स्थापना की और \"मनखे मनखे एक समान\" — सब मनुष्य बराबर हैं — का संदेश दिया।",
+        "en": "Guru Ghasidas, the saint of Chhattisgarh, was born on 18 December 1756. He founded the Satnam panth and taught \"Manakhe manakhe ek saman\": all people are equal."
+      }
+    },
+    {
       "kind": "suvichar",
       "text": {
         "mr": "दुसऱ्याच्या सुखात आपले सुख शोधा.",

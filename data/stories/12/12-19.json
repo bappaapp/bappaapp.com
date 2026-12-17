@@ -3,6 +3,20 @@
   "status": "published",
   "stories": [
     {
+      "kind": "dinvishesh",
+      "year": 1961,
+      "title": {
+        "mr": "गोवा मुक्ती दिन",
+        "hi": "गोवा मुक्ति दिवस",
+        "en": "Goa Liberation Day"
+      },
+      "text": {
+        "mr": "१९ डिसेंबर १९६१ रोजी भारतीय सेनेच्या 'ऑपरेशन विजय'नंतर गोवा पोर्तुगीज राजवटीतून मुक्त झाला. सुमारे साडेचारशे वर्षांच्या परकीय सत्तेचा अंत होऊन गोवा भारतात सामील झाला.",
+        "hi": "19 दिसंबर 1961 को भारतीय सेना के 'ऑपरेशन विजय' के बाद गोवा पुर्तगाली शासन से मुक्त हुआ। लगभग साढ़े चार सौ वर्षों का विदेशी शासन खत्म हुआ और गोवा भारत का हिस्सा बना।",
+        "en": "On 19 December 1961, after the Indian Army's Operation Vijay, Goa was freed from Portuguese rule. About four and a half centuries of foreign rule ended, and Goa joined India."
+      }
+    },
+    {
       "kind": "suvichar",
       "text": {
         "mr": "शांत मन हेच खरे सामर्थ्य आहे.",

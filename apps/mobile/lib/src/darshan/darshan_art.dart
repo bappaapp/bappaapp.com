@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../ui/theme.dart';
 import '../ui/widgets.dart';
+import 'deity_art.dart';
 
 /// The deity's colours, read from the darshan config.
 extension DarshanColors on DarshanDeity {
@@ -19,7 +20,7 @@ extension DarshanColors on DarshanDeity {
 }
 
 /// The deity in a glowing halo: a licensed photo when the config has one,
-/// otherwise the deity's sacred symbol drawn in gold. Painted, never blurred,
+/// otherwise the deity painted ([DeityArt]), or their sacred symbol in gold. Painted, never blurred,
 /// so it is cheap on the web too.
 class DarshanHalo extends StatelessWidget {
   const DarshanHalo({super.key, required this.deity, this.size = 200});
@@ -90,7 +91,13 @@ class DarshanHalo extends StatelessWidget {
               border: Border.all(color: deity.accent, width: size * 0.012),
             ),
             child: deity.imageUrl == null
-                ? symbol
+                ? (DeityArt.has(deity.key)
+                      ? DeityArt(
+                          deityKey: deity.key,
+                          size: inner,
+                          accent: deity.accent,
+                        )
+                      : symbol)
                 : Image.network(
                     deity.imageUrl!,
                     width: inner,
