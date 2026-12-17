@@ -6,7 +6,9 @@ import 'package:bappa_core/bappa_core.dart';
 import 'package:bappa_mobile/src/app.dart';
 import 'package:bappa_mobile/src/app_state.dart';
 import 'package:bappa_mobile/src/darshan/deity_art.dart';
+import 'package:bappa_mobile/src/panchang/moon_phase.dart';
 import 'package:bappa_mobile/src/stories/sant_portrait.dart';
+import 'package:bappa_mobile/src/stories/stories_row.dart';
 import 'package:bappa_mobile/src/stories/story_viewer.dart';
 import 'package:bappa_mobile/src/ui/share.dart';
 import 'package:bappa_mobile/src/ui/dates.dart';
@@ -22,6 +24,11 @@ const _strings = {
   'stories.darshan': 'दर्शन',
   'stories.suvichar': 'सुविचार',
   'stories.share': 'शेअर करा',
+  'stories.panchang': 'पंचांग',
+  'masa.9': 'मार्गशीर्ष',
+  'paksha.shukla': 'शुद्ध',
+  'tithi.8': 'अष्टमी',
+  'nakshatra.25': 'पूर्वा भाद्रपदा',
   'stories.share_text': '{title} — BappaApp वर पाहा: {link}',
   'stories.motivation': 'प्रेरणा',
   'stories.meaning': 'अर्थ',
@@ -63,6 +70,31 @@ const _stories = [
   },
 ];
 
+Map<String, Object?> _panchang(String date) {
+  Map<String, Object?> part(String key, [int index = 0]) => {
+    'index': index,
+    'key': key,
+  };
+  return {
+    'date': date,
+    'weekday': 'thu',
+    'place': 'mumbai',
+    'sunrise': '07:05',
+    'sunset': '18:04',
+    'rahu_kaal': {'start': '13:57', 'end': '15:19'},
+    'tithi': part('tithi.8', 7),
+    'paksha': 'shukla',
+    'nakshatra': part('nakshatra.25'),
+    'yoga': part('yoga.16'),
+    'karana': part('karana.vishti'),
+    'masa': part('masa.9'),
+    'adhik': false,
+    'ritu': 'hemant',
+    'shaka': 1948,
+    'samvatsara': part('samvatsara.40'),
+  };
+}
+
 MockClient _backend(String today) => MockClient((req) async {
   final body = switch (req.url.path) {
     '/v1/i18n/mr' => {'lang': 'mr', 'version': '1', 'strings': _strings},
@@ -86,6 +118,7 @@ MockClient _backend(String today) => MockClient((req) async {
     },
     '/v1/darshan' => _darshan(today),
     '/v1/stories' => {'date': today, 'stories': _stories},
+    '/v1/panchang' => _panchang(today),
     _ => null,
   };
   if (body == null) {
@@ -162,6 +195,21 @@ void main() {
     await tester.pumpAndSettle();
   });
 
+  testWidgets('the panchang story shows the lunar date and moon', (
+    tester,
+  ) async {
+    final state = await _start(tester);
+    await tester.tap(find.byKey(const Key('story-panchang')));
+    await _settle(tester);
+    expect(find.byType(StoryViewer), findsOneWidget);
+    expect(find.text('मार्गशीर्ष शुद्ध अष्टमी'), findsOneWidget);
+    expect(find.text('पूर्वा भाद्रपदा'), findsOneWidget);
+    expect(find.byType(MoonPhase), findsWidgets);
+    expect(state.seenStories, contains('panchang'));
+    await tester.tap(find.byKey(const Key('story-close')));
+    await tester.pumpAndSettle();
+  });
+
   testWidgets('a dinvishesh shows its year, title and story', (tester) async {
     await _start(tester);
     await tester.tap(find.byKey(const Key('story-dinvishesh')));
@@ -204,11 +252,21 @@ void main() {
     await _start(tester);
     for (final id in [
       'darshan',
+      'panchang',
       'dinvishesh',
       'suvichar',
       'motivation',
       'abhang',
     ]) {
+      // The row scrolls sideways; later circles start off screen.
+      await tester.scrollUntilVisible(
+        find.byKey(Key('story-$id')),
+        120,
+        scrollable: find.descendant(
+          of: find.byType(StoriesRow),
+          matching: find.byType(Scrollable),
+        ),
+      );
       expect(find.byKey(Key('story-$id')), findsOneWidget, reason: id);
     }
     expect(find.text('संत तुकाराम'), findsOneWidget, reason: 'sant label');

@@ -50,8 +50,12 @@ class PanchangSection extends StatelessWidget {
 }
 
 class PanchangCard extends StatelessWidget {
-  const PanchangCard({super.key, required this.panchang});
+  const PanchangCard({super.key, required this.panchang, this.bare = false});
   final Panchang panchang;
+
+  /// Without the card and its title row, for the panchang story, which has
+  /// its own background, title and date.
+  final bool bare;
 
   @override
   Widget build(BuildContext context) {
@@ -75,16 +79,12 @@ class PanchangCard extends StatelessWidget {
       app.t('panchang.ritu', vars: {'ritu': app.t('ritu.${p.ritu}')}),
     ].join(' · ');
 
-    return GradientPanel(
-      key: const Key('panchang-card'),
-      gradient: Gradients.kumkum,
-      mandalaSize: 260,
-      mandalaAlignment: const Alignment(1.5, -1.3),
-      mandalaOpacity: 0.07,
-      padding: const EdgeInsets.fromLTRB(20, 18, 20, 18),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
+    final body = Column(
+      crossAxisAlignment: bare
+          ? CrossAxisAlignment.center
+          : CrossAxisAlignment.start,
+      children: [
+        if (!bare)
           Row(
             children: [
               Container(
@@ -116,84 +116,104 @@ class PanchangCard extends StatelessWidget {
                 ),
             ],
           ),
-          const SizedBox(height: 12),
-          Text(
-            lunarDate,
-            key: const Key('panchang-date'),
-            style: const TextStyle(
-              fontFamily: displayFont,
-              fontSize: 27,
-              height: 1.25,
-            ),
+        if (!bare) const SizedBox(height: 12),
+        Text(
+          lunarDate,
+          key: bare ? null : const Key('panchang-date'),
+          textAlign: bare ? TextAlign.center : TextAlign.start,
+          style: TextStyle(
+            fontFamily: displayFont,
+            fontSize: bare ? 30 : 27,
+            height: 1.25,
+            color: Colors.white,
           ),
-          const SizedBox(height: 2),
-          Text(
-            year,
-            style: const TextStyle(fontSize: 13, color: Colors.white70),
+        ),
+        const SizedBox(height: 2),
+        Text(
+          year,
+          textAlign: bare ? TextAlign.center : TextAlign.start,
+          style: const TextStyle(fontSize: 13, color: Colors.white70),
+        ),
+        const SizedBox(height: 14),
+        Container(
+          padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
+          decoration: BoxDecoration(
+            color: Colors.black.withValues(alpha: 0.16),
+            borderRadius: BorderRadius.circular(18),
           ),
-          const SizedBox(height: 14),
-          Container(
-            padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
-            decoration: BoxDecoration(
-              color: Colors.black.withValues(alpha: 0.16),
-              borderRadius: BorderRadius.circular(18),
-            ),
-            child: Column(
-              children: [
-                Row(
-                  children: [
-                    _Limb('panchang.tithi', tithi, p.tithi.endsAt, p.date),
-                    _Limb(
-                      'panchang.nakshatra',
-                      app.t(p.nakshatra.key),
-                      p.nakshatra.endsAt,
-                      p.date,
-                    ),
-                  ],
-                ),
-                const SizedBox(height: 10),
-                Row(
-                  children: [
-                    _Limb(
-                      'panchang.yoga',
-                      app.t(p.yoga.key),
-                      p.yoga.endsAt,
-                      p.date,
-                    ),
-                    _Limb(
-                      'panchang.karana',
-                      app.t(p.karana.key),
-                      p.karana.endsAt,
-                      p.date,
-                    ),
-                  ],
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: 12),
-          Row(
+          child: Column(
             children: [
-              _Time(
-                Icons.wb_twilight_rounded,
-                'panchang.sunrise',
-                clock12Of(app.strings, p.sunrise),
+              Row(
+                children: [
+                  _Limb('panchang.tithi', tithi, p.tithi.endsAt, p.date),
+                  _Limb(
+                    'panchang.nakshatra',
+                    app.t(p.nakshatra.key),
+                    p.nakshatra.endsAt,
+                    p.date,
+                  ),
+                ],
               ),
-              _Time(
-                Icons.nights_stay_rounded,
-                'panchang.sunset',
-                clock12Of(app.strings, p.sunset),
-              ),
-              _Time(
-                Icons.do_not_disturb_on_outlined,
-                'panchang.rahu_kaal',
-                clock12Of(app.strings, p.rahuStart, to: p.rahuEnd),
-                flex: 4,
+              const SizedBox(height: 10),
+              Row(
+                children: [
+                  _Limb(
+                    'panchang.yoga',
+                    app.t(p.yoga.key),
+                    p.yoga.endsAt,
+                    p.date,
+                  ),
+                  _Limb(
+                    'panchang.karana',
+                    app.t(p.karana.key),
+                    p.karana.endsAt,
+                    p.date,
+                  ),
+                ],
               ),
             ],
           ),
-        ],
-      ),
+        ),
+        const SizedBox(height: 12),
+        Row(
+          children: [
+            _Time(
+              Icons.wb_twilight_rounded,
+              'panchang.sunrise',
+              clock12Of(app.strings, p.sunrise),
+            ),
+            _Time(
+              Icons.nights_stay_rounded,
+              'panchang.sunset',
+              clock12Of(app.strings, p.sunset),
+            ),
+            _Time(
+              Icons.do_not_disturb_on_outlined,
+              'panchang.rahu_kaal',
+              clock12Of(app.strings, p.rahuStart, to: p.rahuEnd),
+              flex: 4,
+            ),
+          ],
+        ),
+      ],
+    );
+    if (bare) {
+      return DefaultTextStyle.merge(
+        style: const TextStyle(color: Colors.white),
+        child: IconTheme.merge(
+          data: const IconThemeData(color: Colors.white),
+          child: body,
+        ),
+      );
+    }
+    return GradientPanel(
+      key: const Key('panchang-card'),
+      gradient: Gradients.kumkum,
+      mandalaSize: 260,
+      mandalaAlignment: const Alignment(1.5, -1.3),
+      mandalaOpacity: 0.07,
+      padding: const EdgeInsets.fromLTRB(20, 18, 20, 18),
+      child: body,
     );
   }
 }

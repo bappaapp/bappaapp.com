@@ -8,6 +8,8 @@ import '../env.dart';
 import '../ui/dates.dart';
 import '../ui/share.dart';
 import '../ui/theme.dart';
+import '../panchang/moon_phase.dart';
+import '../panchang/panchang_card.dart';
 import 'sant_portrait.dart';
 import 'stories_row.dart';
 
@@ -85,6 +87,7 @@ class _StoryViewerState extends State<StoryViewer>
   DayStory get _story => widget.stories[_index];
 
   static Duration _lengthOf(DayStory s) => switch (s.story?.kind) {
+    null when s.panchang != null => const Duration(seconds: 10),
     null => const Duration(seconds: 8),
     'abhang' => const Duration(seconds: 12),
     'dinvishesh' => const Duration(seconds: 11),
@@ -269,6 +272,7 @@ class _StoryViewerState extends State<StoryViewer>
   static Gradient backgroundOf(DayStory s) {
     final d = s.darshan;
     if (d != null) return d.deity.gradient;
+    if (s.panchang != null) return panchangGradient;
     return switch (s.story!.kind) {
       'dinvishesh' => const LinearGradient(
         begin: Alignment.topCenter,
@@ -390,6 +394,14 @@ class _Content extends StatelessWidget {
   Widget build(BuildContext context) {
     final d = story.darshan;
     if (d != null) return _darshan(context, d);
+    final p = story.panchang;
+    if (p != null) {
+      return _scroll([
+        MoonPhase(tithi: p.tithi.index, size: 150),
+        const SizedBox(height: 10),
+        PanchangCard(panchang: p, bare: true),
+      ]);
+    }
     final s = story.story!;
     if (s.isAbhang) return _abhang(context, s);
     if (s.isDinvishesh) return _dinvishesh(context, s);

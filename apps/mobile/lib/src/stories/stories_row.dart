@@ -6,19 +6,30 @@ import '../darshan/darshan_art.dart';
 import '../darshan/deity_art.dart';
 import '../ui/theme.dart';
 import '../ui/widgets.dart';
+import '../panchang/moon_phase.dart';
 import 'sant_portrait.dart';
 import 'story_viewer.dart';
 
-/// One story of the day: today's darshan or one from the server.
+/// One story of the day: today's darshan, today's panchang, or one from
+/// the server.
 class DayStory {
-  const DayStory.darshan(Darshan this.darshan) : story = null;
-  const DayStory.of(Story this.story) : darshan = null;
+  const DayStory.darshan(Darshan this.darshan) : story = null, panchang = null;
+  const DayStory.panchang(Panchang this.panchang)
+    : darshan = null,
+      story = null;
+  const DayStory.of(Story this.story) : darshan = null, panchang = null;
 
   final Darshan? darshan;
+  final Panchang? panchang;
   final Story? story;
 
-  /// "darshan", or the story's kind; used to remember what was seen.
-  String get id => darshan != null ? 'darshan' : story!.kind;
+  /// "darshan", "panchang", or the story's kind; used to remember what was
+  /// seen.
+  String get id => darshan != null
+      ? 'darshan'
+      : panchang != null
+      ? 'panchang'
+      : story!.kind;
 
   String labelKey(AppState app) {
     final s = story;
@@ -30,9 +41,10 @@ class DayStory {
   }
 }
 
-/// Today's stories, darshan first.
+/// Today's stories: the darshan, the panchang, then the server's.
 List<DayStory> todaysStories(AppState app) => [
   if (app.darshan != null) DayStory.darshan(app.darshan!),
+  if (app.panchang != null) DayStory.panchang(app.panchang!),
   for (final s in app.stories ?? const <Story>[]) DayStory.of(s),
 ];
 
@@ -53,6 +65,7 @@ class _StoriesRowState extends State<StoriesRow> {
       if (!mounted) return;
       final app = AppScope.read(context);
       app.ensureDarshanFresh();
+      app.ensurePanchangFresh();
       app.ensureStoriesFresh();
     });
   }
@@ -179,6 +192,15 @@ class StoryCircle extends StatelessWidget {
               ),
       );
     }
+    final p = it.panchang;
+    if (p != null) {
+      return DecoratedBox(
+        decoration: const BoxDecoration(gradient: panchangGradient),
+        child: Center(
+          child: MoonPhase(tithi: p.tithi.index, size: size * 0.9),
+        ),
+      );
+    }
     final s = it.story!;
     if (s.isAbhang) {
       return SantPortrait(sant: app.santCatalog?.byKey(s.sant), size: size);
@@ -217,3 +239,10 @@ class StoryCircle extends StatelessWidget {
     );
   }
 }
+
+/// The panchang story's night sky.
+const panchangGradient = LinearGradient(
+  begin: Alignment.topCenter,
+  end: Alignment.bottomCenter,
+  colors: [Color(0xFF2B2A5C), Color(0xFF1B1838), Color(0xFF0F0C1E)],
+);
