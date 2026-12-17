@@ -1,8 +1,12 @@
 import 'package:bappa_core/bappa_core.dart';
+import 'package:flutter/foundation.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../app_state.dart';
 import '../darshan/darshan_art.dart';
+import '../env.dart';
+import '../ui/dates.dart';
+import '../ui/share.dart';
 import '../ui/theme.dart';
 import 'sant_portrait.dart';
 import 'stories_row.dart';
@@ -34,6 +38,16 @@ Future<void> openStories(
 class StoryViewer extends StatefulWidget {
   const StoryViewer({super.key, required this.stories, this.initial = 0});
 
+  /// Sends the story image to the share sheet; tests swap it out.
+  @visibleForTesting
+  static Future<void> Function(
+    BuildContext context,
+    Uint8List png, {
+    required String name,
+    required String text,
+  })
+  share = sharePng;
+
   final List<DayStory> stories;
   final int initial;
 
@@ -46,6 +60,10 @@ class _StoryViewerState extends State<StoryViewer>
   late final AnimationController _progress;
   late int _index;
   double _drag = 0;
+
+  /// The story being turned into an image to share, drawn out of sight.
+  DayStory? _sharing;
+  final _shareKey = GlobalKey();
 
   @override
   void initState() {
@@ -103,56 +121,143 @@ class _StoryViewerState extends State<StoryViewer>
     if (mounted && !_progress.isAnimating) _progress.forward();
   }
 
+  /// Draws the story as a 9:16 status image behind the viewer, captures
+  /// it and hands it to the share sheet, pausing the story meanwhile.
+  Future<void> _share(BuildContext buttonContext) async {
+    if (_sharing != null) return;
+    final app = AppScope.read(context);
+    final story = _story;
+    _pause();
+    setState(() => _sharing = story);
+    try {
+      await WidgetsBinding.instance.endOfFrame;
+      // Let painted pictures and fonts settle into the frame first.
+      await Future<void>.delayed(const Duration(milliseconds: 50));
+      if (!mounted) return;
+      final png = await capturePng(_shareKey, pixelRatio: 3);
+      if (!buttonContext.mounted) return;
+      final label = app.t(story.labelKey(app));
+      await StoryViewer.share(
+        buttonContext,
+        png,
+        name: fileBase('bappaapp', label),
+        text: app.t(
+          'stories.share_text',
+          vars: {'title': label, 'link': 'https://bappaapp.com'},
+        ),
+      );
+    } catch (_) {
+      // A share sheet that fails or is dismissed is not worth a message.
+    } finally {
+      if (mounted) {
+        setState(() => _sharing = null);
+        _resume();
+      }
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
     final story = _story;
     final width = MediaQuery.sizeOf(context).width;
+    final sharing = _sharing;
     return Scaffold(
       backgroundColor: Colors.black,
-      body: GestureDetector(
-        behavior: HitTestBehavior.opaque,
-        onTapUp: (d) => d.localPosition.dx < width / 3 ? _previous() : _next(),
-        onLongPressStart: (_) => _pause(),
-        onLongPressEnd: (_) => _resume(),
-        onVerticalDragStart: (_) => _pause(),
-        onVerticalDragUpdate: (d) =>
-            setState(() => _drag = (_drag + d.delta.dy).clamp(0, 400)),
-        onVerticalDragEnd: (d) {
-          if (_drag > 120 || (d.primaryVelocity ?? 0) > 700) {
-            _close();
-          } else {
-            setState(() => _drag = 0);
-            _resume();
-          }
-        },
-        child: Transform.translate(
-          offset: Offset(0, _drag),
-          child: Opacity(
-            opacity: 1 - (_drag / 600).clamp(0, 0.5),
-            child: DecoratedBox(
-              key: ValueKey('story-page-${story.id}'),
-              decoration: BoxDecoration(gradient: _background(story)),
-              child: SafeArea(
-                child: Column(
-                  children: [
-                    _Bars(
-                      count: widget.stories.length,
-                      index: _index,
-                      progress: _progress,
+      body: Stack(
+        children: [
+          // Always here, so adding the card does not rebuild the viewer.
+          Positioned(
+            left: 0,
+            top: 0,
+            child: sharing == null
+                ? const SizedBox.shrink()
+                : RepaintBoundary(
+                    key: _shareKey,
+                    child: StoryShareCard(story: sharing),
+                  ),
+          ),
+          Positioned.fill(child: _viewer(context, app, story, width)),
+        ],
+      ),
+    );
+  }
+
+  Widget _viewer(
+    BuildContext context,
+    AppState app,
+    DayStory story,
+    double width,
+  ) {
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTapUp: (d) => d.localPosition.dx < width / 3 ? _previous() : _next(),
+      onLongPressStart: (_) => _pause(),
+      onLongPressEnd: (_) => _resume(),
+      onVerticalDragStart: (_) => _pause(),
+      onVerticalDragUpdate: (d) =>
+          setState(() => _drag = (_drag + d.delta.dy).clamp(0, 400)),
+      onVerticalDragEnd: (d) {
+        if (_drag > 120 || (d.primaryVelocity ?? 0) > 700) {
+          _close();
+        } else {
+          setState(() => _drag = 0);
+          _resume();
+        }
+      },
+      child: Transform.translate(
+        offset: Offset(0, _drag),
+        child: Opacity(
+          opacity: 1 - (_drag / 600).clamp(0, 0.5),
+          child: DecoratedBox(
+            key: ValueKey('story-page-${story.id}'),
+            decoration: BoxDecoration(
+              gradient: _StoryViewerState.backgroundOf(story),
+            ),
+            child: SafeArea(
+              child: Column(
+                children: [
+                  _Bars(
+                    count: widget.stories.length,
+                    index: _index,
+                    progress: _progress,
+                  ),
+                  _Header(story: story, onClose: _close),
+                  Expanded(
+                    child: AnimatedSwitcher(
+                      duration: const Duration(milliseconds: 250),
+                      child: KeyedSubtree(
+                        key: ValueKey(_index),
+                        child: _Content(story: story, app: app),
+                      ),
                     ),
-                    _Header(story: story, onClose: _close),
-                    Expanded(
-                      child: AnimatedSwitcher(
-                        duration: const Duration(milliseconds: 250),
-                        child: KeyedSubtree(
-                          key: ValueKey(_index),
-                          child: _Content(story: story, app: app),
+                  ),
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 12, top: 4),
+                    child: Builder(
+                      builder: (buttonContext) => FilledButton.tonalIcon(
+                        key: const Key('story-share'),
+                        onPressed: () => _share(buttonContext),
+                        style: FilledButton.styleFrom(
+                          backgroundColor: Colors.white.withValues(alpha: 0.18),
+                          foregroundColor: Colors.white,
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: 22,
+                            vertical: 12,
+                          ),
+                        ),
+                        icon: const Icon(Icons.share_rounded, size: 20),
+                        label: Text(
+                          app.t('stories.share'),
+                          style: const TextStyle(
+                            fontWeight: FontWeight.w700,
+                            fontSize: 15,
+                          ),
                         ),
                       ),
                     ),
-                  ],
-                ),
+                  ),
+                ],
               ),
             ),
           ),
@@ -161,7 +266,7 @@ class _StoryViewerState extends State<StoryViewer>
     );
   }
 
-  static Gradient _background(DayStory s) {
+  static Gradient backgroundOf(DayStory s) {
     final d = s.darshan;
     if (d != null) return d.deity.gradient;
     return switch (s.story!.kind) {
@@ -271,10 +376,13 @@ class _Header extends StatelessWidget {
 }
 
 class _Content extends StatelessWidget {
-  const _Content({required this.story, required this.app});
+  const _Content({required this.story, required this.app, this.fit = false});
 
   final DayStory story;
   final AppState app;
+
+  /// Shrinks to fit a fixed frame instead of scrolling, for the share image.
+  final bool fit;
 
   static const _white = TextStyle(color: Colors.white);
 
@@ -288,12 +396,23 @@ class _Content extends StatelessWidget {
     return _thought(context, s);
   }
 
-  Widget _scroll(List<Widget> children) => Center(
-    child: SingleChildScrollView(
-      padding: const EdgeInsets.fromLTRB(28, 16, 28, 40),
-      child: Column(mainAxisSize: MainAxisSize.min, children: children),
-    ),
-  );
+  Widget _scroll(List<Widget> children) {
+    final column = Column(mainAxisSize: MainAxisSize.min, children: children);
+    if (fit) {
+      return Center(
+        child: FittedBox(
+          fit: BoxFit.scaleDown,
+          child: SizedBox(width: _shareWidth - 56, child: column),
+        ),
+      );
+    }
+    return Center(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.fromLTRB(28, 16, 28, 40),
+        child: column,
+      ),
+    );
+  }
 
   Widget _darshan(BuildContext context, Darshan d) {
     final deity = d.deity;
@@ -552,6 +671,84 @@ class CalendarLeaf extends StatelessWidget {
             ),
           ),
         ],
+      ),
+    );
+  }
+}
+
+const double _shareWidth = 360;
+
+/// A story as a 9:16 image for WhatsApp status and Instagram stories: its
+/// label and the date at the top, the story in the middle, BappaApp at the
+/// foot. The top and bottom stay clear for the apps' own bars.
+class StoryShareCard extends StatelessWidget {
+  const StoryShareCard({super.key, required this.story});
+
+  final DayStory story;
+
+  static const size = Size(_shareWidth, _shareWidth * 16 / 9);
+
+  @override
+  Widget build(BuildContext context) {
+    final app = AppScope.of(context);
+    final now = DateTime.now();
+    return MediaQuery(
+      data: MediaQuery.of(context).copyWith(textScaler: TextScaler.noScaling),
+      child: SizedBox.fromSize(
+        size: size,
+        child: DecoratedBox(
+          decoration: BoxDecoration(
+            gradient: _StoryViewerState.backgroundOf(story),
+          ),
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(0, 64, 0, 44),
+            child: Column(
+              children: [
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    StoryCircle(story: story, seen: true, size: 30),
+                    const SizedBox(width: 8),
+                    Flexible(
+                      child: Text(
+                        app.t(story.labelKey(app)),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: Colors.white,
+                          fontWeight: FontWeight.w700,
+                          fontSize: 15,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  longDate(app.strings, now),
+                  style: const TextStyle(color: Colors.white70, fontSize: 12),
+                ),
+                Expanded(
+                  child: _Content(story: story, app: app, fit: true),
+                ),
+                const Text(
+                  appName,
+                  style: TextStyle(
+                    fontFamily: displayFont,
+                    fontWeight: FontWeight.w700,
+                    fontSize: 22,
+                    color: Palette.marigold,
+                    height: 1.1,
+                  ),
+                ),
+                const Text(
+                  'bappaapp.com',
+                  style: TextStyle(color: Colors.white70, fontSize: 11),
+                ),
+              ],
+            ),
+          ),
+        ),
       ),
     );
   }

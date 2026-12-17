@@ -1,4 +1,6 @@
 import 'dart:convert';
+import 'dart:typed_data';
+import 'dart:ui' as ui;
 
 import 'package:bappa_core/bappa_core.dart';
 import 'package:bappa_mobile/src/app.dart';
@@ -6,6 +8,7 @@ import 'package:bappa_mobile/src/app_state.dart';
 import 'package:bappa_mobile/src/darshan/deity_art.dart';
 import 'package:bappa_mobile/src/stories/sant_portrait.dart';
 import 'package:bappa_mobile/src/stories/story_viewer.dart';
+import 'package:bappa_mobile/src/ui/share.dart';
 import 'package:bappa_mobile/src/ui/dates.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
@@ -18,6 +21,8 @@ const _strings = {
   'darshan.meaning.ganesh': 'सर्व विघ्ने दूर करणाऱ्या गणपतीला नमस्कार.',
   'stories.darshan': 'दर्शन',
   'stories.suvichar': 'सुविचार',
+  'stories.share': 'शेअर करा',
+  'stories.share_text': '{title} — BappaApp वर पाहा: {link}',
   'stories.motivation': 'प्रेरणा',
   'stories.meaning': 'अर्थ',
   'sant.tukaram': 'संत तुकाराम',
@@ -120,6 +125,43 @@ Future<void> _settle(WidgetTester tester) async {
 }
 
 void main() {
+  testWidgets('share turns the story into a 9:16 image for the share sheet', (
+    tester,
+  ) async {
+    final shared = <(Uint8List, String, String)>[];
+    StoryViewer.share = (context, png, {required name, required text}) async {
+      shared.add((png, name, text));
+    };
+    addTearDown(() => StoryViewer.share = sharePng);
+    await _start(tester);
+    await tester.tap(find.byKey(const Key('story-suvichar')));
+    await _settle(tester);
+
+    await tester.tap(find.byKey(const Key('story-share')));
+    await tester.pump();
+    expect(find.byType(StoryShareCard), findsOneWidget);
+    // The capture needs both the test clock and real time to move.
+    for (var i = 0; i < 40 && shared.isEmpty; i++) {
+      await tester.pump(const Duration(milliseconds: 60));
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 20)),
+      );
+    }
+    expect(shared, hasLength(1));
+    final (png, name, text) = shared.single;
+    final image = await tester.runAsync(() async {
+      final codec = await ui.instantiateImageCodec(png);
+      return (await codec.getNextFrame()).image;
+    });
+    expect((image!.width, image.height), (1080, 1920));
+    expect(name, 'bappaapp_सुविचार');
+    expect(text, contains('सुविचार'));
+    await tester.pump();
+    expect(find.byType(StoryShareCard), findsNothing, reason: 'cleared after');
+    await tester.tap(find.byKey(const Key('story-close')));
+    await tester.pumpAndSettle();
+  });
+
   testWidgets('a dinvishesh shows its year, title and story', (tester) async {
     await _start(tester);
     await tester.tap(find.byKey(const Key('story-dinvishesh')));

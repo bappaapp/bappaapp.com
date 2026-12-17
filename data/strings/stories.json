@@ -59,6 +59,16 @@
     "hi": "प्रेरणा",
     "mr": "प्रेरणा"
   },
+  "stories.share": {
+    "en": "Share",
+    "hi": "शेयर करें",
+    "mr": "शेअर करा"
+  },
+  "stories.share_text": {
+    "en": "{title}, from BappaApp: {link}",
+    "hi": "{title} — BappaApp पर देखें: {link}",
+    "mr": "{title} — BappaApp वर पाहा: {link}"
+  },
   "stories.suvichar": {
     "en": "Suvichar",
     "hi": "सुविचार",

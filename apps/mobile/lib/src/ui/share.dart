@@ -19,7 +19,10 @@ Future<Uint8List> capturePng(GlobalKey key, {double pixelRatio = 3}) async {
 
 /// A safe file name from [title], such as "biodata_सई_पाटील".
 String fileBase(String prefix, String title) {
-  final name = title.replaceAll(RegExp(r'[^\p{L}\p{N}]+', unicode: true), '_');
+  final name = title.replaceAll(
+    RegExp(r'[^\p{L}\p{M}\p{N}]+', unicode: true),
+    '_',
+  );
   return name.isEmpty ? prefix : '${prefix}_$name';
 }
 
