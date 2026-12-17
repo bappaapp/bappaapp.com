@@ -1,0 +1,62 @@
+{
+  "day": "10-18",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "खरीप कापणीचा हंगाम",
+        "hi": "ख़रीफ़ कटाई का मौसम",
+        "en": "Kharif harvest season"
+      },
+      "text": {
+        "mr": "ऑक्टोबरमध्ये पाऊस ओसरला की महाराष्ट्रात सोयाबीन, ज्वारी, बाजरी, भात आणि कापसाची काढणी सुरू होते. खळ्यांवर धान्याच्या राशी लागतात आणि शेतकऱ्याच्या कष्टाचे फळ घरात येते. पुढे दिवाळीचा आनंद याच कापणीवर अवलंबून असतो.",
+        "hi": "अक्टूबर में बारिश थमते ही महाराष्ट्र में सोयाबीन, ज्वार, बाजरा, धान और कपास की कटाई शुरू होती है। खलिहानों में अनाज के ढेर लगते हैं और किसान की मेहनत का फल घर आता है। आगे दिवाली की ख़ुशी इसी कटाई पर टिकी होती है।",
+        "en": "As the rains retreat in October, Maharashtra harvests soybean, jowar, bajra, rice and cotton. Grain piles up on the threshing floors and the farmer's labour finally comes home; the joy of Diwali depends on this harvest."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "फळविक्रेती आणि बाळकृष्ण",
+        "hi": "फल वाली और बाल कृष्ण",
+        "en": "The fruit seller and little Krishna"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "गोकुळात एक म्हातारी फळे विकायला आली. बाळकृष्णाला फळे हवी होती; तो आपल्या इवल्याशा मुठीत धान्य घेऊन धावला. वाटेत बरेचसे दाणे सांडले, हातात फक्त थोडेच उरले. म्हातारीने ते प्रेमाने घेतले आणि त्याची ओंजळ फळांनी भरली. ती घरी गेली आणि टोपली पाहिली तर ती रत्नांनी भरली होती. ज्याने प्रेमाने दिले, त्याला थोड्याच्या बदल्यात भरभरून मिळाले. कष्टाने पिकवलेले धान्य प्रेमाने वाटले की ते रत्न होते.",
+        "hi": "गोकुल में एक बुढ़िया फल बेचने आई। बाल कृष्ण को फल चाहिए थे; वे अपनी नन्ही मुट्ठी में अनाज लेकर दौड़े। रास्ते में बहुत से दाने गिर गए, हाथ में थोड़े ही बचे। बुढ़िया ने उन्हें प्रेम से लिया और उनकी अंजलि फलों से भर दी। घर जाकर उसने टोकरी देखी तो वह रत्नों से भरी थी। जिसने प्रेम से दिया, उसे थोड़े के बदले भरपूर मिला। मेहनत से उगाया अनाज प्रेम से बाँटा जाए तो वह रत्न बन जाता है।",
+        "en": "An old woman came to Gokul selling fruit. Little Krishna wanted some and ran to her with grain in his tiny fist, spilling most of it on the way. She lovingly took the few grains left and filled his hands with fruit. At home she found her basket full of jewels. One who gives with love receives abundantly for little. Grain grown with toil and shared with love turns into jewels."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कापणी शेतकऱ्याची असते, पण ताट सगळ्यांचे भरते.",
+        "hi": "फ़सल किसान की होती है, पर थाली सबकी भरती है।",
+        "en": "The harvest is the farmer's, but it fills everyone's plate."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जवळच्या शेतकरी बाजारातून नवे धान्य किंवा भाजी खरेदी करा.",
+        "hi": "आज पास के किसान बाज़ार से नया अनाज या सब्ज़ी ख़रीदिए।",
+        "en": "Today, buy new grain or vegetables from a nearby farmers' market."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्ही जातो आपुल्या गावा ।\nआमुचा राम राम घ्यावा ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही आता आपल्या गावाला जात आहोत; आमचा राम राम — निरोपाचा नमस्कार — स्वीकारावा.",
+        "hi": "हम अब अपने गाँव जा रहे हैं; हमारा राम-राम — विदाई का नमस्कार — स्वीकार करें।",
+        "en": "We are going now to our own village; please accept our Ram Ram, our farewell."
+      }
+    }
+  ]
+}

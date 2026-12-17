@@ -1,0 +1,62 @@
+{
+  "day": "10-11",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1902,
+      "title": {
+        "mr": "जयप्रकाश नारायण जयंती",
+        "hi": "जयप्रकाश नारायण जयंती",
+        "en": "Jayaprakash Narayan's birth anniversary"
+      },
+      "text": {
+        "mr": "'लोकनायक' जयप्रकाश नारायण यांचा जन्म ११ ऑक्टोबर १९०२ रोजी बिहारमध्ये झाला. स्वातंत्र्यलढ्यानंतर त्यांनी सत्तेपासून दूर राहून समाजकार्य केले आणि १९७० च्या दशकात 'संपूर्ण क्रांती'ची हाक दिली. १९९९ मध्ये त्यांना मरणोत्तर 'भारतरत्न' मिळाले.",
+        "hi": "'लोकनायक' जयप्रकाश नारायण का जन्म 11 अक्टूबर 1902 को बिहार में हुआ। स्वतंत्रता संग्राम के बाद उन्होंने सत्ता से दूर रहकर समाज कार्य किया और 1970 के दशक में 'संपूर्ण क्रांति' का आह्वान किया। 1999 में उन्हें मरणोपरांत 'भारत रत्न' मिला।",
+        "en": "Lok Nayak Jayaprakash Narayan was born in Bihar on 11 October 1902. After the freedom struggle he stayed away from power to work for society, and in the 1970s called for 'Total Revolution'. He was posthumously awarded the Bharat Ratna in 1999."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नहुषाचे पतन",
+        "hi": "नहुष का पतन",
+        "en": "The fall of Nahusha"
+      },
+      "image": "https://bappaapp.com/art/indra-vajra.webp",
+      "text": {
+        "mr": "इंद्र काही काळ स्वर्गातून दूर असताना पृथ्वीवरील पुण्यवान राजा नहुष याला इंद्रपद मिळाले. सत्ता मिळताच त्याचा अहंकार वाढला. त्याने इंद्राची पत्नी शचीवर हक्क सांगितला आणि ऋषींना आपली पालखी वाहायला लावले. घाई करत त्याने अगस्त्य ऋषींना लाथ मारली आणि 'सर्प, सर्प' (चला, चला) म्हणून दटावले. अगस्त्य म्हणाले, 'तूच सर्प हो!' आणि नहुष सापाचा जन्म घेऊन खाली पडला. सत्ता माणसाची परीक्षा घेते; ती सेवेसाठी नसेल तर पतन निश्चित.",
+        "hi": "इंद्र कुछ समय स्वर्ग से दूर थे, तब पृथ्वी के पुण्यवान राजा नहुष को इंद्रपद मिला। सत्ता मिलते ही उनका अहंकार बढ़ गया। उन्होंने इंद्र की पत्नी शची पर अधिकार जताया और ऋषियों से अपनी पालकी उठवाई। जल्दबाज़ी में उन्होंने अगस्त्य ऋषि को लात मारी और 'सर्प, सर्प' (चलो, चलो) कहकर डाँटा। अगस्त्य बोले, 'तुम ही सर्प बनो!' और नहुष साँप बनकर नीचे गिर पड़े। सत्ता मनुष्य की परीक्षा लेती है; वह सेवा के लिए न हो तो पतन निश्चित है।",
+        "en": "While Indra was away from heaven, the virtuous earthly king Nahusha was given Indra's throne. Power quickly swelled his pride: he laid claim to Indra's wife Shachi and made sages carry his palanquin. Impatient, he kicked sage Agastya, crying 'Sarpa, sarpa!', move, move. 'Become a serpent yourself!' said Agastya, and Nahusha fell to earth as a snake. Power tests a person; when it does not serve, a fall is certain."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सत्ता मिळवण्यापेक्षा ती नाकारण्याचे धैर्य दुर्मिळ असते.",
+        "hi": "सत्ता पाने से ज़्यादा उसे ठुकराने का साहस दुर्लभ है।",
+        "en": "The courage to refuse power is rarer than the ambition to gain it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणावर तुमचा अधिकार असेल, कर्मचारी, विद्यार्थी, मुले, तर त्यांच्याशी विशेष आदराने वागा.",
+        "hi": "आज जिन पर आपका अधिकार है, कर्मचारी, विद्यार्थी, बच्चे, उनसे विशेष आदर से पेश आइए।",
+        "en": "Today, treat those under your authority, staff, students or children, with special respect."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "अवघाचि संसार सुखाचा करीन ।\nआनंदें भरीन तिन्ही लोक ॥"
+      },
+      "meaning": {
+        "mr": "मी सगळा संसार सुखाचा करीन आणि तिन्ही लोक आनंदाने भरून टाकीन.",
+        "hi": "मैं सारे संसार को सुखमय कर दूँगा और तीनों लोकों को आनंद से भर दूँगा।",
+        "en": "I will make all of life a joy, and fill the three worlds with bliss."
+      }
+    }
+  ]
+}

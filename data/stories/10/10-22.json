@@ -1,0 +1,62 @@
+{
+  "day": "10-22",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1900,
+      "title": {
+        "mr": "अशफाकउल्ला खान जयंती",
+        "hi": "अशफ़ाक़उल्ला ख़ाँ जयंती",
+        "en": "Ashfaqulla Khan's birth anniversary"
+      },
+      "text": {
+        "mr": "क्रांतिकारक अशफाकउल्ला खान यांचा जन्म २२ ऑक्टोबर १९०० रोजी शाहजहानपूर येथे झाला. राम प्रसाद बिस्मिल यांचे ते जिवलग मित्र होते; दोघांची मैत्री हिंदू-मुस्लिम ऐक्याचे प्रतीक मानली जाते. काकोरी प्रकरणात १९ डिसेंबर १९२७ रोजी त्यांना फाशी झाली.",
+        "hi": "क्रांतिकारी अशफ़ाक़उल्ला ख़ाँ का जन्म 22 अक्टूबर 1900 को शाहजहाँपुर में हुआ। राम प्रसाद बिस्मिल उनके घनिष्ठ मित्र थे; दोनों की दोस्ती हिंदू-मुस्लिम एकता का प्रतीक मानी जाती है। काकोरी कांड में 19 दिसंबर 1927 को उन्हें फाँसी हुई।",
+        "en": "Revolutionary Ashfaqulla Khan was born in Shahjahanpur on 22 October 1900. His close friendship with Ram Prasad Bismil is remembered as a symbol of Hindu-Muslim unity. He was hanged for the Kakori action on 19 December 1927."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रामेश्वर",
+        "hi": "रामेश्वर",
+        "en": "Rameshwara: whose Lord?"
+      },
+      "image": "https://bappaapp.com/art/rama-bow-arrow.webp",
+      "text": {
+        "mr": "लंकेला जाण्यापूर्वी रामाने समुद्रकिनारी शिवलिंग स्थापन करून पूजा केली. त्याचे नाव ठेवले 'रामेश्वर'. लोक अर्थ विचारू लागले. राम म्हणाला, 'रामाचा ईश्वर तो रामेश्वर,' म्हणजे शिव माझा देव. शिव हसून म्हणाले, 'राम ज्याचा ईश्वर आहे तो रामेश्वर,' म्हणजे राम माझा देव. दोघेही एकमेकांना मोठे मानत होते. जिथे दोघे एकमेकांचा आदर करतात, तिथे भांडणाला जागाच उरत नाही.",
+        "hi": "लंका जाने से पहले राम ने समुद्र तट पर शिवलिंग स्थापित कर पूजा की। उसका नाम रखा 'रामेश्वर'। लोग अर्थ पूछने लगे। राम बोले, 'राम के ईश्वर, वह रामेश्वर,' यानी शिव मेरे देव। शिव मुस्कुराकर बोले, 'राम जिसके ईश्वर हैं, वह रामेश्वर,' यानी राम मेरे देव। दोनों एक-दूसरे को बड़ा मानते थे। जहाँ दोनों एक-दूसरे का आदर करते हैं, वहाँ झगड़े की जगह ही नहीं बचती।",
+        "en": "Before crossing to Lanka, Rama installed a Shiva linga on the seashore and named it Rameshwara. People asked what it meant. Rama said, 'The Lord of Rama', meaning Shiva is my God. Shiva smiled and said, 'The one whose Lord is Rama', meaning Rama is mine. Each held the other greater. Where two honour each other, there is no room left for quarrel."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मैत्रीला धर्माची भिंत नसते.",
+        "hi": "दोस्ती की कोई धर्म-दीवार नहीं होती।",
+        "en": "Friendship knows no walls of religion."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज वेगळ्या धर्माच्या मित्राच्या सणाबद्दल किंवा परंपरेबद्दल आवडीने जाणून घ्या.",
+        "hi": "आज किसी अलग धर्म के दोस्त के त्योहार या परंपरा के बारे में रुचि से जानिए।",
+        "en": "Today, take a real interest in the festivals or traditions of a friend from another faith."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आनंदाचे डोहीं आनंद तरंग ।\nआनंदचि अंग आनंदाचें ॥"
+      },
+      "meaning": {
+        "mr": "आनंदाच्या डोहात आनंदाच्याच लहरी उठतात; भक्तीत रंगलेल्याचे सारे अंगच आनंदमय होते.",
+        "hi": "आनंद के सरोवर में आनंद की ही लहरें उठती हैं; भक्ति में रंगे व्यक्ति का पूरा अस्तित्व आनंदमय हो जाता है।",
+        "en": "In a pool of joy rise only waves of joy; the one steeped in devotion becomes joy through and through."
+      }
+    }
+  ]
+}

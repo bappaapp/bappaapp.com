@@ -1,0 +1,62 @@
+{
+  "day": "10-17",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1993,
+      "title": {
+        "mr": "दारिद्र्य निर्मूलन दिन",
+        "hi": "गरीबी उन्मूलन दिवस",
+        "en": "International Day for the Eradication of Poverty"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी १९९३ पासून १७ ऑक्टोबर हा दारिद्र्य निर्मूलन दिन म्हणून पाळायला सुरुवात केली. गरिबी म्हणजे फक्त पैशांची कमतरता नव्हे, तर शिक्षण, आरोग्य आणि सन्मानाची कमतरता. एखाद्याला कौशल्य किंवा संधी देणे हे दान देण्यापेक्षा मोठे काम.",
+        "hi": "संयुक्त राष्ट्र ने 1993 से 17 अक्टूबर को गरीबी उन्मूलन दिवस के रूप में मनाना शुरू किया। गरीबी केवल पैसों की कमी नहीं, बल्कि शिक्षा, स्वास्थ्य और सम्मान की कमी है। किसी को हुनर या अवसर देना दान से बड़ा काम है।",
+        "en": "Since 1993 the UN has marked 17 October as the International Day for the Eradication of Poverty. Poverty is not just a lack of money but of education, health and dignity; giving someone a skill or an opportunity does more than charity."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कनकधारा",
+        "hi": "कनकधारा",
+        "en": "The shower of gold"
+      },
+      "image": "https://bappaapp.com/art/lakshmi-lotus-coins.webp",
+      "text": {
+        "mr": "बाल शंकराचार्य भिक्षा मागत एका गरीब स्त्रीच्या दारात उभे राहिले. तिच्या घरात देण्यासारखे काहीच नव्हते; फक्त एक सुकलेला आवळा होता. लाजत, पण मनापासून तिने तोच त्यांना दिला. तिचे दारिद्र्य आणि औदार्य पाहून शंकराचार्यांचे मन हेलावले. त्यांनी तिथेच उभे राहून लक्ष्मीची स्तुती गायली, जी 'कनकधारा स्तोत्र' म्हणून प्रसिद्ध आहे. परंपरा सांगते, त्या घरावर सोन्याच्या आवळ्यांचा वर्षाव झाला. जो शेवटचा घास देतो, त्याच्यासाठी आकाशही उघडते.",
+        "hi": "बाल शंकराचार्य भिक्षा माँगते हुए एक गरीब स्त्री के द्वार पर खड़े हुए। उसके घर में देने को कुछ नहीं था; केवल एक सूखा आँवला था। लजाते हुए, पर मन से उसने वही उन्हें दे दिया। उसकी गरीबी और उदारता देखकर शंकराचार्य का मन द्रवित हुआ। उन्होंने वहीं खड़े होकर लक्ष्मी की स्तुति गाई, जो 'कनकधारा स्तोत्र' के नाम से प्रसिद्ध है। परंपरा कहती है, उस घर पर सोने के आँवलों की वर्षा हुई। जो आख़िरी कौर देता है, उसके लिए आकाश भी खुल जाता है।",
+        "en": "The boy Shankaracharya, begging alms, stood at a poor woman's door. She had nothing to give but one dried amla fruit, and shyly but wholeheartedly she gave him that. Moved by her poverty and generosity, he stood there and sang a hymn to Lakshmi, now known as the Kanakadhara Stotram. Tradition says golden amlas rained upon her house. For one who gives their last morsel, even the heavens open."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "गरिबाला मासा देऊ नका, मासे पकडायला शिकवा.",
+        "hi": "गरीब को मछली मत दीजिए, मछली पकड़ना सिखाइए।",
+        "en": "Don't just give a fish; teach how to fish."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या गरजू विद्यार्थ्याला शिकवणी, पुस्तक किंवा कौशल्य शिकण्याची संधी द्या.",
+        "hi": "आज किसी ज़रूरतमंद विद्यार्थी को ट्यूशन, पुस्तक या हुनर सीखने का अवसर दीजिए।",
+        "en": "Today, give a needy student tuition, a book or a chance to learn a skill."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "प्रभातें मनीं राम चिंतीत जावा ।\nपुढें वैखरी राम आधीं वदावा ॥"
+      },
+      "meaning": {
+        "mr": "सकाळी उठताच मनात रामाचे चिंतन करावे आणि बोलायला सुरुवात करताना आधी रामनाम घ्यावे.",
+        "hi": "सुबह उठते ही मन में राम का स्मरण करें और बोलना शुरू करने से पहले राम का नाम लें।",
+        "en": "At dawn, let the mind dwell on Rama; before speaking a word, say Rama's name first."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "10-24",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1945,
+      "title": {
+        "mr": "संयुक्त राष्ट्र दिन",
+        "hi": "संयुक्त राष्ट्र दिवस",
+        "en": "United Nations Day"
+      },
+      "text": {
+        "mr": "२४ ऑक्टोबर १९४५ रोजी संयुक्त राष्ट्रांची सनद अंमलात आली आणि संयुक्त राष्ट्र संघटना अस्तित्वात आली. भारत तिच्या संस्थापक सदस्यांपैकी एक आहे. युद्धे टाळणे, मानवी हक्कांचे रक्षण आणि गरिबी-रोगराईशी लढणे हे तिचे उद्देश.",
+        "hi": "24 अक्टूबर 1945 को संयुक्त राष्ट्र चार्टर लागू हुआ और संयुक्त राष्ट्र संगठन अस्तित्व में आया। भारत उसके संस्थापक सदस्यों में से एक है। युद्ध रोकना, मानवाधिकारों की रक्षा और गरीबी-बीमारी से लड़ना इसके उद्देश्य हैं।",
+        "en": "The UN Charter came into force on 24 October 1945 and the United Nations was born, with India among its founding members. Its aims are to prevent war, protect human rights and fight poverty and disease."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "द, द, द",
+        "hi": "द, द, द",
+        "en": "Da, da, da: the thunder's three lessons"
+      },
+      "image": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "बृहदारण्यक उपनिषद सांगते, देव, मानव आणि असुर तिघेही प्रजापतींकडे उपदेश मागायला गेले. प्रजापतींनी प्रत्येकाला एकच अक्षर सांगितले: 'द'. देवांनी समजले 'दाम्यत', म्हणजे संयम ठेवा, कारण ते भोगात रमले होते. मानवांनी समजले 'दत्त', म्हणजे दान करा, कारण ते संग्रह करत होते. असुरांनी समजले 'दयध्वम्', म्हणजे दया करा, कारण ते क्रूर होते. आजही ढगांचा गडगडाट 'द द द' म्हणून तेच सांगतो. संयम, दान आणि दया; जगाला एकत्र ठेवणारे हे तीन धागे आहेत.",
+        "hi": "बृहदारण्यक उपनिषद कहता है, देवता, मनुष्य और असुर तीनों प्रजापति के पास उपदेश माँगने गए। प्रजापति ने हर एक को एक ही अक्षर कहा: 'द'। देवताओं ने समझा 'दाम्यत', यानी संयम रखो, क्योंकि वे भोग में डूबे थे। मनुष्यों ने समझा 'दत्त', यानी दान करो, क्योंकि वे संग्रह करते थे। असुरों ने समझा 'दयध्वम्', यानी दया करो, क्योंकि वे क्रूर थे। आज भी बादलों की गड़गड़ाहट 'द द द' कहकर यही बताती है। संयम, दान और दया; दुनिया को जोड़े रखने वाले ये तीन धागे हैं।",
+        "en": "The Brihadaranyaka Upanishad tells that gods, humans and asuras each went to Prajapati for teaching, and to each he said one syllable: 'Da'. The gods, lost in pleasure, heard damyata, be restrained. Humans, given to hoarding, heard datta, give. The asuras, cruel by nature, heard dayadhvam, be compassionate. The thunder still rumbles 'da, da, da' with the same message. Restraint, giving and compassion are the three threads that hold the world together."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "वसुधैव कुटुम्बकम्: संपूर्ण पृथ्वी एक कुटुंब.",
+        "hi": "वसुधैव कुटुम्बकम्: पूरी पृथ्वी एक परिवार है।",
+        "en": "Vasudhaiva kutumbakam: the whole earth is one family."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज दुसऱ्या देशातील एखाद्या संस्कृतीबद्दल मुलांसोबत काहीतरी नवे शिका.",
+        "hi": "आज बच्चों के साथ किसी दूसरे देश की संस्कृति के बारे में कुछ नया सीखिए।",
+        "en": "Today, learn something new with children about another country's culture."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना वासना दुष्ट कामा न ये रे । मना सर्वथा पापबुद्धी नको रे ॥\nमना धर्मता नीति सोडूं नको हो । मना अंतरीं सार वीचार राहो ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, दुष्ट वासना काही कामाच्या नाहीत, पापबुद्धी नकोच. धर्म आणि नीती सोडू नकोस, अंतरात सारासार विचार जागा ठेव.",
+        "hi": "हे मन, दुष्ट वासनाएँ किसी काम की नहीं, पापबुद्धि बिल्कुल न रखो। धर्म और नीति मत छोड़ो, भीतर सही-गलत का विवेक जगाए रखो।",
+        "en": "O mind, wicked desires are of no use; have nothing to do with sinful thoughts. Never give up righteousness and right conduct, and keep clear judgement alive within."
+      }
+    }
+  ]
+}

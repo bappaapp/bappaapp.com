@@ -1,0 +1,61 @@
+{
+  "day": "10-13",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "कोजागिरी पौर्णिमा",
+        "hi": "कोजागरी पूर्णिमा",
+        "en": "Kojagiri Purnima"
+      },
+      "text": {
+        "mr": "अश्विन पौर्णिमेला, साधारण ऑक्टोबरमध्ये, कोजागिरी पौर्णिमा साजरी होते. या रात्री चंद्र सर्वात तेजस्वी दिसतो. चांदण्यात आटवलेले मसाला दूध ठेवून ते पिण्याची महाराष्ट्रात प्रथा आहे. घरातील पहिल्या अपत्याचे औक्षणही या दिवशी करतात.",
+        "hi": "आश्विन पूर्णिमा को, आमतौर पर अक्टूबर में, कोजागरी (शरद) पूर्णिमा मनाई जाती है। इस रात चाँद सबसे उजला दिखता है। चाँदनी में औटाया मसाला दूध रखकर पीने की महाराष्ट्र में प्रथा है। घर की पहली संतान की आरती भी इस दिन उतारी जाती है।",
+        "en": "Kojagiri Purnima falls on the full moon of Ashvin, usually in October, when the moon shines at its brightest. In Maharashtra families simmer spiced milk and drink it in the moonlight, and the eldest child of the house is honoured with an aarti."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "को जागर्ति?",
+        "hi": "को जागर्ति?",
+        "en": "Who is awake?"
+      },
+      "image": "https://bappaapp.com/art/lakshmi-lotus-coins.webp",
+      "text": {
+        "mr": "परंपरा सांगते, कोजागिरीच्या रात्री लक्ष्मी पृथ्वीवर फिरते आणि विचारते, 'को जागर्ति?' म्हणजे 'कोण जागे आहे?' एका कथेत गरीब ब्राह्मणाच्या पत्नीने त्या रात्री जागून, दिवा लावून, सोंगट्या खेळत लक्ष्मीची वाट पाहिली. शेजारी झोपले होते. लक्ष्मीने त्या जागणाऱ्या घरात प्रवेश केला आणि दारिद्र्य दूर केले. 'जागणे' म्हणजे फक्त रात्री जागणे नव्हे, तर संधी आल्यावर सावध आणि तयार असणे.",
+        "hi": "परंपरा कहती है, कोजागरी की रात लक्ष्मी पृथ्वी पर घूमती हैं और पूछती हैं, 'को जागर्ति?' यानी 'कौन जाग रहा है?' एक कथा में गरीब ब्राह्मण की पत्नी ने उस रात जागकर, दीया जलाकर, चौसर खेलते हुए लक्ष्मी की राह देखी। पड़ोसी सो रहे थे। लक्ष्मी ने उस जागते घर में प्रवेश किया और दरिद्रता दूर की। 'जागना' यानी केवल रात में जागना नहीं, बल्कि अवसर आने पर सजग और तैयार रहना।",
+        "en": "Tradition says that on Kojagiri night Lakshmi roams the earth asking, 'Ko jagarti?', who is awake? In one tale a poor Brahmin's wife stayed up that night with a lamp lit, playing dice and waiting for Lakshmi while the neighbours slept. Lakshmi entered that wakeful house and ended its poverty. 'Being awake' means not just staying up at night but being alert and ready when opportunity comes."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "संधी दार ठोठावते तेव्हा जागे असणाऱ्यालाच ती ऐकू येते.",
+        "hi": "अवसर दरवाज़ा खटखटाता है तो जागने वाले को ही सुनाई देता है।",
+        "en": "When opportunity knocks, only the one awake hears it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज रात्री कुटुंबासोबत चांदण्यात बसून दूध प्या आणि गप्पा मारा.",
+        "hi": "आज रात परिवार के साथ चाँदनी में बैठकर दूध पीजिए और बातें कीजिए।",
+        "en": "Tonight, sit in the moonlight with your family, drink milk together and talk."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना सज्जना भक्तिपंथेंचि जावें ।\nतरी श्रीहरी पाविजे तो स्वभावें ॥\nजनीं निंद्य तें सर्व सोडूनि द्यावें ।\nजनीं वंद्य तें सर्व भावें करावें ॥"
+      },
+      "meaning": {
+        "mr": "हे सज्जन मना, भक्तीच्या मार्गाने चाल, म्हणजे श्रीहरी सहज भेटतो. लोकांत जे निंद्य ते सोडून दे आणि जे वंदनीय ते मनापासून कर.",
+        "hi": "हे सज्जन मन, भक्ति के मार्ग पर चलो, तब श्रीहरि सहज मिलते हैं। जो निंदनीय है उसे छोड़ दो, और जो वंदनीय है उसे मन से करो।",
+        "en": "O good mind, walk the path of devotion and Shri Hari is reached naturally. Give up all that people rightly condemn, and wholeheartedly do what deserves respect."
+      }
+    }
+  ]
+}

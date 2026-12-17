@@ -1,0 +1,62 @@
+{
+  "day": "10-03",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "खंडेनवमी",
+        "hi": "आयुध पूजा",
+        "en": "Khande Navami"
+      },
+      "text": {
+        "mr": "नवरात्रातील नवमीला महाराष्ट्रात खंडेनवमी साजरी होते. या दिवशी शस्त्रे, अवजारे, वाहने, पुस्तके आणि यंत्रे यांची पूजा केली जाते. शेतकरी नांगर, कारागीर हत्यारे, विद्यार्थी पुस्तके पुजतात. आपल्या कामाच्या साधनांचा आदर करणे हा या सणाचा अर्थ.",
+        "hi": "नवरात्रि की नवमी को महाराष्ट्र में खंडे नवमी, यानी आयुध पूजा, मनाई जाती है। इस दिन शस्त्र, औज़ार, वाहन, पुस्तकें और यंत्रों की पूजा होती है। किसान हल, कारीगर औज़ार, विद्यार्थी पुस्तकें पूजते हैं। अपने काम के साधनों का आदर करना इस पर्व का अर्थ है।",
+        "en": "On the ninth day of Navratri, Maharashtra celebrates Khande Navami, honouring weapons, tools, vehicles, books and machines. Farmers worship ploughs, artisans their tools, students their books. The festival is about respecting the instruments of our work."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "परशुरामाचा परशू",
+        "hi": "परशुराम का परशु",
+        "en": "Parashurama's axe"
+      },
+      "image": "https://bappaapp.com/art/parashurama-axe-bow.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "तरुण राम, जमदग्नी ऋषींचा पुत्र, शस्त्रविद्या शिकण्यासाठी कैलासावर शिवाकडे गेला. अनेक वर्षे त्याने कठोर तप आणि सराव केला. प्रसन्न होऊन शिवाने त्याला दिव्य परशू दिला, आणि तेव्हापासून तो 'परशुराम' झाला. शिव म्हणाले, 'हे शस्त्र अन्याय नष्ट करण्यासाठी आहे, अहंकारासाठी नाही.' शस्त्र असो वा अवजार, त्याचा सन्मान म्हणजे त्याचा योग्य उपयोग.",
+        "hi": "तरुण राम, जमदग्नि ऋषि के पुत्र, शस्त्रविद्या सीखने कैलाश पर शिव के पास गए। अनेक वर्ष उन्होंने कठोर तप और अभ्यास किया। प्रसन्न होकर शिव ने उन्हें दिव्य परशु दिया, और तब से वे 'परशुराम' कहलाए। शिव बोले, 'यह शस्त्र अन्याय नष्ट करने के लिए है, अहंकार के लिए नहीं।' शस्त्र हो या औज़ार, उसका सम्मान उसका सही उपयोग है।",
+        "en": "Young Rama, son of sage Jamadagni, went to Shiva on Kailash to learn the use of arms. For many years he practised with fierce discipline, and Shiva, pleased, gave him a divine axe, the parashu; from then he was called Parashurama. 'This weapon is for destroying injustice, not for pride,' said Shiva. Whether a weapon or a tool, it is honoured by its right use."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "साधनांची काळजी घेणारा कारागीर कधी कमी पडत नाही.",
+        "hi": "औज़ारों की देखभाल करने वाला कारीगर कभी पीछे नहीं रहता।",
+        "en": "A craftsperson who cares for their tools never falls short."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमची कामाची साधने, लॅपटॉप, वाहन किंवा अवजारे, स्वच्छ करून नीट ठेवा.",
+        "hi": "आज अपने काम के साधन, लैपटॉप, वाहन या औज़ार, साफ़ करके ठीक से रखिए।",
+        "en": "Today, clean and put in order the tools of your work: laptop, vehicle or implements."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "जें जें आपणासि ठावें । तें तें इतरांसि शिकवावें ॥\nशहाणे करूनि सोडावे । सकळ जन ॥"
+      },
+      "meaning": {
+        "mr": "आपल्याला जे जे माहीत आहे ते ते इतरांना शिकवावे आणि सर्व लोकांना शहाणे करून सोडावे.",
+        "hi": "जो-जो तुम्हें आता है, वह-वह दूसरों को सिखाओ और सब लोगों को समझदार बनाओ।",
+        "en": "Whatever you know, teach it to others, and leave everyone wiser."
+      }
+    }
+  ]
+}

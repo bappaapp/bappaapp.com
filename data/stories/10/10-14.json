@@ -1,0 +1,62 @@
+{
+  "day": "10-14",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1956,
+      "title": {
+        "mr": "धम्मचक्र प्रवर्तन दिन",
+        "hi": "धम्मचक्र प्रवर्तन दिवस",
+        "en": "Dhammachakra Pravartan Din"
+      },
+      "text": {
+        "mr": "१४ ऑक्टोबर १९५६ रोजी नागपूरच्या दीक्षाभूमीवर डॉ. बाबासाहेब आंबेडकर यांनी लाखो अनुयायांसह बौद्ध धम्माची दीक्षा घेतली. समता, करुणा आणि प्रज्ञा यांवर आधारित मार्ग त्यांनी स्वीकारला. दरवर्षी या दिवशी आणि दसऱ्याला लाखो लोक दीक्षाभूमीवर येतात.",
+        "hi": "14 अक्टूबर 1956 को नागपुर की दीक्षाभूमि पर डॉ. बाबासाहेब आंबेडकर ने लाखों अनुयायियों के साथ बौद्ध धम्म की दीक्षा ली। समता, करुणा और प्रज्ञा पर आधारित मार्ग उन्होंने अपनाया। हर वर्ष इस दिन और दशहरे पर लाखों लोग दीक्षाभूमि आते हैं।",
+        "en": "On 14 October 1956 at Deekshabhoomi in Nagpur, Dr Babasaheb Ambedkar embraced Buddhism with lakhs of followers, choosing a path founded on equality, compassion and wisdom. Every year on this day and on Dasara, lakhs gather at Deekshabhoomi."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गंगेचा प्रश्न",
+        "hi": "गंगा का प्रश्न",
+        "en": "Ganga's question"
+      },
+      "image": "https://bappaapp.com/art/ganga-water-pot.webp",
+      "text": {
+        "mr": "गंगा पृथ्वीवर येण्यापूर्वी चिंतेत पडली: 'लाखो लोक आपली पापे धुवायला माझ्यात स्नान करतील. मग ती पापे मी कुठे धुऊ?' भगीरथ म्हणाला, 'माते, जे संत, करुणा आणि समता जगतात, ते जेव्हा तुझ्यात स्नान करतील, तेव्हा तू शुद्ध होशील.' म्हणजे पवित्रता नदीत नसते, ती माणसांच्या आचरणात असते. सगळ्यांना समान मानणारे, दुःखितांची सेवा करणारे लोकच समाजाला खऱ्या अर्थाने शुद्ध करतात.",
+        "hi": "गंगा पृथ्वी पर आने से पहले चिंतित हुईं: 'लाखों लोग अपने पाप धोने मुझमें स्नान करेंगे। फिर वे पाप मैं कहाँ धोऊँगी?' भगीरथ बोले, 'माता, जो संत करुणा और समता जीते हैं, वे जब आपमें स्नान करेंगे, तब आप शुद्ध होंगी।' यानी पवित्रता नदी में नहीं, मनुष्यों के आचरण में होती है। सबको समान मानने वाले, दुखियों की सेवा करने वाले लोग ही समाज को सच्चे अर्थों में शुद्ध करते हैं।",
+        "en": "Before descending to earth, Ganga worried: 'Millions will bathe in me to wash away their sins. Where shall I wash them?' Bhagiratha replied, 'Mother, when the saintly who live by compassion and equality bathe in you, you will be purified.' Purity, then, lies not in the river but in human conduct. People who treat all as equal and serve the suffering are what truly cleanse a society."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "करुणा, समता आणि प्रज्ञा, हे तीन दिवे अंधार दूर करतात.",
+        "hi": "करुणा, समता और प्रज्ञा, ये तीन दीप अँधेरा दूर करते हैं।",
+        "en": "Compassion, equality and wisdom: three lamps that dispel darkness."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज बाबासाहेबांच्या लेखनातील किंवा भाषणातील एखादा परिच्छेद वाचा.",
+        "hi": "आज बाबासाहेब के लेखन या भाषण का कोई अंश पढ़िए।",
+        "en": "Today, read a passage from Babasaheb Ambedkar's writings or speeches."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "बोले तैसा चाले ।\nत्याचीं वंदीन पाउलें ॥"
+      },
+      "meaning": {
+        "mr": "जो जसे बोलतो तसेच वागतो, त्याच्या पावलांना मी वंदन करीन.",
+        "hi": "जो जैसा बोलता है वैसा ही चलता है, उसके चरणों को मैं वंदन करूँगा।",
+        "en": "Whoever walks as he talks, I bow to his feet."
+      }
+    }
+  ]
+}

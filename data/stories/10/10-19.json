@@ -1,0 +1,61 @@
+{
+  "day": "10-19",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "दिवाळीचा किल्ला",
+        "hi": "दिवाली का क़िला",
+        "en": "Diwali forts"
+      },
+      "text": {
+        "mr": "दिवाळीच्या आधी महाराष्ट्रात मुले माती, दगड आणि विटांपासून अंगणात किल्ले बांधतात. रायगड, प्रतापगड, सिंहगड यांच्या प्रतिकृती, त्यावर मावळे आणि शिवरायांची चित्रे ठेवून ते सजवले जातात. खेळता खेळता मुले इतिहास, स्थापत्य आणि सांघिक काम शिकतात.",
+        "hi": "दिवाली से पहले महाराष्ट्र में बच्चे मिट्टी, पत्थर और ईंटों से आँगन में क़िले बनाते हैं। रायगढ़, प्रतापगढ़, सिंहगढ़ की प्रतिकृतियाँ, उन पर मावलों और शिवाजी महाराज की मूर्तियाँ रखकर सजाई जाती हैं। खेलते-खेलते बच्चे इतिहास, स्थापत्य और टीम वर्क सीखते हैं।",
+        "en": "Before Diwali, children in Maharashtra build forts of mud, stone and brick in their courtyards: models of Raigad, Pratapgad and Sinhagad decorated with figures of Mavlas and Shivaji Maharaj. At play they learn history, architecture and teamwork."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "त्रिपुरांचा नाश",
+        "hi": "त्रिपुर का नाश",
+        "en": "Shiva and the three cities"
+      },
+      "image": "https://bappaapp.com/art/shiva-standing-trishul.webp",
+      "text": {
+        "mr": "मयासुराने तीन असुर भावांसाठी सोने, चांदी आणि लोखंडाचे तीन उडते किल्ले, त्रिपुर, बांधले. ते आकाशात फिरत आणि हजार वर्षांतून एकदाच एका रेषेत येत. त्याच क्षणी एका बाणाने तिन्ही नष्ट करता येतील, असा वर होता. असुरांनी त्या किल्ल्यांतून जगाला त्रास दिला. शिवाने पृथ्वीचा रथ, मेरूचे धनुष्य आणि विष्णूचा बाण घेऊन धीराने योग्य क्षणाची वाट पाहिली, आणि एकाच बाणात त्रिपुर भस्म केले. म्हणून शिवाला 'त्रिपुरारी' म्हणतात. कितीही मजबूत किल्ला अन्यायाचा असेल, तर तो टिकत नाही.",
+        "hi": "मयासुर ने तीन असुर भाइयों के लिए सोने, चाँदी और लोहे के तीन उड़ते क़िले, त्रिपुर, बनाए। वे आकाश में घूमते और हज़ार वर्षों में एक बार ही एक रेखा में आते। उसी क्षण एक बाण से तीनों नष्ट हो सकते थे, ऐसा वर था। असुरों ने उन क़िलों से जगत को सताया। शिव ने पृथ्वी का रथ, मेरु का धनुष और विष्णु का बाण लेकर धैर्य से सही क्षण की प्रतीक्षा की, और एक ही बाण में त्रिपुर भस्म कर दिए। इसलिए शिव को 'त्रिपुरारि' कहते हैं। कितना भी मज़बूत क़िला अन्याय का हो, तो वह टिकता नहीं।",
+        "en": "Maya the architect built three flying fortresses of gold, silver and iron for three asura brothers. They roamed the sky and lined up only once in a thousand years, and only then could a single arrow destroy them all. From them the asuras tormented the world. Shiva, with the earth for his chariot, Mount Meru for his bow and Vishnu as his arrow, waited patiently for the moment and burned all three with one shot, earning the name Tripurari. However strong, a fortress built on injustice does not last."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "किल्ले दगडांनी बांधले जातात, पण टिकतात ते माणसांच्या धैर्याने.",
+        "hi": "क़िले पत्थरों से बनते हैं, पर टिकते हैं लोगों के साहस से।",
+        "en": "Forts are built of stone but stand because of people's courage."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांसोबत अंगणात किंवा घरात छोटा किल्ला बांधा आणि त्याचा इतिहास सांगा.",
+        "hi": "आज बच्चों के साथ आँगन या घर में छोटा क़िला बनाइए और उसका इतिहास बताइए।",
+        "en": "Today, build a little fort with children in the yard or at home and tell them its history."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "नाहीं निर्मळ जीवन । काय करील साबण ॥\nतैसी चित्तशुद्धी नाहीं । तेथें बोध करील काई ॥"
+      },
+      "meaning": {
+        "mr": "मनच निर्मळ नसेल तर साबण काय करणार? तसेच चित्त शुद्ध नसेल तर उपदेशाचा काही उपयोग होत नाही.",
+        "hi": "जब मन ही निर्मल न हो तो साबुन क्या करेगा? वैसे ही चित्त शुद्ध न हो तो उपदेश का कोई असर नहीं होता।",
+        "en": "If the heart itself is not clean, what can soap do? In the same way, where the mind is not pure, no teaching can take root."
+      }
+    }
+  ]
+}

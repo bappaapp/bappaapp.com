@@ -1,0 +1,62 @@
+{
+  "day": "10-07",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1708,
+      "title": {
+        "mr": "गुरु गोविंदसिंह स्मृतिदिन",
+        "hi": "गुरु गोबिंद सिंह पुण्यतिथि",
+        "en": "Guru Gobind Singh remembered"
+      },
+      "text": {
+        "mr": "शिखांचे दहावे गुरु, गुरु गोविंदसिंह यांनी ७ ऑक्टोबर १७०८ रोजी महाराष्ट्रातील नांदेड येथे देह ठेवला. त्यांनी खालसा पंथाची स्थापना केली आणि 'गुरु ग्रंथ साहिब' हेच यापुढे गुरु असतील असे घोषित केले. नांदेडचा तख्त सचखंड हजूर साहिब गुरुद्वारा त्यांच्याच स्मृतीत आहे.",
+        "hi": "सिखों के दसवें गुरु, गुरु गोबिंद सिंह ने 7 अक्टूबर 1708 को महाराष्ट्र के नांदेड़ में देह त्यागी। उन्होंने ख़ालसा पंथ की स्थापना की और घोषणा की कि आगे 'गुरु ग्रंथ साहिब' ही गुरु होंगे। नांदेड़ का तख़्त सचखंड हज़ूर साहिब गुरुद्वारा उन्हीं की स्मृति में है।",
+        "en": "Guru Gobind Singh, the tenth Sikh Guru, left his body at Nanded in Maharashtra on 7 October 1708. He founded the Khalsa and declared that the Guru Granth Sahib would henceforth be the Guru. Nanded's Takht Sachkhand Hazur Sahib stands in his memory."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "उपमन्यूची परीक्षा",
+        "hi": "उपमन्यु की परीक्षा",
+        "en": "Upamanyu's test"
+      },
+      "image": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "धौम्य ऋषींचा शिष्य उपमन्यू गाई राखत असे. गुरूंनी त्याची परीक्षा घ्यायला त्याचे अन्न, दूध, सगळे बंद केले. भुकेने व्याकुळ होऊन त्याने रानातील रुईची पाने खाल्ली आणि तो आंधळा झाला. चाचपडताना तो एका कोरड्या विहिरीत पडला. संध्याकाळी गुरु त्याला शोधत आले. उपमन्यूने एकही तक्रार न करता घडले ते खरे सांगितले. गुरूंनी त्याला अश्विनीकुमारांची प्रार्थना करायला सांगितली; त्याची दृष्टी परत आली आणि गुरूंनी त्याला आशीर्वाद दिला. कठीण काळात गुरूवरची श्रद्धा टिकवणे हीच शिष्याची खरी परीक्षा.",
+        "hi": "धौम्य ऋषि का शिष्य उपमन्यु गायें चराता था। गुरु ने उसकी परीक्षा लेने के लिए उसका अन्न, दूध, सब बंद कर दिया। भूख से व्याकुल होकर उसने जंगल के आक के पत्ते खा लिए और अंधा हो गया। टटोलते हुए वह एक सूखे कुएँ में गिर पड़ा। शाम को गुरु उसे खोजते आए। उपमन्यु ने बिना शिकायत जो हुआ वह सच-सच बताया। गुरु ने उसे अश्विनी कुमारों की प्रार्थना करने कहा; उसकी दृष्टि लौट आई और गुरु ने उसे आशीर्वाद दिया। कठिन समय में गुरु पर श्रद्धा बनाए रखना ही शिष्य की सच्ची परीक्षा है।",
+        "en": "Upamanyu, a pupil of sage Dhaumya, tended the cows. To test him, the teacher stopped his food and even milk. Faint with hunger, he ate the leaves of a wild shrub and went blind, and groping his way he fell into a dry well. That evening his teacher came looking, and Upamanyu told him everything truthfully without a word of complaint. The teacher had him pray to the Ashvins; his sight returned and the teacher blessed him. Keeping faith in the guru through hard times is the true test of a disciple."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जो इतरांच्या रक्षणासाठी उभा राहतो, तोच खरा 'सिंह'.",
+        "hi": "जो दूसरों की रक्षा के लिए खड़ा होता है, वही सच्चा 'सिंह' है।",
+        "en": "The one who stands up to protect others is the true lion."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज गुरुद्वाराच्या लंगरसारखे, कोणताही भेदभाव न करता कोणालातरी जेवू घाला.",
+        "hi": "आज गुरुद्वारे के लंगर की तरह, बिना भेदभाव किसी को भोजन कराइए।",
+        "en": "Today, like the langar of a gurdwara, feed someone without any distinction."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "वृक्षवल्ली आम्हां सोयरीं वनचरें ।\nपक्षीही सुस्वरें आळविती ॥"
+      },
+      "meaning": {
+        "mr": "झाडे, वेली आणि वनातले प्राणी हेच आमचे सगेसोयरे आहेत; पक्षीही गोड स्वरात आम्हाला साद घालतात.",
+        "hi": "पेड़, बेलें और वन के जीव ही हमारे सगे-संबंधी हैं; पक्षी भी मधुर स्वर में हमें पुकारते हैं।",
+        "en": "Trees, creepers and the creatures of the forest are our kin; even the birds call to us in sweet voices."
+      }
+    }
+  ]
+}

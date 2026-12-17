@@ -1,0 +1,62 @@
+{
+  "day": "10-29",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1969,
+      "title": {
+        "mr": "इंटरनेटचा पहिला संदेश",
+        "hi": "इंटरनेट का पहला संदेश",
+        "en": "The internet's first message"
+      },
+      "text": {
+        "mr": "२९ ऑक्टोबर १९६९ रोजी अमेरिकेत ARPANET या जाळ्याद्वारे दोन संगणकांमध्ये पहिला संदेश पाठवला गेला. 'LOGIN' लिहायचे होते, पण पहिली दोन अक्षरे 'LO' गेल्यावर यंत्रणा बंद पडली. त्या अर्धवट संदेशापासून आजच्या इंटरनेटचा प्रवास सुरू झाला.",
+        "hi": "29 अक्टूबर 1969 को अमेरिका में ARPANET नेटवर्क से दो कंप्यूटरों के बीच पहला संदेश भेजा गया। 'LOGIN' लिखना था, पर पहले दो अक्षर 'LO' जाते ही सिस्टम बंद हो गया। उस अधूरे संदेश से आज के इंटरनेट की यात्रा शुरू हुई।",
+        "en": "On 29 October 1969 the first message was sent between two computers over the ARPANET in the United States. The plan was to type 'LOGIN', but the system crashed after 'LO'. From that half-finished message began the journey to today's internet."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "इंद्राचे जाळे",
+        "hi": "इंद्र का जाल",
+        "en": "Indra's net"
+      },
+      "image": "https://bappaapp.com/art/indra-vajra.webp",
+      "text": {
+        "mr": "प्राचीन ग्रंथांतील एक सुंदर कल्पना सांगते, इंद्राच्या महालावर एक अफाट जाळे पसरलेले आहे. त्याच्या प्रत्येक गाठीवर एक चमकणारे रत्न आहे. प्रत्येक रत्नात इतर सर्व रत्नांचे प्रतिबिंब दिसते, आणि त्या प्रतिबिंबांतही पुन्हा सर्वांचे प्रतिबिंब. एका रत्नाला स्पर्श केला तर संपूर्ण जाळे हलते. आपण सगळे असेच एकमेकांशी जोडलेले आहोत; एकाचे सुख-दुःख सगळ्यांपर्यंत पोहोचते. आजच्या इंटरनेटमध्येही हेच दिसते.",
+        "hi": "प्राचीन ग्रंथों की एक सुंदर कल्पना कहती है, इंद्र के महल पर एक विशाल जाल फैला है। उसकी हर गाँठ पर एक चमकता रत्न है। हर रत्न में बाक़ी सभी रत्नों का प्रतिबिंब दिखता है, और उन प्रतिबिंबों में फिर सबका प्रतिबिंब। एक रत्न को छुएँ तो पूरा जाल हिलता है। हम सब ऐसे ही एक-दूसरे से जुड़े हैं; एक का सुख-दुःख सब तक पहुँचता है। आज के इंटरनेट में भी यही दिखता है।",
+        "en": "A beautiful image from ancient texts describes a vast net spread over Indra's palace, with a shining jewel at every knot. Each jewel reflects all the others, and each reflection reflects all again; touch one and the whole net trembles. We are all connected like this; one person's joy or pain reaches everyone. Today's internet shows the same truth."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जाळे जोडण्यासाठी आहे; ते जोडलेले राहील याची जबाबदारी आपली.",
+        "hi": "जाल जोड़ने के लिए है; वह जुड़ा रहे यह ज़िम्मेदारी हमारी है।",
+        "en": "A network exists to connect; keeping it kind is our responsibility."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज ऑनलाइन काहीही फॉरवर्ड करण्यापूर्वी ते खरे आहे का ते तपासा.",
+        "hi": "आज ऑनलाइन कुछ भी फ़ॉरवर्ड करने से पहले जाँचिए कि वह सच है या नहीं।",
+        "en": "Today, check that something is true before you forward it online."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना पापसंकल्प सोडूनि द्यावा ।\nमना सत्यसंकल्प जीवीं धरावा ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, पापाचे संकल्प सोडून दे आणि सत्याचा संकल्प मनात घट्ट धर.",
+        "hi": "हे मन, पाप के संकल्प छोड़ दो और सत्य का संकल्प मन में दृढ़ता से धरो।",
+        "en": "O mind, let go of every sinful intention, and hold fast to the resolve of truth."
+      }
+    }
+  ]
+}

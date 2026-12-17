@@ -1,0 +1,63 @@
+{
+  "day": "10-15",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1931,
+      "title": {
+        "mr": "वाचन प्रेरणा दिन",
+        "hi": "पठन प्रेरणा दिवस",
+        "en": "Vachan Prerana Din"
+      },
+      "text": {
+        "mr": "डॉ. ए. पी. जे. अब्दुल कलाम यांचा जन्म १५ ऑक्टोबर १९३१ रोजी रामेश्वरम येथे झाला. पुस्तकांवर नितांत प्रेम करणाऱ्या कलामांच्या स्मरणार्थ महाराष्ट्रात हा दिवस 'वाचन प्रेरणा दिन' म्हणून साजरा होतो. शाळांमध्ये या दिवशी विद्यार्थी पुस्तके वाचतात.",
+        "hi": "डॉ. ए. पी. जे. अब्दुल कलाम का जन्म 15 अक्टूबर 1931 को रामेश्वरम में हुआ। पुस्तकों से गहरा प्रेम करने वाले कलाम की स्मृति में महाराष्ट्र में यह दिन 'वाचन प्रेरणा दिवस' के रूप में मनाया जाता है। स्कूलों में इस दिन विद्यार्थी पुस्तकें पढ़ते हैं।",
+        "en": "Dr A. P. J. Abdul Kalam was born in Rameswaram on 15 October 1931. In memory of his deep love of books, Maharashtra celebrates the day as Vachan Prerana Din, Inspiration to Read Day, with students reading in schools."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शिव-पार्वतीच्या कथा",
+        "hi": "शिव-पार्वती की कथाएँ",
+        "en": "The stories Shiva told Parvati"
+      },
+      "image": "https://bappaapp.com/art/parvati-lotus.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "पार्वती एकदा शिवाला म्हणाली, 'मला अशा कथा सांगा ज्या कोणी आधी ऐकल्या नाहीत.' शिवाने एकांतात अद्भुत कथा सांगायला सुरुवात केली. पण पुष्पदंत नावाच्या गणाने लपून त्या ऐकल्या आणि आपल्या पत्नीला सांगितल्या. पार्वती रागावली आणि त्याला पृथ्वीवर जन्म घ्यायचा शाप दिला. पृथ्वीवर त्या कथा पुढे गुणाढ्याने 'बृहत्कथा' मध्ये लिहिल्या, आणि त्यातूनच 'कथासरित्सागर' जन्माला आला, अशी परंपरा आहे. चांगल्या कथा लपत नाहीत; त्या पुस्तकांतून पिढ्यान्पिढ्या वाहत राहतात.",
+        "hi": "पार्वती ने एक बार शिव से कहा, 'मुझे ऐसी कथाएँ सुनाइए जो किसी ने पहले न सुनी हों।' शिव ने एकांत में अद्भुत कथाएँ सुनानी शुरू कीं। पर पुष्पदंत नाम के गण ने छिपकर उन्हें सुन लिया और अपनी पत्नी को सुना दीं। पार्वती क्रोधित हुईं और उसे पृथ्वी पर जन्म लेने का शाप दिया। पृथ्वी पर वे कथाएँ आगे गुणाढ्य ने 'बृहत्कथा' में लिखीं, और उसी से 'कथासरित्सागर' जन्मा, ऐसी परंपरा है। अच्छी कहानियाँ छिपती नहीं; वे पुस्तकों से पीढ़ी-दर-पीढ़ी बहती रहती हैं।",
+        "en": "Parvati once asked Shiva for stories no one had ever heard, and in private he began telling her wonderful tales. But an attendant named Pushpadanta overheard them and repeated them to his wife. Angry, Parvati cursed him to be born on earth, where, tradition says, the stories were later written down by Gunadhya in the Brihatkatha, from which the Kathasaritsagara, the Ocean of Streams of Story, was born. Good stories cannot stay hidden; through books they flow on for generations."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "एक चांगले पुस्तक म्हणजे खिशात मावणारा गुरु.",
+        "hi": "एक अच्छी पुस्तक जेब में समाने वाला गुरु है।",
+        "en": "A good book is a teacher that fits in your pocket."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज किमान वीस मिनिटे फोन बाजूला ठेवून एखादे पुस्तक वाचा.",
+        "hi": "आज कम से कम बीस मिनट फ़ोन अलग रखकर कोई पुस्तक पढ़िए।",
+        "en": "Today, put your phone away and read a book for at least twenty minutes."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "असाध्य तें साध्य करितां सायास ।\nकारण अभ्यास तुका म्हणे ॥"
+      },
+      "meaning": {
+        "mr": "प्रयत्न केले तर असाध्य गोष्टही साध्य होते; त्याचे कारण सतत अभ्यास, असे तुकाराम म्हणतात.",
+        "hi": "प्रयास करने से असाध्य भी साध्य हो जाता है; इसका कारण निरंतर अभ्यास है, ऐसा तुकाराम कहते हैं।",
+        "en": "With effort even the impossible is achieved; the reason is steady practice, says Tuka."
+      }
+    }
+  ]
+}

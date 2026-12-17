@@ -1,0 +1,61 @@
+{
+  "day": "10-20",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "जागतिक अस्थिसुषिरता दिन",
+        "hi": "विश्व ऑस्टियोपोरोसिस दिवस",
+        "en": "World Osteoporosis Day"
+      },
+      "text": {
+        "mr": "दरवर्षी २० ऑक्टोबर हा अस्थिसुषिरता, म्हणजे हाडे ठिसूळ होण्याच्या आजाराबद्दल जागृतीचा दिवस. विशेषतः पन्नाशीनंतरच्या स्त्रियांमध्ये हा आजार जास्त आढळतो. कोवळे ऊन, कॅल्शियमयुक्त आहार, नाचणी, दूध आणि नियमित व्यायाम हाडांना बळ देतात.",
+        "hi": "हर वर्ष 20 अक्टूबर ऑस्टियोपोरोसिस, यानी हड्डियाँ कमज़ोर होने की बीमारी के प्रति जागरूकता का दिन है। ख़ासकर पचास के बाद की महिलाओं में यह बीमारी अधिक मिलती है। सुबह की धूप, कैल्शियम युक्त आहार, रागी, दूध और नियमित व्यायाम हड्डियों को ताकत देते हैं।",
+        "en": "20 October raises awareness of osteoporosis, the thinning of bones, which is especially common in women over fifty. Morning sunlight, a calcium-rich diet with ragi and milk, and regular exercise keep bones strong."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "भीमाला मिळालेले नागांचे बळ",
+        "hi": "भीम को मिला नागों का बल",
+        "en": "Bhima's strength from the Nagas"
+      },
+      "image": "https://bappaapp.com/art/bhima-gada.webp",
+      "text": {
+        "mr": "लहानपणी दुर्योधनाने भीमाला विषमिश्रित मिठाई खाऊ घातली आणि बेशुद्ध भीमाला गंगेत फेकले. भीम पाताळात नागलोकात पोहोचला. नागांनी त्याला दंश केला, आणि त्या विषाने आधीचे विष उतरले. नागराज वासुकीने त्याला ओळखले आणि आठ कुंभ बलवर्धक रस पाजला. भीम आठ दिवस झोपला आणि उठला तेव्हा दहा हजार हत्तींचे बळ घेऊन. संकटात टाकलेले माणसाला कधी कधी अधिक बळकट करून परत पाठवते.",
+        "hi": "बचपन में दुर्योधन ने भीम को विष मिली मिठाई खिलाई और बेहोश भीम को गंगा में फेंक दिया। भीम पाताल में नागलोक पहुँचे। नागों ने उन्हें डसा, और उस विष से पहला विष उतर गया। नागराज वासुकि ने उन्हें पहचाना और आठ कुंभ बलवर्धक रस पिलाया। भीम आठ दिन सोए और उठे तो दस हज़ार हाथियों का बल लेकर। संकट में डाला गया व्यक्ति कभी-कभी और मज़बूत होकर लौटता है।",
+        "en": "As a boy, Bhima was fed poisoned sweets by Duryodhana and thrown unconscious into the Ganga. He sank to the realm of the Nagas, whose bites drew out the poison. Recognising him, the serpent king Vasuki gave him eight jars of strengthening elixir. Bhima slept eight days and woke with the strength of ten thousand elephants. Those thrown into trouble sometimes return stronger than before."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "हाडे मजबूत तर म्हातारपण आनंदी.",
+        "hi": "हड्डियाँ मज़बूत तो बुढ़ापा सुहाना।",
+        "en": "Strong bones make for a happy old age."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज सकाळी पंधरा मिनिटे कोवळ्या उन्हात चाला.",
+        "hi": "आज सुबह पंद्रह मिनट हल्की धूप में टहलिए।",
+        "en": "Today, take a fifteen-minute walk in the morning sun."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "गणाधीश जो ईश सर्वां गुणांचा । मुळारंभ आरंभ तो निर्गुणाचा ॥\nनमूं शारदा मूळ चत्वार वाचा । गमूं पंथ आनंत या राघवाचा ॥"
+      },
+      "meaning": {
+        "mr": "मनाच्या श्लोकांचा पहिला श्लोक: सर्व गुणांचा स्वामी, निर्गुणाचाही आरंभ असलेल्या गणेशाला आणि वाणीची मूळ शारदेला नमन करून रामाचा अनंत मार्ग चालू.",
+        "hi": "मनाचे श्लोक का पहला श्लोक: सब गुणों के स्वामी, निर्गुण के भी आरंभ गणेश को और वाणी की मूल शारदा को नमन कर, राम के अनंत पथ पर चलें।",
+        "en": "The first of the Manache Shlok: bowing to Ganesha, lord of all virtues and beginning of the formless, and to Sharada, source of speech, let us walk Rama's endless path."
+      }
+    }
+  ]
+}

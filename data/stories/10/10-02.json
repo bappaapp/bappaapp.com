@@ -1,0 +1,62 @@
+{
+  "day": "10-02",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1869,
+      "title": {
+        "mr": "गांधी जयंती",
+        "hi": "गांधी जयंती",
+        "en": "Gandhi Jayanti"
+      },
+      "text": {
+        "mr": "महात्मा गांधी यांचा जन्म २ ऑक्टोबर १८६९ रोजी पोरबंदर येथे झाला. सत्य आणि अहिंसा ही शस्त्रे घेऊन त्यांनी स्वातंत्र्यलढ्याचे नेतृत्व केले. संयुक्त राष्ट्र हा दिवस आंतरराष्ट्रीय अहिंसा दिन म्हणून पाळते. याच दिवशी १९०४ मध्ये लाल बहादूर शास्त्री यांचाही जन्म झाला.",
+        "hi": "महात्मा गांधी का जन्म 2 अक्टूबर 1869 को पोरबंदर में हुआ। सत्य और अहिंसा को शस्त्र बनाकर उन्होंने स्वतंत्रता संग्राम का नेतृत्व किया। संयुक्त राष्ट्र इस दिन को अंतरराष्ट्रीय अहिंसा दिवस के रूप में मनाता है। इसी दिन 1904 में लाल बहादुर शास्त्री का भी जन्म हुआ।",
+        "en": "Mahatma Gandhi was born in Porbandar on 2 October 1869. With truth and non-violence as his weapons he led the freedom struggle, and the UN marks the day as the International Day of Non-Violence. Lal Bahadur Shastri was also born on this day in 1904."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नरसी मेहतांचे मामेरू",
+        "hi": "नरसी मेहता का मायरा",
+        "en": "Narsinh Mehta's faith"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "text": {
+        "mr": "गांधीजींचे आवडते भजन 'वैष्णव जन तो तेने कहिये' रचणारे संत नरसी मेहता अत्यंत गरीब होते. मुलीच्या सासरी 'मामेरू', म्हणजे माहेरची भेट, घेऊन जाण्याची वेळ आली, पण त्यांच्याकडे काहीच नव्हते. सासरच्यांनी थट्टा करत मोठी यादी दिली. नरसी शांतपणे कृष्णाचे भजन गात बसले. परंपरा सांगते, कृष्ण स्वतः श्रीमंत व्यापाऱ्याच्या रूपात आला आणि यादीपेक्षा जास्त भेटी देऊन गेला. 'जो दुसऱ्यांची पीडा जाणतो, तोच खरा वैष्णव,' हे नरसींनी स्वतः जगून दाखवले.",
+        "hi": "गांधीजी के प्रिय भजन 'वैष्णव जन तो तेने कहिये' के रचयिता संत नरसी मेहता अत्यंत गरीब थे। बेटी की ससुराल 'मायरा', यानी मायके की भेंट, लेकर जाने का समय आया, पर उनके पास कुछ नहीं था। ससुराल वालों ने मज़ाक़ में लंबी सूची दे दी। नरसी शांति से कृष्ण का भजन गाते बैठे। परंपरा कहती है, कृष्ण स्वयं धनी व्यापारी के रूप में आए और सूची से भी अधिक भेंटें दे गए। 'जो पराई पीड़ा जाने वही सच्चा वैष्णव,' यह नरसी ने स्वयं जीकर दिखाया।",
+        "en": "Sant Narsinh Mehta, who wrote Gandhiji's favourite bhajan 'Vaishnava jana to', was very poor. When it was time to take the customary gifts to his daughter's in-laws, he had nothing, and they mockingly handed him a long list. Narsinh calmly sat singing to Krishna. Tradition says Krishna himself came as a rich merchant and left gifts beyond the list. Narsinh lived his own line: a true devotee is one who feels the pain of others."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सत्य आणि अहिंसा जुनी वाटतात, पण त्यांच्याइतके आधुनिक शस्त्र नाही.",
+        "hi": "सत्य और अहिंसा पुराने लगते हैं, पर उनसे आधुनिक कोई शस्त्र नहीं।",
+        "en": "Truth and non-violence may seem old, yet no weapon is more modern."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज 'स्वच्छता ही सेवा' म्हणून घराजवळचा एक कोपरा स्वच्छ करा.",
+        "hi": "आज 'स्वच्छता ही सेवा' मानकर घर के पास का एक कोना साफ़ कीजिए।",
+        "en": "Today, treat cleanliness as service and clean up one corner near your home."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "सत्य असत्यासीं मन केलें ग्वाही ।\nमानियेलें नाहीं बहुमता ॥"
+      },
+      "meaning": {
+        "mr": "सत्य आणि असत्य ठरवताना मी माझ्या मनालाच साक्षी केले; केवळ बहुमत आहे म्हणून काही मानले नाही.",
+        "hi": "सत्य और असत्य तय करने में मैंने अपने मन को साक्षी बनाया; केवल बहुमत के कारण कुछ नहीं माना।",
+        "en": "In judging true from false I made my own conscience the witness; I did not accept anything just because the many said so."
+      }
+    }
+  ]
+}

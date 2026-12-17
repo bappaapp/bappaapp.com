@@ -1,0 +1,62 @@
+{
+  "day": "10-30",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1909,
+      "title": {
+        "mr": "डॉ. होमी भाभा जयंती",
+        "hi": "डॉ. होमी भाभा जयंती",
+        "en": "Dr Homi Bhabha's birth anniversary"
+      },
+      "text": {
+        "mr": "भारतीय अणुऊर्जा कार्यक्रमाचे जनक डॉ. होमी जहांगीर भाभा यांचा जन्म ३० ऑक्टोबर १९०९ रोजी मुंबईत झाला. त्यांनी टाटा मूलभूत संशोधन संस्था (TIFR) आणि ट्रॉम्बे येथील अणुऊर्जा केंद्र स्थापन केले, जे आज 'भाभा अणुसंशोधन केंद्र' (BARC) म्हणून ओळखले जाते.",
+        "hi": "भारतीय परमाणु ऊर्जा कार्यक्रम के जनक डॉ. होमी जहाँगीर भाभा का जन्म 30 अक्टूबर 1909 को मुंबई में हुआ। उन्होंने टाटा मूलभूत अनुसंधान संस्थान (TIFR) और ट्रॉम्बे का परमाणु ऊर्जा केंद्र स्थापित किया, जो आज 'भाभा परमाणु अनुसंधान केंद्र' (BARC) कहलाता है।",
+        "en": "Dr Homi Jehangir Bhabha, father of India's nuclear programme, was born in Mumbai on 30 October 1909. He founded the Tata Institute of Fundamental Research and the atomic energy establishment at Trombay, now the Bhabha Atomic Research Centre."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "लपलेला अग्नी",
+        "hi": "छिपे हुए अग्नि",
+        "en": "Agni hides"
+      },
+      "image": "https://bappaapp.com/art/agni-fire-god.webp",
+      "text": {
+        "mr": "एका कथेनुसार अग्निदेव एकदा आपल्या कामाला कंटाळून पाण्यात लपून बसले. अग्नी नाहीसा झाल्याने यज्ञ थांबले, घरात चुली विझल्या, जग थंड पडू लागले. देव त्याला शोधू लागले. बेडूक, हत्ती आणि पोपट यांनी त्याचा ठावठिकाणा सांगितला. शेवटी देवांनी अग्नीला समजावले, 'तुझ्याशिवाय जगाचे काहीच चालत नाही.' अग्नी परतला आणि जगात पुन्हा ऊब आली. ऊर्जा सगळीकडे दडलेली असते; तिला शोधून योग्य कामाला लावणे हे ज्ञान आहे.",
+        "hi": "एक कथा के अनुसार अग्निदेव एक बार अपने काम से ऊबकर पानी में छिप गए। अग्नि के लुप्त होने से यज्ञ रुक गए, घरों में चूल्हे बुझ गए, संसार ठंडा पड़ने लगा। देवता उन्हें खोजने लगे। मेंढक, हाथी और तोते ने उनका पता बताया। अंत में देवताओं ने अग्नि को समझाया, 'तुम्हारे बिना संसार का कुछ नहीं चलता।' अग्नि लौटे और संसार में फिर गर्माहट आई। ऊर्जा हर जगह छिपी होती है; उसे खोजकर सही काम में लगाना ही ज्ञान है।",
+        "en": "One story says Agni, the fire god, grew weary of his work and hid in the waters. With fire gone, the sacrifices stopped, hearths went cold and the world began to freeze. The gods searched for him, and a frog, an elephant and a parrot revealed his hiding place. At last the gods persuaded him: 'Without you, nothing in the world works.' Agni returned and warmth came back. Energy lies hidden everywhere; finding it and putting it to good use is knowledge."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "विज्ञानाची खरी ताकद ती शांततेसाठी वापरण्यात आहे.",
+        "hi": "विज्ञान की सच्ची ताकत उसे शांति के लिए उपयोग करने में है।",
+        "en": "The true power of science lies in using it for peace."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील विजेचा वापर तपासा आणि एक उपकरण बंद ठेवून बचत करा.",
+        "hi": "आज घर की बिजली की खपत देखिए और एक उपकरण बंद रखकर बचत कीजिए।",
+        "en": "Today, check your home's electricity use and save by keeping one appliance switched off."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "भले तरी देऊं कासेची लंगोटी ।\nनाठाळाचे माथीं हाणूं काठी ॥"
+      },
+      "meaning": {
+        "mr": "सज्जनासाठी अंगावरचे वस्त्रही देऊ, पण उद्दामपणा करणाऱ्याला धडा शिकवायलाही मागे हटणार नाही.",
+        "hi": "सज्जन के लिए तन का वस्त्र भी दे देंगे, पर दुष्ट को सबक सिखाने से भी पीछे नहीं हटेंगे।",
+        "en": "For the good we would give even the cloth we wear; for the wicked, we will not hesitate to raise the stick."
+      }
+    }
+  ]
+}

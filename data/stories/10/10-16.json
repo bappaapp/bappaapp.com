@@ -1,0 +1,62 @@
+{
+  "day": "10-16",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1945,
+      "title": {
+        "mr": "जागतिक अन्न दिन",
+        "hi": "विश्व खाद्य दिवस",
+        "en": "World Food Day"
+      },
+      "text": {
+        "mr": "१६ ऑक्टोबर १९४५ रोजी संयुक्त राष्ट्रांच्या अन्न व कृषी संघटनेची (FAO) स्थापना झाली. त्याच्या स्मरणार्थ हा जागतिक अन्न दिन. जगात पुरेसे अन्न पिकते, तरीही कोट्यवधी लोक उपाशी झोपतात; अन्नाची नासाडी थांबवणे हा भूक कमी करण्याचा सोपा मार्ग आहे.",
+        "hi": "16 अक्टूबर 1945 को संयुक्त राष्ट्र के खाद्य एवं कृषि संगठन (FAO) की स्थापना हुई। उसकी याद में यह विश्व खाद्य दिवस है। दुनिया में पर्याप्त अन्न उगता है, फिर भी करोड़ों लोग भूखे सोते हैं; अन्न की बर्बादी रोकना भूख घटाने का आसान रास्ता है।",
+        "en": "The UN Food and Agriculture Organization was founded on 16 October 1945, and the day is kept as World Food Day. The world grows enough food, yet crores go to bed hungry; stopping food waste is a simple way to reduce hunger."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अगस्त्य आणि वातापी",
+        "hi": "अगस्त्य और वातापि",
+        "en": "Agastya digests Vatapi"
+      },
+      "image": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "इल्वल आणि वातापी हे दोन असुर भाऊ फसवणूक करून ऋषींना मारत. वातापी बकरा बनायचा, इल्वल त्याचे मांस शिजवून पाहुण्याला खाऊ घालायचा, आणि मग 'वातापी, बाहेर ये!' म्हणून हाक मारायचा. वातापी पाहुण्याचे पोट फाडून बाहेर यायचा. एकदा अगस्त्य ऋषी पाहुणे म्हणून आले. त्यांनी जेवण केले आणि लगेच पोटावर हात फिरवत म्हणाले, 'वातापी जीर्णो भव' (वातापी, पचून जा!). इल्वलाने कितीही हाका मारल्या तरी वातापी बाहेर आला नाही. आजही जेवणानंतर लोक गंमतीने 'वातापी जीर्णो भव' म्हणतात. अन्नाचा दुरुपयोग करणाऱ्याचा शेवट वाईटच होतो.",
+        "hi": "इल्वल और वातापि दो असुर भाई छल से ऋषियों को मारते थे। वातापि बकरा बनता, इल्वल उसका मांस पकाकर अतिथि को खिलाता, और फिर 'वातापि, बाहर आओ!' कहकर पुकारता। वातापि अतिथि का पेट फाड़कर बाहर आता। एक बार अगस्त्य ऋषि अतिथि बनकर आए। उन्होंने भोजन किया और तुरंत पेट पर हाथ फेरते हुए बोले, 'वातापि जीर्णो भव' (वातापि, पच जाओ!)। इल्वल ने कितनी भी पुकार लगाई, वातापि बाहर नहीं आया। आज भी भोजन के बाद लोग मज़ाक़ में 'वातापि जीर्णो भव' कहते हैं। अन्न का दुरुपयोग करने वाले का अंत बुरा ही होता है।",
+        "en": "Two asura brothers, Ilvala and Vatapi, killed sages by a trick: Vatapi would become a goat, Ilvala would cook him and feed him to the guest, then call 'Vatapi, come out!', and Vatapi would burst out of the guest's belly. One day sage Agastya came as their guest. He ate, then patted his stomach and said, 'Vatapi, be digested!' However much Ilvala called, Vatapi never came out. People still joke 'Vatapi jirno bhava' after a big meal. Those who misuse food come to a bad end."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अन्न वाचवणे म्हणजे पाणी, माती आणि कष्ट वाचवणे.",
+        "hi": "अन्न बचाना यानी पानी, मिट्टी और मेहनत बचाना।",
+        "en": "Saving food means saving water, soil and labour."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज उरलेल्या अन्नातून नवीन पदार्थ बनवा किंवा ते गरजूला द्या; फेकू नका.",
+        "hi": "आज बचे भोजन से नया व्यंजन बनाइए या उसे ज़रूरतमंद को दीजिए; फेंकिए नहीं।",
+        "en": "Today, turn leftovers into a new dish or give them to someone in need; don't throw them away."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "रूप पाहतां लोचनीं ।\nसुख जालें वो साजणी ॥"
+      },
+      "meaning": {
+        "mr": "सखे, विठ्ठलाचे रूप डोळ्यांनी पाहिले आणि मन सुखाने भरून गेले.",
+        "hi": "सखी, विट्ठल का रूप आँखों से देखा और मन सुख से भर गया।",
+        "en": "Friend, when my eyes beheld his form, my heart filled with joy."
+      }
+    }
+  ]
+}

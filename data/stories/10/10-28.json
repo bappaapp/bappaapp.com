@@ -1,0 +1,62 @@
+{
+  "day": "10-28",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1867,
+      "title": {
+        "mr": "भगिनी निवेदिता जयंती",
+        "hi": "भगिनी निवेदिता जयंती",
+        "en": "Sister Nivedita's birth anniversary"
+      },
+      "text": {
+        "mr": "स्वामी विवेकानंदांच्या शिष्या भगिनी निवेदिता, मूळच्या मार्गारेट नोबल, यांचा जन्म २८ ऑक्टोबर १८६७ रोजी आयर्लंडमध्ये झाला. त्यांनी कोलकात्यात मुलींसाठी शाळा सुरू केली, प्लेगच्या साथीत रुग्णसेवा केली आणि भारतीय कला व विज्ञानाला प्रोत्साहन दिले.",
+        "hi": "स्वामी विवेकानंद की शिष्या भगिनी निवेदिता, मूल नाम मार्गरेट नोबल, का जन्म 28 अक्टूबर 1867 को आयरलैंड में हुआ। उन्होंने कोलकाता में लड़कियों के लिए स्कूल शुरू किया, प्लेग की महामारी में रोगियों की सेवा की और भारतीय कला व विज्ञान को प्रोत्साहन दिया।",
+        "en": "Sister Nivedita, born Margaret Noble in Ireland on 28 October 1867, was a disciple of Swami Vivekananda. She opened a school for girls in Kolkata, nursed the sick during the plague and championed Indian art and science."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "मुक्ताबाईचे ताटीचे अभंग",
+        "hi": "मुक्ताबाई के ताटी के अभंग",
+        "en": "Muktabai's songs at the door"
+      },
+      "image": "https://bappaapp.com/art/dnyaneshwar-sant.webp",
+      "text": {
+        "mr": "एकदा समाजाच्या अपमानाने दुखावलेले ज्ञानेश्वर झोपडीत जाऊन दार, म्हणजे ताटी, बंद करून बसले. ते बाहेर यायला तयार नव्हते. त्यांची धाकटी बहीण मुक्ताबाई बाहेर उभी राहून अभंग गाऊ लागली: 'ताटी उघडा ज्ञानेश्वरा.' 'जग रागावले तरी योग्यांनी शांत राहावे; विश्व जळत असेल तर संतांनी पाणी व्हावे,' असे तिने समजावले. धाकट्या बहिणीचे ते शब्द ऐकून ज्ञानेश्वरांनी दार उघडले. वयाने लहान असलेले कधी कधी ज्ञानाने गुरु ठरतात.",
+        "hi": "एक बार समाज के अपमान से आहत ज्ञानेश्वर कुटिया में जाकर दरवाज़ा, यानी ताटी, बंद करके बैठ गए। वे बाहर आने को तैयार नहीं थे। उनकी छोटी बहन मुक्ताबाई बाहर खड़ी होकर अभंग गाने लगीं: 'ताटी खोलो ज्ञानेश्वर।' 'संसार क्रोधित हो तब भी योगी को शांत रहना चाहिए; विश्व जल रहा हो तो संतों को जल बनना चाहिए,' उन्होंने समझाया। छोटी बहन के वे शब्द सुनकर ज्ञानेश्वर ने द्वार खोला। उम्र में छोटे कभी-कभी ज्ञान में गुरु बन जाते हैं।",
+        "en": "Once, hurt by society's insults, Dnyaneshwar shut himself in his hut and closed the door, the tati, refusing to come out. His younger sister Muktabai stood outside singing abhangs: 'Open the door, Dnyaneshwar.' 'Even if the world is angry, the wise stay calm; if the world is burning, saints must become water,' she reminded him. At his little sister's words, Dnyaneshwar opened the door. Those younger in years are sometimes our teachers in wisdom."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सेवेला देश, भाषा आणि जन्मस्थान लागत नाही, फक्त मन लागते.",
+        "hi": "सेवा को देश, भाषा और जन्मस्थान नहीं, केवल मन चाहिए।",
+        "en": "Service needs no country, language or birthplace, only a willing heart."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील धाकट्या सदस्याचे मत गांभीर्याने ऐका; कदाचित त्यात उत्तर असेल.",
+        "hi": "आज घर के छोटे सदस्य की राय गंभीरता से सुनिए; शायद उसमें उत्तर हो।",
+        "en": "Today, listen seriously to the youngest member of your family; the answer may lie there."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "मऊ मेणाहूनि आम्ही विष्णुदास ।\nकठिण वज्रास भेदूं ऐसे ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाचे दास मेणापेक्षा मऊ असतात, पण वेळ आली तर वज्रालाही भेदण्याइतके कठोर होतात.",
+        "hi": "विष्णु के दास मोम से भी कोमल होते हैं, पर समय आने पर वज्र को भी भेद दें, इतने कठोर भी।",
+        "en": "We servants of Vishnu are softer than wax, yet hard enough, when needed, to pierce a thunderbolt."
+      }
+    }
+  ]
+}

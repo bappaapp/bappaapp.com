@@ -1,0 +1,62 @@
+{
+  "day": "10-12",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1967,
+      "title": {
+        "mr": "डॉ. राम मनोहर लोहिया स्मृतिदिन",
+        "hi": "डॉ. राम मनोहर लोहिया पुण्यतिथि",
+        "en": "Dr Ram Manohar Lohia remembered"
+      },
+      "text": {
+        "mr": "समाजवादी विचारवंत डॉ. राम मनोहर लोहिया यांचे १२ ऑक्टोबर १९६७ रोजी निधन झाले. 'भारत छोडो' आंदोलनात भूमिगत राहून त्यांनी गुप्त रेडिओ चालवला आणि गोवा मुक्तीसाठीही लढा दिला. जात, लिंग आणि आर्थिक विषमतेविरुद्ध त्यांनी आयुष्यभर आवाज उठवला.",
+        "hi": "समाजवादी विचारक डॉ. राम मनोहर लोहिया का 12 अक्टूबर 1967 को निधन हुआ। 'भारत छोड़ो' आंदोलन में भूमिगत रहकर उन्होंने गुप्त रेडियो चलाया और गोवा मुक्ति के लिए भी संघर्ष किया। जाति, लिंग और आर्थिक विषमता के विरुद्ध उन्होंने जीवन भर आवाज़ उठाई।",
+        "en": "Socialist thinker Dr Ram Manohar Lohia died on 12 October 1967. During Quit India he ran an underground radio, and he also fought for Goa's liberation. All his life he spoke out against inequality of caste, gender and wealth."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गणपती आणि म्हातारी",
+        "hi": "गणेश और बुढ़िया",
+        "en": "Ganesha and the old woman"
+      },
+      "image": "https://bappaapp.com/art/ganesha-standing.webp",
+      "text": {
+        "mr": "महाराष्ट्रातील एक लोककथा सांगते, बाळ गणपती गावात फिरत होता. त्याच्याकडे चिमूटभर तांदूळ आणि थोडे दूध होते. 'कोणी माझ्यासाठी खीर कराल का?' श्रीमंतांनी हसून दारे बंद केली. एका गरीब म्हातारीने मात्र म्हटले, 'ये बाळा.' तिने छोट्या भांड्यात खीर ठेवली, आणि ती खीर वाढतच गेली; मोठे भांडे भरले, सगळे घर भरले, संपूर्ण गावाला पुरली. ज्याच्याकडे थोडे असते पण मन मोठे, तिथेच बाप्पा भरभरून देतो.",
+        "hi": "महाराष्ट्र की एक लोककथा कहती है, बाल गणेश गाँव में घूम रहे थे। उनके पास चुटकी भर चावल और थोड़ा दूध था। 'कोई मेरे लिए खीर बना देगा?' अमीरों ने हँसकर दरवाज़े बंद कर लिए। एक गरीब बुढ़िया ने मगर कहा, 'आओ बेटा।' उसने छोटे बर्तन में खीर चढ़ाई, और वह खीर बढ़ती ही गई; बड़ा बर्तन भरा, पूरा घर भरा, पूरे गाँव को पूरी पड़ी। जिसके पास थोड़ा हो पर मन बड़ा, वहीं बप्पा भर-भरकर देते हैं।",
+        "en": "A Maharashtrian folk tale tells of little Ganesha wandering a village with a pinch of rice and a little milk, asking, 'Will someone make me kheer?' The rich laughed and shut their doors, but a poor old woman said, 'Come, child.' She set the kheer in a small pot, and it kept growing until it filled a big pot, then the whole house, and fed the entire village. Where there is little in the hand but much in the heart, Bappa gives abundantly."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "समानता घोषणांनी नाही, रोजच्या वागण्याने येते.",
+        "hi": "समानता घोषणाओं से नहीं, रोज़ के व्यवहार से आती है।",
+        "en": "Equality comes not from declarations but from everyday conduct."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज ज्याच्याकडे कमी आहे त्याच्या पाहुणचाराचा स्वीकार आनंदाने करा, किंवा त्याला तुमच्या घरी बोलवा.",
+        "hi": "आज जिसके पास कम है उसका आतिथ्य प्रसन्नता से स्वीकार कीजिए, या उसे अपने घर बुलाइए।",
+        "en": "Today, gladly accept hospitality from someone who has little, or invite them to your home."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "नाचूं कीर्तनाचे रंगीं ।\nज्ञानदीप लावूं जगीं ॥"
+      },
+      "meaning": {
+        "mr": "कीर्तनाच्या आनंदात नाचूया आणि जगात ज्ञानाचा दिवा लावूया.",
+        "hi": "कीर्तन के रंग में नाचें और संसार में ज्ञान का दीप जलाएँ।",
+        "en": "Let us dance in the joy of kirtan and light the lamp of knowledge in the world."
+      }
+    }
+  ]
+}

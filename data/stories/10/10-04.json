@@ -1,0 +1,61 @@
+{
+  "day": "10-04",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "जागतिक प्राणी दिन",
+        "hi": "विश्व पशु दिवस",
+        "en": "World Animal Day"
+      },
+      "text": {
+        "mr": "दरवर्षी ४ ऑक्टोबर हा जागतिक प्राणी दिन म्हणून पाळला जातो. पाळीव प्राण्यांपासून वन्यजीवांपर्यंत सगळ्यांच्या कल्याणासाठी आणि त्यांच्यावरील क्रौर्य थांबवण्यासाठी हा दिवस आहे. भारतीय परंपरेत प्रत्येक देवाचे वाहन एक प्राणी आहे, हे त्या आदराचेच प्रतीक.",
+        "hi": "हर वर्ष 4 अक्टूबर को विश्व पशु दिवस मनाया जाता है। पालतू जानवरों से वन्यजीवों तक सबके कल्याण और उन पर क्रूरता रोकने के लिए यह दिन है। भारतीय परंपरा में हर देवता का वाहन एक पशु है, यह उसी आदर का प्रतीक है।",
+        "en": "4 October is World Animal Day, for the welfare of all animals from pets to wildlife and an end to cruelty against them. In Indian tradition every deity rides an animal, a sign of that same respect."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "दत्ताचे श्वान",
+        "hi": "दत्तात्रेय के श्वान",
+        "en": "Dattatreya's dogs"
+      },
+      "image": "https://bappaapp.com/art/dattatreya-three-heads.webp",
+      "text": {
+        "mr": "दत्तात्रेयांच्या मूर्तीसोबत चार श्वान आणि एक गाय दिसते. परंपरा सांगते, हे चार श्वान म्हणजे चार वेद, जे सतत सत्याचे रक्षण करतात, आणि गाय म्हणजे पृथ्वी. ज्या प्राण्याला लोक हाकलून देतात, तोच दत्तगुरूंच्या चरणाशी सन्मानाने बसतो. दत्तभक्त म्हणतात, 'दारात आलेल्या कुत्र्यालाही भाकरी द्या; कोणत्या रूपात गुरु येईल सांगता येत नाही.' प्रत्येक जिवात देव पाहणे हीच दत्तउपासना.",
+        "hi": "दत्तात्रेय की मूर्ति के साथ चार श्वान और एक गाय दिखती है। परंपरा कहती है, ये चार श्वान चार वेद हैं, जो सदा सत्य की रक्षा करते हैं, और गाय पृथ्वी है। जिस जानवर को लोग भगा देते हैं, वही दत्तगुरु के चरणों में सम्मान से बैठता है। दत्तभक्त कहते हैं, 'द्वार पर आए कुत्ते को भी रोटी दो; किस रूप में गुरु आ जाएँ, कहा नहीं जा सकता।' हर जीव में भगवान देखना ही दत्त उपासना है।",
+        "en": "Images of Dattatreya show four dogs and a cow beside him. Tradition says the four dogs are the four Vedas, ever guarding the truth, and the cow is the Earth. The very animal people chase away sits in honour at Datta's feet. Datta's devotees say, 'Give bread even to the dog at your door; you never know in what form the guru may come.' Seeing God in every creature is the worship of Datta."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "प्राण्यांशी कसे वागतो, यावरून माणसाची खरी ओळख होते.",
+        "hi": "जानवरों से कैसा व्यवहार करते हैं, इससे मनुष्य की सच्ची पहचान होती है।",
+        "en": "How we treat animals reveals who we truly are."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जवळच्या प्राणी निवारा केंद्राला मदत करा किंवा भटक्या प्राण्यासाठी पाण्याचे भांडे ठेवा.",
+        "hi": "आज पास के पशु आश्रय को मदद दीजिए या आवारा जानवर के लिए पानी का बर्तन रखिए।",
+        "en": "Today, help a nearby animal shelter or leave out a bowl of water for strays."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "सुंदर तें ध्यान उभें विटेवरी ।\nकर कटावरी ठेवूनियां ॥"
+      },
+      "meaning": {
+        "mr": "विटेवर उभा, कमरेवर हात ठेवलेला विठ्ठल — त्याचे ते रूप किती सुंदर आहे!",
+        "hi": "ईंट पर खड़े, कमर पर हाथ रखे विट्ठल का रूप कितना सुंदर है।",
+        "en": "How beautiful is Vitthal's form, standing on the brick with his hands on his hips."
+      }
+    }
+  ]
+}

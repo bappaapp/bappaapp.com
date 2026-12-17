@@ -1,0 +1,63 @@
+{
+  "day": "10-31",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1875,
+      "title": {
+        "mr": "राष्ट्रीय एकता दिन",
+        "hi": "राष्ट्रीय एकता दिवस",
+        "en": "National Unity Day"
+      },
+      "text": {
+        "mr": "'लोहपुरुष' सरदार वल्लभभाई पटेल यांचा जन्म ३१ ऑक्टोबर १८७५ रोजी गुजरातमधील नडियाद येथे झाला. स्वातंत्र्यानंतर पाचशेहून अधिक संस्थाने भारतात विलीन करण्याचे अवघड काम त्यांनी पूर्ण केले. त्यांच्या जन्मदिनी राष्ट्रीय एकता दिन साजरा होतो.",
+        "hi": "'लौहपुरुष' सरदार वल्लभभाई पटेल का जन्म 31 अक्टूबर 1875 को गुजरात के नडियाद में हुआ। आज़ादी के बाद पाँच सौ से अधिक रियासतों को भारत में मिलाने का कठिन काम उन्होंने पूरा किया। उनके जन्मदिन पर राष्ट्रीय एकता दिवस मनाया जाता है।",
+        "en": "Sardar Vallabhbhai Patel, the Iron Man of India, was born at Nadiad in Gujarat on 31 October 1875. After independence he accomplished the difficult task of integrating more than five hundred princely states into India. National Unity Day is celebrated on his birthday."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "आम्ही एकशे पाच",
+        "hi": "हम एक सौ पाँच हैं",
+        "en": "We are a hundred and five"
+      },
+      "image": "https://bappaapp.com/art/yudhishthira.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "वनवासात पांडवांची दुर्दशा पाहायला दुर्योधन थाटात वनात आला. तिथे गंधर्वांशी भांडण होऊन गंधर्वांनी त्याला कैद केले. ही बातमी पांडवांपर्यंत आली. भीम हसला, 'बरे झाले.' पण युधिष्ठिर म्हणाला, 'आपसात आपण पाच आणि ते शंभर असू; पण बाहेरच्यांसमोर आपण एकशे पाच आहोत.' अर्जुन आणि भीमाने जाऊन दुर्योधनाला सोडवले. घरातील मतभेद कितीही असोत, बाहेरच्या संकटासमोर एकजूट हीच खरी ताकद.",
+        "hi": "वनवास में पांडवों की दुर्दशा देखने दुर्योधन ठाट से वन आया। वहाँ गंधर्वों से झगड़ा होने पर गंधर्वों ने उसे बंदी बना लिया। यह ख़बर पांडवों तक पहुँची। भीम हँसे, 'अच्छा हुआ।' पर युधिष्ठिर बोले, 'आपस में हम पाँच और वे सौ हों; पर बाहर वालों के सामने हम एक सौ पाँच हैं।' अर्जुन और भीम ने जाकर दुर्योधन को छुड़ाया। घर के मतभेद कितने भी हों, बाहर के संकट के आगे एकता ही सच्ची ताकत है।",
+        "en": "During the Pandavas' exile, Duryodhana came to the forest in pomp to gloat over their plight, quarrelled with the Gandharvas and was taken captive. When the news reached the Pandavas, Bhima laughed: 'Serves him right.' But Yudhishthira said, 'Among ourselves we may be five and they a hundred, but before outsiders we are a hundred and five.' Arjuna and Bhima went and freed Duryodhana. Whatever our differences at home, unity in the face of outside danger is true strength."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "विविधता हा आपला रंग, एकता हा आपला कणा.",
+        "hi": "विविधता हमारा रंग है, एकता हमारी रीढ़।",
+        "en": "Diversity is our colour; unity is our backbone."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज 'रन फॉर युनिटी'प्रमाणे कुटुंबासोबत किंवा शेजाऱ्यांसोबत एकत्र चालायला जा.",
+        "hi": "आज 'रन फ़ॉर यूनिटी' की तरह परिवार या पड़ोसियों के साथ मिलकर टहलने जाइए।",
+        "en": "Today, in the spirit of the Run for Unity, go for a walk together with family or neighbours."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "जोहार मायबाप जोहार ।\nतुमच्या महाराचा मी महार ॥"
+      },
+      "meaning": {
+        "mr": "मायबाप, तुम्हाला जोहार! चोखामेळा अत्यंत नम्रतेने स्वतःला देवाच्या दासांचाही दास म्हणवतो.",
+        "hi": "माई-बाप, आपको जोहार! चोखामेला अत्यंत विनम्रता से स्वयं को भगवान के दासों का भी दास कहते हैं।",
+        "en": "Salutations, mother and father! With deep humility Chokhamela calls himself the servant of the Lord's servants."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "10-05",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "विजयादशमी (दसरा)",
+        "hi": "विजयादशमी (दशहरा)",
+        "en": "Vijayadashami (Dasara)"
+      },
+      "text": {
+        "mr": "अश्विन शुद्ध दशमीला, साधारण ऑक्टोबरमध्ये, दसरा साजरा होतो. रामाने रावणावर आणि देवीने महिषासुरावर मिळवलेल्या विजयाचा हा दिवस. महाराष्ट्रात सीमोल्लंघन करून आपट्याची पाने 'सोने' म्हणून एकमेकांना देतात: 'सोनं घ्या, सोन्यासारखे राहा.' नव्या कामांच्या शुभारंभासाठी हा साडेतीन मुहूर्तांपैकी एक मानला जातो.",
+        "hi": "आश्विन शुक्ल दशमी को, आमतौर पर अक्टूबर में, दशहरा मनाया जाता है। राम की रावण पर और देवी की महिषासुर पर विजय का यह दिन है। महाराष्ट्र में सीमोल्लंघन करके आपटा के पत्ते 'सोना' मानकर एक-दूसरे को देते हैं: 'सोना लो, सोने जैसे रहो।' नए कामों की शुरुआत के लिए यह साढ़े तीन मुहूर्तों में से एक माना जाता है।",
+        "en": "Dasara falls on the tenth day of Ashvin, usually in October, celebrating Rama's victory over Ravana and the Goddess's over Mahishasura. In Maharashtra people cross the village boundary and exchange apta leaves as 'gold', saying 'Take gold, and stay as precious as gold.' It is one of the three and a half most auspicious days for new beginnings."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रामाचे कमळनयन",
+        "hi": "राम का कमलनयन",
+        "en": "Rama offers his eye"
+      },
+      "image": "https://bappaapp.com/art/rama-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "बंगालमधील परंपरा सांगते, रावणाशी अंतिम युद्धापूर्वी रामाने देवी दुर्गेची पूजा केली; त्याला एकशे आठ निळी कमळे अर्पण करायची होती. पूजा पूर्ण होत आली, तेव्हा एक कमळ कमी असल्याचे लक्षात आले. लोक रामाला 'कमलनयन' म्हणत, कारण त्याचे डोळे निळ्या कमळासारखे होते. रामाने बाण उचलला आणि स्वतःचा डोळा अर्पण करायला निघाला. त्या क्षणी देवी प्रकट झाली, तिने त्याचा हात धरला आणि विजयाचा आशीर्वाद दिला. संकल्पासाठी सर्वस्व पणाला लावायची तयारी हीच विजयाची खरी गुरुकिल्ली.",
+        "hi": "बंगाल की परंपरा कहती है, रावण से अंतिम युद्ध से पहले राम ने देवी दुर्गा की पूजा की; उन्हें एक सौ आठ नीले कमल अर्पित करने थे। पूजा पूरी होने आई, तब एक कमल कम निकला। लोग राम को 'कमलनयन' कहते थे, क्योंकि उनकी आँखें नीले कमल जैसी थीं। राम ने बाण उठाया और अपनी आँख अर्पित करने चले। उसी क्षण देवी प्रकट हुईं, उनका हाथ थाम लिया और विजय का आशीर्वाद दिया। संकल्प के लिए सब कुछ दाँव पर लगाने की तैयारी ही विजय की सच्ची कुंजी है।",
+        "en": "A Bengali tradition tells that before the final battle with Ravana, Rama worshipped Durga and had to offer a hundred and eight blue lotuses. As the worship neared its end, one lotus was missing. People called Rama 'lotus-eyed' for his blue-lotus eyes, so he lifted an arrow to offer one of his own eyes. At that moment the Goddess appeared, stayed his hand and blessed him with victory. Readiness to stake everything on one's resolve is the real key to victory."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आपल्यातील एक दोष जिंकणे, हाच आपला दसरा.",
+        "hi": "अपने भीतर का एक दोष जीतना ही हमारा दशहरा है।",
+        "en": "Conquering one fault within is our own Dasara."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्यातील एक वाईट सवय सोडण्याचा संकल्प करा आणि त्याचे पहिले पाऊल उचला.",
+        "hi": "आज अपनी एक बुरी आदत छोड़ने का संकल्प कीजिए और उसका पहला कदम उठाइए।",
+        "en": "Today, resolve to drop one bad habit and take the first step."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "ऊंस डोंगा परी रस नोहे डोंगा ।\nकाय भुललासी वरलिया रंगा ॥"
+      },
+      "meaning": {
+        "mr": "ऊस वाकडा असला तरी त्याचा रस वाकडा नसतो; मग बाहेरच्या रंगाला का भुलतोस?",
+        "hi": "गन्ना टेढ़ा हो, पर उसका रस टेढ़ा नहीं होता; फिर बाहरी रंग पर क्यों मोहित होते हो?",
+        "en": "The sugarcane may be crooked, but its juice is not; why be fooled by the colour on the outside?"
+      }
+    }
+  ]
+}

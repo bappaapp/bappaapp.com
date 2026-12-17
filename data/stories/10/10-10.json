@@ -1,0 +1,63 @@
+{
+  "day": "10-10",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1992,
+      "title": {
+        "mr": "जागतिक मानसिक आरोग्य दिन",
+        "hi": "विश्व मानसिक स्वास्थ्य दिवस",
+        "en": "World Mental Health Day"
+      },
+      "text": {
+        "mr": "१० ऑक्टोबर १९९२ पासून हा दिवस जागतिक मानसिक आरोग्य दिन म्हणून पाळला जातो. शरीराप्रमाणे मनही आजारी पडू शकते, आणि त्यावर उपचार घेणे यात लाज नाही. मोकळा संवाद, पुरेशी झोप, व्यायाम आणि गरज असेल तेव्हा तज्ज्ञांची मदत हे मनाचे औषध.",
+        "hi": "10 अक्टूबर 1992 से यह दिन विश्व मानसिक स्वास्थ्य दिवस के रूप में मनाया जाता है। शरीर की तरह मन भी बीमार हो सकता है, और उसका इलाज लेने में कोई शर्म नहीं। खुली बातचीत, पूरी नींद, व्यायाम और ज़रूरत हो तो विशेषज्ञ की मदद मन की दवा है।",
+        "en": "World Mental Health Day has been observed on 10 October since 1992. The mind can fall ill just like the body, and there is no shame in seeking treatment. Open conversation, enough sleep, exercise and expert help when needed are medicine for the mind."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अर्जुनाचा विषाद",
+        "hi": "अर्जुन का विषाद",
+        "en": "Arjuna's despair"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "कुरुक्षेत्रावर दोन्ही सैन्यांमध्ये रथ उभा राहिला, आणि समोर आपले आजोबा, गुरु, भाऊ पाहून अर्जुनाचे हातपाय गळाले. धनुष्य हातातून सुटले, अंग थरथरू लागले, तोंड कोरडे पडले. तो म्हणाला, 'कृष्णा, मला काहीच सुचत नाही.' कृष्णाने त्याला दोष दिला नाही, हसले नाही; त्याने शांतपणे ऐकून घेतले आणि मग प्रेमाने समजावले. गीतेचा पहिला अध्याय 'अर्जुनविषादयोग' आहे. मन खचणे ही दुर्बलता नाही; ते कोणाजवळ तरी मोकळे करणे हे पहिले पाऊल.",
+        "hi": "कुरुक्षेत्र में दोनों सेनाओं के बीच रथ खड़ा हुआ, और सामने अपने पितामह, गुरु, भाई देखकर अर्जुन के हाथ-पैर ढीले पड़ गए। धनुष हाथ से छूट गया, शरीर काँपने लगा, मुँह सूख गया। वे बोले, 'कृष्ण, मुझे कुछ नहीं सूझता।' कृष्ण ने उन्हें दोष नहीं दिया, हँसे नहीं; शांति से सुना और फिर प्रेम से समझाया। गीता का पहला अध्याय 'अर्जुन विषाद योग' है। मन का टूटना कमज़ोरी नहीं; उसे किसी के सामने खोलना पहला कदम है।",
+        "en": "When the chariot stood between the two armies at Kurukshetra and Arjuna saw his grandsire, teachers and cousins before him, his limbs gave way. The bow slipped from his hand, he trembled and his mouth went dry. 'Krishna, I cannot think,' he said. Krishna did not blame or mock him; he listened calmly and then counselled him with love. The Gita's first chapter is called 'The Yoga of Arjuna's Despair'. A breaking heart is not weakness; opening it to someone is the first step."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मन जड झाले तर बोला; शांत बसल्याने ओझे वाढते.",
+        "hi": "मन भारी हो तो बोलिए; चुप रहने से बोझ बढ़ता है।",
+        "en": "When your heart is heavy, speak; silence only adds to the weight."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या मित्राला किंवा नातेवाइकाला फोन करून विचारा, 'तू खरंच कसा आहेस?' आणि मनापासून ऐका.",
+        "hi": "आज किसी दोस्त या रिश्तेदार को फ़ोन करके पूछिए, 'तुम सच में कैसे हो?' और मन से सुनिए।",
+        "en": "Today, call a friend or relative and ask, 'How are you, really?', then truly listen."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "जे का रंजले गांजले ।\nत्यासि म्हणे जो आपुले ॥\nतो चि साधु ओळखावा ।\nदेव तेथें चि जाणावा ॥"
+      },
+      "meaning": {
+        "mr": "जो दुःखी, पीडित लोकांना आपले म्हणतो तोच खरा साधू ओळखावा; देव तिथेच आहे असे जाणावे.",
+        "hi": "जो दुखी, पीड़ित लोगों को अपना कहता है वही सच्चा साधु है; भगवान वहीं हैं, यह जानो।",
+        "en": "Whoever calls the suffering and oppressed his own, know him as a true saint; know that God is right there."
+      }
+    }
+  ]
+}

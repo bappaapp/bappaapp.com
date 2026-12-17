@@ -1,0 +1,62 @@
+{
+  "day": "10-08",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1932,
+      "title": {
+        "mr": "भारतीय वायुसेना दिन",
+        "hi": "भारतीय वायु सेना दिवस",
+        "en": "Indian Air Force Day"
+      },
+      "text": {
+        "mr": "८ ऑक्टोबर १९३२ रोजी भारतीय वायुसेनेची स्थापना झाली. अवघ्या काही विमानांपासून सुरुवात करून आज ती जगातील मोठ्या हवाई दलांपैकी एक आहे. युद्धाबरोबरच पूर, भूकंप आणि आपत्तींमध्ये बचावकार्यातही वायुसेना आघाडीवर असते. 'नभः स्पृशं दीप्तम्' हे तिचे ब्रीदवाक्य गीतेतून घेतले आहे.",
+        "hi": "8 अक्टूबर 1932 को भारतीय वायु सेना की स्थापना हुई। कुछ ही विमानों से शुरुआत करके आज वह दुनिया की बड़ी वायु सेनाओं में से एक है। युद्ध के साथ बाढ़, भूकंप और आपदाओं में बचाव कार्य में भी वायु सेना आगे रहती है। 'नभः स्पृशं दीप्तम्' उसका ध्येय वाक्य गीता से लिया गया है।",
+        "en": "The Indian Air Force was founded on 8 October 1932. Starting with a handful of aircraft, it is now one of the world's largest air forces, leading rescue work in floods, earthquakes and disasters as well as defending the skies. Its motto, 'Touch the sky with glory', comes from the Gita."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गरुडाचे एक पीस",
+        "hi": "गरुड़ का एक पंख",
+        "en": "Garuda's single feather"
+      },
+      "image": "https://bappaapp.com/art/garuda-eagle-vahana.webp",
+      "text": {
+        "mr": "अमृत घेऊन परतणाऱ्या गरुडाला इंद्राने वज्राने अडवले. वज्राचा गरुडावर काहीच परिणाम झाला नाही. पण वज्र हे दधीची ऋषींच्या अस्थींपासून बनले आहे हे गरुडाला माहीत होते. त्या ऋषींचा आणि त्यांच्या त्यागाचा मान राखण्यासाठी गरुडाने स्वतःहून आपले एक पीस गळून पडू दिले. ते सुंदर पीस पाहून सगळे म्हणाले, 'हा सुपर्ण आहे.' ताकद असूनही दुसऱ्याच्या त्यागाचा सन्मान करणे, हेच खरे शौर्य.",
+        "hi": "अमृत लेकर लौटते गरुड़ को इंद्र ने वज्र से रोका। वज्र का गरुड़ पर कोई असर नहीं हुआ। पर गरुड़ जानते थे कि वज्र दधीचि ऋषि की अस्थियों से बना है। उन ऋषि और उनके त्याग का मान रखने के लिए गरुड़ ने स्वयं अपना एक पंख गिरा दिया। वह सुंदर पंख देखकर सब बोले, 'ये सुपर्ण हैं।' ताकत होते हुए भी दूसरे के त्याग का सम्मान करना ही सच्चा शौर्य है।",
+        "en": "As Garuda returned with the nectar, Indra struck him with the thunderbolt, which had no effect on him. But Garuda knew the thunderbolt was made from sage Dadhichi's bones, so to honour the sage and his sacrifice he let one of his own feathers fall. Seeing that beautiful feather, all called him Suparna, the one of fine wings. To honour another's sacrifice even when you are mighty is true valour."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आकाशाचे रक्षण करणाऱ्यांमुळे आपण जमिनीवर निर्धास्त असतो.",
+        "hi": "आकाश की रक्षा करने वालों के कारण हम ज़मीन पर निश्चिंत हैं।",
+        "en": "Because some guard the sky, we live without fear on the ground."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांसोबत एखाद्या वायुसेना वीराची गोष्ट वाचा, उदाहरणार्थ अभिनंदन वर्धमान किंवा निर्मलजीत सिंग सेखों.",
+        "hi": "आज बच्चों के साथ किसी वायु सेना वीर की कहानी पढ़िए, जैसे अभिनंदन वर्धमान या निर्मलजीत सिंह सेखों।",
+        "en": "Today, read with children about an Air Force hero, such as Abhinandan Varthaman or Nirmal Jit Singh Sekhon."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "दिनाचा दयाळू मनाचा मवाळू ।\nस्नेहाळू कृपाळू जगीं दासपाळू ॥"
+      },
+      "meaning": {
+        "mr": "राम दीनांवर दया करणारा, मनाने कोमल, प्रेमळ आणि कृपाळू आहे; तो जगात आपल्या दासांचे पालन करतो.",
+        "hi": "राम दीनों पर दया करने वाले, मन से कोमल, स्नेही और कृपालु हैं; वे जगत में अपने दासों का पालन करते हैं।",
+        "en": "Rama is kind to the humble, gentle at heart, loving and gracious; in this world he looks after those who serve him."
+      }
+    }
+  ]
+}

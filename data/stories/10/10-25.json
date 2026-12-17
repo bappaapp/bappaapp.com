@@ -1,0 +1,63 @@
+{
+  "day": "10-25",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1980,
+      "title": {
+        "mr": "साहिर लुधियानवी स्मृतिदिन",
+        "hi": "साहिर लुधियानवी पुण्यतिथि",
+        "en": "Sahir Ludhianvi remembered"
+      },
+      "text": {
+        "mr": "कवी आणि गीतकार साहिर लुधियानवी यांचे २५ ऑक्टोबर १९८० रोजी मुंबईत निधन झाले. 'तू हिंदू बनेगा न मुसलमान बनेगा, इंसान की औलाद है इंसान बनेगा' सारख्या गीतांतून त्यांनी माणुसकीचा संदेश दिला. गीतकारांना त्यांच्या कामाचे योग्य श्रेय आणि मानधन मिळावे यासाठीही त्यांनी आग्रह धरला.",
+        "hi": "कवि और गीतकार साहिर लुधियानवी का 25 अक्टूबर 1980 को मुंबई में निधन हुआ। 'तू हिंदू बनेगा न मुसलमान बनेगा, इंसान की औलाद है इंसान बनेगा' जैसे गीतों से उन्होंने इंसानियत का संदेश दिया। गीतकारों को उनके काम का उचित श्रेय और पारिश्रमिक मिले, इसके लिए भी उन्होंने आग्रह किया।",
+        "en": "Poet and lyricist Sahir Ludhianvi died in Mumbai on 25 October 1980. In songs like 'Tu Hindu banega na Musalman banega' he carried a message of humanity, and he insisted that lyricists receive proper credit and payment for their work."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "जयदेवाची ओळ",
+        "hi": "जयदेव की पंक्ति",
+        "en": "The line Krishna wrote"
+      },
+      "image": "https://bappaapp.com/art/radha-garland.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "कवी जयदेव 'गीतगोविंद' लिहीत होते. एका ठिकाणी त्यांना एक ओळ सुचली, पण ती लिहिण्याचे धाडस झाले नाही; कृष्ण राधेपुढे नम्र होतो, अशी ती ओळ होती. ते लेखणी ठेवून स्नानाला गेले. परत आले तेव्हा ती ओळ पानावर लिहिलेली होती. पत्नी पद्मावती म्हणाली, 'तुम्हीच आत्ता येऊन लिहून गेलात.' जयदेव समजले, कृष्ण स्वतः आला होता. मनापासून लिहिलेली कविता कधी कधी कवीपेक्षा मोठी होते.",
+        "hi": "कवि जयदेव 'गीत गोविंद' लिख रहे थे। एक जगह उन्हें एक पंक्ति सूझी, पर उसे लिखने का साहस नहीं हुआ; उसमें कृष्ण राधा के आगे विनम्र होते हैं। वे क़लम रखकर स्नान को गए। लौटे तो वह पंक्ति पन्ने पर लिखी थी। पत्नी पद्मावती बोलीं, 'आप ही अभी आकर लिख गए।' जयदेव समझ गए, कृष्ण स्वयं आए थे। मन से लिखी कविता कभी-कभी कवि से भी बड़ी हो जाती है।",
+        "en": "The poet Jayadeva was writing the Gita Govinda when a line came to him that he did not dare write down, for it showed Krishna humbling himself before Radha. He set down his pen and went to bathe. When he returned the line was written on the page. 'You came back and wrote it just now,' said his wife Padmavati. Jayadeva understood that Krishna himself had come. A poem written from the heart sometimes becomes greater than the poet."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "गाण्याच्या ओळी मनात रुजल्या की त्या पिढ्यान्पिढ्या गुणगुणल्या जातात.",
+        "hi": "गीत की पंक्तियाँ मन में बस जाएँ तो पीढ़ियों तक गुनगुनाई जाती हैं।",
+        "en": "Lines that take root in the heart are hummed for generations."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या आवडत्या गीताच्या गीतकाराचे नाव शोधा आणि त्यांचे आणखी एक गीत ऐका.",
+        "hi": "आज किसी प्रिय गीत के गीतकार का नाम खोजिए और उनका एक और गीत सुनिए।",
+        "en": "Today, look up the lyricist of a favourite song and listen to another of their songs."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "पैल तो गे काऊ कोकताहे ।\nशकुन गे माये सांगताहे ॥"
+      },
+      "meaning": {
+        "mr": "तो पाहा कावळा ओरडतो आहे; जणू शुभशकुन सांगतो आहे की प्रिय विठ्ठल लवकरच भेटणार.",
+        "hi": "देखो, वह कौआ बोल रहा है; मानो शुभ शकुन दे रहा है कि प्रिय विट्ठल जल्द मिलेंगे।",
+        "en": "Look, the crow is calling over there; it brings the good omen that the beloved Lord is coming."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "10-23",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1824,
+      "title": {
+        "mr": "राणी चन्नम्माचा उठाव",
+        "hi": "रानी चेन्नम्मा का विद्रोह",
+        "en": "Rani Chennamma's uprising"
+      },
+      "text": {
+        "mr": "कित्तूरची राणी चन्नम्मा यांनी २३ ऑक्टोबर १८२४ रोजी इंग्रजांच्या 'दत्तक वारस नामंजूर' धोरणाविरुद्ध शस्त्र उचलले आणि पहिल्या लढाईत इंग्रजांना पराभूत केले. १८५७ च्या आधी तीन दशके इंग्रजांविरुद्ध लढलेल्या त्या पहिल्या भारतीय राज्यकर्त्यांपैकी एक होत्या. कर्नाटकात हा दिवस 'कित्तूर उत्सव' म्हणून साजरा होतो.",
+        "hi": "कित्तूर की रानी चेन्नम्मा ने 23 अक्टूबर 1824 को अंग्रेज़ों की 'दत्तक उत्तराधिकारी अस्वीकार' नीति के विरुद्ध शस्त्र उठाए और पहली लड़ाई में अंग्रेज़ों को हराया। 1857 से तीन दशक पहले अंग्रेज़ों से लड़ने वाली वे पहली भारतीय शासकों में से एक थीं। कर्नाटक में यह दिन 'कित्तूर उत्सव' के रूप में मनाया जाता है।",
+        "en": "On 23 October 1824 Rani Chennamma of Kittur took up arms against the British refusal to recognise her adopted heir, and defeated them in the first battle. Three decades before 1857, she was among the first Indian rulers to fight the British. Karnataka celebrates the day as Kittur Utsav."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अनुभूतीसाठी भवानी",
+        "hi": "अनुभूति के लिए भवानी",
+        "en": "Bhavani answers Anubhuti"
+      },
+      "image": "https://bappaapp.com/art/tulja-bhavani.webp",
+      "text": {
+        "mr": "तुळजापूरच्या परंपरेनुसार अनुभूती नावाची स्त्री बालाघाट डोंगरात तप करत होती. कुकुर नावाचा असुर तिला त्रास देऊ लागला. ती घाबरली नाही; तिने देवीला हाक मारली. देवी भवानी प्रकट झाली, तिने असुराचा वध केला आणि अनुभूतीच्या विनंतीवरून तिथेच तुळजापुरात राहिली. संकटात हिंमत न हारता योग्य शक्तीला हाक मारणे, आणि अन्यायासमोर स्त्रीने ठामपणे उभे राहणे, हेच भवानीचे आशीर्वाद मिळवते.",
+        "hi": "तुलजापुर की परंपरा के अनुसार अनुभूति नाम की स्त्री बालाघाट पहाड़ियों में तप कर रही थी। कुकुर नाम का असुर उसे सताने लगा। वह डरी नहीं; उसने देवी को पुकारा। देवी भवानी प्रकट हुईं, उन्होंने असुर का वध किया और अनुभूति की विनती पर वहीं तुलजापुर में रहीं। संकट में हिम्मत न हारकर सही शक्ति को पुकारना, और अन्याय के सामने स्त्री का दृढ़ता से खड़े रहना, यही भवानी का आशीर्वाद दिलाता है।",
+        "en": "According to Tuljapur tradition, a woman named Anubhuti was performing penance in the Balaghat hills when the demon Kukur began to harass her. Unafraid, she called on the Goddess. Bhavani appeared, slew the demon and, at Anubhuti's request, stayed on at Tuljapur. Not losing heart in danger, calling on the right strength, and a woman standing firm against injustice: that is what wins Bhavani's blessing."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अन्यायाविरुद्ध पहिला आवाज नेहमी सर्वात धाडसी असतो.",
+        "hi": "अन्याय के विरुद्ध पहली आवाज़ हमेशा सबसे साहसी होती है।",
+        "en": "The first voice raised against injustice is always the bravest."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांना इंग्रजांविरुद्ध लढलेल्या एखाद्या राणीची गोष्ट सांगा: चन्नम्मा, लक्ष्मीबाई किंवा ताराबाई.",
+        "hi": "आज बच्चों को अंग्रेज़ों से लड़ी किसी रानी की कहानी सुनाइए: चेन्नम्मा, लक्ष्मीबाई या ताराबाई।",
+        "en": "Today, tell children about a queen who resisted foreign rule: Chennamma, Lakshmibai or Tarabai."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्हां घरीं धन शब्दांचीं रत्नें । शब्दांचींच शस्त्रें यत्न करूं ॥\nशब्दचि आमुच्या जीवांचें जीवन । शब्दें वांटूं धन जनलोकां ॥"
+      },
+      "meaning": {
+        "mr": "आमच्या घरी शब्दांचीच रत्ने हेच धन आहे आणि शब्द हीच आमची शस्त्रे. शब्दच आमचे जीवन आहे, आणि हेच धन आम्ही लोकांत वाटतो.",
+        "hi": "हमारे घर में शब्दों के रत्न ही धन हैं और शब्द ही हमारे शस्त्र। शब्द ही हमारा जीवन है और यही धन हम लोगों में बाँटते हैं।",
+        "en": "In our house the only wealth is jewels of words, and words are our weapons too. Words are the life of our life, and this wealth we share with everyone."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "10-09",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1874,
+      "title": {
+        "mr": "जागतिक टपाल दिन",
+        "hi": "विश्व डाक दिवस",
+        "en": "World Post Day"
+      },
+      "text": {
+        "mr": "९ ऑक्टोबर १८७४ रोजी स्वित्झर्लंडमध्ये युनिव्हर्सल पोस्टल युनियनची स्थापना झाली. त्याच्या स्मरणार्थ हा जागतिक टपाल दिन. भारताचे टपाल जाळे जगातील सर्वात मोठे आहे; डोंगर, वाळवंट आणि बेटांवरही पोस्टमन पत्र पोहोचवतो.",
+        "hi": "9 अक्टूबर 1874 को स्विट्ज़रलैंड में यूनिवर्सल पोस्टल यूनियन की स्थापना हुई। उसकी याद में यह विश्व डाक दिवस है। भारत का डाक नेटवर्क दुनिया का सबसे बड़ा है; पहाड़, रेगिस्तान और द्वीपों तक डाकिया चिट्ठी पहुँचाता है।",
+        "en": "The Universal Postal Union was founded in Switzerland on 9 October 1874, and the day is marked as World Post Day. India has the world's largest postal network, with postmen delivering letters to mountains, deserts and islands."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "भरताला निरोप",
+        "hi": "भरत को संदेश",
+        "en": "Hanuman's message to Bharata"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-ayodhya.webp",
+      "text": {
+        "mr": "चौदा वर्षे पूर्ण होत आली होती. भरताने प्रतिज्ञा केली होती, 'राम ठरल्या दिवशी परतले नाहीत तर मी अग्निप्रवेश करीन.' राम लंकेहून निघाला, पण त्याला भीती वाटली की उशीर झाला तर भरत प्राण देईल. त्याने हनुमानाला पुढे पाठवले. हनुमान वेगाने नंदिग्रामला पोहोचला, अग्नी तयार असताना भरताला 'राम येत आहेत' हा निरोप दिला. एक निरोप वेळेवर पोहोचला आणि एक जीव वाचला. संदेश पोहोचवणारा कधी कधी जीवनदाता ठरतो.",
+        "hi": "चौदह वर्ष पूरे होने को थे। भरत ने प्रतिज्ञा की थी, 'राम तय दिन न लौटे तो मैं अग्नि में प्रवेश करूँगा।' राम लंका से चले, पर उन्हें डर लगा कि देर हुई तो भरत प्राण दे देंगे। उन्होंने हनुमान को आगे भेजा। हनुमान तेज़ी से नंदिग्राम पहुँचे और अग्नि तैयार होते समय भरत को 'राम आ रहे हैं' का संदेश दिया। एक संदेश समय पर पहुँचा और एक जीवन बचा। संदेश पहुँचाने वाला कभी-कभी जीवनदाता बन जाता है।",
+        "en": "The fourteen years were nearly over, and Bharata had vowed to enter the fire if Rama did not return on the appointed day. Setting out from Lanka, Rama feared Bharata might give up his life at any delay, so he sent Hanuman ahead. Hanuman sped to Nandigram and, as the fire was being readied, told Bharata, 'Rama is coming!' One message arrived in time and a life was saved. A messenger can sometimes be a giver of life."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "हाताने लिहिलेल्या पत्रात शब्दांबरोबर माणसाचा स्पर्शही येतो.",
+        "hi": "हाथ से लिखी चिट्ठी में शब्दों के साथ व्यक्ति का स्पर्श भी आता है।",
+        "en": "A handwritten letter carries the writer's touch along with the words."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या प्रियजनाला हाताने पत्र किंवा पोस्टकार्ड लिहा.",
+        "hi": "आज किसी प्रियजन को हाथ से चिट्ठी या पोस्टकार्ड लिखिए।",
+        "en": "Today, write a letter or postcard by hand to someone dear."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "दळितां कांडितां ।\nतुज गाईन अनंता ॥"
+      },
+      "meaning": {
+        "mr": "दळण-कांडण करताना, म्हणजे रोजची कामे करतानाही, हे अनंता, मी तुझेच गुण गाईन.",
+        "hi": "चक्की पीसते और धान कूटते हुए, यानी रोज़ के काम करते हुए भी, हे अनंत, मैं तेरे ही गुण गाऊँगी।",
+        "en": "Even as I grind and pound the grain, at my daily chores, O Infinite One, I will sing of you."
+      }
+    }
+  ]
+}

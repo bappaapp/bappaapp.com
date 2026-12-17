@@ -1,0 +1,63 @@
+{
+  "day": "10-21",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1959,
+      "title": {
+        "mr": "पोलीस स्मृतिदिन",
+        "hi": "पुलिस स्मृति दिवस",
+        "en": "Police Commemoration Day"
+      },
+      "text": {
+        "mr": "२१ ऑक्टोबर १९५९ रोजी लडाखमधील हॉट स्प्रिंग्ज भागात गस्त घालणाऱ्या दहा पोलीस जवानांनी चिनी सैन्याच्या हल्ल्यात बलिदान दिले. त्यांच्या आणि कर्तव्यावर प्राण गमावलेल्या सर्व पोलिसांच्या स्मरणार्थ हा दिवस पाळला जातो. आपल्या सुरक्षिततेसाठी ते सण-उत्सवांतही रस्त्यावर उभे असतात.",
+        "hi": "21 अक्टूबर 1959 को लद्दाख के हॉट स्प्रिंग्स क्षेत्र में गश्त कर रहे दस पुलिस जवानों ने चीनी सेना के हमले में बलिदान दिया। उनकी और कर्तव्य पर प्राण गँवाने वाले सभी पुलिसकर्मियों की स्मृति में यह दिन मनाया जाता है। हमारी सुरक्षा के लिए वे त्योहारों में भी सड़क पर खड़े रहते हैं।",
+        "en": "On 21 October 1959 ten police personnel on patrol at Hot Springs in Ladakh were killed in an attack by Chinese troops. The day honours them and all police who have died on duty. For our safety they stand on the streets even during festivals."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "जय-विजय",
+        "hi": "जय-विजय",
+        "en": "Jaya and Vijaya, the doorkeepers"
+      },
+      "image": "https://bappaapp.com/art/vishnu-four-arms.webp",
+      "scene": "https://bappaapp.com/art/scene-vaikuntha.webp",
+      "text": {
+        "mr": "वैकुंठाच्या दारावर जय आणि विजय हे विष्णूचे द्वारपाल होते. एकदा सनकादिक चार बालऋषी विष्णूदर्शनासाठी आले. त्यांना लहान मुले समजून द्वारपालांनी उद्धटपणे अडवले. ऋषींनी त्यांना शाप दिला. विष्णू स्वतः बाहेर आले, ऋषींची क्षमा मागितली आणि म्हणाले, 'माझ्या सेवकांची चूक म्हणजे माझीच चूक.' जय-विजयांना तीन जन्म असुर म्हणून घ्यावे लागले. रक्षक म्हणून कर्तव्य बजावताना नम्रता आणि विवेक विसरू नये.",
+        "hi": "वैकुंठ के द्वार पर जय और विजय विष्णु के द्वारपाल थे। एक बार सनकादि चार बाल ऋषि विष्णु दर्शन को आए। उन्हें छोटे बच्चे समझकर द्वारपालों ने उद्दंडता से रोक दिया। ऋषियों ने उन्हें शाप दिया। विष्णु स्वयं बाहर आए, ऋषियों से क्षमा माँगी और बोले, 'मेरे सेवकों की भूल मेरी ही भूल है।' जय-विजय को तीन जन्म असुर बनकर लेने पड़े। रक्षक का कर्तव्य निभाते समय विनम्रता और विवेक नहीं भूलना चाहिए।",
+        "en": "Jaya and Vijaya guarded the gates of Vishnu's Vaikuntha. When the four child-sages, the Sanakas, came to see Vishnu, the guards took them for mere boys and rudely turned them away, and the sages cursed them. Vishnu came out himself and apologised: 'My servants' fault is my own.' Jaya and Vijaya had to be born three times as asuras. While doing a guard's duty, never forget humility and judgment."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आपल्या सणांच्या दिव्यांमागे कोणाची तरी रात्रपाळी असते.",
+        "hi": "हमारे त्योहारों की रोशनी के पीछे किसी की रात की ड्यूटी होती है।",
+        "en": "Behind the lights of our festivals is someone's night shift."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कर्तव्यावर असलेल्या पोलिसांना, वाहतूक पोलिसांना किंवा सुरक्षारक्षकांना धन्यवाद द्या.",
+        "hi": "आज ड्यूटी पर तैनात पुलिस, ट्रैफ़िक पुलिस या सुरक्षा गार्ड को धन्यवाद दीजिए।",
+        "en": "Today, thank the police, traffic police or security guards on duty."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "मोगरा फुलला मोगरा फुलला ।\nफुलें वेचितां बहरु कळियांसी आला ॥"
+      },
+      "meaning": {
+        "mr": "मनात भक्तीचा मोगरा फुलला आहे; फुले वेचावी तितक्या नव्या कळ्या उमलतात. भक्तीचा आनंद वाटला की वाढतच जातो.",
+        "hi": "मन में भक्ति का मोगरा खिला है; फूल चुनते-चुनते कलियों में और बहार आ जाती है। भक्ति का आनंद बाँटने से बढ़ता ही है।",
+        "en": "The jasmine has bloomed; the more flowers you pick, the more buds burst open. The joy of devotion only grows as you share it."
+      }
+    }
+  ]
+}

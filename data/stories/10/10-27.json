@@ -1,0 +1,62 @@
+{
+  "day": "10-27",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1947,
+      "title": {
+        "mr": "पायदळ दिन",
+        "hi": "पैदल सेना दिवस",
+        "en": "Infantry Day"
+      },
+      "text": {
+        "mr": "२७ ऑक्टोबर १९४७ रोजी शीख रेजिमेंटची पहिली तुकडी विमानाने श्रीनगरला उतरली आणि घुसखोरांपासून शहराचे रक्षण केले. स्वतंत्र भारताच्या पायदळाच्या या पहिल्या मोहिमेच्या स्मरणार्थ हा दिवस पायदळ दिन म्हणून साजरा होतो.",
+        "hi": "27 अक्टूबर 1947 को सिख रेजिमेंट की पहली टुकड़ी विमान से श्रीनगर उतरी और घुसपैठियों से शहर की रक्षा की। स्वतंत्र भारत की पैदल सेना के इस पहले अभियान की याद में यह दिन पैदल सेना दिवस के रूप में मनाया जाता है।",
+        "en": "On 27 October 1947 the first troops of the Sikh Regiment landed by air at Srinagar and saved the city from the raiders. Infantry Day commemorates this first operation of independent India's infantry."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सीतेच्या शोधाच्या तुकड्या",
+        "hi": "सीता की खोज की टुकड़ियाँ",
+        "en": "The search parties"
+      },
+      "image": "https://bappaapp.com/art/sugriva-vanara-king.webp",
+      "text": {
+        "mr": "सीतेला शोधण्यासाठी सुग्रीवाने वानरसेनेच्या चार तुकड्या चार दिशांना पाठवल्या. प्रत्येक तुकडीला नद्या, डोंगर, जंगले यांचे बारीक वर्णन देऊन मार्ग समजावला, आणि एका महिन्याची मुदत दिली. दक्षिणेकडील तुकडीत अंगद, जांबवान आणि हनुमान होते. भूक, थकवा आणि निराशा यांवर मात करत ते समुद्रापर्यंत पोहोचले. शेवटी त्याच तुकडीने सीतेचा शोध लावला. स्पष्ट योजना, ठरलेली जबाबदारी आणि पायी चालणाऱ्या सैनिकांचा धीर यानेच मोठी मोहीम जिंकली जाते.",
+        "hi": "सीता को खोजने के लिए सुग्रीव ने वानर सेना की चार टुकड़ियाँ चार दिशाओं में भेजीं। हर टुकड़ी को नदियों, पहाड़ों, जंगलों का बारीक वर्णन देकर मार्ग समझाया, और एक महीने की अवधि दी। दक्षिण की टुकड़ी में अंगद, जांबवान और हनुमान थे। भूख, थकान और निराशा पर विजय पाते हुए वे समुद्र तक पहुँचे। अंत में उसी टुकड़ी ने सीता को खोजा। स्पष्ट योजना, तय ज़िम्मेदारी और पैदल चलने वाले सैनिकों का धैर्य ही बड़ा अभियान जिताता है।",
+        "en": "To find Sita, Sugriva sent four parties of vanaras in four directions, describing the rivers, mountains and forests on each route in detail and giving them a month. The southern party, with Angada, Jambavan and Hanuman, overcame hunger, fatigue and despair to reach the sea, and it was they who found Sita. Clear plans, defined duties and the endurance of soldiers on foot are what win great campaigns."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "रणभूमी जिंकली जाते ती शेवटच्या पायी चालणाऱ्या सैनिकाच्या धैर्याने.",
+        "hi": "रणभूमि जीती जाती है आख़िरी पैदल सैनिक के धैर्य से।",
+        "en": "Battles are won by the endurance of the last soldier on foot."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या लांब कामाचे छोटे टप्पे आखा आणि पहिला टप्पा पूर्ण करा.",
+        "hi": "आज किसी लंबे काम के छोटे पड़ाव बनाइए और पहला पड़ाव पूरा कीजिए।",
+        "en": "Today, break a long task into small stages and finish the first one."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "डोईचा पदर आला खांद्यावरी ।\nभरल्या बाजारीं जाईन मी ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाच्या प्रेमात लोकलाजेची पर्वा उरली नाही; डोक्यावरचा पदर खांद्यावर आला तरी भरल्या बाजारात मी जाईन.",
+        "hi": "विट्ठल के प्रेम में लोकलाज की परवाह नहीं रही; सिर का पल्लू कंधे पर आ गया, फिर भी भरे बाज़ार में जाऊँगी।",
+        "en": "In love with Vitthal I no longer care what people say; my veil has slipped to my shoulder, and still I will walk through the crowded market."
+      }
+    }
+  ]
+}

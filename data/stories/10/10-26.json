@@ -1,0 +1,62 @@
+{
+  "day": "10-26",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1947,
+      "title": {
+        "mr": "जम्मू-काश्मीरचे विलीनीकरण",
+        "hi": "जम्मू-कश्मीर का विलय",
+        "en": "Jammu and Kashmir accedes to India"
+      },
+      "text": {
+        "mr": "२६ ऑक्टोबर १९४७ रोजी महाराजा हरिसिंह यांनी विलीनीकरणाच्या करारावर स्वाक्षरी केली आणि जम्मू-काश्मीर भारताचा भाग झाले. पाकिस्तानातून आलेल्या घुसखोरांनी हल्ला केला होता, आणि या करारानंतर भारतीय सैन्य राज्याच्या रक्षणासाठी रवाना झाले.",
+        "hi": "26 अक्टूबर 1947 को महाराजा हरि सिंह ने विलय पत्र पर हस्ताक्षर किए और जम्मू-कश्मीर भारत का हिस्सा बना। पाकिस्तान से आए घुसपैठियों ने हमला किया था, और इस समझौते के बाद भारतीय सेना राज्य की रक्षा के लिए रवाना हुई।",
+        "en": "On 26 October 1947 Maharaja Hari Singh signed the Instrument of Accession and Jammu and Kashmir became part of India. Raiders from Pakistan had invaded, and after the accession the Indian Army set out to defend the state."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कश्यपांचे सरोवर",
+        "hi": "कश्यप का सरोवर",
+        "en": "Sage Kashyapa and the lake"
+      },
+      "image": "https://bappaapp.com/art/varuna-water-god.webp",
+      "text": {
+        "mr": "नीलमत पुराणातील कथा सांगते, काश्मीरची दरी एकेकाळी 'सतीसर' नावाचे विशाल सरोवर होती. त्यात जलोद्भव नावाचा राक्षस राहत होता आणि आसपासच्या लोकांना त्रास देत होता. कश्यप ऋषींनी तप करून देवांची मदत मागितली. पर्वत फोडून सरोवराचे पाणी बाहेर काढले गेले आणि राक्षसाचा अंत झाला. उघड्या पडलेल्या सुपीक जमिनीवर लोक वसले, आणि कश्यपांच्या नावाने तो प्रदेश 'काश्मीर' झाला, अशी परंपरा आहे. संकटाचे पाणी ओसरले की तिथेच नंदनवन फुलते.",
+        "hi": "नीलमत पुराण की कथा कहती है, कश्मीर की घाटी कभी 'सतीसर' नाम का विशाल सरोवर थी। उसमें जलोद्भव नाम का राक्षस रहता था और आसपास के लोगों को सताता था। कश्यप ऋषि ने तप करके देवताओं की मदद माँगी। पहाड़ तोड़कर सरोवर का पानी बाहर निकाला गया और राक्षस का अंत हुआ। खुली उपजाऊ भूमि पर लोग बसे, और कश्यप के नाम से वह प्रदेश 'कश्मीर' कहलाया, ऐसी परंपरा है। संकट का पानी उतरे तो वहीं नंदनवन खिलता है।",
+        "en": "The Nilamata Purana tells that the Kashmir valley was once a vast lake, Satisar, home to a demon called Jalodbhava who terrorised the people around it. Sage Kashyapa performed penance and sought the gods' help; the mountains were breached, the lake drained and the demon destroyed. People settled the fertile land that emerged, and tradition says the region was named Kashmir after Kashyapa. When the waters of trouble recede, a paradise can bloom in their place."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "काश्मीरपासून कन्याकुमारीपर्यंत, विविधतेतही एकच ओळख.",
+        "hi": "कश्मीर से कन्याकुमारी तक, विविधता में भी एक ही पहचान।",
+        "en": "From Kashmir to Kanyakumari, one identity amid all the diversity."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज भारताच्या नकाशावर मुलांसोबत सर्व राज्ये आणि त्यांच्या राजधान्या ओळखा.",
+        "hi": "आज भारत के नक़्शे पर बच्चों के साथ सभी राज्य और उनकी राजधानियाँ पहचानिए।",
+        "en": "Today, find all the states and their capitals on a map of India with children."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "अमृताहुनी गोड नाम तुझें देवा ।\nमन माझें केशवा कां बा नेघे ॥"
+      },
+      "meaning": {
+        "mr": "देवा, तुझे नाम अमृतापेक्षाही गोड आहे, तरीही माझे मन ते का घेत नाही, केशवा?",
+        "hi": "हे प्रभु, तुम्हारा नाम अमृत से भी मीठा है, फिर भी मेरा मन उसे क्यों नहीं लेता, केशव?",
+        "en": "Your name is sweeter than nectar, Lord; why then, Keshava, does my mind not take it up?"
+      }
+    }
+  ]
+}

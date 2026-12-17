@@ -1,0 +1,62 @@
+{
+  "day": "10-06",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1893,
+      "title": {
+        "mr": "मेघनाद साहा जयंती",
+        "hi": "मेघनाद साहा जयंती",
+        "en": "Meghnad Saha's birth anniversary"
+      },
+      "text": {
+        "mr": "खगोलभौतिकशास्त्रज्ञ मेघनाद साहा यांचा जन्म ६ ऑक्टोबर १८९३ रोजी आजच्या बांगलादेशात एका गरीब कुटुंबात झाला. ताऱ्यांचे तापमान आणि रचना समजून घेण्यासाठी त्यांनी मांडलेले 'साहा आयनीकरण समीकरण' आजही जगभर वापरले जाते. त्यांनी भारतीय राष्ट्रीय पंचांगाच्या सुधारणेलाही दिशा दिली.",
+        "hi": "खगोल भौतिकशास्त्री मेघनाद साहा का जन्म 6 अक्टूबर 1893 को आज के बांग्लादेश में एक गरीब परिवार में हुआ। तारों का तापमान और संरचना समझने के लिए उनका 'साहा आयनीकरण समीकरण' आज भी दुनिया भर में उपयोग होता है। उन्होंने भारतीय राष्ट्रीय पंचांग के सुधार को भी दिशा दी।",
+        "en": "Astrophysicist Meghnad Saha was born into a poor family in present-day Bangladesh on 6 October 1893. His Saha ionisation equation, which explains the temperature and composition of stars, is still used worldwide, and he guided the reform of India's national calendar."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शनी आणि हनुमान",
+        "hi": "शनि और हनुमान",
+        "en": "Shani and Hanuman"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "text": {
+        "mr": "एकदा शनिदेव हनुमानाकडे आले आणि म्हणाले, 'आता माझी साडेसाती तुझ्यावर आहे; मी तुझ्या डोक्यावर बसणार.' हनुमान रामकार्यात मग्न होता. तो म्हणाला, 'बसा.' शनी डोक्यावर बसताच हनुमानाने एक मोठा पर्वत उचलून डोक्यावर ठेवला. शनी दबू लागले आणि सुटकेची विनंती करू लागले. हनुमानाने अट घातली, 'माझ्या भक्तांना तुम्ही त्रास देणार नाही.' म्हणून शनिवारी हनुमानाची उपासना केली जाते. ग्रह-ताऱ्यांपेक्षा माणसाचे कर्म आणि धैर्य मोठे.",
+        "hi": "एक बार शनिदेव हनुमान के पास आए और बोले, 'अब मेरी साढ़ेसाती तुम पर है; मैं तुम्हारे सिर पर बैठूँगा।' हनुमान रामकार्य में मग्न थे। बोले, 'बैठिए।' शनि के सिर पर बैठते ही हनुमान ने एक बड़ा पर्वत उठाकर सिर पर रख लिया। शनि दबने लगे और छुटकारे की विनती करने लगे। हनुमान ने शर्त रखी, 'मेरे भक्तों को आप कष्ट नहीं देंगे।' इसलिए शनिवार को हनुमान की उपासना होती है। ग्रह-तारों से बड़ा मनुष्य का कर्म और साहस है।",
+        "en": "Shani once came to Hanuman and announced, 'Now my difficult phase is upon you; I shall sit on your head.' Busy with Rama's work, Hanuman said, 'Go ahead.' The moment Shani climbed on, Hanuman lifted a huge mountain onto his head too. Crushed, Shani begged to be released, and Hanuman made him promise never to trouble his devotees. That is why Hanuman is worshipped on Saturdays. A person's deeds and courage are greater than the planets and stars."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "तारे दूर आहेत, पण त्यांना समजून घेण्याची जिज्ञासा जवळ असायला हवी.",
+        "hi": "तारे दूर हैं, पर उन्हें समझने की जिज्ञासा पास होनी चाहिए।",
+        "en": "The stars are far, but curiosity to understand them should be close at hand."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांना सांगा की सूर्यही एक तारा आहे, आणि रात्री आकाशातील एखादा ग्रह शोधा.",
+        "hi": "आज बच्चों को बताइए कि सूर्य भी एक तारा है, और रात में आकाश में कोई ग्रह खोजिए।",
+        "en": "Today, tell children that the Sun is a star too, and look for a planet in the night sky."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "दुरितांचें तिमिर जावो ।\nविश्व स्वधर्मसूर्यें पाहो ।\nजो जें वांछील तो तें लाहो ।\nप्राणिजात ॥"
+      },
+      "meaning": {
+        "mr": "पापाचा अंधार दूर होवो, सारे जग स्वधर्माच्या सूर्यप्रकाशात पाहो, आणि प्रत्येक जीवाला जे हवे ते मिळो.",
+        "hi": "पाप का अंधकार मिटे, सारा जगत स्वधर्म के सूर्य के प्रकाश में देखे, और हर प्राणी को वह मिले जो वह चाहता है।",
+        "en": "May the darkness of wrongdoing pass, may the world see by the sun of its own dharma, and may every being receive what it longs for."
+      }
+    }
+  ]
+}

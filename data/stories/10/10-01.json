@@ -1,0 +1,62 @@
+{
+  "day": "10-01",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1847,
+      "title": {
+        "mr": "ॲनी बेझंट जयंती",
+        "hi": "एनी बेसेंट जयंती",
+        "en": "Annie Besant's birth anniversary"
+      },
+      "text": {
+        "mr": "लंडनमध्ये आयरिश कुटुंबात जन्मलेल्या पण भारताला आपली कर्मभूमी मानणाऱ्या ॲनी बेझंट यांचा जन्म १ ऑक्टोबर १८४७ रोजी झाला. त्यांनी लोकमान्य टिळकांसोबत होमरूल चळवळ चालवली, बनारसमध्ये सेंट्रल हिंदू कॉलेज सुरू केले आणि १९१७ मध्ये काँग्रेसच्या पहिल्या महिला अध्यक्ष झाल्या.",
+        "hi": "लंदन में आयरिश परिवार में जन्मी पर भारत को अपनी कर्मभूमि मानने वाली एनी बेसेंट का जन्म 1 अक्टूबर 1847 को हुआ। उन्होंने लोकमान्य तिलक के साथ होमरूल आंदोलन चलाया, बनारस में सेंट्रल हिंदू कॉलेज शुरू किया और 1917 में कांग्रेस की पहली महिला अध्यक्ष बनीं।",
+        "en": "Annie Besant, born in London to an Irish family but devoted to India as her land of work, was born on 1 October 1847. She ran the Home Rule movement alongside Lokmanya Tilak, founded the Central Hindu College at Banaras and in 1917 became the first woman President of the Congress."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सुलभा आणि जनक",
+        "hi": "सुलभा और जनक",
+        "en": "Sulabha questions King Janaka"
+      },
+      "image": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "विदेहराज जनक ज्ञानी म्हणून प्रसिद्ध होते. संन्यासिनी सुलभा त्यांच्या दरबारात आली आणि राजाच्या 'मुक्ती'बद्दल प्रश्न विचारू लागली. जनकाला एका स्त्रीने प्रश्न विचारणे खटकले आणि तो तिच्यावर आक्षेप घेऊ लागला. सुलभेने शांतपणे, तर्कशुद्ध उत्तरे देत दाखवून दिले की खरा मुक्त माणूस स्त्री-पुरुष, जात, पद असे भेद करत नाही. संपूर्ण सभा निःशब्द झाली. ज्ञानाला लिंग नसते; प्रश्न विचारण्याचा हक्क सगळ्यांचा आहे.",
+        "hi": "विदेहराज जनक ज्ञानी के रूप में प्रसिद्ध थे। संन्यासिनी सुलभा उनके दरबार में आई और राजा की 'मुक्ति' के बारे में प्रश्न पूछने लगी। जनक को एक स्त्री का प्रश्न करना खटका और वे उस पर आपत्ति करने लगे। सुलभा ने शांति से, तर्कपूर्ण उत्तर देकर दिखा दिया कि सच्चा मुक्त व्यक्ति स्त्री-पुरुष, जाति, पद जैसे भेद नहीं करता। पूरी सभा निःशब्द हो गई। ज्ञान का कोई लिंग नहीं; प्रश्न पूछने का अधिकार सबका है।",
+        "en": "King Janaka of Videha was famed for his wisdom. The renunciant Sulabha came to his court and questioned him about his claimed liberation. Irked that a woman should question him, Janaka began to object to her. Calmly and with sharp reasoning, Sulabha showed that one truly liberated makes no distinction of gender, caste or rank, and the whole court fell silent. Knowledge has no gender; the right to ask belongs to all."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "देश जन्माने नाही, निवडीने आणि सेवेने आपला होतो.",
+        "hi": "देश जन्म से नहीं, चुनाव और सेवा से अपना बनता है।",
+        "en": "A country becomes yours by choice and service, not only by birth."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या विषयावर तुमचे मत मांडताना समोरच्याचा प्रश्न शांतपणे ऐकून घ्या.",
+        "hi": "आज किसी विषय पर अपनी राय रखते समय सामने वाले का प्रश्न शांति से सुनिए।",
+        "en": "Today, when you share your view on something, listen calmly to the other person's questions."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "किंबहुना सर्वसुखीं । पूर्ण होऊनि तिहीं लोकीं ॥\nभजिजो आदिपुरुषीं । अखंडित ॥"
+      },
+      "meaning": {
+        "mr": "फार काय सांगावे, तिन्ही लोक सर्व सुखांनी परिपूर्ण होऊन आदिपुरुषाची अखंड भक्ती करोत.",
+        "hi": "अधिक क्या कहें, तीनों लोक सब सुखों से भरपूर होकर आदिपुरुष की अखंड भक्ति करें।",
+        "en": "In short, may the three worlds be filled with every happiness and worship the Primal Being without end."
+      }
+    }
+  ]
+}
