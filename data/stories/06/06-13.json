@@ -1,0 +1,61 @@
+{
+  "day": "06-13",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "पेरणीचा हंगाम",
+        "hi": "बुवाई का मौसम",
+        "en": "Sowing season"
+      },
+      "text": {
+        "mr": "जूनच्या मध्यात पहिला चांगला पाऊस झाला की महाराष्ट्रात खरीपाची पेरणी सुरू होते. सोयाबीन, कापूस, तूर, ज्वारी, बाजरी आणि भात अशी पिके या काळात पेरली जातात. वर्षभराचे ताट याच काही दिवसांच्या कष्टांवर अवलंबून असते.",
+        "hi": "जून के मध्य में पहली अच्छी बारिश होते ही महाराष्ट्र में खरीफ़ की बुवाई शुरू होती है। सोयाबीन, कपास, अरहर, ज्वार, बाजरा और धान जैसी फ़सलें इस समय बोई जाती हैं। साल भर की थाली इन्हीं कुछ दिनों की मेहनत पर टिकी होती है।",
+        "en": "Once the first good rain falls in mid-June, kharif sowing begins across Maharashtra: soybean, cotton, tur, jowar, bajra and rice. A whole year's meals depend on the work of these few days."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नांगराच्या रेषेतून सीता",
+        "hi": "हल की रेखा से सीता",
+        "en": "Sita from the furrow"
+      },
+      "image": "https://bappaapp.com/art/sita-lotus.webp",
+      "text": {
+        "mr": "मिथिलेचा राजा जनक यज्ञापूर्वी स्वतः शेत नांगरत होता. नांगराच्या फाळाला काहीतरी लागले. मातीतून एक तेजस्वी बालिका निघाली. जनकाने तिला प्रेमाने उचलून घेतले आणि नांगराच्या रेषेला 'सीता' म्हणतात म्हणून तिचे नाव सीता ठेवले. पृथ्वीची ही कन्या पुढे धैर्य आणि सहनशीलतेचे प्रतीक झाली. राजा असूनही जनक नांगर धरायला लाजला नाही; मातीत हात घालणाऱ्यालाच मातीचे वरदान मिळते.",
+        "hi": "मिथिला के राजा जनक यज्ञ से पहले स्वयं खेत जोत रहे थे। हल की फाल किसी चीज़ से टकराई। मिट्टी से एक तेजस्वी बालिका निकली। जनक ने उसे प्रेम से उठा लिया और हल की रेखा को 'सीता' कहते हैं इसलिए उसका नाम सीता रखा। धरती की यह बेटी आगे धैर्य और सहनशीलता का प्रतीक बनी। राजा होकर भी जनक हल पकड़ने में नहीं लजाए; मिट्टी में हाथ डालने वाले को ही मिट्टी का वरदान मिलता है।",
+        "en": "Before a sacrifice, King Janaka of Mithila was ploughing a field himself when the ploughshare struck something. From the soil rose a radiant baby girl. Janaka lifted her lovingly and named her Sita, after the furrow. This daughter of the earth became a symbol of courage and endurance. Though a king, Janaka was not ashamed to hold the plough; the earth blesses those who put their hands in the soil."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शेतकऱ्याच्या घामाचा प्रत्येक थेंब आपल्या ताटातला एक घास असतो.",
+        "hi": "किसान के पसीने की हर बूँद हमारी थाली का एक कौर है।",
+        "en": "Every drop of a farmer's sweat is a mouthful on our plate."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज भाजी किंवा धान्य घेताना शक्य तर थेट शेतकऱ्याकडून घ्या.",
+        "hi": "आज सब्ज़ी या अनाज लेते समय हो सके तो सीधे किसान से लीजिए।",
+        "en": "Today, if you can, buy your vegetables or grain directly from a farmer."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "eknath",
+      "text": {
+        "mr": "काया ही पंढरी आत्मा हा विठ्ठल ।\nनांदतो केवळ पांडुरंग ॥"
+      },
+      "meaning": {
+        "mr": "हा देहच पंढरी आहे आणि आत्मा हाच विठ्ठल; आपल्या आतच पांडुरंग नांदतो.",
+        "hi": "यह देह ही पंढरी है और आत्मा ही विट्ठल; हमारे भीतर ही पांडुरंग बसते हैं।",
+        "en": "This body is Pandharpur and the soul is Vitthal; Pandurang lives right within us."
+      }
+    }
+  ]
+}

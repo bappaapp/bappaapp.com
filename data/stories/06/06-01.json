@@ -1,0 +1,63 @@
+{
+  "day": "06-01",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2001,
+      "title": {
+        "mr": "जागतिक दूध दिन",
+        "hi": "विश्व दुग्ध दिवस",
+        "en": "World Milk Day"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांच्या अन्न व कृषी संघटनेने २००१ पासून १ जून हा जागतिक दूध दिन म्हणून साजरा करायला सुरुवात केली. भारत आज जगातील सर्वात मोठा दूध उत्पादक देश आहे; त्यामागे लाखो शेतकरी आणि त्यांच्या गाई-म्हशींचे कष्ट आहेत.",
+        "hi": "संयुक्त राष्ट्र के खाद्य एवं कृषि संगठन ने 2001 से 1 जून को विश्व दुग्ध दिवस के रूप में मनाना शुरू किया। भारत आज दुनिया का सबसे बड़ा दूध उत्पादक देश है; इसके पीछे लाखों किसानों और उनके पशुओं की मेहनत है।",
+        "en": "The UN Food and Agriculture Organization began marking 1 June as World Milk Day in 2001. India is today the world's largest milk producer, built on the work of millions of farmers and their cattle."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सत्यकाम जाबाल",
+        "hi": "सत्यकाम जाबाल",
+        "en": "Satyakama Jabala"
+      },
+      "image": "https://bappaapp.com/art/nandi-bull-vahana.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "लहान सत्यकाम गौतम ऋषींकडे शिकायला गेला. ऋषींनी त्याचे गोत्र विचारले. तो म्हणाला, 'मला माहीत नाही; आई म्हणते, तू जाबालीचा सत्यकाम.' ऋषी प्रसन्न झाले: 'इतके खरे बोलणारा ब्राह्मणच.' त्यांनी त्याला चारशे अशक्त गाई देऊन वनात पाठवले. त्या हजार होईपर्यंत तो परतला नाही. वाटेत बैल, अग्नी, हंस आणि पाणपक्ष्याने त्याला ज्ञान दिले. परत आल्यावर गुरु म्हणाले, 'तुझा चेहरा ब्रह्मज्ञान्यासारखा तेजस्वी दिसतो.' सत्य आणि सेवा हेच पहिले शिक्षण.",
+        "hi": "बालक सत्यकाम गौतम ऋषि के पास पढ़ने गया। ऋषि ने उसका गोत्र पूछा। वह बोला, 'मुझे नहीं पता; माँ कहती हैं, तुम जाबाला के सत्यकाम हो।' ऋषि प्रसन्न हुए: 'इतना सच बोलने वाला ब्राह्मण ही है।' उन्होंने उसे चार सौ दुबली गायें देकर वन भेजा। वे हज़ार होने तक वह नहीं लौटा। रास्ते में बैल, अग्नि, हंस और जलपक्षी ने उसे ज्ञान दिया। लौटने पर गुरु बोले, 'तुम्हारा चेहरा ब्रह्मज्ञानी जैसा चमक रहा है।' सत्य और सेवा ही पहली शिक्षा है।",
+        "en": "Young Satyakama went to sage Gautama to study. Asked his lineage, he said, 'I do not know; my mother says I am Satyakama, son of Jabala.' The sage was delighted: 'Only a true seeker speaks so honestly.' He sent the boy to the forest with four hundred thin cows, and Satyakama stayed until they became a thousand. On the way a bull, the fire, a swan and a water bird taught him. When he returned, his teacher said, 'Your face shines like one who knows the truth.' Truth and service are the first lessons."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "खरे बोलण्याची किंमत कधी कधी मोठी वाटते, पण खोट्याची किंमत त्याहून मोठी असते.",
+        "hi": "सच बोलने की कीमत कभी-कभी बड़ी लगती है, पर झूठ की कीमत उससे भी बड़ी होती है।",
+        "en": "Truth can feel costly at times, but a lie always costs more."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातल्या लहानांना एक ग्लास दूध देताना ते कुठून येते, कोणाच्या कष्टाने येते हे सांगा.",
+        "hi": "आज घर के बच्चों को दूध का गिलास देते हुए बताइए कि वह कहाँ से, किसकी मेहनत से आता है।",
+        "en": "Today, when you hand a child a glass of milk, tell them where it comes from and whose labour brings it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "पैल तो गे काऊ कोकताहे ।\nशकुन गे माये सांगताहे ॥"
+      },
+      "meaning": {
+        "mr": "तो पाहा कावळा ओरडतो आहे; जणू शुभशकुन सांगतो आहे की प्रिय विठ्ठल लवकरच भेटणार.",
+        "hi": "देखो, वह कौआ बोल रहा है; मानो शुभ शकुन दे रहा है कि प्रिय विट्ठल जल्द मिलेंगे।",
+        "en": "Look, the crow is calling over there; it brings the good omen that the beloved Lord is coming."
+      }
+    }
+  ]
+}

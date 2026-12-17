@@ -1,0 +1,62 @@
+{
+  "day": "06-25",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1983,
+      "title": {
+        "mr": "भारताचा पहिला क्रिकेट विश्वचषक",
+        "hi": "भारत का पहला क्रिकेट विश्व कप",
+        "en": "India's first Cricket World Cup"
+      },
+      "text": {
+        "mr": "२५ जून १९८३ रोजी लॉर्ड्सवर कपिल देव यांच्या संघाने बलाढ्य वेस्ट इंडीजला हरवून भारताचा पहिला क्रिकेट विश्वचषक जिंकला. कोणीही अपेक्षा न केलेला हा विजय देशभरातील तरुणांच्या स्वप्नांना पंख देऊन गेला.",
+        "hi": "25 जून 1983 को लॉर्ड्स पर कपिल देव की टीम ने ताकतवर वेस्ट इंडीज़ को हराकर भारत का पहला क्रिकेट विश्व कप जीता। किसी को उम्मीद न होने वाली इस जीत ने देश भर के युवाओं के सपनों को पंख दे दिए।",
+        "en": "On 25 June 1983 at Lord's, Kapil Dev's team beat the mighty West Indies to win India's first Cricket World Cup. A victory nobody expected gave wings to the dreams of young people across the country."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अर्जुन आणि हनुमानाचा सेतू",
+        "hi": "अर्जुन और हनुमान का सेतु",
+        "en": "Arjuna, Hanuman and the bridge of arrows"
+      },
+      "image": "https://bappaapp.com/art/arjuna-bow-arrow.webp",
+      "text": {
+        "mr": "रामेश्वरमजवळ अर्जुन म्हणाला, 'रामाने दगडांचा सेतू का बांधला? मी बाणांचा बांधला असता.' एका वृद्ध वानराने हसून म्हटले, 'बांध, मी त्यावरून चालतो.' अर्जुनाने बाणांचा सेतू बांधला, आणि वानराच्या पहिल्याच पावलाने तो कोसळला. पुन्हा बांधला, पुन्हा कोसळला. तो वानर हनुमान होता. तेवढ्यात कृष्ण आले, आणि सेतू टिकला; त्याखाली कृष्णाने स्वतःचा आधार दिला होता. दोघांचा अहंकार उतरला आणि ते मित्र झाले. पुढे हनुमान अर्जुनाच्या ध्वजावर बसला. जिंकणाऱ्या संघात 'मी' नसतो, 'आम्ही' असतो.",
+        "hi": "रामेश्वरम के पास अर्जुन बोले, 'राम ने पत्थरों का सेतु क्यों बनाया? मैं बाणों का बना देता।' एक बूढ़े वानर ने हँसकर कहा, 'बनाओ, मैं उस पर चलता हूँ।' अर्जुन ने बाणों का सेतु बनाया, और वानर के पहले ही कदम से वह ढह गया। फिर बनाया, फिर ढहा। वह वानर हनुमान थे। तभी कृष्ण आए, और सेतु टिक गया; नीचे से कृष्ण ने स्वयं सहारा दिया था। दोनों का अहंकार उतरा और वे मित्र बने। आगे हनुमान अर्जुन के ध्वज पर विराजे। जीतने वाली टीम में 'मैं' नहीं, 'हम' होता है।",
+        "en": "Near Rameshwaram Arjuna boasted, 'Why did Rama build a bridge of stones? I could have built one of arrows.' An old monkey smiled: 'Build it and I will walk on it.' Arjuna built a bridge of arrows and it collapsed at the monkey's first step, then again. The monkey was Hanuman. Then Krishna arrived and the bridge held, for he was supporting it from below. Both their egos melted and they became friends; later Hanuman sat on Arjuna's flag. A winning team says 'we', not 'I'."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अशक्य हा शब्द फक्त सुरुवात न करणाऱ्यांच्या शब्दकोशात असतो.",
+        "hi": "असंभव शब्द केवल शुरुआत न करने वालों के शब्दकोश में होता है।",
+        "en": "'Impossible' lives only in the dictionary of those who never start."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्या टीममधील एखाद्याच्या कामाचे सर्वांसमोर कौतुक करा.",
+        "hi": "आज अपनी टीम के किसी साथी के काम की सबके सामने तारीफ़ कीजिए।",
+        "en": "Today, praise a teammate's work in front of everyone."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आलिया भोगासी असावें सादर ।\nदेवावरी भार ठेवूनियां ॥"
+      },
+      "meaning": {
+        "mr": "जे भोग वाट्याला येतील ते धैर्याने स्वीकारावेत आणि सगळा भार देवावर सोडावा.",
+        "hi": "जो भोग हिस्से में आए, उसे धैर्य से स्वीकार करो और सारा भार भगवान पर छोड़ दो।",
+        "en": "Meet whatever comes your way with readiness, leaving the burden on God."
+      }
+    }
+  ]
+}

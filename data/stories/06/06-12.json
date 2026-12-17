@@ -1,0 +1,63 @@
+{
+  "day": "06-12",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2002,
+      "title": {
+        "mr": "बालमजुरी विरोधी दिन",
+        "hi": "बाल श्रम निषेध दिवस",
+        "en": "World Day Against Child Labour"
+      },
+      "text": {
+        "mr": "आंतरराष्ट्रीय कामगार संघटनेने २००२ मध्ये १२ जून हा बालमजुरीविरोधी दिन सुरू केला. शाळेच्या वयातल्या मुलांच्या हातात हत्यार नाही तर पुस्तक हवे, हा त्याचा साधा संदेश आहे.",
+        "hi": "अंतरराष्ट्रीय श्रम संगठन ने 2002 में 12 जून को बाल श्रम निषेध दिवस शुरू किया। स्कूल की उम्र के बच्चों के हाथ में औज़ार नहीं, किताब होनी चाहिए, यही इसका सीधा संदेश है।",
+        "en": "The International Labour Organization started the World Day Against Child Labour on 12 June 2002. Its simple message: children of school age should hold books, not tools."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "युधिष्ठिराचा पहिला धडा",
+        "hi": "युधिष्ठिर का पहला पाठ",
+        "en": "Yudhishthira's first lesson"
+      },
+      "image": "https://bappaapp.com/art/yudhishthira.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "गुरुकुलात गुरूंनी धडा दिला: 'सत्यं वद, क्रोधं मा कुरु' (खरे बोल, राग करू नको). दुसऱ्या दिवशी सगळ्या भावांनी तो पाठ केला, पण युधिष्ठिर म्हणाला, 'मला अजून येत नाही.' काही दिवस हेच झाले. चिडलेल्या गुरूंनी त्याला रागावून शिक्षा केली. युधिष्ठिर शांत राहिला आणि हसून म्हणाला, 'आता मला दुसरा धडा आला: राग न करणे.' गुरूंच्या डोळ्यात पाणी आले. पाठ करणे सोपे; पाठ जगणे म्हणजे शिक्षण.",
+        "hi": "गुरुकुल में गुरु ने पाठ दिया: 'सत्यं वद, क्रोधं मा कुरु' (सच बोलो, क्रोध मत करो)। अगले दिन सब भाइयों ने रट लिया, पर युधिष्ठिर बोले, 'मुझे अभी नहीं आया।' कुछ दिन यही चला। चिढ़े हुए गुरु ने उन्हें डाँटकर दंड दिया। युधिष्ठिर शांत रहे और मुस्कुराकर बोले, 'अब दूसरा पाठ आ गया: क्रोध न करना।' गुरु की आँखें भर आईं। पाठ रटना आसान है; पाठ जीना ही शिक्षा है।",
+        "en": "In the gurukul the teacher gave a lesson: 'Speak the truth; do not get angry.' Next day all the brothers recited it, but Yudhishthira said, 'I have not learnt it yet.' This went on for days until the irritated teacher scolded and punished him. Yudhishthira stayed calm and smiled: 'Now I have learnt the second part: not to get angry.' The teacher's eyes filled. Memorising a lesson is easy; living it is education."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मूल कामावर नाही, शाळेत शोभून दिसते.",
+        "hi": "बच्चा काम पर नहीं, स्कूल में अच्छा लगता है।",
+        "en": "A child belongs in a classroom, not at work."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या गरजू मुलाच्या शिक्षणासाठी वही, पुस्तक किंवा फी यांपैकी काहीतरी द्या.",
+        "hi": "आज किसी ज़रूरतमंद बच्चे की पढ़ाई के लिए कॉपी, किताब या फ़ीस में से कुछ दीजिए।",
+        "en": "Today, give a notebook, a book or a fee towards a needy child's schooling."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "माझा मराठाचि बोलु कवतिकें । परि अमृतातेंहि पैजा जिंके ॥\nऐसीं अक्षरें रसिकें । मेळवीन ॥"
+      },
+      "meaning": {
+        "mr": "माझी मराठी भाषा इतकी गोड आहे की ती अमृतालाही पैजेत जिंकेल; अशी रसाळ अक्षरे मी गुंफीन.",
+        "hi": "मेरी मराठी भाषा इतनी मधुर है कि अमृत को भी होड़ में जीत ले; ऐसे रसीले अक्षर मैं पिरोऊँगा।",
+        "en": "My Marathi is so sweet it could win a wager against nectar itself; such delightful words will I string together."
+      }
+    }
+  ]
+}

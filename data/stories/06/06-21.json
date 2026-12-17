@@ -1,0 +1,63 @@
+{
+  "day": "06-21",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2015,
+      "title": {
+        "mr": "आंतरराष्ट्रीय योग दिन",
+        "hi": "अंतरराष्ट्रीय योग दिवस",
+        "en": "International Day of Yoga"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी २१ जून हा आंतरराष्ट्रीय योग दिन घोषित केला आणि २१ जून २०१५ रोजी तो पहिल्यांदा जगभर साजरा झाला. वर्षातील सर्वात मोठा दिवस निवडला गेला, कारण योग जीवनात प्रकाश वाढवतो.",
+        "hi": "संयुक्त राष्ट्र ने 21 जून को अंतरराष्ट्रीय योग दिवस घोषित किया और 21 जून 2015 को यह पहली बार पूरी दुनिया में मनाया गया। वर्ष का सबसे लंबा दिन चुना गया, क्योंकि योग जीवन में प्रकाश बढ़ाता है।",
+        "en": "The UN declared 21 June the International Day of Yoga, first celebrated worldwide on 21 June 2015. The year's longest day was chosen, for yoga brings more light into life."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "आदियोगी आणि सप्तर्षी",
+        "hi": "आदियोगी और सप्तर्षि",
+        "en": "The first yogi and the seven sages"
+      },
+      "image": "https://bappaapp.com/art/shiva-standing-trishul.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "कथा सांगते की हिमालयात शिव ध्यानात बसले होते. अनेक जण त्यांना पाहायला आले, पण काहीच घडत नाही म्हणून निघून गेले. सात जण मात्र थांबले. वर्षानुवर्षे त्यांनी धीराने साधना केली. शेवटी शिवांनी डोळे उघडले आणि त्यांना योगाचे ज्ञान दिले. ते सात सप्तर्षी झाले आणि हे ज्ञान जगभर पोहोचले. योगात जादू नाही; आहे ती धीराने केलेली रोजची साधना.",
+        "hi": "कथा कहती है कि हिमालय में शिव ध्यान में बैठे थे। कई लोग उन्हें देखने आए, पर कुछ होता न देख लौट गए। सात लोग मगर रुके रहे। वर्षों तक उन्होंने धैर्य से साधना की। अंत में शिव ने आँखें खोलीं और उन्हें योग का ज्ञान दिया। वे सात सप्तर्षि बने और यह ज्ञान दुनिया भर पहुँचा। योग में जादू नहीं; है तो धैर्य से की गई रोज़ की साधना।",
+        "en": "The story goes that Shiva sat in meditation in the Himalayas. Many came to watch, saw nothing happen and left. Seven stayed, practising patiently for years. At last Shiva opened his eyes and taught them yoga. They became the Saptarishis, the seven sages, and carried the knowledge across the world. There is no magic in yoga, only patient daily practice."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शरीर हे मंदिर आहे; त्याची रोज झाडलोट हवी.",
+        "hi": "शरीर मंदिर है; उसकी रोज़ सफ़ाई चाहिए।",
+        "en": "The body is a temple; it needs daily care."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज सकाळी साधना टॅबमधील प्राणायाम किंवा सूर्यनमस्कार करा.",
+        "hi": "आज सुबह साधना टैब से प्राणायाम या सूर्य नमस्कार कीजिए।",
+        "en": "Today, do pranayam or Surya Namaskar from the Sadhana tab."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "जें जें भेटे भूत । तें तें मानिजे भगवंत ॥\nहा भक्तियोगु निश्चित । जाण माझा ॥"
+      },
+      "meaning": {
+        "mr": "जो जो जीव भेटेल, त्याला भगवंत मानावे; हाच माझा खरा भक्तियोग आहे असे भगवान सांगतात.",
+        "hi": "जो भी जीव मिले, उसे भगवान मानो; यही मेरा सच्चा भक्तियोग है, ऐसा भगवान कहते हैं।",
+        "en": "See God in every being you meet; this, says the Lord, is surely my path of devotion."
+      }
+    }
+  ]
+}

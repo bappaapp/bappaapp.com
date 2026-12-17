@@ -1,0 +1,63 @@
+{
+  "day": "06-05",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1974,
+      "title": {
+        "mr": "जागतिक पर्यावरण दिन",
+        "hi": "विश्व पर्यावरण दिवस",
+        "en": "World Environment Day"
+      },
+      "text": {
+        "mr": "१९७२ च्या स्टॉकहोम परिषदेनंतर संयुक्त राष्ट्रांनी ५ जून हा पर्यावरण दिन ठरवला आणि १९७४ मध्ये तो पहिल्यांदा साजरा झाला. 'वृक्षवल्ली आम्हा सोयरी' हा तुकोबांचा संदेश आज जगाची गरज बनला आहे.",
+        "hi": "1972 के स्टॉकहोम सम्मेलन के बाद संयुक्त राष्ट्र ने 5 जून को पर्यावरण दिवस तय किया और 1974 में यह पहली बार मनाया गया। 'वृक्ष-लताएँ हमारी सगी' तुकाराम महाराज का यह संदेश आज दुनिया की ज़रूरत बन गया है।",
+        "en": "After the 1972 Stockholm conference the UN named 5 June World Environment Day, first observed in 1974. Sant Tukaram's line 'trees and vines are our kin' has become the world's need."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "इंद्र आणि पोपट",
+        "hi": "इंद्र और तोता",
+        "en": "Indra and the parrot"
+      },
+      "image": "https://bappaapp.com/art/indra-vajra.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "एका जंगलातले मोठे झाड वणव्याने वाळून गेले. सगळे पक्षी उडून गेले, पण एक पोपट तिथेच राहिला. इंद्र वेश बदलून आला आणि म्हणाला, 'या सुकलेल्या झाडावर का बसतोस? दुसरीकडे जा.' पोपट म्हणाला, 'याच झाडाने मला घर, फळे आणि सावली दिली. आज ते दुःखात आहे म्हणून त्याला सोडू?' इंद्र प्रसन्न झाला आणि त्याने झाड पुन्हा हिरवेगार केले. ज्याने आपल्याला जपले, त्याला संकटात सोडू नये.",
+        "hi": "एक जंगल का बड़ा पेड़ आग से सूख गया। सब पक्षी उड़ गए, पर एक तोता वहीं रहा। इंद्र वेश बदलकर आए और बोले, 'इस सूखे पेड़ पर क्यों बैठे हो? कहीं और जाओ।' तोता बोला, 'इसी पेड़ ने मुझे घर, फल और छाया दी। आज यह दुःख में है तो क्या इसे छोड़ दूँ?' इंद्र प्रसन्न हुए और उन्होंने पेड़ को फिर हरा-भरा कर दिया। जिसने हमें सँभाला, उसे संकट में नहीं छोड़ना चाहिए।",
+        "en": "A great tree in a forest withered after a fire. All the birds flew away except one parrot. Indra came in disguise and said, 'Why sit on a dead tree? Go elsewhere.' The parrot replied, 'This tree gave me a home, fruit and shade. Shall I leave it now that it suffers?' Pleased, Indra made the tree green again. Never abandon the one who sheltered you."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "झाड लावणारा स्वतःसाठी नाही, पुढच्या पिढीसाठी सावली पेरतो.",
+        "hi": "पेड़ लगाने वाला अपने लिए नहीं, अगली पीढ़ी के लिए छाया बोता है।",
+        "en": "Whoever plants a tree sows shade for the next generation."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एक रोप लावा किंवा एखाद्या झाडाला पाणी घाला.",
+        "hi": "आज एक पौधा लगाइए या किसी पेड़ को पानी दीजिए।",
+        "en": "Today, plant a sapling or water a tree."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना पापसंकल्प सोडूनि द्यावा ।\nमना सत्यसंकल्प जीवीं धरावा ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, पापाचे संकल्प सोडून दे आणि सत्याचा संकल्प मनात घट्ट धर.",
+        "hi": "हे मन, पाप के संकल्प छोड़ दो और सत्य का संकल्प मन में दृढ़ता से धरो।",
+        "en": "O mind, let go of every sinful intention, and hold fast to the resolve of truth."
+      }
+    }
+  ]
+}

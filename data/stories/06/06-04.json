@@ -1,0 +1,63 @@
+{
+  "day": "06-04",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1982,
+      "title": {
+        "mr": "आक्रमणग्रस्त निष्पाप बालकांचा दिन",
+        "hi": "आक्रामकता के शिकार मासूम बच्चों का दिवस",
+        "en": "Day of Innocent Children Victims of Aggression"
+      },
+      "text": {
+        "mr": "१९८२ मध्ये संयुक्त राष्ट्रांनी ४ जून हा युद्ध आणि हिंसेत होरपळणाऱ्या निष्पाप मुलांसाठी स्मरणदिन ठरवला. कुठेही युद्ध झाले तरी सर्वात जास्त किंमत मुले मोजतात, हे हा दिवस आठवण करून देतो.",
+        "hi": "1982 में संयुक्त राष्ट्र ने 4 जून को युद्ध और हिंसा में पिसते मासूम बच्चों के लिए स्मरण दिवस घोषित किया। युद्ध कहीं भी हो, सबसे बड़ी कीमत बच्चे चुकाते हैं, यह दिन याद दिलाता है।",
+        "en": "In 1982 the UN set aside 4 June for children who suffer in war and violence. Wherever war happens, children pay the highest price; this day reminds us of that."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गणपती आणि मांजर",
+        "hi": "गणेश और बिल्ली",
+        "en": "Ganesha and the cat"
+      },
+      "image": "https://bappaapp.com/art/ganesha-standing.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "लहानपणी खेळताना गणपतीने एका मांजराला ओढले, चिडवले आणि लोळवले. मांजर कसेबसे पळून गेले. घरी आल्यावर त्याने पाहिले की आई पार्वतीच्या अंगावर ओरखडे आहेत. 'हे कोणी केले?' त्याने विचारले. पार्वती म्हणाली, 'तूच, बाळा. प्रत्येक जिवात मीच आहे.' गणपतीला खूप वाईट वाटले आणि त्याने कधीही कोणत्याही प्राण्याला दुखावणार नाही अशी शपथ घेतली. दुसऱ्याला दिलेले दुःख शेवटी आपल्याच माणसांपर्यंत पोहोचते.",
+        "hi": "बचपन में खेलते हुए गणेश ने एक बिल्ली को खींचा, छेड़ा और लुढ़काया। बिल्ली किसी तरह भाग गई। घर आकर उन्होंने देखा कि माँ पार्वती के शरीर पर खरोंचें हैं। 'यह किसने किया?' उन्होंने पूछा। पार्वती बोलीं, 'तुमने ही, बेटा। हर जीव में मैं ही हूँ।' गणेश को बहुत दुःख हुआ और उन्होंने कभी किसी प्राणी को न सताने का प्रण लिया। दूसरे को दिया दुःख अंत में अपनों तक ही पहुँचता है।",
+        "en": "As a child, Ganesha caught a cat and teased and rolled it around until it fled. Back home he saw scratches on his mother Parvati. 'Who did this?' he asked. 'You did, my son,' she said. 'I am in every living being.' Ganesha was ashamed and vowed never to hurt any creature. The pain we give others finds its way back to those we love."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जिथे मूल सुरक्षित, तिथेच समाज खरा सुसंस्कृत.",
+        "hi": "जहाँ बच्चा सुरक्षित है, वहीं समाज सचमुच सभ्य है।",
+        "en": "A society is truly civilised only where its children are safe."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या मुलाशी त्याच्या उंचीवर बसून मनापासून गप्पा मारा.",
+        "hi": "आज किसी बच्चे के बराबर बैठकर दिल से बातें कीजिए।",
+        "en": "Today, sit down at a child's height and have a real conversation with them."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "मऊ मेणाहूनि आम्ही विष्णुदास ।\nकठिण वज्रास भेदूं ऐसे ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाचे दास मेणापेक्षा मऊ असतात, पण वेळ आली तर वज्रालाही भेदण्याइतके कठोर होतात.",
+        "hi": "विष्णु के दास मोम से भी कोमल होते हैं, पर समय आने पर वज्र को भी भेद दें, इतने कठोर भी।",
+        "en": "We servants of Vishnu are softer than wax, yet hard enough, when needed, to pierce a thunderbolt."
+      }
+    }
+  ]
+}

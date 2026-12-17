@@ -1,0 +1,63 @@
+{
+  "day": "06-18",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1858,
+      "title": {
+        "mr": "राणी लक्ष्मीबाई बलिदान दिन",
+        "hi": "रानी लक्ष्मीबाई बलिदान दिवस",
+        "en": "Rani Lakshmibai's martyrdom"
+      },
+      "text": {
+        "mr": "झाशीची राणी लक्ष्मीबाई १८ जून १८५८ रोजी ग्वाल्हेरजवळ इंग्रजांशी लढताना धारातीर्थी पडल्या. मूळच्या मणिकर्णिका तांबे, त्यांचे बालपण काशी आणि ब्रह्मावर्तात गेले. 'मी माझी झाशी देणार नाही' हे त्यांचे शब्द आजही प्रेरणा देतात.",
+        "hi": "झाँसी की रानी लक्ष्मीबाई 18 जून 1858 को ग्वालियर के पास अंग्रेज़ों से लड़ते हुए वीरगति को प्राप्त हुईं। मूल नाम मणिकर्णिका तांबे, उनका बचपन काशी और बिठूर में बीता। 'मैं अपनी झाँसी नहीं दूँगी' उनके ये शब्द आज भी प्रेरणा देते हैं।",
+        "en": "Rani Lakshmibai of Jhansi fell fighting the British near Gwalior on 18 June 1858. Born Manikarnika Tambe, she grew up in Kashi and Bithoor. Her words 'I will not give up my Jhansi' still inspire."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कर्ण आणि भुंगा",
+        "hi": "कर्ण और भौंरा",
+        "en": "Karna and the stinging insect"
+      },
+      "image": "https://bappaapp.com/art/karna-bow.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "कर्ण परशुरामांकडे शस्त्रविद्या शिकत होता. एके दिवशी गुरु त्याच्या मांडीवर डोके ठेवून झोपले. तेवढ्यात एक कीटक कर्णाची मांडी पोखरू लागला. रक्त वाहू लागले, पण गुरूंची झोप मोडू नये म्हणून कर्ण हलला नाही. जाग आल्यावर परशुराम म्हणाले, 'इतकी वेदना सहन करणारा सामान्य नाही.' सत्य कळताच त्यांनी त्याला शाप दिला, पण त्याची सहनशक्ती पाहून मनात कौतुकही केले. वेदना सोसण्याचे बळ हे खरे शौर्य, पण त्याला सत्याची जोड हवी.",
+        "hi": "कर्ण परशुराम से शस्त्रविद्या सीख रहे थे। एक दिन गुरु उनकी जाँघ पर सिर रखकर सो गए। तभी एक कीड़ा कर्ण की जाँघ भेदने लगा। खून बहने लगा, पर गुरु की नींद न टूटे इसलिए कर्ण हिले नहीं। जागने पर परशुराम बोले, 'इतनी पीड़ा सहने वाला साधारण नहीं।' सत्य जानकर उन्होंने शाप दिया, पर उसकी सहनशक्ति की मन ही मन प्रशंसा भी की। पीड़ा सहने का बल सच्चा शौर्य है, पर उसके साथ सत्य भी चाहिए।",
+        "en": "Karna was learning weapons from Parashurama. One day the teacher fell asleep with his head on Karna's lap. An insect began boring into Karna's thigh; blood flowed, but Karna did not move lest his teacher wake. Waking, Parashurama said, 'No ordinary man could bear such pain.' When he learnt the truth about Karna he cursed him, yet inwardly admired his endurance. The strength to bear pain is real courage, but it must walk with truth."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शौर्याला वय नसते, आणि स्त्री-पुरुष भेदही नसतो.",
+        "hi": "वीरता की कोई उम्र नहीं होती, न स्त्री-पुरुष का भेद।",
+        "en": "Courage has no age and no gender."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील मुलींना स्वसंरक्षण किंवा एखादा खेळ शिकण्यासाठी प्रोत्साहन द्या.",
+        "hi": "आज घर की बेटियों को आत्मरक्षा या कोई खेल सीखने के लिए प्रोत्साहित कीजिए।",
+        "en": "Today, encourage the girls in your family to learn self-defence or a sport."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "हेंचि दान देगा देवा । तुझा विसर न व्हावा ॥\nगुण गाईन आवडी । हेंचि माझी सर्व जोडी ॥"
+      },
+      "meaning": {
+        "mr": "देवा, मला एवढेच दान दे की तुझा कधी विसर पडू नये. आवडीने तुझे गुण गाणे हीच माझी खरी कमाई.",
+        "hi": "हे प्रभु, बस यही दान दो कि तुम्हें कभी न भूलूँ। प्रेम से तुम्हारे गुण गाना ही मेरी सच्ची कमाई है।",
+        "en": "Grant me only this, O Lord: that I never forget you. Singing your glories with love is all the wealth I want."
+      }
+    }
+  ]
+}

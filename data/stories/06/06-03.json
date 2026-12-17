@@ -1,0 +1,63 @@
+{
+  "day": "06-03",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2018,
+      "title": {
+        "mr": "जागतिक सायकल दिन",
+        "hi": "विश्व साइकिल दिवस",
+        "en": "World Bicycle Day"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी २०१८ मध्ये ३ जून हा जागतिक सायकल दिन घोषित केला. स्वस्त, प्रदूषणमुक्त आणि आरोग्यदायी अशी सायकल आजही खेड्यापासून शहरापर्यंत लाखो लोकांचे वाहन आहे.",
+        "hi": "संयुक्त राष्ट्र ने 2018 में 3 जून को विश्व साइकिल दिवस घोषित किया। सस्ती, प्रदूषण-मुक्त और सेहतमंद साइकिल आज भी गाँव से शहर तक लाखों लोगों की सवारी है।",
+        "en": "In 2018 the United Nations declared 3 June World Bicycle Day. Cheap, clean and healthy, the bicycle still carries millions from villages to cities."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अहल्येचा उद्धार",
+        "hi": "अहल्या का उद्धार",
+        "en": "Ahalya set free"
+      },
+      "image": "https://bappaapp.com/art/rama-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "विश्वामित्रांसोबत मिथिलेला जाताना राम-लक्ष्मण एका निर्जन आश्रमात पोहोचले. तिथे शापामुळे अहल्या वर्षानुवर्षे एकटी, जगाला न दिसणारी तपश्चर्या करत होती. रामाने आदराने तिच्या पायांना स्पर्श केला, आणि ती पुन्हा सर्वांना दिसू लागली. गौतम ऋषी परतले आणि आश्रम पुन्हा जिवंत झाला. ज्याला सर्वांनी विसरले, त्याला आदर देणे हेच रामाचे पहिले मोठे काम होते.",
+        "hi": "विश्वामित्र के साथ मिथिला जाते हुए राम-लक्ष्मण एक सूने आश्रम पहुँचे। वहाँ शाप के कारण अहल्या वर्षों से अकेली, संसार को अदृश्य, तपस्या कर रही थीं। राम ने आदर से उनके चरण छुए, और वे फिर सबको दिखने लगीं। गौतम ऋषि लौटे और आश्रम फिर जीवित हो उठा। जिसे सबने भुला दिया, उसे सम्मान देना ही राम का पहला बड़ा काम था।",
+        "en": "On the way to Mithila with Vishwamitra, Rama and Lakshmana reached a deserted hermitage. Cursed, Ahalya had lived there alone for years in penance, unseen by the world. Rama touched her feet with respect and she became visible to all again. Sage Gautama returned and the ashram came back to life. Honouring the one everyone had forgotten was among Rama's first great deeds."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "हळू पण सतत चालणारा, वेगाने धावून थांबणाऱ्यापेक्षा पुढे जातो.",
+        "hi": "धीरे पर लगातार चलने वाला, तेज़ दौड़कर रुकने वाले से आगे निकलता है।",
+        "en": "The one who pedals slowly but steadily goes further than the one who sprints and stops."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जवळच्या कामासाठी गाडीऐवजी सायकल किंवा पायी जा.",
+        "hi": "आज पास के काम के लिए गाड़ी की जगह साइकिल या पैदल जाइए।",
+        "en": "Today, take a bicycle or walk for a short errand instead of the car."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "डोईचा पदर आला खांद्यावरी ।\nभरल्या बाजारीं जाईन मी ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाच्या प्रेमात लोकलाजेची पर्वा उरली नाही; डोक्यावरचा पदर खांद्यावर आला तरी भरल्या बाजारात मी जाईन.",
+        "hi": "विट्ठल के प्रेम में लोकलाज की परवाह नहीं रही; सिर का पल्लू कंधे पर आ गया, फिर भी भरे बाज़ार में जाऊँगी।",
+        "en": "In love with Vitthal I no longer care what people say; my veil has slipped to my shoulder, and still I will walk through the crowded market."
+      }
+    }
+  ]
+}

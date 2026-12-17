@@ -1,0 +1,62 @@
+{
+  "day": "06-19",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "आषाढी वारीची तयारी",
+        "hi": "आषाढी वारी की तैयारी",
+        "en": "The Ashadhi wari sets out"
+      },
+      "text": {
+        "mr": "जून महिन्याच्या उत्तरार्धात देहूहून तुकाराम महाराजांची आणि आळंदीहून ज्ञानेश्वर माउलींची पालखी पंढरपूरकडे निघते. लाखो वारकरी टाळ-मृदंगाच्या गजरात सुमारे अडीचशे किलोमीटर पायी चालतात. जात-पात, श्रीमंत-गरीब सगळे भेद या वाटेवर गळून पडतात.",
+        "hi": "जून के उत्तरार्ध में देहू से तुकाराम महाराज और आलंदी से ज्ञानेश्वर माऊली की पालकी पंढरपुर की ओर निकलती है। लाखों वारकरी झाँझ-मृदंग की गूँज में लगभग ढाई सौ किलोमीटर पैदल चलते हैं। जात-पात, अमीर-गरीब सारे भेद इस राह पर मिट जाते हैं।",
+        "en": "In the second half of June the palkhis of Sant Tukaram from Dehu and Sant Dnyaneshwar from Alandi set out for Pandharpur. Lakhs of warkaris walk about 250 km to the sound of cymbals and drums, and every divide of caste and wealth falls away on the road."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सेना न्हावी",
+        "hi": "संत सेना नाई",
+        "en": "Sant Sena the barber"
+      },
+      "image": "https://bappaapp.com/art/vitthal-with-rukmini.webp",
+      "scene": "https://bappaapp.com/art/scene-pandharpur.webp",
+      "text": {
+        "mr": "सेना न्हावी राजाचा केशकर्तनकार होता, पण त्याचे मन विठ्ठलात रमलेले. एके सकाळी तो भजनात इतका गुंगला की राजवाड्यात जायची वेळ टळली. राजाचा राग होणार होता. पण त्या दिवशी राजाने त्याच्या कामाचे विशेष कौतुक केले; आज सेनाच्या हातात वेगळीच शांती होती. सेनाला कळले, विठ्ठलच त्याच्या रूपाने गेला होता. त्याने ठरवले, यापुढे काम आणि भक्ती वेगळी नाही. मन लावून केलेले काम हीच पूजा.",
+        "hi": "सेना नाई राजा का केश-कर्तक था, पर उसका मन विट्ठल में रमा था। एक सुबह वह भजन में इतना डूबा कि राजमहल जाने का समय निकल गया। राजा का क्रोध तय था। पर उस दिन राजा ने उसके काम की विशेष प्रशंसा की; आज सेना के हाथ में अलग ही शांति थी। सेना समझ गया, विट्ठल ही उसके रूप में गए थे। उसने तय किया, अब काम और भक्ति अलग नहीं। मन लगाकर किया काम ही पूजा है।",
+        "en": "Sena was the king's barber, but his heart lived with Vitthal. One morning he was so lost in bhajan that he missed the hour of going to the palace, and the king's anger seemed certain. Yet that day the king specially praised his work, saying his hands had a rare calm. Sena understood that Vitthal himself had gone in his place, and resolved that work and devotion would no longer be separate. Work done with a full heart is worship."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "वारीत कोणी मोठा नाही, कोणी लहान नाही; सगळे 'माउली'.",
+        "hi": "वारी में कोई बड़ा नहीं, कोई छोटा नहीं; सब 'माऊली'।",
+        "en": "On the wari no one is great and no one small; everyone is 'Mauli'."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमचे रोजचे काम एखाद्या प्रार्थनेसारखे मन लावून करा.",
+        "hi": "आज अपना रोज़ का काम किसी प्रार्थना की तरह मन लगाकर कीजिए।",
+        "en": "Today, do your everyday work with the care of a prayer."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "जेथें जातों तेथें तूं माझा सांगाती ।\nचालविसी हातीं धरूनियां ॥"
+      },
+      "meaning": {
+        "mr": "मी जिथे जातो तिथे तू माझा सोबती असतोस; माझा हात धरून तूच मला चालवतोस.",
+        "hi": "मैं जहाँ जाता हूँ, वहाँ तुम मेरे साथी हो; मेरा हाथ पकड़कर तुम ही मुझे चलाते हो।",
+        "en": "Wherever I go, you are my companion; you hold my hand and lead me along."
+      }
+    }
+  ]
+}

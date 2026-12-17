@@ -1,0 +1,63 @@
+{
+  "day": "06-07",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2019,
+      "title": {
+        "mr": "जागतिक अन्न सुरक्षा दिन",
+        "hi": "विश्व खाद्य सुरक्षा दिवस",
+        "en": "World Food Safety Day"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी ७ जून हा अन्न सुरक्षा दिन म्हणून २०१९ पासून साजरा करायला सुरुवात केली. स्वच्छ, सुरक्षित अन्न हे आरोग्याचे पहिले पाऊल आहे; शेतापासून ताटापर्यंत प्रत्येकाची ती जबाबदारी आहे.",
+        "hi": "संयुक्त राष्ट्र ने 2019 से 7 जून को खाद्य सुरक्षा दिवस मनाना शुरू किया। साफ़, सुरक्षित भोजन सेहत का पहला कदम है; खेत से थाली तक यह हर किसी की ज़िम्मेदारी है।",
+        "en": "The United Nations began observing 7 June as World Food Safety Day in 2019. Clean, safe food is the first step to health, and keeping it so is everyone's job from farm to plate."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अन्नपूर्णा",
+        "hi": "अन्नपूर्णा",
+        "en": "Annapurna"
+      },
+      "image": "https://bappaapp.com/art/parvati-lotus.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "एकदा शिव म्हणाले, 'हे जग माया आहे; अन्नही माया.' पार्वतीला ते पटले नाही. ती अदृश्य झाली आणि तिच्याबरोबर अन्नही नाहीसे झाले. पृथ्वीवर दुष्काळ पडला, देव-ऋषी भुकेले झाले, शिवालाही भूक लागली. मग काशीत एका स्वयंपाकघरात पार्वती अन्नपूर्णा रूपात प्रकट झाली. शिव भिक्षापात्र घेऊन तिच्यासमोर उभे राहिले आणि तिने प्रेमाने अन्न वाढले. अन्नाला कमी लेखू नये; तेच जीवनाचा आधार आहे.",
+        "hi": "एक बार शिव बोले, 'यह जगत माया है; अन्न भी माया।' पार्वती को यह न भाया। वे अदृश्य हो गईं और उनके साथ अन्न भी लुप्त हो गया। धरती पर अकाल पड़ा, देव-ऋषि भूखे हो गए, शिव को भी भूख लगी। तब काशी में एक रसोई में पार्वती अन्नपूर्णा रूप में प्रकट हुईं। शिव भिक्षा-पात्र लेकर उनके सामने खड़े हुए और उन्होंने प्रेम से अन्न परोसा। अन्न को छोटा न समझें; वही जीवन का आधार है।",
+        "en": "Once Shiva said, 'The world is illusion, and so is food.' Parvati disagreed. She vanished, and food vanished with her. Famine struck the earth; gods and sages went hungry, and even Shiva felt hunger. Then in a kitchen in Kashi Parvati appeared as Annapurna. Shiva stood before her with a begging bowl, and she served him with love. Never belittle food; it is the foundation of life."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "ताटात अन्न टाकणे म्हणजे कोणाच्या तरी कष्टाचा अपमान.",
+        "hi": "थाली में अन्न छोड़ना किसी की मेहनत का अपमान है।",
+        "en": "Wasting food on your plate disrespects someone's labour."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जेवढे लागेल तेवढेच वाढून घ्या, आणि उरलेले अन्न योग्य ठिकाणी द्या.",
+        "hi": "आज जितना चाहिए उतना ही परोसिए, और बचा अन्न सही जगह दीजिए।",
+        "en": "Today, serve yourself only what you need, and share leftovers where they will be eaten."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "जोहार मायबाप जोहार ।\nतुमच्या महाराचा मी महार ॥"
+      },
+      "meaning": {
+        "mr": "मायबाप, तुम्हाला जोहार! चोखामेळा अत्यंत नम्रतेने स्वतःला देवाच्या दासांचाही दास म्हणवतो.",
+        "hi": "माई-बाप, आपको जोहार! चोखामेला अत्यंत विनम्रता से स्वयं को भगवान के दासों का भी दास कहते हैं।",
+        "en": "Salutations, mother and father! With deep humility Chokhamela calls himself the servant of the Lord's servants."
+      }
+    }
+  ]
+}

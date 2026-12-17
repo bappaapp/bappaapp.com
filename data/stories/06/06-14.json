@@ -1,0 +1,62 @@
+{
+  "day": "06-14",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1868,
+      "title": {
+        "mr": "जागतिक रक्तदाता दिन",
+        "hi": "विश्व रक्तदाता दिवस",
+        "en": "World Blood Donor Day"
+      },
+      "text": {
+        "mr": "रक्तगटांचा शोध लावणारे कार्ल लँडस्टायनर यांचा जन्म १४ जून १८६८ रोजी झाला. त्यांच्या स्मरणार्थ हा दिवस जागतिक रक्तदाता दिन म्हणून साजरा होतो. एका व्यक्तीचे रक्तदान अनेकांचे प्राण वाचवू शकते.",
+        "hi": "रक्त समूहों की खोज करने वाले कार्ल लैंडस्टीनर का जन्म 14 जून 1868 को हुआ। उनकी स्मृति में यह दिन विश्व रक्तदाता दिवस के रूप में मनाया जाता है। एक व्यक्ति का रक्तदान कई जानें बचा सकता है।",
+        "en": "Karl Landsteiner, who discovered blood groups, was born on 14 June 1868. The day is kept in his memory as World Blood Donor Day. One person's donation can save several lives."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "राजा रंतिदेव",
+        "hi": "राजा रंतिदेव",
+        "en": "King Rantideva"
+      },
+      "image": "https://bappaapp.com/art/vishnu-four-arms.webp",
+      "text": {
+        "mr": "राजा रंतिदेवाने सारे धन दान केले आणि दुष्काळात तो कुटुंबासह अठ्ठेचाळीस दिवस उपाशी राहिला. एकोणपन्नासाव्या दिवशी थोडे अन्न आणि पाणी मिळाले. तेवढ्यात एक भुकेला ब्राह्मण आला, मग एक गरीब, मग कुत्र्यांसह एक माणूस. रंतिदेवाने सगळे अन्न वाटून दिले. शेवटी उरलेले पाणी त्याने तहानलेल्या एका माणसाला दिले. तेव्हा विष्णू प्रकट झाले; ते सगळे पाहुणे देवच होते. स्वतः तहानलेला असताना दुसऱ्याला दिलेला घोट हेच खरे दान.",
+        "hi": "राजा रंतिदेव ने सारा धन दान कर दिया और अकाल में परिवार सहित अड़तालीस दिन भूखे रहे। उनचासवें दिन थोड़ा अन्न और जल मिला। तभी एक भूखा ब्राह्मण आया, फिर एक गरीब, फिर कुत्तों के साथ एक आदमी। रंतिदेव ने सारा अन्न बाँट दिया। अंत में बचा जल उन्होंने एक प्यासे को दे दिया। तब विष्णु प्रकट हुए; वे सब अतिथि देव ही थे। खुद प्यासे होते हुए दूसरे को दिया घूँट ही सच्चा दान है।",
+        "en": "King Rantideva gave away all his wealth and in a famine went without food for forty-eight days with his family. On the forty-ninth day a little food and water came. Then a hungry Brahmin arrived, then a poor man, then a man with his dogs, and Rantideva shared out all the food. The last water he gave to a thirsty stranger. Then Vishnu appeared: all the guests had been gods. A sip given while you yourself are thirsty is the truest gift."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "रक्ताचे नाते जन्माने मिळते, पण रक्तदानाचे नाते मनाने जोडले जाते.",
+        "hi": "खून का रिश्ता जन्म से मिलता है, पर रक्तदान का रिश्ता मन से जुड़ता है।",
+        "en": "Blood ties come by birth; the bond of blood donation is made by the heart."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमचा रक्तगट माहीत नसेल तर तपासून घ्या, आणि जवळच्या रक्तपेढीचा नंबर ठेवा.",
+        "hi": "आज अपना रक्त समूह न पता हो तो जाँच करवाइए, और पास के ब्लड बैंक का नंबर रखिए।",
+        "en": "Today, find out your blood group if you don't know it, and save the number of your nearest blood bank."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "ठेविलें अनंतें तैसेंचि राहावें ।\nचित्तीं असों द्यावें समाधान ॥"
+      },
+      "meaning": {
+        "mr": "ईश्वराने ज्या स्थितीत ठेवले आहे त्यात आनंदाने राहावे आणि मनात समाधान ठेवावे.",
+        "hi": "ईश्वर ने जिस हाल में रखा है, उसी में प्रसन्न रहो और मन में संतोष रखो।",
+        "en": "Live as the Infinite has placed you, and keep contentment in your heart."
+      }
+    }
+  ]
+}

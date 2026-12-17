@@ -1,0 +1,63 @@
+{
+  "day": "06-06",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1674,
+      "title": {
+        "mr": "शिवराज्याभिषेक दिन",
+        "hi": "शिवराज्याभिषेक दिवस",
+        "en": "Coronation of Shivaji Maharaj"
+      },
+      "text": {
+        "mr": "६ जून १६७४ रोजी रायगडावर छत्रपती शिवाजी महाराजांचा राज्याभिषेक झाला. स्वराज्य हे आता स्वतंत्र, सार्वभौम राज्य असल्याची ही घोषणा होती. महाराष्ट्र आजही हा दिवस अभिमानाने साजरा करतो.",
+        "hi": "6 जून 1674 को रायगढ़ पर छत्रपति शिवाजी महाराज का राज्याभिषेक हुआ। यह घोषणा थी कि स्वराज्य अब स्वतंत्र, सार्वभौम राज्य है। महाराष्ट्र आज भी यह दिन गर्व से मनाता है।",
+        "en": "On 6 June 1674 Chhatrapati Shivaji Maharaj was crowned at Raigad, declaring Swarajya a free, sovereign kingdom. Maharashtra still celebrates the day with pride."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रावणाकडून लक्ष्मणाला धडा",
+        "hi": "रावण से लक्ष्मण को सीख",
+        "en": "Lakshmana learns from Ravana"
+      },
+      "image": "https://bappaapp.com/art/lakshmana-bow.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "युद्धात रावण मरणासन्न पडला तेव्हा रामाने लक्ष्मणाला सांगितले, 'तो महान पंडित आणि राजा होता. जा, त्याच्याकडून राज्यकारभार शिक.' लक्ष्मण त्याच्या डोक्याजवळ उभा राहिला; रावण काहीच बोलला नाही. रामाने समजावले, 'शिकायला जाताना पायाशी उभे राहायचे.' लक्ष्मण पायाशी गेला, तेव्हा रावणाने सांगितले, 'शुभ काम लगेच कर, अशुभ काम पुढे ढकल. मी उलटे केले.' शिक्षक शत्रू असला तरी विद्या नम्रतेनेच मिळते.",
+        "hi": "युद्ध में रावण मरणासन्न पड़ा था तब राम ने लक्ष्मण से कहा, 'वह महान पंडित और राजा था। जाओ, उससे राजनीति सीखो।' लक्ष्मण उसके सिर के पास खड़े हुए; रावण कुछ नहीं बोला। राम ने समझाया, 'सीखने जाओ तो चरणों के पास खड़े होना।' लक्ष्मण चरणों के पास गए, तब रावण ने कहा, 'शुभ काम तुरंत करो, अशुभ काम टालो। मैंने उल्टा किया।' शिक्षक शत्रु हो तब भी विद्या नम्रता से ही मिलती है।",
+        "en": "As Ravana lay dying, Rama told Lakshmana, 'He was a great scholar and king. Go and learn statecraft from him.' Lakshmana stood by Ravana's head and got no answer. Rama explained, 'When you go to learn, stand at the feet.' Lakshmana did, and Ravana said, 'Do good things at once and put off bad ones. I did the opposite.' Even from an enemy, knowledge comes only with humility."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "राज्य तलवारीने मिळते, पण टिकते ते न्यायाने.",
+        "hi": "राज्य तलवार से मिलता है, पर टिकता न्याय से है।",
+        "en": "A kingdom is won by the sword but kept by justice."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जे चांगले काम मनात आहे ते उद्यावर न ढकलता आजच सुरू करा.",
+        "hi": "आज मन में जो अच्छा काम है उसे कल पर न टालकर आज ही शुरू कीजिए।",
+        "en": "Today, begin the good thing you have been meaning to do instead of putting it off."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "भले तरी देऊं कासेची लंगोटी ।\nनाठाळाचे माथीं हाणूं काठी ॥"
+      },
+      "meaning": {
+        "mr": "सज्जनासाठी अंगावरचे वस्त्रही देऊ, पण उद्दामपणा करणाऱ्याला धडा शिकवायलाही मागे हटणार नाही.",
+        "hi": "सज्जन के लिए तन का वस्त्र भी दे देंगे, पर दुष्ट को सबक सिखाने से भी पीछे नहीं हटेंगे।",
+        "en": "For the good we would give even the cloth we wear; for the wicked, we will not hesitate to raise the stick."
+      }
+    }
+  ]
+}

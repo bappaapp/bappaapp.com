@@ -1,0 +1,63 @@
+{
+  "day": "06-30",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1917,
+      "title": {
+        "mr": "दादाभाई नौरोजी स्मृतिदिन",
+        "hi": "दादाभाई नौरोजी पुण्यतिथि",
+        "en": "Dadabhai Naoroji remembered"
+      },
+      "text": {
+        "mr": "'भारताचे पितामह' दादाभाई नौरोजी यांचे ३० जून १९१७ रोजी मुंबईत निधन झाले. ब्रिटिश संसदेत निवडून गेलेले ते पहिले भारतीय होते. इंग्रज भारताची संपत्ती कशी बाहेर नेतात, हे त्यांनी आकडेवारीने 'ड्रेन थिअरी'मधून जगासमोर मांडले.",
+        "hi": "'भारत के पितामह' दादाभाई नौरोजी का 30 जून 1917 को मुंबई में निधन हुआ। ब्रिटिश संसद में चुने जाने वाले वे पहले भारतीय थे। अंग्रेज़ भारत की संपत्ति कैसे बाहर ले जाते हैं, यह उन्होंने आँकड़ों से 'ड्रेन थ्योरी' में दुनिया के सामने रखा।",
+        "en": "Dadabhai Naoroji, the Grand Old Man of India, died in Bombay on 30 June 1917. The first Indian elected to the British Parliament, he used hard figures in his 'drain theory' to show the world how Britain drained India's wealth."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "हनुमानाचे हृदय",
+        "hi": "हनुमान का हृदय",
+        "en": "Hanuman's heart"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-ayodhya.webp",
+      "text": {
+        "mr": "राज्याभिषेकानंतर सीतेने हनुमानाला मोत्यांची माळ भेट दिली. हनुमान एकेक मोती दाताने फोडून पाहू लागला. दरबारी हसले, 'वानराला मोत्यांची किंमत काय कळणार!' हनुमान म्हणाला, 'मी यात राम शोधतोय; राम नसेल तर याला काय किंमत?' 'मग तुझ्यात राम आहे का?' कोणी विचारले. हनुमानाने आपली छाती उघडून दाखवली, आणि आत राम-सीता दिसले. ज्याच्या मनात प्रेम आहे, त्याला दागिन्यांची गरज नसते.",
+        "hi": "राज्याभिषेक के बाद सीता ने हनुमान को मोतियों की माला भेंट की। हनुमान एक-एक मोती दाँत से तोड़कर देखने लगे। दरबारी हँसे, 'वानर मोतियों का मोल क्या जाने!' हनुमान बोले, 'मैं इनमें राम ढूँढ रहा हूँ; राम नहीं तो इनका क्या मोल?' 'तो क्या तुममें राम हैं?' किसी ने पूछा। हनुमान ने अपनी छाती चीरकर दिखाई, और भीतर राम-सीता दिखे। जिसके मन में प्रेम है, उसे गहनों की ज़रूरत नहीं।",
+        "en": "After the coronation Sita gave Hanuman a pearl necklace. He began biting the pearls open one by one. Courtiers laughed: 'What does a monkey know of pearls!' Hanuman said, 'I am looking for Rama in them; without Rama, what are they worth?' 'Is Rama in you, then?' someone asked. Hanuman opened his chest, and there were Rama and Sita. One whose heart is full of love needs no jewels."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "देशाची संपत्ती फक्त सोन्यात नाही, तिच्या लोकांच्या ज्ञानात आहे.",
+        "hi": "देश की संपत्ति केवल सोने में नहीं, उसके लोगों के ज्ञान में है।",
+        "en": "A nation's wealth lies not only in gold but in the knowledge of its people."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज वर्षाचा अर्धा टप्पा पूर्ण झाला; यावर्षीच्या संकल्पांचा आढावा घ्या.",
+        "hi": "आज साल का आधा पड़ाव पूरा हुआ; इस वर्ष के संकल्पों की समीक्षा कीजिए।",
+        "en": "Half the year is done today; take stock of this year's resolutions."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "अबीर गुलाल उधळीत रंग ।\nनाथाघरीं नाचे माझा सखा पांडुरंग ॥"
+      },
+      "meaning": {
+        "mr": "अबीर-गुलालाचे रंग उधळले जात आहेत; भक्ताच्या घरी माझा सखा पांडुरंग आनंदाने नाचतो आहे.",
+        "hi": "अबीर-गुलाल के रंग उड़ रहे हैं; भक्त के घर में मेरा सखा पांडुरंग आनंद से नाच रहा है।",
+        "en": "Colours of abir and gulal fly through the air; in the devotee's home my friend Pandurang dances with joy."
+      }
+    }
+  ]
+}

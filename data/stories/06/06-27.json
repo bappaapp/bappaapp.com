@@ -1,0 +1,63 @@
+{
+  "day": "06-27",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1838,
+      "title": {
+        "mr": "बंकिमचंद्र चट्टोपाध्याय जयंती",
+        "hi": "बंकिमचंद्र चट्टोपाध्याय जयंती",
+        "en": "Bankim Chandra Chattopadhyay's birth anniversary"
+      },
+      "text": {
+        "mr": "'वंदे मातरम्'चे रचयिता बंकिमचंद्र चट्टोपाध्याय यांचा जन्म २७ जून १८३८ रोजी बंगालमध्ये झाला. 'आनंदमठ' कादंबरीतील हे गीत स्वातंत्र्यलढ्याचा मंत्र बनले आणि आज भारताचे राष्ट्रगीत म्हणून सन्मानित आहे.",
+        "hi": "'वंदे मातरम्' के रचयिता बंकिमचंद्र चट्टोपाध्याय का जन्म 27 जून 1838 को बंगाल में हुआ। 'आनंदमठ' उपन्यास का यह गीत स्वतंत्रता संग्राम का मंत्र बना और आज भारत के राष्ट्रगीत के रूप में सम्मानित है।",
+        "en": "Bankim Chandra Chattopadhyay, author of 'Vande Mataram', was born in Bengal on 27 June 1838. The song from his novel Anandamath became the mantra of the freedom struggle and is honoured today as India's national song."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "भीष्मांची शरशय्या",
+        "hi": "भीष्म की शरशय्या",
+        "en": "Bhishma's bed of arrows"
+      },
+      "image": "https://bappaapp.com/art/bhishma-vow.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "युद्धात अर्जुनाच्या बाणांनी विंधलेले भीष्म जमिनीवर पडले नाहीत; ते बाणांच्या शय्येवर स्थिर राहिले. इच्छामरणाचे वरदान असल्याने त्यांनी उत्तरायण येईपर्यंत प्राण धरून ठेवले. त्या वेदनेतही त्यांनी युधिष्ठिराला राजधर्म, न्याय आणि संयम याबद्दल उपदेश केला. दोन्ही बाजूंचे योद्धे त्यांना वंदन करायला येत. देहाला वेदना असल्या तरी मन शांत असेल तर माणूस शेवटपर्यंत देऊ शकतो.",
+        "hi": "युद्ध में अर्जुन के बाणों से बिंधे भीष्म ज़मीन पर नहीं गिरे; वे बाणों की शय्या पर स्थिर रहे। इच्छामृत्यु का वरदान होने से उन्होंने उत्तरायण आने तक प्राण रोके रखे। उस पीड़ा में भी उन्होंने युधिष्ठिर को राजधर्म, न्याय और संयम का उपदेश दिया। दोनों पक्षों के योद्धा उन्हें प्रणाम करने आते थे। शरीर में पीड़ा हो, पर मन शांत हो तो मनुष्य अंत तक दे सकता है।",
+        "en": "Pierced by Arjuna's arrows, Bhishma did not touch the ground; he lay upon a bed of arrows. Blessed to choose his time of death, he held on until the sun turned north. Even in that pain he taught Yudhishthira about kingship, justice and restraint, and warriors from both sides came to bow to him. With a calm mind, one can keep giving to the very end, whatever the body suffers."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "भूमीला 'आई' म्हणणारा देश तिच्या मुलांना कधी परके मानत नाही.",
+        "hi": "धरती को 'माँ' कहने वाला देश उसके बच्चों को कभी पराया नहीं मानता।",
+        "en": "A land called 'Mother' never treats any of her children as strangers."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज 'वंदे मातरम्'चे पहिले कडवे अर्थासह मुलांना शिकवा.",
+        "hi": "आज 'वंदे मातरम्' का पहला अंतरा अर्थ सहित बच्चों को सिखाइए।",
+        "en": "Today, teach children the first verse of 'Vande Mataram' with its meaning."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "मन करा रे प्रसन्न । सर्व सिद्धीचें कारण ॥\nमोक्ष अथवा बंधन । सुख समाधान इच्छा ते ॥"
+      },
+      "meaning": {
+        "mr": "मन प्रसन्न ठेवा, कारण प्रसन्न मन हेच सर्व यशाचे मूळ आहे. बंधन, मोक्ष, सुख आणि समाधान हे सारे मनावरच अवलंबून आहे.",
+        "hi": "मन को प्रसन्न रखो, क्योंकि प्रसन्न मन ही हर सिद्धि की जड़ है। बंधन, मोक्ष, सुख और संतोष, सब मन पर ही निर्भर है।",
+        "en": "Keep the mind cheerful, for it is the root of every achievement. Bondage or freedom, joy or peace: all follow the mind."
+      }
+    }
+  ]
+}

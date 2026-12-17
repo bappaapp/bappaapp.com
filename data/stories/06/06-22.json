@@ -1,0 +1,63 @@
+{
+  "day": "06-22",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1897,
+      "title": {
+        "mr": "चापेकर बंधूंचा पराक्रम",
+        "hi": "चापेकर बंधुओं का साहस",
+        "en": "The Chapekar brothers"
+      },
+      "text": {
+        "mr": "प्लेगच्या साथीत पुण्यात लोकांवर झालेल्या अत्याचारांविरुद्ध दामोदर आणि बाळकृष्ण चापेकर यांनी २२ जून १८९७ रोजी प्लेग कमिशनर रँडवर गोळी झाडली. या बंधूंनी देशासाठी फाशी स्वीकारली. पुण्यातील चिंचवड येथे त्यांचे स्मारक आहे.",
+        "hi": "प्लेग की महामारी में पुणे में लोगों पर हुए अत्याचारों के विरोध में दामोदर और बालकृष्ण चापेकर ने 22 जून 1897 को प्लेग कमिश्नर रैंड पर गोली चलाई। इन भाइयों ने देश के लिए फाँसी स्वीकार की। पुणे के चिंचवड में उनका स्मारक है।",
+        "en": "Protesting the harsh treatment of Pune's people during the plague, Damodar and Balkrishna Chapekar shot plague commissioner Rand on 22 June 1897. The brothers went to the gallows for the nation; their memorial stands at Chinchwad, Pune."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "भिऊ नकोस, मी तुझ्या पाठीशी आहे",
+        "hi": "डरो मत, मैं तुम्हारे साथ हूँ",
+        "en": "Do not fear, I am with you"
+      },
+      "image": "https://bappaapp.com/art/swami-samarth-seated.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "अक्कलकोटचे श्री स्वामी समर्थ यांच्याकडे दूरदूरून लोक आपली दुःखे घेऊन येत. परंपरा सांगते, एकदा एक भक्त अनेक संकटांनी खचून आला; त्याला काय बोलावे सुचेना. स्वामी त्याच्याकडे पाहून शांतपणे म्हणाले, 'भिऊ नकोस, मी तुझ्या पाठीशी आहे.' त्या एका वाक्याने त्याच्या मनावरचे ओझे उतरले आणि तो नव्या धैर्याने घरी गेला. आजही हे वाक्य लाखो घरांत आधार देते. कोणाला धीर देणारे एक वाक्यही मोठी सेवा असते.",
+        "hi": "अक्कलकोट के श्री स्वामी समर्थ के पास दूर-दूर से लोग अपने दुःख लेकर आते थे। परंपरा कहती है, एक बार एक भक्त अनेक संकटों से टूटकर आया; उसे कुछ कहना भी न सूझा। स्वामी उसे देखकर शांति से बोले, 'भिऊ नकोस, मी तुझ्या पाठीशी आहे' (डरो मत, मैं तुम्हारे साथ हूँ)। उस एक वाक्य से उसके मन का बोझ उतर गया और वह नए साहस के साथ घर गया। आज भी यह वाक्य लाखों घरों में सहारा देता है। किसी को ढाढ़स देने वाला एक वाक्य भी बड़ी सेवा है।",
+        "en": "People came from far and wide to Shri Swami Samarth of Akkalkot with their sorrows. Tradition tells of a devotee who arrived broken by troubles, unable even to speak. Swami looked at him and said calmly, 'Bhiu nakos, mi tujhya pathishi aahe': do not fear, I am with you. With that one sentence the weight lifted from his mind, and he went home with fresh courage. The words still sustain lakhs of homes. A single sentence of reassurance can be great service."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अन्याय सहन करणारा आणि करणारा, दोघेही दोषी.",
+        "hi": "अन्याय सहने वाला और करने वाला, दोनों दोषी हैं।",
+        "en": "Those who suffer injustice in silence and those who commit it both share the blame."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज अडचणीत असलेल्या एखाद्याला फोन करा आणि सांगा, 'मी आहे.'",
+        "hi": "आज मुश्किल में पड़े किसी को फ़ोन कीजिए और कहिए, 'मैं हूँ।'",
+        "en": "Today, call someone who is struggling and tell them, 'I'm here.'"
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "येग येग विठाबाई ।\nमाझे पंढरीचे आई ॥"
+      },
+      "meaning": {
+        "mr": "ये गं विठाबाई, माझ्या पंढरीच्या आई; जनाबाई विठ्ठलाला आईच्या मायेने हाक मारते.",
+        "hi": "आओ विठाबाई, मेरी पंढरी की माँ; जनाबाई विट्ठल को माँ के प्यार से पुकारती हैं।",
+        "en": "Come, Vithabai, my mother of Pandharpur: Janabai calls Vitthal with a child's love for her mother."
+      }
+    }
+  ]
+}

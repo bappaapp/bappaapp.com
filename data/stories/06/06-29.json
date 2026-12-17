@@ -1,0 +1,63 @@
+{
+  "day": "06-29",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1893,
+      "title": {
+        "mr": "राष्ट्रीय सांख्यिकी दिन",
+        "hi": "राष्ट्रीय सांख्यिकी दिवस",
+        "en": "National Statistics Day"
+      },
+      "text": {
+        "mr": "भारतीय सांख्यिकीचे जनक प्रशांतचंद्र महालनोबिस यांचा जन्म २९ जून १८९३ रोजी झाला. त्यांनी भारतीय सांख्यिकी संस्था स्थापन केली आणि दुसऱ्या पंचवार्षिक योजनेच्या आखणीत मोठा वाटा उचलला. त्यांच्या जन्मदिनी राष्ट्रीय सांख्यिकी दिन साजरा होतो.",
+        "hi": "भारतीय सांख्यिकी के जनक प्रशांतचंद्र महालनोबिस का जन्म 29 जून 1893 को हुआ। उन्होंने भारतीय सांख्यिकी संस्थान की स्थापना की और दूसरी पंचवर्षीय योजना की रूपरेखा में बड़ा योगदान दिया। उनके जन्मदिन पर राष्ट्रीय सांख्यिकी दिवस मनाया जाता है।",
+        "en": "P. C. Mahalanobis, father of Indian statistics, was born on 29 June 1893. He founded the Indian Statistical Institute and played a large part in shaping the Second Five-Year Plan. National Statistics Day is observed on his birthday."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "चांगला माणूस आणि वाईट माणूस",
+        "hi": "अच्छा आदमी और बुरा आदमी",
+        "en": "Find a good person, find a bad one"
+      },
+      "image": "https://bappaapp.com/art/duryodhana-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "द्रोणाचार्यांनी दुर्योधनाला सांगितले, 'नगरात जा आणि एक चांगला माणूस शोधून आण.' युधिष्ठिराला सांगितले, 'एक वाईट माणूस शोधून आण.' संध्याकाळी दोघे रिकाम्या हाती परतले. दुर्योधन म्हणाला, 'प्रत्येकात काहीतरी दोष दिसला; चांगला कोणीच नाही.' युधिष्ठिर म्हणाला, 'प्रत्येकात काहीतरी चांगले दिसले; वाईट कोणीच नाही.' गुरु हसले: 'जग तुम्हाला तसेच दिसते, जसे तुमचे मन असते.'",
+        "hi": "द्रोणाचार्य ने दुर्योधन से कहा, 'नगर में जाओ और एक अच्छा आदमी ढूँढ लाओ।' युधिष्ठिर से कहा, 'एक बुरा आदमी ढूँढ लाओ।' शाम को दोनों खाली हाथ लौटे। दुर्योधन बोला, 'हर किसी में कोई दोष दिखा; अच्छा कोई नहीं।' युधिष्ठिर बोले, 'हर किसी में कुछ अच्छा दिखा; बुरा कोई नहीं।' गुरु मुस्कुराए: 'दुनिया तुम्हें वैसी ही दिखती है, जैसा तुम्हारा मन होता है।'",
+        "en": "Drona told Duryodhana, 'Go into the city and bring back one good person,' and told Yudhishthira, 'Bring back one bad person.' By evening both returned empty-handed. 'Everyone had some fault,' said Duryodhana. 'There is no good person.' 'Everyone had some goodness,' said Yudhishthira. 'There is no bad person.' The teacher smiled: 'The world looks to you just as your own mind is.'"
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आकडे खोटे बोलत नाहीत, पण त्यांचा अर्थ लावणारा मन प्रामाणिक हवे.",
+        "hi": "आँकड़े झूठ नहीं बोलते, पर उनका अर्थ निकालने वाला मन ईमानदार होना चाहिए।",
+        "en": "Numbers do not lie, but the mind that reads them must be honest."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज महिन्याचा खर्च लिहून ठेवायला सुरुवात करा; आकडे सवयी दाखवतात.",
+        "hi": "आज महीने का खर्च लिखना शुरू कीजिए; आँकड़े आदतें दिखाते हैं।",
+        "en": "Today, start writing down the month's expenses; numbers reveal habits."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "शुद्ध बीजापोटीं ।\nफळें रसाळ गोमटीं ॥"
+      },
+      "meaning": {
+        "mr": "बी शुद्ध असेल तर फळेही रसाळ आणि गोड येतात; चांगल्या विचारातूनच चांगले कर्म जन्मते.",
+        "hi": "बीज शुद्ध हो तो फल भी रसीले और मीठे आते हैं; अच्छे विचार से ही अच्छा कर्म जन्म लेता है।",
+        "en": "From a pure seed come sweet, juicy fruits; good deeds grow from good thoughts."
+      }
+    }
+  ]
+}

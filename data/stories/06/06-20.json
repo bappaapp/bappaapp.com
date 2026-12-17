@@ -1,0 +1,63 @@
+{
+  "day": "06-20",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2001,
+      "title": {
+        "mr": "जागतिक निर्वासित दिन",
+        "hi": "विश्व शरणार्थी दिवस",
+        "en": "World Refugee Day"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी २००१ पासून २० जून हा निर्वासितांचा दिवस म्हणून पाळायला सुरुवात केली. युद्ध, छळ किंवा आपत्तीमुळे घर सोडावे लागलेल्या कोट्यवधी लोकांच्या धैर्याला हा दिवस सलाम करतो.",
+        "hi": "संयुक्त राष्ट्र ने 2001 से 20 जून को शरणार्थी दिवस के रूप में मनाना शुरू किया। युद्ध, उत्पीड़न या आपदा के कारण घर छोड़ने वाले करोड़ों लोगों के साहस को यह दिन सलाम करता है।",
+        "en": "The United Nations has marked 20 June as World Refugee Day since 2001, honouring the courage of millions forced from home by war, persecution or disaster."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "विराटनगरीतील नकुल",
+        "hi": "विराट नगर में नकुल",
+        "en": "Nakula in hiding"
+      },
+      "image": "https://bappaapp.com/art/nakula-swordsman.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "वनवासाच्या शेवटच्या वर्षी पांडवांना ओळख लपवून राहायचे होते. ते विराट राजाकडे वेगवेगळ्या कामांवर राहिले. राजकुमार नकुल 'ग्रंथिक' नावाने घोडेस्वार झाला. राजवाड्यातल्या रेशमी गाद्यांऐवजी तो तबेल्यात राहिला, घोड्यांची निगा राखली, आणि त्याच्या हाताखाली घोडे पूर्वीपेक्षा देखणे आणि चपळ झाले. परक्या घरीही त्याने आपले काम उत्तम केले. परिस्थिती बदलली तरी आपले गुण बदलू नयेत.",
+        "hi": "वनवास के अंतिम वर्ष पांडवों को पहचान छिपाकर रहना था। वे राजा विराट के यहाँ अलग-अलग कामों पर रहे। राजकुमार नकुल 'ग्रंथिक' नाम से अश्वपाल बने। राजमहल के रेशमी गद्दों की जगह वे अस्तबल में रहे, घोड़ों की देखभाल की, और उनके हाथों घोड़े पहले से सुंदर और फुर्तीले हो गए। पराए घर में भी उन्होंने अपना काम उत्तम किया। परिस्थिति बदले तो भी अपने गुण नहीं बदलने चाहिए।",
+        "en": "In the last year of exile the Pandavas had to live unrecognised, so they served King Virata in different roles. Prince Nakula became Granthika, keeper of horses. Instead of silk cushions he lived in the stables, and under his care the horses grew finer and swifter than ever. Even in a stranger's house he did his work superbly. Circumstances may change; let your qualities not."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "घर सोडलेल्याला आधी सहानुभूती हवी, प्रश्न नंतर.",
+        "hi": "घर छोड़ने वाले को पहले सहानुभूति चाहिए, सवाल बाद में।",
+        "en": "One who has lost a home needs kindness first and questions later."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज नव्याने तुमच्या भागात आलेल्या कुटुंबाची ओळख करून घ्या आणि मदत विचारा.",
+        "hi": "आज आपके इलाके में नए आए परिवार से परिचय कीजिए और मदद पूछिए।",
+        "en": "Today, introduce yourself to a family new to your area and ask if they need anything."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना चंदनाचे परी त्वां झिजावें ।\nपरी अंतरीं सज्जना नीववावें ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, चंदनाप्रमाणे स्वतः झिजावे आणि सुगंधाप्रमाणे सज्जनांचे अंतःकरण शांत करावे.",
+        "hi": "हे मन, चंदन की तरह स्वयं घिसो और सुगंध की तरह सज्जनों के अंतर्मन को शीतल करो।",
+        "en": "O mind, wear yourself away like sandalwood, and like its fragrance bring coolness to the hearts of good people."
+      }
+    }
+  ]
+}

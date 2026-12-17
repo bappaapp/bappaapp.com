@@ -1,0 +1,63 @@
+{
+  "day": "06-28",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1921,
+      "title": {
+        "mr": "पी. व्ही. नरसिंह राव जयंती",
+        "hi": "पी. वी. नरसिम्हा राव जयंती",
+        "en": "P. V. Narasimha Rao's birth anniversary"
+      },
+      "text": {
+        "mr": "माजी पंतप्रधान पी. व्ही. नरसिंह राव यांचा जन्म २८ जून १९२१ रोजी झाला. ते अनेक भाषा जाणणारे विद्वान होते आणि त्यांनी हरि नारायण आपटे यांच्या मराठी कादंबरीचा तेलुगूत अनुवाद केला. १९९१ च्या आर्थिक सुधारणा त्यांच्या कार्यकाळात झाल्या.",
+        "hi": "पूर्व प्रधानमंत्री पी. वी. नरसिम्हा राव का जन्म 28 जून 1921 को हुआ। वे कई भाषाओं के विद्वान थे और उन्होंने हरि नारायण आपटे के मराठी उपन्यास का तेलुगु में अनुवाद किया। 1991 के आर्थिक सुधार उनके कार्यकाल में हुए।",
+        "en": "Former prime minister P. V. Narasimha Rao was born on 28 June 1921. A scholar of many languages, he translated a Marathi novel by Hari Narayan Apte into Telugu. The economic reforms of 1991 came during his tenure."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "व्यासांनी वेद विभागले",
+        "hi": "व्यास ने वेद बाँटे",
+        "en": "Vyasa divides the Veda"
+      },
+      "image": "https://bappaapp.com/art/vyasa-sage.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "प्राचीन काळी वेदांचे ज्ञान एकाच प्रचंड संग्रहात होते. पुढील पिढ्यांना ते समजायला आणि जपायला कठीण जाईल हे कृष्णद्वैपायनांनी ओळखले. त्यांनी ते ऋग्, यजुः, साम आणि अथर्व अशा चार भागांत विभागले आणि प्रत्येक भाग एकेका शिष्याला शिकवला. म्हणून त्यांना 'वेदव्यास' म्हणतात. ज्ञान फक्त जाणणे पुरेसे नाही; ते सोपे करून पुढच्या पिढीला देणे हेही मोठे काम आहे.",
+        "hi": "प्राचीन काल में वेदों का ज्ञान एक ही विशाल संग्रह में था। आने वाली पीढ़ियों को उसे समझना और सहेजना कठिन होगा, यह कृष्णद्वैपायन ने पहचाना। उन्होंने उसे ऋग्, यजुः, साम और अथर्व चार भागों में बाँटा और हर भाग एक-एक शिष्य को सिखाया। इसलिए उन्हें 'वेदव्यास' कहते हैं। ज्ञान को केवल जानना काफ़ी नहीं; उसे सरल बनाकर अगली पीढ़ी को देना भी बड़ा काम है।",
+        "en": "Long ago the knowledge of the Vedas was one vast collection. Krishna Dvaipayana saw that later generations would struggle to understand and preserve it, so he divided it into four, the Rig, Yajur, Sama and Atharva, and taught each to a different disciple. That is why he is called Veda Vyasa, the arranger of the Veda. Knowing is not enough; making knowledge simple and passing it on is great work too."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "नवी भाषा शिकणे म्हणजे नव्या जगाची खिडकी उघडणे.",
+        "hi": "नई भाषा सीखना नई दुनिया की खिड़की खोलना है।",
+        "en": "Learning a new language opens a window to a new world."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज दुसऱ्या भाषेतील पाच नवे शब्द शिका आणि वापरून पाहा.",
+        "hi": "आज किसी दूसरी भाषा के पाँच नए शब्द सीखिए और इस्तेमाल करके देखिए।",
+        "en": "Today, learn five new words in another language and try using them."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मरे एक त्याचा दुजा शोक वाहे ।\nअकस्मात तोही पुढें जात आहे ॥"
+      },
+      "meaning": {
+        "mr": "एक माणूस जातो तेव्हा दुसरा त्याचा शोक करतो, पण अकस्मात तोही पुढे निघून जातो. जीवन क्षणभंगुर आहे, म्हणून चांगले कर्म आताच करावे.",
+        "hi": "एक व्यक्ति जाता है तो दूसरा उसका शोक करता है, पर अचानक वह भी आगे चला जाता है। जीवन क्षणभंगुर है, इसलिए अच्छा कर्म अभी करो।",
+        "en": "One dies and another mourns him, and suddenly the mourner too moves on. Life is fleeting, so do good now."
+      }
+    }
+  ]
+}

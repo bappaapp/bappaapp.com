@@ -1,0 +1,63 @@
+{
+  "day": "06-17",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1994,
+      "title": {
+        "mr": "वाळवंटीकरण आणि दुष्काळ प्रतिबंध दिन",
+        "hi": "मरुस्थलीकरण एवं सूखा रोकथाम दिवस",
+        "en": "Desertification and Drought Day"
+      },
+      "text": {
+        "mr": "१७ जून १९९४ रोजी वाळवंटीकरणाविरुद्ध संयुक्त राष्ट्रांचा करार स्वीकारला गेला आणि हा दिवस त्यासाठी समर्पित झाला. झाडे तोडल्याने आणि पाणी उपसल्याने सुपीक जमीनही ओसाड होते. मातीचे रक्षण म्हणजे भविष्यातील अन्नाचे रक्षण.",
+        "hi": "17 जून 1994 को मरुस्थलीकरण के विरुद्ध संयुक्त राष्ट्र की संधि स्वीकार हुई और यह दिन इसी को समर्पित हुआ। पेड़ कटने और पानी के अंधाधुंध दोहन से उपजाऊ ज़मीन भी बंजर हो जाती है। मिट्टी की रक्षा यानी भविष्य के अन्न की रक्षा।",
+        "en": "On 17 June 1994 the UN convention against desertification was adopted, and the day is dedicated to that cause. Cutting trees and over-drawing water turns even fertile land barren. Saving the soil means saving tomorrow's food."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शिकारी आणि बेलपत्र",
+        "hi": "शिकारी और बेलपत्र",
+        "en": "The hunter and the bel leaves"
+      },
+      "image": "https://bappaapp.com/art/shiva-standing-trishul.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "एक शिकारी रात्री जंगलात शिकारीची वाट पाहत बेलाच्या झाडावर बसला होता. झोप येऊ नये म्हणून तो पाने तोडून खाली टाकत होता. खाली एक शिवलिंग होते, हे त्याला माहीत नव्हते. पहाटे एक हरीण आले आणि म्हणाले, 'माझ्या पिल्लांना भेटून येते.' शिकाऱ्याचे मन कळवळले आणि त्याने तिला जाऊ दिले. नकळत केलेली पूजा आणि जाणीवपूर्वक दाखवलेली दया यामुळे शिवाने त्याला आशीर्वाद दिला. करुणा हीच मोठी उपासना.",
+        "hi": "एक शिकारी रात में जंगल में शिकार की राह देखते बेल के पेड़ पर बैठा था। नींद न आए इसलिए वह पत्ते तोड़कर नीचे गिरा रहा था। नीचे एक शिवलिंग था, यह उसे पता नहीं था। भोर में एक हिरणी आई और बोली, 'अपने बच्चों से मिलकर आती हूँ।' शिकारी का मन पसीजा और उसने उसे जाने दिया। अनजाने में हुई पूजा और जानबूझकर दिखाई दया से शिव ने उसे आशीर्वाद दिया। करुणा ही बड़ी उपासना है।",
+        "en": "A hunter spent the night in a bel tree waiting for prey, plucking leaves and dropping them to stay awake, unaware of a Shiva linga below. At dawn a doe came and said, 'Let me first go and see my fawns.' The hunter's heart melted and he let her go. For the unknowing worship and the deliberate mercy, Shiva blessed him. Compassion is the highest worship."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "माती एका पिढीत संपते, पण तयार व्हायला शेकडो वर्षे लागतात.",
+        "hi": "मिट्टी एक पीढ़ी में ख़त्म हो जाती है, पर बनने में सैकड़ों वर्ष लगते हैं।",
+        "en": "Soil can be lost in one generation but takes centuries to form."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज स्वयंपाकघरातील भाज्यांची साले कुंडीत किंवा कंपोस्टमध्ये टाका.",
+        "hi": "आज रसोई के छिलके गमले या कंपोस्ट में डालिए।",
+        "en": "Today, put your vegetable peels into a pot or compost instead of the bin."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "तीर्थ विठ्ठल क्षेत्र विठ्ठल ।\nदेव विठ्ठल देवपूजा विठ्ठल ॥"
+      },
+      "meaning": {
+        "mr": "माझे तीर्थ विठ्ठल, माझे क्षेत्र विठ्ठल; देवही विठ्ठल आणि देवपूजाही विठ्ठलच.",
+        "hi": "मेरा तीर्थ विट्ठल, मेरा क्षेत्र विट्ठल; देव भी विट्ठल और देवपूजा भी विट्ठल।",
+        "en": "Vitthal is my pilgrimage and my holy place; Vitthal is God, and Vitthal is the worship too."
+      }
+    }
+  ]
+}

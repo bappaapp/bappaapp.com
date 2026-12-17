@@ -1,0 +1,62 @@
+{
+  "day": "06-08",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2009,
+      "title": {
+        "mr": "जागतिक महासागर दिन",
+        "hi": "विश्व महासागर दिवस",
+        "en": "World Oceans Day"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी २००९ पासून ८ जून हा महासागर दिन म्हणून अधिकृतपणे साजरा करायला सुरुवात केली. पृथ्वीवरील निम्म्याहून अधिक प्राणवायू समुद्रातील सूक्ष्म वनस्पती देतात. समुद्र स्वच्छ राहिला तरच आपण श्वास घेऊ शकू.",
+        "hi": "संयुक्त राष्ट्र ने 2009 से 8 जून को आधिकारिक रूप से महासागर दिवस मनाना शुरू किया। धरती की आधी से ज़्यादा ऑक्सीजन समुद्र की सूक्ष्म वनस्पतियाँ देती हैं। समुद्र साफ़ रहेगा तभी हम साँस ले पाएँगे।",
+        "en": "Since 2009 the UN has officially marked 8 June as World Oceans Day. Tiny ocean plants produce more than half the earth's oxygen; we breathe only as long as the sea stays clean."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "टिटवी आणि समुद्र",
+        "hi": "टिटहरी और समुद्र",
+        "en": "The sandpiper and the sea"
+      },
+      "image": "https://bappaapp.com/art/garuda-eagle-vahana.webp",
+      "text": {
+        "mr": "समुद्रकाठी एका टिटवीची अंडी लाटांनी वाहून नेली. ती म्हणाली, 'मी समुद्र रिकामा करीन.' ती चोचीने पाणी उपसू लागली. सगळे हसले, पण तिची जिद्द पाहून पक्षी सोबत आले. ही बातमी पक्षिराज गरुडापर्यंत पोहोचली. तो आपल्या लहान बांधवांसाठी आला आणि त्याने समुद्राला इशारा दिला. घाबरलेल्या समुद्राने अंडी परत केली. लहानाची जिद्द मोठ्यांनाही हलवू शकते.",
+        "hi": "समुद्र तट पर एक टिटहरी के अंडे लहरें बहा ले गईं। वह बोली, 'मैं समुद्र खाली कर दूँगी।' वह चोंच से पानी उलीचने लगी। सब हँसे, पर उसकी ज़िद देखकर पक्षी साथ आ गए। यह खबर पक्षीराज गरुड़ तक पहुँची। वे अपने छोटे बंधुओं के लिए आए और समुद्र को चेताया। डरे हुए समुद्र ने अंडे लौटा दिए। छोटे की ज़िद बड़ों को भी हिला सकती है।",
+        "en": "Waves washed away a sandpiper's eggs from the shore. 'I will empty the sea,' she declared, and began bailing water with her beak. Everyone laughed, but her resolve drew other birds to help. The news reached Garuda, king of birds, who came for his small kin and warned the sea. Frightened, the sea gave the eggs back. The resolve of the small can move even the mighty."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "समुद्र अफाट आहे, म्हणून त्यात कचरा टाकण्याचा हक्क आपल्याला नाही.",
+        "hi": "समुद्र विशाल है, इसलिए उसमें कचरा डालने का हक़ हमें नहीं मिल जाता।",
+        "en": "The sea is vast, but that gives no one the right to fill it with waste."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एक प्लास्टिक पिशवी नाकारा; कापडी पिशवी सोबत ठेवा.",
+        "hi": "आज एक प्लास्टिक थैली को मना कीजिए; कपड़े का थैला साथ रखिए।",
+        "en": "Today, refuse one plastic bag and carry a cloth one."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "देवाचिये द्वारीं उभा क्षणभरी । तेणें मुक्ति चारी साधियेल्या ॥\nहरि मुखें म्हणा हरि मुखें म्हणा । पुण्याची गणना कोण करी ॥"
+      },
+      "meaning": {
+        "mr": "देवाच्या दारी क्षणभर जरी मनापासून उभा राहिलास तरी चारी मुक्ती साधतात. मुखाने हरिनाम घ्या; त्याच्या पुण्याची गणना कोणी करू शकत नाही.",
+        "hi": "भगवान के द्वार पर पल भर भी मन से खड़े हो जाओ तो चारों मुक्तियाँ सध जाती हैं। मुख से हरि का नाम लो; उसके पुण्य की गिनती कोई नहीं कर सकता।",
+        "en": "Stand at God's door even for a moment, with your whole heart, and all four kinds of liberation are won. Say Hari's name; who can count its merit?"
+      }
+    }
+  ]
+}

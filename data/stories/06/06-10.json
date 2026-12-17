@@ -1,0 +1,61 @@
+{
+  "day": "06-10",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "पावसाची चाहूल",
+        "hi": "मानसून की आहट",
+        "en": "The monsoon arrives"
+      },
+      "text": {
+        "mr": "जूनच्या पहिल्या आठवड्यात केरळात दाखल होणारा मान्सून साधारण दहा जूनच्या आसपास महाराष्ट्रात पोहोचतो. मातीचा सुगंध, शेतकऱ्यांची पेरणीची लगबग आणि नद्या-नाल्यांना येणारे पाणी; पाऊस हा आपल्या वर्षाचा खरा प्राण आहे.",
+        "hi": "जून के पहले सप्ताह में केरल पहुँचने वाला मानसून आमतौर पर दस जून के आसपास महाराष्ट्र आता है। मिट्टी की सुगंध, किसानों की बुवाई की हलचल और नदी-नालों में आता पानी; बारिश हमारे वर्ष का असली प्राण है।",
+        "en": "The monsoon reaches Kerala in early June and usually arrives in Maharashtra around the tenth. The smell of wet earth, farmers hurrying to sow, streams filling up: the rains are the true lifeblood of our year."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "पाऊस आणि शेतकरी",
+        "hi": "वर्षा और किसान",
+        "en": "The farmer who kept ploughing"
+      },
+      "image": "https://bappaapp.com/art/balarama-plough-mace.webp",
+      "text": {
+        "mr": "एका गावात अनेक वर्षे पाऊस पडला नाही. सगळ्यांनी नांगरणी सोडून दिली, पण एक शेतकरी रोज आपले शेत नांगरत राहिला. ढगांनी विचारले, 'पाऊस नाही, मग का नांगरतोस?' तो म्हणाला, 'मी थांबलो तर नांगरणे विसरेन, आणि पाऊस आला की उपयोग काय?' हे ऐकून ढगांना वाटले, आपणही बरसायचे विसरू नये. आणि मुसळधार पाऊस आला. बलरामाच्या हातातला नांगर हेच सांगतो: कष्ट सोडू नका.",
+        "hi": "एक गाँव में कई वर्ष बारिश नहीं हुई। सबने जुताई छोड़ दी, पर एक किसान रोज़ अपना खेत जोतता रहा। बादलों ने पूछा, 'बारिश नहीं, फिर क्यों जोतते हो?' वह बोला, 'मैं रुका तो जोतना भूल जाऊँगा, फिर बारिश आए तो क्या लाभ?' यह सुनकर बादलों को लगा, हमें भी बरसना नहीं भूलना चाहिए। और मूसलाधार वर्षा हुई। बलराम के हाथ का हल यही कहता है: मेहनत मत छोड़ो।",
+        "en": "In one village it did not rain for years. Everyone gave up ploughing except one farmer, who tilled his field every day. The clouds asked, 'There is no rain, so why plough?' He replied, 'If I stop, I will forget how, and then what use is the rain when it comes?' The clouds thought they too must not forget how to rain, and down came a downpour. The plough in Balarama's hand says the same: never give up the work."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पेरणारा पावसाची वाट पाहतो, पण हात बांधून नाही.",
+        "hi": "बोने वाला बारिश की राह देखता है, पर हाथ बाँधकर नहीं।",
+        "en": "The sower waits for rain, but not with folded hands."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज पावसाचे पाणी साठवण्याचा एक छोटा उपाय घरी करा.",
+        "hi": "आज बारिश का पानी सहेजने का एक छोटा उपाय घर पर कीजिए।",
+        "en": "Today, set up one small way to save rainwater at home."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "नको रे मना क्रोध हा खेदकारी । नको रे मना काम नाना विकारी ॥\nनको रे मना लोभ हा अंगिकारूं । नको रे मना मत्सरू दंभ भारू ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, दुःख देणारा क्रोध नको, अनेक विकार जन्माला घालणारा काम नको; लोभ अंगीकारू नकोस आणि मत्सर-दंभाचे ओझे वाहू नकोस.",
+        "hi": "हे मन, दुख देने वाला क्रोध न करो, अनेक विकार जगाने वाली कामना न रखो; लोभ मत अपनाओ और ईर्ष्या-दंभ का बोझ मत ढोओ।",
+        "en": "O mind, no anger, which only brings grief; no lust, the root of many ills; do not take up greed, and do not carry the load of envy and pride."
+      }
+    }
+  ]
+}

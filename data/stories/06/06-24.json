@@ -1,0 +1,62 @@
+{
+  "day": "06-24",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1564,
+      "title": {
+        "mr": "राणी दुर्गावती बलिदान दिन",
+        "hi": "रानी दुर्गावती बलिदान दिवस",
+        "en": "Rani Durgavati's sacrifice"
+      },
+      "text": {
+        "mr": "गोंडवानाची राणी दुर्गावती यांनी २४ जून १५६४ रोजी मुघल सैन्याशी लढताना शरण न जाता प्राणार्पण केले. पतीच्या मृत्यूनंतर त्यांनी पंधरा वर्षे कुशलतेने राज्य चालवले. जबलपूर विद्यापीठ त्यांच्या नावाने ओळखले जाते.",
+        "hi": "गोंडवाना की रानी दुर्गावती ने 24 जून 1564 को मुग़ल सेना से लड़ते हुए आत्मसमर्पण के बजाय प्राण दे दिए। पति के निधन के बाद उन्होंने पंद्रह वर्ष कुशलता से राज्य चलाया। जबलपुर विश्वविद्यालय उनके नाम से जाना जाता है।",
+        "en": "Rani Durgavati of Gondwana gave her life fighting the Mughal army on 24 June 1564 rather than surrender. After her husband's death she had ruled ably for fifteen years. The university at Jabalpur bears her name."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गंगा आणि शंतनू",
+        "hi": "गंगा और शांतनु",
+        "en": "Ganga and Shantanu"
+      },
+      "image": "https://bappaapp.com/art/ganga-water-pot.webp",
+      "text": {
+        "mr": "राजा शंतनू गंगेवर मोहित झाला. ती म्हणाली, 'मी काहीही केले तरी तुम्ही मला प्रश्न विचारायचा नाही.' राजाने वचन दिले. पुढे त्यांची मुले झाली, आणि गंगा प्रत्येकाला नदीत सोडू लागली. सात वेळा राजा गप्प राहिला. आठव्या वेळी त्याने तिला थांबवले. गंगेने सांगितले, ते शापित वसू होते आणि तिने त्यांना मुक्त केले. आठवा पुत्र, देवव्रत, पुढे भीष्म झाला. प्रत्येक गोष्टीमागचे कारण लगेच दिसत नाही; धीर ठेवला तर ते उलगडते.",
+        "hi": "राजा शांतनु गंगा पर मोहित हुए। वे बोलीं, 'मैं कुछ भी करूँ, आप मुझसे प्रश्न नहीं करेंगे।' राजा ने वचन दिया। आगे उनकी संतानें हुईं, और गंगा हर एक को नदी में छोड़ने लगीं। सात बार राजा चुप रहे। आठवीं बार उन्होंने रोक दिया। गंगा ने बताया, वे शापित वसु थे और उन्होंने उन्हें मुक्त किया। आठवाँ पुत्र देवव्रत आगे भीष्म बना। हर बात का कारण तुरंत नहीं दिखता; धैर्य रखें तो वह खुलता है।",
+        "en": "King Shantanu fell in love with Ganga. She said, 'Whatever I do, you must never question me,' and he agreed. When their children were born, she gave each one to the river. Seven times the king kept silent; the eighth time he stopped her. Ganga explained that they were cursed Vasus whom she had set free. The eighth son, Devavrata, grew up to be Bhishma. The reason behind things is not always clear at once; with patience it unfolds."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "राज्य सांभाळायला मुकुट नाही, कणखर मन लागते.",
+        "hi": "राज्य सँभालने को मुकुट नहीं, मज़बूत मन चाहिए।",
+        "en": "Ruling takes a steady mind more than a crown."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज इतिहासातील एखाद्या कमी माहीत असलेल्या वीर स्त्रीबद्दल वाचा आणि घरी सांगा.",
+        "hi": "आज इतिहास की किसी कम जानी गई वीर स्त्री के बारे में पढ़िए और घर पर बताइए।",
+        "en": "Today, read about a lesser-known heroine from history and tell your family about her."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "सदा सर्वदा प्रीति रामीं धरावी । दुखाची स्वयें सांडि जीवीं करावी ॥\nदेहेदुःख तें सूख मानीत जावें । विवेकें सदा स्वस्वरूपीं भरावें ॥"
+      },
+      "meaning": {
+        "mr": "सदैव रामावर प्रेम ठेवावे आणि दुःखाचा त्याग करावा. देहाचे दुःखही सुख मानून सहन करावे आणि विवेकाने आत्मस्वरूपात रमावे.",
+        "hi": "सदा-सर्वदा राम में प्रीति रखो और दुख का त्याग करो। देह के दुख को भी सुख मानकर सहो और विवेक से आत्मस्वरूप में रमो।",
+        "en": "Always keep your love on Rama and put sorrow aside. Bear the body's pains as if they were pleasures, and with discernment rest in your true self."
+      }
+    }
+  ]
+}

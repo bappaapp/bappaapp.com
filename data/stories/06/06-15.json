@@ -1,0 +1,61 @@
+{
+  "day": "06-15",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "जागतिक वारा दिन",
+        "hi": "विश्व पवन दिवस",
+        "en": "Global Wind Day"
+      },
+      "text": {
+        "mr": "दरवर्षी १५ जून हा जागतिक वारा दिन म्हणून साजरा होतो. पवनचक्क्यांतून मिळणारी स्वच्छ वीज ही प्रदूषण कमी करण्याचा मोठा मार्ग आहे. महाराष्ट्रातील सातारा, सांगली भागांतील डोंगररांगांवर अशा अनेक पवनचक्क्या दिसतात.",
+        "hi": "हर वर्ष 15 जून को विश्व पवन दिवस मनाया जाता है। पवन चक्कियों से मिलने वाली स्वच्छ बिजली प्रदूषण घटाने का बड़ा रास्ता है। महाराष्ट्र के सातारा, सांगली इलाकों की पहाड़ियों पर ऐसी कई पवन चक्कियाँ दिखती हैं।",
+        "en": "Every 15 June is Global Wind Day. Clean power from wind turbines is a major way to cut pollution, and many such turbines line the hills of Satara and Sangli in Maharashtra."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "वायू आणि हनुमानाचा जन्म",
+        "hi": "वायु और हनुमान का जन्म",
+        "en": "Vayu and the birth of Hanuman"
+      },
+      "image": "https://bappaapp.com/art/vayu-wind-god.webp",
+      "text": {
+        "mr": "अंजनी पुत्रासाठी तप करत होती. वायुदेव प्रसन्न झाले आणि त्यांच्या आशीर्वादाने हनुमानाचा जन्म झाला, म्हणून त्याला पवनपुत्र म्हणतात. वाऱ्यासारखा वेग, वाऱ्यासारखी शक्ती, आणि तरीही वाऱ्यासारखे न दिसता सेवा करणे हे हनुमानाचे गुण. वारा दिसत नाही, पण त्याच्याशिवाय एक श्वासही चालत नाही. खरी सेवा अशीच असते: न दिसणारी पण अत्यावश्यक.",
+        "hi": "अंजना पुत्र के लिए तप कर रही थीं। वायुदेव प्रसन्न हुए और उनके आशीर्वाद से हनुमान का जन्म हुआ, इसलिए उन्हें पवनपुत्र कहते हैं। हवा-सी गति, हवा-सी शक्ति, और फिर भी हवा की तरह बिना दिखे सेवा करना हनुमान के गुण हैं। हवा दिखती नहीं, पर उसके बिना एक साँस भी नहीं चलती। सच्ची सेवा ऐसी ही होती है: अदृश्य पर अनिवार्य।",
+        "en": "Anjana prayed for a son, and by the blessing of the wind god Vayu, Hanuman was born; that is why he is called Pavanaputra, son of the wind. Swift as the wind, strong as the wind, and like the wind serving without being seen: these are Hanuman's qualities. We cannot see the wind, yet without it not one breath is possible. True service is like that: unseen but essential."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "वारा दिसत नाही, पण झाड हलताना त्याची ओळख पटते; चांगुलपणाही तसाच.",
+        "hi": "हवा दिखती नहीं, पर पेड़ हिलते ही पहचान में आती है; अच्छाई भी ऐसी ही है।",
+        "en": "You cannot see the wind, but the swaying trees reveal it; goodness is the same."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज खोलीतून बाहेर पडताना पंखा, दिवा बंद करण्याची सवय पक्की करा.",
+        "hi": "आज कमरे से निकलते समय पंखा, बत्ती बंद करने की आदत पक्की कीजिए।",
+        "en": "Today, make a habit of switching off the fan and light when you leave a room."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "जनीं सर्वसूखी असा कोण आहे । विचारें मना तूंचि शोधूनि पाहें ॥\nमना त्वांचि रे पूर्वसंचीत केलें । तयासारिखें भोगणें प्राप्त झालें ॥"
+      },
+      "meaning": {
+        "mr": "या जगात पूर्ण सुखी कोण आहे, हे मना, तूच विचार करून शोधून पाहा. जे कर्म तू पूर्वी केलेस, त्याप्रमाणेच भोग वाट्याला येतात.",
+        "hi": "इस जगत में पूरी तरह सुखी कौन है, हे मन, तुम ही विचार कर खोजकर देखो। जो कर्म तुमने पहले किए, उन्हीं के अनुसार भोग मिलते हैं।",
+        "en": "Who in this world is wholly happy? Think it over, O mind, and search for yourself. What you did before is what you now receive."
+      }
+    }
+  ]
+}

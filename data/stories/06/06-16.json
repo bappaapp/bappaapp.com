@@ -1,0 +1,63 @@
+{
+  "day": "06-16",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1925,
+      "title": {
+        "mr": "देशबंधू चित्तरंजन दास स्मृतिदिन",
+        "hi": "देशबंधु चित्तरंजन दास पुण्यतिथि",
+        "en": "Deshbandhu C. R. Das remembered"
+      },
+      "text": {
+        "mr": "प्रसिद्ध वकील आणि स्वातंत्र्यसेनानी चित्तरंजन दास यांचे १६ जून १९२५ रोजी दार्जिलिंग येथे निधन झाले. देशासाठी त्यांनी भरभराटीची वकिली सोडली आणि आपली संपत्ती लोकसेवेसाठी दिली. म्हणून लोक त्यांना 'देशबंधू' म्हणत.",
+        "hi": "प्रसिद्ध वकील और स्वतंत्रता सेनानी चित्तरंजन दास का 16 जून 1925 को दार्जिलिंग में निधन हुआ। देश के लिए उन्होंने फलती-फूलती वकालत छोड़ी और अपनी संपत्ति जनसेवा को दे दी। इसीलिए लोग उन्हें 'देशबंधु' कहते थे।",
+        "en": "Lawyer and freedom fighter Chittaranjan Das died in Darjeeling on 16 June 1925. He gave up a flourishing practice for the national cause and gave his property to public service, which is why people called him Deshbandhu, friend of the nation."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "भरताचा बाण",
+        "hi": "भरत का बाण",
+        "en": "Bharata's arrow"
+      },
+      "image": "https://bappaapp.com/art/bharata-ramayana.webp",
+      "scene": "https://bappaapp.com/art/scene-ayodhya.webp",
+      "text": {
+        "mr": "लक्ष्मणासाठी संजीवनीचा पर्वत घेऊन हनुमान आकाशातून जात होता. अयोध्येजवळ नंदिग्रामात भरताला वाटले, कोणी राक्षस जात आहे; त्याने बाण मारला. हनुमान 'राम राम' म्हणत खाली आला. भरताला खूप पश्चात्ताप झाला. सगळे ऐकल्यावर तो म्हणाला, 'माझ्या बाणावर बस, मी तुला क्षणात रामाकडे पोहोचवतो.' हनुमान नम्रपणे म्हणाला, 'तुमच्या प्रेमानेच मला बळ मिळाले.' चूक झाली तर ती मान्य करून लगेच मदतीचा हात देणे हेच मोठेपण.",
+        "hi": "लक्ष्मण के लिए संजीवनी का पर्वत लेकर हनुमान आकाश से जा रहे थे। अयोध्या के पास नंदिग्राम में भरत को लगा, कोई राक्षस जा रहा है; उन्होंने बाण चलाया। हनुमान 'राम राम' कहते नीचे आए। भरत को बहुत पछतावा हुआ। सब सुनकर वे बोले, 'मेरे बाण पर बैठो, मैं तुम्हें क्षण में राम के पास पहुँचा दूँगा।' हनुमान विनम्रता से बोले, 'आपके प्रेम से ही मुझे बल मिल गया।' भूल हो तो उसे मानकर तुरंत मदद का हाथ बढ़ाना ही बड़प्पन है।",
+        "en": "Hanuman was flying with the Sanjeevani mountain for Lakshmana. At Nandigram near Ayodhya, Bharata took him for a demon and shot an arrow. Hanuman came down chanting 'Rama, Rama'. Bharata was full of remorse, and on hearing everything said, 'Sit on my arrow and I will send you to Rama in a moment.' Hanuman replied humbly, 'Your love has already given me strength.' Admitting a mistake and offering help at once is true greatness."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जो स्वतःचे सुख देशासाठी सोडतो, त्याला देश कधी विसरत नाही.",
+        "hi": "जो अपना सुख देश के लिए छोड़ता है, देश उसे कभी नहीं भूलता।",
+        "en": "A nation never forgets those who give up their comfort for it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्याकडून झालेली एखादी चूक मनापासून मान्य करा.",
+        "hi": "आज अपनी कोई भूल दिल से स्वीकार कीजिए।",
+        "en": "Today, sincerely own up to a mistake you made."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "ॐ नमोजी आद्या । वेदप्रतिपाद्या ॥\nजय जय स्वसंवेद्या । आत्मरूपा ॥"
+      },
+      "meaning": {
+        "mr": "ज्ञानेश्वरीची सुरुवात: आदिरूप, वेदांनी वर्णिलेल्या, स्वतःलाच जाणवणाऱ्या आत्मरूप परमेश्वराला नमस्कार.",
+        "hi": "ज्ञानेश्वरी का आरंभ: आदिरूप, वेदों में वर्णित, स्वयं को ही अनुभव होने वाले आत्मरूप परमेश्वर को नमन।",
+        "en": "The opening of the Dnyaneshwari: salutations to the Primal One, whom the Vedas describe, who is known only by experience, the very Self."
+      }
+    }
+  ]
+}

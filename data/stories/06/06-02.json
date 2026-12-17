@@ -1,0 +1,63 @@
+{
+  "day": "06-02",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2014,
+      "title": {
+        "mr": "तेलंगणा राज्याची स्थापना",
+        "hi": "तेलंगाना राज्य स्थापना",
+        "en": "Telangana formed"
+      },
+      "text": {
+        "mr": "२ जून २०१४ रोजी आंध्र प्रदेशातून वेगळे होऊन तेलंगणा हे भारताचे २९ वे राज्य बनले. हैदराबाद ही त्याची राजधानी झाली. महाराष्ट्राचा हा शेजारी गोदावरीच्या खोऱ्याने आपल्याशी जोडलेला आहे.",
+        "hi": "2 जून 2014 को आंध्र प्रदेश से अलग होकर तेलंगाना भारत का 29वाँ राज्य बना। हैदराबाद इसकी राजधानी बनी। महाराष्ट्र का यह पड़ोसी गोदावरी घाटी से हमसे जुड़ा है।",
+        "en": "On 2 June 2014 Telangana was carved out of Andhra Pradesh and became India's 29th state, with Hyderabad as its capital. This neighbour of Maharashtra shares the Godavari valley with us."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अनसूयेची परीक्षा",
+        "hi": "अनसूया की परीक्षा",
+        "en": "Anasuya's test"
+      },
+      "image": "https://bappaapp.com/art/dattatreya-three-heads.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "अत्री ऋषींची पत्नी अनसूया तिच्या पातिव्रत्य आणि करुणेसाठी प्रसिद्ध होती. ब्रह्मा, विष्णू आणि महेश तिची परीक्षा घ्यायला भिक्षू बनून आले आणि विचित्र अट घातली. अनसूयेने शांत मनाने पाणी शिंपडले आणि तिघेही लहान बाळे झाली. तिने त्यांना आईच्या मायेने जेवू घातले. देवांच्या पत्नी आल्या तेव्हा तिने त्यांना परत केले, आणि तिघांच्या अंशातून दत्तात्रेय तिचा पुत्र झाले. शुद्ध मनापुढे मोठी परीक्षाही खेळ होते.",
+        "hi": "अत्रि ऋषि की पत्नी अनसूया अपने पतिव्रत और करुणा के लिए प्रसिद्ध थीं। ब्रह्मा, विष्णु और महेश उनकी परीक्षा लेने भिक्षु बनकर आए और अजीब शर्त रखी। अनसूया ने शांत मन से जल छिड़का और तीनों छोटे शिशु बन गए। उन्होंने माँ की ममता से उन्हें भोजन कराया। देवों की पत्नियाँ आईं तो उन्होंने उन्हें लौटा दिया, और तीनों के अंश से दत्तात्रेय उनके पुत्र बने। शुद्ध मन के आगे बड़ी परीक्षा भी खेल बन जाती है।",
+        "en": "Anasuya, wife of sage Atri, was famed for her devotion and compassion. Brahma, Vishnu and Shiva came disguised as monks to test her with a strange demand. Calmly she sprinkled water on them and they became babies, whom she fed with a mother's love. When their consorts came, she returned them, and from a part of all three Dattatreya was born as her son. Before a pure heart even a great test becomes play."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शेजाऱ्याशी नाते नदीसारखे असावे: दोघांना जोडणारे, दोघांना पोसणारे.",
+        "hi": "पड़ोसी से रिश्ता नदी जैसा हो: दोनों को जोड़े, दोनों को पाले।",
+        "en": "Be to your neighbour like a river: joining both banks, feeding both."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कठीण प्रसंगी आवाज चढवण्याऐवजी शांत राहून उत्तर देऊन बघा.",
+        "hi": "आज कठिन पल में आवाज़ ऊँची करने की बजाय शांत रहकर जवाब देकर देखिए।",
+        "en": "Today, in a tense moment, try answering calmly instead of raising your voice."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "अमृताहुनी गोड नाम तुझें देवा ।\nमन माझें केशवा कां बा नेघे ॥"
+      },
+      "meaning": {
+        "mr": "देवा, तुझे नाम अमृतापेक्षाही गोड आहे, तरीही माझे मन ते का घेत नाही, केशवा?",
+        "hi": "हे प्रभु, तुम्हारा नाम अमृत से भी मीठा है, फिर भी मेरा मन उसे क्यों नहीं लेता, केशव?",
+        "en": "Your name is sweeter than nectar, Lord; why then, Keshava, does my mind not take it up?"
+      }
+    }
+  ]
+}

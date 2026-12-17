@@ -1,0 +1,63 @@
+{
+  "day": "06-11",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1897,
+      "title": {
+        "mr": "राम प्रसाद बिस्मिल जयंती",
+        "hi": "राम प्रसाद बिस्मिल जयंती",
+        "en": "Ram Prasad Bismil's birth anniversary"
+      },
+      "text": {
+        "mr": "क्रांतिकारक कवी राम प्रसाद बिस्मिल यांचा जन्म ११ जून १८९७ रोजी शाहजहानपूर येथे झाला. काकोरी प्रकरणातील ते प्रमुख होते. 'सरफ़रोशी की तमन्ना' हे गीत त्यांच्यामुळे घराघरात पोहोचले.",
+        "hi": "क्रांतिकारी कवि राम प्रसाद बिस्मिल का जन्म 11 जून 1897 को शाहजहाँपुर में हुआ। वे काकोरी कांड के प्रमुख थे। 'सरफ़रोशी की तमन्ना' गीत उन्हीं के कारण घर-घर पहुँचा।",
+        "en": "Revolutionary poet Ram Prasad Bismil was born in Shahjahanpur on 11 June 1897. He led the Kakori action, and through him the song 'Sarfaroshi ki tamanna' reached every home."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "हनुमानाचे दगड",
+        "hi": "हनुमान के पत्थर",
+        "en": "Hanuman's floating stones"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "सेतू बांधताना वानर दगडांवर 'राम' लिहून ते समुद्रात टाकत, आणि दगड तरंगत. रामाला वाटले, आपणही एक दगड टाकावा. त्याने टाकलेला दगड बुडाला. राम चकित झाला. हनुमान हात जोडून म्हणाला, 'प्रभू, ज्याला तुम्ही सोडून देता तो कसा तरंगेल? तुमचे नाव धरलेले तरतात.' रामाने हसून हनुमानाला मिठी मारली. नाव मोठे होते ते त्यावरच्या भक्तांच्या विश्वासाने.",
+        "hi": "सेतु बनाते समय वानर पत्थरों पर 'राम' लिखकर समुद्र में डालते, और पत्थर तैरते। राम को लगा, मैं भी एक पत्थर डालूँ। उनका डाला पत्थर डूब गया। राम चकित हुए। हनुमान हाथ जोड़कर बोले, 'प्रभु, जिसे आप ही छोड़ दें वह कैसे तैरेगा? आपका नाम थामने वाले तर जाते हैं।' राम ने हँसकर हनुमान को गले लगाया। नाम बड़ा होता है उस पर भक्तों के विश्वास से।",
+        "en": "While building the bridge, the vanaras wrote 'Rama' on stones and threw them into the sea, and the stones floated. Rama decided to throw one himself, and it sank. Surprised, he turned to Hanuman, who folded his hands: 'Lord, how can anything float that you let go of? Those who hold your name are carried across.' Rama laughed and embraced him. A name grows great through the faith of those who hold it."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कवितेत ताकद असते, जर ती धैर्याने जगली गेली.",
+        "hi": "कविता में ताकत होती है, अगर उसे साहस से जिया जाए।",
+        "en": "A poem has power when it is lived with courage."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आवडणारे एक देशभक्तीपर गीत मुलांबरोबर म्हणा आणि त्याचा अर्थ सांगा.",
+        "hi": "आज कोई प्रिय देशभक्ति गीत बच्चों के साथ गाइए और उसका अर्थ बताइए।",
+        "en": "Today, sing a patriotic song you love with children and explain what it means."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "लहानपण दे गा देवा । मुंगी साखरेचा रवा ॥\nऐरावत रत्न थोर । त्यासी अंकुशाचा मार ॥"
+      },
+      "meaning": {
+        "mr": "देवा, मला लहानपण दे. लहान मुंगीला साखरेचा कण मिळतो, पण मोठ्या ऐरावतालाही अंकुशाचा मार खावा लागतो. नम्रतेतच खरे सुख आहे.",
+        "hi": "हे प्रभु, मुझे छोटापन दो। नन्ही चींटी को शक्कर का दाना मिलता है, पर विशाल ऐरावत को भी अंकुश की मार सहनी पड़ती है। विनम्रता में ही सच्चा सुख है।",
+        "en": "Lord, give me smallness. The tiny ant gets a grain of sugar, while even mighty Airavata must bear the goad. True ease lies in humility."
+      }
+    }
+  ]
+}
