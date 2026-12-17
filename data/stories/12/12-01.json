@@ -1,0 +1,62 @@
+{
+  "day": "12-01",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1988,
+      "title": {
+        "mr": "जागतिक एड्स दिन",
+        "hi": "विश्व एड्स दिवस",
+        "en": "World AIDS Day"
+      },
+      "text": {
+        "mr": "१९८८ पासून दरवर्षी १ डिसेंबरला जागतिक एड्स दिन पाळला जातो. योग्य माहिती, तपासणी आणि नियमित उपचार यामुळे आज एचआयव्ही असलेले लोक दीर्घ आणि निरोगी आयुष्य जगू शकतात. भीती आणि कलंक नव्हे, तर माहिती आणि आधार हाच खरा उपाय.",
+        "hi": "1988 से हर वर्ष 1 दिसंबर को विश्व एड्स दिवस मनाया जाता है। सही जानकारी, जाँच और नियमित उपचार से आज एचआईवी के साथ जी रहे लोग लंबा और स्वस्थ जीवन जी सकते हैं। डर और कलंक नहीं, जानकारी और सहारा ही सच्चा उपाय है।",
+        "en": "World AIDS Day has been observed every 1 December since 1988. With correct information, testing and regular treatment, people living with HIV today can lead long, healthy lives. The answer is knowledge and support, not fear and stigma."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सांबाची सूर्योपासना",
+        "hi": "सांब की सूर्योपासना",
+        "en": "Samba and the sun's healing"
+      },
+      "image": "https://bappaapp.com/art/surya-sun-god.webp",
+      "text": {
+        "mr": "पुराणकथा सांगते, कृष्णपुत्र सांब याला एका शापामुळे त्वचेचा भयंकर रोग झाला. लोक त्याला टाळू लागले आणि तो खचून गेला. तेव्हा ऋषींनी त्याला सूर्योपासना सांगितली. चंद्रभागेच्या (आजच्या ओडिशातील) काठी वर्षानुवर्षे धीराने उपासना आणि उपचार केल्यावर तो पूर्ण बरा झाला. कोणार्कच्या सूर्यमंदिराशी ही कथा जोडली जाते. आजार कितीही मोठा असो, धीर, उपचार आणि आधार मिळाला तर माणूस पुन्हा उभा राहतो.",
+        "hi": "पुराण कथा कहती है, कृष्णपुत्र सांब को एक शाप से त्वचा का भयंकर रोग हो गया। लोग उनसे कतराने लगे और वे टूट गए। तब ऋषियों ने उन्हें सूर्योपासना बताई। चंद्रभागा के (आज के ओडिशा में) तट पर वर्षों तक धैर्य से उपासना और उपचार करने पर वे पूरी तरह स्वस्थ हुए। कोणार्क के सूर्य मंदिर से यह कथा जुड़ी है। रोग कितना भी बड़ा हो, धैर्य, उपचार और सहारा मिले तो मनुष्य फिर खड़ा होता है।",
+        "en": "The Puranas tell that Krishna's son Samba was struck by a terrible skin disease through a curse. People shunned him and he lost heart. The sages taught him to worship the Sun, and after years of patient worship and treatment on the banks of the Chandrabhaga, in today's Odisha, he was fully healed; the story is linked with the Sun temple at Konark. However grave the illness, with patience, treatment and support a person can rise again."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आजारी माणसाला उपचारासोबत आपुलकीचीही गरज असते.",
+        "hi": "बीमार व्यक्ति को उपचार के साथ अपनेपन की भी ज़रूरत होती है।",
+        "en": "The sick need warmth as much as medicine."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या आजारी मित्राला किंवा नातेवाइकाला फोन करून विचारपूस करा.",
+        "hi": "आज किसी बीमार मित्र या रिश्तेदार को फ़ोन करके हालचाल पूछिए।",
+        "en": "Today, call a friend or relative who is unwell and ask how they are."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "देहे त्यागितां कीर्ति मागें उरावी ।\nमना सज्जना हेचि क्रीया धरावी ॥"
+      },
+      "meaning": {
+        "mr": "देह गेल्यानंतरही मागे चांगली कीर्ती उरावी, हे सज्जन मना, असेच कर्म कर.",
+        "hi": "देह छूटने के बाद भी पीछे अच्छी कीर्ति बचे, हे सज्जन मन, ऐसा ही कर्म करो।",
+        "en": "Live so that good fame remains when the body is gone; O good mind, let this be your way."
+      }
+    }
+  ]
+}

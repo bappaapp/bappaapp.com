@@ -1,0 +1,62 @@
+{
+  "day": "12-14",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1991,
+      "title": {
+        "mr": "राष्ट्रीय ऊर्जा संवर्धन दिन",
+        "hi": "राष्ट्रीय ऊर्जा संरक्षण दिवस",
+        "en": "National Energy Conservation Day"
+      },
+      "text": {
+        "mr": "भारतात १९९१ पासून १४ डिसेंबर हा राष्ट्रीय ऊर्जा संवर्धन दिन म्हणून पाळला जातो. वाचवलेली एक युनिट वीज ही निर्माण केलेल्या युनिटइतकीच मोलाची आहे. एलईडी दिवे, कार्यक्षम उपकरणे, सौरऊर्जा आणि 'गरज नसेल तर बंद' ही सवय यातून मोठी बचत होते.",
+        "hi": "भारत में 1991 से 14 दिसंबर को राष्ट्रीय ऊर्जा संरक्षण दिवस मनाया जाता है। बचाई गई एक यूनिट बिजली बनाई गई यूनिट जितनी ही क़ीमती है। एलईडी बल्ब, कुशल उपकरण, सौर ऊर्जा और 'ज़रूरत न हो तो बंद' की आदत से बड़ी बचत होती है।",
+        "en": "India has observed 14 December as National Energy Conservation Day since 1991. A unit of power saved is worth as much as a unit generated. LED lights, efficient appliances, solar energy and the habit of switching off what you don't need add up to big savings."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "विंध्य पर्वताची प्रतीक्षा",
+        "hi": "विंध्य पर्वत की प्रतीक्षा",
+        "en": "The mountain that waited"
+      },
+      "image": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "विंध्य पर्वताला मेरूचा हेवा वाटला आणि तो उंच उंच वाढू लागला. इतका की सूर्याचा मार्ग अडला आणि अर्ध्या जगात अंधार पडू लागला. देवांनी अगस्त्य ऋषींना विनंती केली. अगस्त्य दक्षिणेकडे जाताना विंध्याजवळ आले. गुरूला पाहून विंध्य नम्रपणे वाकला. अगस्त्य म्हणाले, 'मी परत येईपर्यंत असाच राहा.' अगस्त्य दक्षिणेतच राहिले, आणि विंध्य आजही वाकलेला आहे. अमर्याद वाढ सगळ्यांचा प्रकाश अडवते; संयम सगळ्यांना उजेड देतो.",
+        "hi": "विंध्य पर्वत को मेरु से ईर्ष्या हुई और वह ऊँचा-ऊँचा बढ़ने लगा। इतना कि सूर्य का मार्ग रुक गया और आधे संसार में अँधेरा छाने लगा। देवताओं ने अगस्त्य ऋषि से विनती की। अगस्त्य दक्षिण जाते हुए विंध्य के पास आए। गुरु को देखकर विंध्य विनम्रता से झुका। अगस्त्य बोले, 'मेरे लौटने तक ऐसे ही रहना।' अगस्त्य दक्षिण में ही रहे, और विंध्य आज भी झुका हुआ है। असीम वृद्धि सबका प्रकाश रोकती है; संयम सबको उजाला देता है।",
+        "en": "Jealous of Mount Meru, the Vindhya mountains began to grow higher and higher until they blocked the sun's path and half the world fell into darkness. The gods appealed to sage Agastya. On his way south he came to the Vindhyas, who bowed humbly before their guru. 'Stay like this until I return,' said Agastya. He never returned from the south, and the Vindhyas bow still. Unlimited growth blocks everyone's light; restraint lets it reach all."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "वाचवलेली ऊर्जा ही निर्माण केलेली ऊर्जा.",
+        "hi": "बचाई गई ऊर्जा ही बनाई गई ऊर्जा है।",
+        "en": "Energy saved is energy produced."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील न वापरलेले दिवे, पंखे आणि चार्जर बंद करण्याची सवय लावा.",
+        "hi": "आज घर के बिना उपयोग वाले बल्ब, पंखे और चार्जर बंद करने की आदत डालिए।",
+        "en": "Today, make a habit of switching off unused lights, fans and chargers at home."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "सत्य असत्यासीं मन केलें ग्वाही ।\nमानियेलें नाहीं बहुमता ॥"
+      },
+      "meaning": {
+        "mr": "सत्य आणि असत्य ठरवताना मी माझ्या मनालाच साक्षी केले; केवळ बहुमत आहे म्हणून काही मानले नाही.",
+        "hi": "सत्य और असत्य तय करने में मैंने अपने मन को साक्षी बनाया; केवल बहुमत के कारण कुछ नहीं माना।",
+        "en": "In judging true from false I made my own conscience the witness; I did not accept anything just because the many said so."
+      }
+    }
+  ]
+}

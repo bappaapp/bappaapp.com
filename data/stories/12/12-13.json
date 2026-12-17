@@ -1,0 +1,62 @@
+{
+  "day": "12-13",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2001,
+      "title": {
+        "mr": "संसद हल्ल्यातील शहिदांना अभिवादन",
+        "hi": "संसद हमले के शहीदों को नमन",
+        "en": "Remembering the Parliament attack"
+      },
+      "text": {
+        "mr": "१३ डिसेंबर २००१ रोजी दहशतवाद्यांनी दिल्लीतील संसद भवनावर हल्ला केला. सुरक्षा कर्मचाऱ्यांनी प्राणांची बाजी लावून त्यांना इमारतीत शिरण्यापासून रोखले. दिल्ली पोलीस, संसद सुरक्षा आणि सीआरपीएफचे जवान या हल्ल्यात शहीद झाले. लोकशाहीच्या मंदिराचे रक्षण करणाऱ्या या वीरांना अभिवादन.",
+        "hi": "13 दिसंबर 2001 को आतंकवादियों ने दिल्ली में संसद भवन पर हमला किया। सुरक्षाकर्मियों ने प्राणों की बाज़ी लगाकर उन्हें इमारत में घुसने से रोका। दिल्ली पुलिस, संसद सुरक्षा और सीआरपीएफ़ के जवान इस हमले में शहीद हुए। लोकतंत्र के मंदिर की रक्षा करने वाले इन वीरों को नमन।",
+        "en": "On 13 December 2001 terrorists attacked Parliament House in Delhi. Security personnel risked their lives to stop them entering the building, and members of the Delhi Police, Parliament security and the CRPF fell in the attack. We salute the heroes who defended the temple of democracy."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "दारावरचा लक्ष्मण",
+        "hi": "द्वार पर लक्ष्मण",
+        "en": "Lakshmana guards the door"
+      },
+      "image": "https://bappaapp.com/art/lakshmana-bow.webp",
+      "text": {
+        "mr": "रामायणाच्या शेवटी काळदेव रामाशी एकांतात बोलायला आले आणि अट घातली: 'आमच्या बोलण्यात जो कोणी व्यत्यय आणेल, त्याला मृत्युदंड.' राम म्हणाले, 'दारावर लक्ष्मण पहारा देईल.' तेवढ्यात दुर्वास ऋषी आले आणि म्हणाले, 'आत्ताच रामाला भेटू दे, नाहीतर संपूर्ण अयोध्येला शाप देईन.' लक्ष्मणाने क्षणभर विचार केला: एका माणसाचे प्राण की संपूर्ण नगरी? त्याने स्वतःच्या प्राणांचा विचार न करता दार उघडले आणि पुढे अटीनुसार प्राणत्याग केला. रक्षक स्वतःपेक्षा आधी सगळ्यांचा विचार करतो.",
+        "hi": "रामायण के अंत में कालदेव राम से एकांत में बात करने आए और शर्त रखी: 'हमारी बातचीत में जो भी बाधा डालेगा, उसे मृत्युदंड।' राम बोले, 'द्वार पर लक्ष्मण पहरा देंगे।' तभी दुर्वासा ऋषि आए और बोले, 'अभी राम से मिलने दो, नहीं तो पूरी अयोध्या को शाप दूँगा।' लक्ष्मण ने पल भर सोचा: एक व्यक्ति के प्राण या पूरी नगरी? उन्होंने अपने प्राणों की परवाह किए बिना द्वार खोला और आगे शर्त के अनुसार प्राणत्याग किया। रक्षक अपने से पहले सबका विचार करता है।",
+        "en": "Near the end of the Ramayana, Time himself came to speak with Rama alone, on one condition: whoever interrupted them must die. 'Lakshmana will guard the door,' said Rama. Then sage Durvasa arrived: 'Let me see Rama now, or I will curse all Ayodhya!' Lakshmana weighed it for a moment, one life against a whole city, and opened the door without a thought for himself, later giving up his life as the condition required. A guardian thinks of everyone before himself."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "लोकशाहीचे रक्षण शस्त्रांनी होते, पण ती टिकते नागरिकांच्या जागरूकतेने.",
+        "hi": "लोकतंत्र की रक्षा हथियारों से होती है, पर वह टिकता है नागरिकों की जागरूकता से।",
+        "en": "Arms defend a democracy; alert citizens keep it alive."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज सुरक्षा रक्षक किंवा पोलिसांना भेटलात तर आवर्जून त्यांचे आभार माना.",
+        "hi": "आज सुरक्षा गार्ड या पुलिस से मिलें तो ज़रूर उनका धन्यवाद कीजिए।",
+        "en": "Today, if you meet a security guard or police officer, make a point of thanking them."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "किंबहुना सर्वसुखीं । पूर्ण होऊनि तिहीं लोकीं ॥\nभजिजो आदिपुरुषीं । अखंडित ॥"
+      },
+      "meaning": {
+        "mr": "फार काय सांगावे, तिन्ही लोक सर्व सुखांनी परिपूर्ण होऊन आदिपुरुषाची अखंड भक्ती करोत.",
+        "hi": "अधिक क्या कहें, तीनों लोक सब सुखों से भरपूर होकर आदिपुरुष की अखंड भक्ति करें।",
+        "en": "In short, may the three worlds be filled with every happiness and worship the Primal Being without end."
+      }
+    }
+  ]
+}

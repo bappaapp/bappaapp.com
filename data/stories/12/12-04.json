@@ -1,0 +1,62 @@
+{
+  "day": "12-04",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1971,
+      "title": {
+        "mr": "नौदल दिन",
+        "hi": "नौसेना दिवस",
+        "en": "Navy Day"
+      },
+      "text": {
+        "mr": "४ डिसेंबर १९७१ रोजी भारतीय नौदलाने 'ऑपरेशन ट्रायडेंट'मध्ये कराची बंदरावर धाडसी हल्ला केला. त्या विजयाच्या स्मरणार्थ हा नौदल दिन साजरा होतो. महाराष्ट्राला नौदलाची परंपरा छत्रपती शिवाजी महाराजांपासून आहे; त्यांनी आरमार उभारले आणि सिंधुदुर्गसारखे जलदुर्ग बांधले.",
+        "hi": "4 दिसंबर 1971 को भारतीय नौसेना ने 'ऑपरेशन ट्राइडेंट' में कराची बंदरगाह पर साहसी हमला किया। उस विजय की याद में नौसेना दिवस मनाया जाता है। महाराष्ट्र में नौसेना की परंपरा छत्रपति शिवाजी महाराज से है; उन्होंने आरमार (नौसेना) खड़ा किया और सिंधुदुर्ग जैसे जलदुर्ग बनवाए।",
+        "en": "On 4 December 1971 the Indian Navy struck Karachi harbour in the daring Operation Trident, remembered every year on Navy Day. Maharashtra's naval tradition goes back to Chhatrapati Shivaji Maharaj, who built a navy and sea forts such as Sindhudurg."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अगस्त्यांनी सागर प्याला",
+        "hi": "अगस्त्य ने सागर पिया",
+        "en": "Agastya drinks the ocean"
+      },
+      "image": "https://bappaapp.com/art/varuna-water-god.webp",
+      "text": {
+        "mr": "कालकेय नावाचे असुर रात्री ऋषींवर हल्ला करून दिवसा समुद्राच्या तळाशी लपून बसायचे. देवांना ते सापडेनात. तेव्हा देव अगस्त्य ऋषींकडे गेले. अगस्त्यांनी संपूर्ण समुद्राचे पाणी आचमन करावे तसे पिऊन टाकले. तळ उघडा पडला, लपलेले असुर दिसले आणि देवांनी त्यांचा पराभव केला. समुद्राच्या खोलीत लपलेला शत्रूही धैर्य आणि युक्तीपुढे टिकत नाही.",
+        "hi": "कालकेय नाम के असुर रात में ऋषियों पर हमला करके दिन में समुद्र की तलहटी में छिप जाते थे। देवता उन्हें ढूँढ नहीं पा रहे थे। तब देवता अगस्त्य ऋषि के पास गए। अगस्त्य ने पूरे समुद्र का जल आचमन की तरह पी लिया। तल खुल गया, छिपे असुर दिखे और देवताओं ने उन्हें पराजित किया। समुद्र की गहराई में छिपा शत्रु भी साहस और युक्ति के आगे नहीं टिकता।",
+        "en": "The Kalakeya asuras attacked sages by night and hid at the bottom of the ocean by day, beyond the gods' reach. The gods turned to sage Agastya, who drank up the entire ocean as one sips water in a ritual. The seabed lay bare, the hidden asuras were exposed and the gods defeated them. No enemy hidden in the deep can withstand courage and ingenuity."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "ज्याचे आरमार, त्याचा समुद्र.",
+        "hi": "जिसकी नौसेना, उसका समुद्र।",
+        "en": "Whoever commands a navy commands the sea. (after Shivaji Maharaj)"
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांना सिंधुदुर्ग किंवा कोणत्याही जलदुर्गाची गोष्ट सांगा.",
+        "hi": "आज बच्चों को सिंधुदुर्ग या किसी जलदुर्ग की कहानी सुनाइए।",
+        "en": "Today, tell children the story of Sindhudurg or another sea fort."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "चलां कल्पतरूंचे आरव । चेतनाचिंतामणींचें गाव ॥\nबोलते जे अर्णव । पीयूषाचे ॥"
+      },
+      "meaning": {
+        "mr": "संत म्हणजे चालती-फिरती कल्पवृक्षांची बने, जिवंत चिंतामणींची गावे आणि बोलणारे अमृताचे सागर.",
+        "hi": "संत चलते-फिरते कल्पवृक्षों के वन हैं, जीवित चिंतामणियों के गाँव और बोलते हुए अमृत के सागर।",
+        "en": "The saints are walking groves of wish-granting trees, villages of living wish-jewels, oceans of nectar that speak."
+      }
+    }
+  ]
+}

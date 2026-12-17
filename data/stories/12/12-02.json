@@ -1,0 +1,62 @@
+{
+  "day": "12-02",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1984,
+      "title": {
+        "mr": "राष्ट्रीय प्रदूषण नियंत्रण दिन",
+        "hi": "राष्ट्रीय प्रदूषण नियंत्रण दिवस",
+        "en": "National Pollution Control Day"
+      },
+      "text": {
+        "mr": "२-३ डिसेंबर १९८४ च्या रात्री भोपाळमधील कारखान्यातून विषारी वायू गळती झाली आणि हजारो लोकांचा जीव गेला. त्या दुर्घटनेच्या स्मरणार्थ २ डिसेंबर हा राष्ट्रीय प्रदूषण नियंत्रण दिन म्हणून पाळला जातो. हवा, पाणी आणि माती स्वच्छ ठेवणे ही आपल्या सगळ्यांची जबाबदारी आहे.",
+        "hi": "2-3 दिसंबर 1984 की रात भोपाल के एक कारखाने से ज़हरीली गैस का रिसाव हुआ और हज़ारों लोगों की जान गई। उस त्रासदी की याद में 2 दिसंबर को राष्ट्रीय प्रदूषण नियंत्रण दिवस मनाया जाता है। हवा, पानी और मिट्टी को साफ़ रखना हम सबकी ज़िम्मेदारी है।",
+        "en": "On the night of 2-3 December 1984, poisonous gas leaked from a factory in Bhopal, killing thousands. In memory of that tragedy, 2 December is National Pollution Control Day. Keeping our air, water and soil clean is everyone's responsibility."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "धुंधुमार",
+        "hi": "धुंधुमार",
+        "en": "Dhundhu under the sands"
+      },
+      "image": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "महाभारतात कथा आहे: धुंधु नावाचा असुर वाळवंटात वाळूखाली दडून बसला होता. तो श्वास सोडायचा तेव्हा धूर, ठिणग्या आणि धूळ उठायची, भूकंप व्हायचे आणि आजूबाजूच्या आश्रमांत जगणे अशक्य झाले होते. उत्तंक ऋषींच्या विनंतीवरून राजा कुवलयाश्व आपल्या पुत्रांसह गेला. त्यांनी वाळू खणून धुंधुला बाहेर काढले आणि त्याचा नाश केला. म्हणून राजाला 'धुंधुमार' म्हणतात. लपलेल्या विषाला दुर्लक्षित केले तर ते सगळ्यांचा श्वास कोंडते.",
+        "hi": "महाभारत में कथा है: धुंधु नाम का असुर रेगिस्तान में रेत के नीचे छिपा था। वह साँस छोड़ता तो धुआँ, चिंगारियाँ और धूल उठती, भूकंप आते और आसपास के आश्रमों में जीना असंभव हो गया था। उत्तंक ऋषि के अनुरोध पर राजा कुवलयाश्व अपने पुत्रों के साथ गए। उन्होंने रेत खोदकर धुंधु को बाहर निकाला और उसका नाश किया। इसलिए राजा को 'धुंधुमार' कहते हैं। छिपे विष की अनदेखी करें तो वह सबकी साँस घोंट देता है।",
+        "en": "The Mahabharata tells of an asura, Dhundhu, who lay hidden beneath the desert sands. Each breath he let out raised smoke, sparks and dust and shook the earth, making life impossible in the nearby hermitages. At sage Uttanka's request King Kuvalayashva went with his sons, dug through the sands, drew Dhundhu out and destroyed him, earning the name Dhundhumara. Ignore a hidden poison and it chokes everyone's breath."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वच्छ हवा ही खरी संपत्ती; ती गेल्यावरच तिची किंमत कळते.",
+        "hi": "साफ़ हवा ही सच्ची संपत्ति है; वह जाने पर ही उसकी क़ीमत समझ आती है।",
+        "en": "Clean air is true wealth; we learn its worth only when it is gone."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कचरा जाळू नका आणि जवळच्या अंतरासाठी चालत किंवा सायकलने जा.",
+        "hi": "आज कचरा मत जलाइए और पास की दूरी के लिए पैदल या साइकिल से जाइए।",
+        "en": "Today, don't burn rubbish, and walk or cycle for short trips."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "विठू माझा लेकुरवाळा ।\nसंगें गोपाळांचा मेळा ॥"
+      },
+      "meaning": {
+        "mr": "माझा विठ्ठल लेकरांनी वेढलेला आहे; त्याच्यासोबत नेहमी भक्तांचा मेळा असतो.",
+        "hi": "मेरे विट्ठल बच्चों से घिरे रहते हैं; उनके साथ सदा भक्तों का मेला रहता है।",
+        "en": "My Vitthal is surrounded by children; a gathering of devotees is always with him."
+      }
+    }
+  ]
+}

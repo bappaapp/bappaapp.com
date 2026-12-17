@@ -1,0 +1,61 @@
+{
+  "day": "12-12",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "गीता जयंती",
+        "hi": "गीता जयंती",
+        "en": "Gita Jayanti"
+      },
+      "text": {
+        "mr": "मार्गशीर्ष शुद्ध एकादशीला, म्हणजे मोक्षदा एकादशीला, साधारण डिसेंबरमध्ये गीता जयंती साजरी होते. याच दिवशी कुरुक्षेत्रावर श्रीकृष्णाने अर्जुनाला गीता सांगितली, अशी परंपरा आहे. ७०० श्लोकांची भगवद्गीता जगातील अनेक भाषांत अनुवादित झाली आहे आणि मराठीत ज्ञानेश्वरांनी तिच्यावर 'ज्ञानेश्वरी' लिहिली.",
+        "hi": "मार्गशीर्ष शुक्ल एकादशी, यानी मोक्षदा एकादशी को, आमतौर पर दिसंबर में गीता जयंती मनाई जाती है। परंपरा है कि इसी दिन कुरुक्षेत्र में श्रीकृष्ण ने अर्जुन को गीता सुनाई। 700 श्लोकों की भगवद्गीता विश्व की अनेक भाषाओं में अनूदित हुई है, और मराठी में ज्ञानेश्वर ने उस पर 'ज्ञानेश्वरी' लिखी।",
+        "en": "Gita Jayanti is celebrated on Mokshada Ekadashi in Margashirsha, usually in December; tradition holds that on this day Krishna taught the Gita to Arjuna at Kurukshetra. The 700-verse Bhagavad Gita has been translated into many of the world's languages, and in Marathi Dnyaneshwar wrote his Dnyaneshwari on it."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अर्जुन गीता विसरला",
+        "hi": "अर्जुन गीता भूल गए",
+        "en": "Arjuna forgets the Gita"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "text": {
+        "mr": "युद्ध संपल्यावर एके दिवशी अर्जुन कृष्णाला म्हणाला, 'रणांगणावर तू जे ज्ञान दिलेस, ते मी विसरलो. पुन्हा सांग.' कृष्ण थोडा नाराज झाला: 'ते मी योगयुक्त अवस्थेत सांगितले होते; तसेच पुन्हा सांगणे आता शक्य नाही. तू ते जपून ठेवायला हवे होते.' तरीही त्याने अर्जुनाला जमेल तसे पुन्हा समजावले; तोच भाग 'अनुगीता' म्हणून ओळखला जातो. ऐकलेले ज्ञान रोज आठवले, आचरणात आणले, तरच ते टिकते.",
+        "hi": "युद्ध समाप्त होने पर एक दिन अर्जुन ने कृष्ण से कहा, 'रणभूमि में आपने जो ज्ञान दिया, वह मैं भूल गया। फिर से सुनाइए।' कृष्ण कुछ अप्रसन्न हुए: 'वह मैंने योगयुक्त अवस्था में कहा था; वैसा ही फिर कहना अब संभव नहीं। तुम्हें उसे सँभालकर रखना चाहिए था।' फिर भी उन्होंने अर्जुन को जितना संभव था, फिर समझाया; वही भाग 'अनुगीता' कहलाता है। सुना हुआ ज्ञान रोज़ याद किया जाए, आचरण में उतारा जाए, तभी टिकता है।",
+        "en": "After the war Arjuna said to Krishna one day, 'I have forgotten what you taught me on the battlefield. Tell me again.' Krishna was displeased: 'I spoke it in a state of yoga; I cannot repeat it the same way now. You should have treasured it.' Still he explained what he could once more, and that teaching is known as the Anugita. Knowledge stays only when it is recalled and practised every day."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कर्म करत राहा; फळाची चिंता सोडा.",
+        "hi": "कर्म करते रहो; फल की चिंता छोड़ो।",
+        "en": "Keep doing your work; let go of anxiety over the fruit."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज गीतेतील एक श्लोक अर्थासह वाचा आणि दिवसभरात तो एकदा तरी आचरणात आणा.",
+        "hi": "आज गीता का एक श्लोक अर्थ सहित पढ़िए और दिन में कम से कम एक बार उसे आचरण में लाइए।",
+        "en": "Today, read one verse of the Gita with its meaning and put it into practice at least once."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "eknath",
+      "text": {
+        "mr": "माझें माहेर पंढरी ।\nआहे भिवरेच्या तीरीं ॥"
+      },
+      "meaning": {
+        "mr": "भीमा नदीच्या काठी असलेले पंढरपूर हेच माझे माहेर आहे.",
+        "hi": "भीमा नदी के तट पर बसा पंढरपुर ही मेरा मायका है।",
+        "en": "Pandharpur, on the banks of the Bhima, is my mother's home."
+      }
+    }
+  ]
+}

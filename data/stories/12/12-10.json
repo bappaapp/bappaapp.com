@@ -1,0 +1,62 @@
+{
+  "day": "12-10",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1948,
+      "title": {
+        "mr": "मानवी हक्क दिन",
+        "hi": "मानवाधिकार दिवस",
+        "en": "Human Rights Day"
+      },
+      "text": {
+        "mr": "१० डिसेंबर १९४८ रोजी संयुक्त राष्ट्रांनी मानवी हक्कांचा जागतिक जाहीरनामा स्वीकारला. त्याच्या पहिल्या कलमात 'सर्व मनुष्य जन्मतः स्वतंत्र आणि समान आहेत' असे म्हटले आहे. भारताच्या हंसा मेहता यांनी 'सर्व पुरुष' ऐवजी 'सर्व मनुष्य' हे शब्द आग्रहाने घालायला लावले.",
+        "hi": "10 दिसंबर 1948 को संयुक्त राष्ट्र ने मानवाधिकारों की सार्वभौमिक घोषणा स्वीकार की। उसके पहले अनुच्छेद में कहा गया है, 'सभी मनुष्य जन्म से स्वतंत्र और समान हैं।' भारत की हंसा मेहता ने 'सभी पुरुष' के बजाय 'सभी मनुष्य' शब्द आग्रहपूर्वक रखवाए।",
+        "en": "On 10 December 1948 the UN adopted the Universal Declaration of Human Rights, whose first article declares that all human beings are born free and equal. India's Hansa Mehta insisted on the words 'all human beings' in place of 'all men'."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गंगेच्या पायरीवर कबीर",
+        "hi": "गंगा की सीढ़ी पर कबीर",
+        "en": "Kabir on the ghat steps"
+      },
+      "image": "https://bappaapp.com/art/ganga-water-pot.webp",
+      "text": {
+        "mr": "कबीर विणकराच्या घरात वाढले, आणि त्या काळी त्यांना गुरू मिळणे कठीण होते. एके पहाटे स्वामी रामानंद गंगास्नानाला निघाले, तेव्हा कबीर घाटाच्या पायरीवर आडवे झोपले. अंधारात रामानंदांचा पाय त्यांच्यावर पडला आणि ते सहज उद्गारले, 'राम, राम!' कबीरांनी तोच गुरुमंत्र मानला. पुढे कबीरांनी गायले, 'जात न पूछो साधु की, पूछ लीजिए ज्ञान.' प्रत्येक माणसात एकच ज्योत आहे; सन्मान जन्मावर नाही, माणूसपणावर आहे.",
+        "hi": "कबीर जुलाहे के घर पले, और उस समय उन्हें गुरु मिलना कठिन था। एक भोर स्वामी रामानंद गंगा स्नान को निकले, तब कबीर घाट की सीढ़ी पर लेट गए। अँधेरे में रामानंद का पैर उन पर पड़ा और वे सहज बोल उठे, 'राम, राम!' कबीर ने उसी को गुरुमंत्र मान लिया। आगे कबीर ने गाया, 'जाति न पूछो साधु की, पूछ लीजिए ज्ञान।' हर मनुष्य में एक ही ज्योति है; सम्मान जन्म पर नहीं, मनुष्यता पर है।",
+        "en": "Kabir grew up in a weaver's home, and in his day such a boy could hardly hope for a guru. One dawn, as Swami Ramananda went down to bathe in the Ganga, Kabir lay across the ghat steps. In the dark Ramananda's foot touched him and he exclaimed, 'Rama, Rama!' Kabir took that as his initiation. Later he sang, 'Ask not a saint his caste; ask about his wisdom.' The same light burns in every person; dignity belongs to our humanity, not our birth."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "माझे हक्क जिथे सुरू होतात, तिथे दुसऱ्याचे संपत नाहीत.",
+        "hi": "जहाँ मेरे अधिकार शुरू होते हैं, वहाँ दूसरे के ख़त्म नहीं होते।",
+        "en": "My rights do not begin where another's end; they stand together."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरात काम करणाऱ्या किंवा मदत करणाऱ्या व्यक्तीला योग्य मोबदला आणि आदराने वागणूक मिळते का, याचा विचार करा.",
+        "hi": "आज सोचिए कि घर में काम करने या मदद करने वाले व्यक्ति को उचित मेहनताना और आदर मिलता है या नहीं।",
+        "en": "Today, consider whether those who work in or help your home get fair pay and respectful treatment."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "दिसामाजीं कांहीं तरी तें लिहावें ।\nप्रसंगीं अखंडित वाचीत जावें ॥"
+      },
+      "meaning": {
+        "mr": "दररोज काही ना काही लिहावे आणि जमेल तेव्हा सतत वाचत राहावे.",
+        "hi": "हर दिन कुछ न कुछ लिखो और जब भी अवसर मिले, लगातार पढ़ते रहो।",
+        "en": "Write something every day, and whenever you can, keep reading."
+      }
+    }
+  ]
+}

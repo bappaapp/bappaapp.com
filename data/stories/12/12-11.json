@@ -1,0 +1,62 @@
+{
+  "day": "12-11",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1882,
+      "title": {
+        "mr": "सुब्रमण्य भारती जयंती",
+        "hi": "सुब्रमण्य भारती जयंती",
+        "en": "Subramania Bharati's birth anniversary"
+      },
+      "text": {
+        "mr": "तमिळ महाकवी सुब्रमण्य भारती यांचा जन्म ११ डिसेंबर १८८२ रोजी एट्टयपुरम येथे झाला. राष्ट्रभक्ती, स्त्रीस्वातंत्र्य आणि जातिभेदविरोधी विचार त्यांनी कवितांतून मांडले. 'महाकवी भारतियार' म्हणून ओळखले जाणारे भारती अनेक भाषांचे जाणकार होते.",
+        "hi": "तमिल महाकवि सुब्रमण्य भारती का जन्म 11 दिसंबर 1882 को एट्टयपुरम में हुआ। राष्ट्रभक्ति, स्त्री स्वतंत्रता और जातिभेद विरोधी विचार उन्होंने कविताओं में रखे। 'महाकवि भारतियार' के नाम से प्रसिद्ध भारती कई भाषाओं के जानकार थे।",
+        "en": "Tamil poet Subramania Bharati was born at Ettayapuram on 11 December 1882. Known as Mahakavi Bharathiyar, he knew many languages and wrote poems of patriotism, women's freedom and opposition to caste."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "याज्ञवल्क्य आणि तित्तिर पक्षी",
+        "hi": "याज्ञवल्क्य और तीतर पक्षी",
+        "en": "Yajnavalkya and the partridges"
+      },
+      "image": "https://bappaapp.com/art/surya-sun-god.webp",
+      "text": {
+        "mr": "याज्ञवल्क्य वैशंपायन ऋषींचे शिष्य होते. एका वादात गुरू रागावले आणि म्हणाले, 'माझ्याकडून शिकलेले सगळे परत कर!' याज्ञवल्क्यांनी शिकलेला यजुर्वेद उलटून टाकला. इतर शिष्यांनी तित्तिर पक्ष्यांचे रूप घेऊन तो वेद टिपला; तोच 'तैत्तिरीय' शाखा झाला. रिक्त झालेल्या याज्ञवल्क्यांनी हार मानली नाही. त्यांनी सूर्याची उपासना केली आणि सूर्याकडून नवा 'शुक्ल यजुर्वेद' शिकला. ज्ञान हिरावले गेले तरी शिकण्याची जिद्द हिरावता येत नाही.",
+        "hi": "याज्ञवल्क्य वैशंपायन ऋषि के शिष्य थे। एक विवाद में गुरु क्रोधित हुए और बोले, 'मुझसे सीखा सब लौटा दो!' याज्ञवल्क्य ने सीखा यजुर्वेद उगल दिया। अन्य शिष्यों ने तीतर पक्षियों का रूप लेकर वह वेद चुग लिया; वही 'तैत्तिरीय' शाखा बनी। ख़ाली हुए याज्ञवल्क्य ने हार नहीं मानी। उन्होंने सूर्य की उपासना की और सूर्य से नया 'शुक्ल यजुर्वेद' सीखा। ज्ञान छीना जा सकता है, पर सीखने की ज़िद नहीं।",
+        "en": "Yajnavalkya was a pupil of sage Vaishampayana. After a quarrel his angry teacher demanded, 'Give back all you learned from me!', and Yajnavalkya disgorged the Yajurveda. The other pupils took the form of partridges (tittira) and picked it up, and it became the Taittiriya branch. Emptied, Yajnavalkya did not give up: he worshipped the Sun and learned from him a new Veda, the Shukla Yajurveda. Knowledge can be taken from you; the will to learn cannot."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अनेक भाषा शिकल्याने मन मोठे होते.",
+        "hi": "कई भाषाएँ सीखने से मन बड़ा होता है।",
+        "en": "Learning many languages enlarges the mind."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज दुसऱ्या एखाद्या भारतीय भाषेतील पाच नवे शब्द शिका.",
+        "hi": "आज किसी दूसरी भारतीय भाषा के पाँच नए शब्द सीखिए।",
+        "en": "Today, learn five new words in another Indian language."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्ही वैकुंठवासी । आलों याचि कारणासी ॥\nबोलिले जे ऋषी । साच भावें वर्ताया ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही वैकुंठवासी याच कारणासाठी पृथ्वीवर आलो आहोत: ऋषींनी जे सांगितले ते खऱ्या भावाने आचरणात आणण्यासाठी.",
+        "hi": "हम वैकुंठवासी इसी कारण धरती पर आए हैं: ऋषियों ने जो कहा, उसे सच्चे भाव से आचरण में लाने के लिए।",
+        "en": "We dwellers of Vaikuntha have come for this one purpose: to live out, sincerely, what the sages taught."
+      }
+    }
+  ]
+}

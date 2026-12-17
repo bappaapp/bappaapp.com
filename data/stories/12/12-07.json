@@ -1,0 +1,62 @@
+{
+  "day": "12-07",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1949,
+      "title": {
+        "mr": "सशस्त्र सेना ध्वज दिन",
+        "hi": "सशस्त्र सेना झंडा दिवस",
+        "en": "Armed Forces Flag Day"
+      },
+      "text": {
+        "mr": "१९४९ पासून ७ डिसेंबर हा सशस्त्र सेना ध्वज दिन म्हणून पाळला जातो. या दिवशी जमा होणारा निधी शहीद जवानांच्या कुटुंबांसाठी, जखमी सैनिकांसाठी आणि माजी सैनिकांच्या कल्याणासाठी वापरला जातो. सीमेवर जागणाऱ्यांसाठी आपणही काही देणे लागतो.",
+        "hi": "1949 से 7 दिसंबर को सशस्त्र सेना झंडा दिवस मनाया जाता है। इस दिन जमा होने वाली राशि शहीद जवानों के परिवारों, घायल सैनिकों और पूर्व सैनिकों के कल्याण के लिए उपयोग होती है। सीमा पर जागने वालों के प्रति हमारा भी कुछ कर्तव्य है।",
+        "en": "Since 1949, 7 December has been Armed Forces Flag Day. The funds collected support the families of fallen soldiers, the wounded and veterans. We owe something to those who stay awake at the border."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शत्रुघ्न आणि लवणासुर",
+        "hi": "शत्रुघ्न और लवणासुर",
+        "en": "Shatrughna and Lavanasura"
+      },
+      "image": "https://bappaapp.com/art/scene-ayodhya.webp",
+      "text": {
+        "mr": "रामायणात सर्वात कमी बोलला गेलेला भाऊ म्हणजे शत्रुघ्न. राम वनवासात, लक्ष्मण रामासोबत, भरत नंदिग्रामात; आणि अयोध्येचा दैनंदिन कारभार शांतपणे शत्रुघ्न सांभाळत होता. पुढे मधुवनातील लवणासुर ऋषींना छळू लागला, तेव्हा रामाने ही कामगिरी शत्रुघ्नावर सोपवली. त्याने लवणासुराचा पराभव केला आणि मथुरा नगरी वसवली. प्रसिद्धीपासून दूर राहून कर्तव्य बजावणारे हेच देशाचे खरे रक्षक.",
+        "hi": "रामायण में सबसे कम चर्चित भाई हैं शत्रुघ्न। राम वनवास में, लक्ष्मण राम के साथ, भरत नंदिग्राम में; और अयोध्या का रोज़ का कामकाज चुपचाप शत्रुघ्न संभाल रहे थे। आगे मधुवन का लवणासुर ऋषियों को सताने लगा, तब राम ने यह काम शत्रुघ्न को सौंपा। उन्होंने लवणासुर को पराजित किया और मथुरा नगरी बसाई। प्रसिद्धि से दूर रहकर कर्तव्य निभाने वाले ही देश के सच्चे रक्षक हैं।",
+        "en": "Shatrughna is the least-spoken-of brother in the Ramayana. With Rama in exile, Lakshmana beside him and Bharata at Nandigram, it was Shatrughna who quietly ran Ayodhya's daily affairs. Later, when Lavanasura of Madhuvana began tormenting the sages, Rama entrusted the task to him; Shatrughna defeated the asura and founded the city of Mathura. Those who do their duty far from the limelight are a nation's true guardians."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आपण निवांत झोपतो, कारण कोणीतरी सीमेवर जागा असतो.",
+        "hi": "हम चैन से सोते हैं, क्योंकि कोई सीमा पर जाग रहा होता है।",
+        "en": "We sleep in peace because someone stands awake at the border."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज सशस्त्र सेना ध्वज निधीला यथाशक्ती योगदान द्या.",
+        "hi": "आज सशस्त्र सेना झंडा कोष में यथाशक्ति योगदान दीजिए।",
+        "en": "Today, contribute what you can to the Armed Forces Flag Day Fund."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "विठ्ठल आमुचें जीवन । आगमनिगमाचें स्थान ॥\nविठ्ठल सिद्धीचें साधन । विठ्ठल ध्यान विसावा ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठल हेच आमचे जीवन, सर्व वेद-शास्त्रांचे स्थान. विठ्ठलच साधना आणि विठ्ठलच ध्यानातील विसावा.",
+        "hi": "विट्ठल ही हमारा जीवन है, सारे वेद-शास्त्रों का धाम। विट्ठल ही साधना है और विट्ठल ही ध्यान का विश्राम।",
+        "en": "Vitthal is our very life, the home of all scripture. Vitthal is the means to every attainment, and the rest we find in meditation."
+      }
+    }
+  ]
+}

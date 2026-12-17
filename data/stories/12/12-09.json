@@ -1,0 +1,62 @@
+{
+  "day": "12-09",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2003,
+      "title": {
+        "mr": "आंतरराष्ट्रीय भ्रष्टाचारविरोधी दिन",
+        "hi": "अंतरराष्ट्रीय भ्रष्टाचार निरोधक दिवस",
+        "en": "International Anti-Corruption Day"
+      },
+      "text": {
+        "mr": "२००३ मध्ये संयुक्त राष्ट्रांनी भ्रष्टाचाराविरुद्धचा करार स्वीकारला आणि ९ डिसेंबर हा भ्रष्टाचारविरोधी दिन ठरला. लाच देणे आणि घेणे दोन्ही गुन्हे आहेत. प्रामाणिकपणाची सुरुवात मोठ्या पदांपासून नाही, आपल्या रोजच्या छोट्या व्यवहारांपासून होते.",
+        "hi": "2003 में संयुक्त राष्ट्र ने भ्रष्टाचार के विरुद्ध संधि स्वीकार की और 9 दिसंबर भ्रष्टाचार निरोधक दिवस बना। रिश्वत देना और लेना दोनों अपराध हैं। ईमानदारी की शुरुआत बड़े पदों से नहीं, हमारे रोज़ के छोटे व्यवहारों से होती है।",
+        "en": "In 2003 the UN adopted its Convention against Corruption, and 9 December became International Anti-Corruption Day. Giving and taking bribes are both crimes. Honesty begins not in high office but in our small everyday dealings."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "चाणक्यांचे दोन दिवे",
+        "hi": "चाणक्य के दो दीये",
+        "en": "Chanakya's two lamps"
+      },
+      "image": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "लोककथा सांगते, एका रात्री एक परदेशी प्रवासी चाणक्यांना भेटायला आला. चाणक्य एका दिव्याच्या उजेडात राज्याचे काम करत होते. पाहुणा बसताच त्यांनी तो दिवा विझवला आणि दुसरा दिवा लावला. पाहुण्याने आश्चर्याने कारण विचारले. चाणक्य म्हणाले, 'तो दिवा राज्याच्या तेलाचा आहे; राज्याच्या कामासाठी. आपल्या गप्पा माझ्या खासगी आहेत, म्हणून माझ्या स्वतःच्या तेलाचा दिवा.' सत्ता असूनही सार्वजनिक संपत्तीचा एक थेंबही स्वतःसाठी न वापरणे, हाच खरा प्रामाणिकपणा.",
+        "hi": "लोककथा कहती है, एक रात एक विदेशी यात्री चाणक्य से मिलने आया। चाणक्य एक दीये के प्रकाश में राज्य का काम कर रहे थे। अतिथि के बैठते ही उन्होंने वह दीया बुझाया और दूसरा दीया जलाया। अतिथि ने आश्चर्य से कारण पूछा। चाणक्य बोले, 'वह दीया राज्य के तेल का है; राज्य के काम के लिए। हमारी बातचीत निजी है, इसलिए मेरे अपने तेल का दीया।' सत्ता होते हुए भी सार्वजनिक संपत्ति की एक बूँद भी अपने लिए न लेना ही सच्ची ईमानदारी है।",
+        "en": "A folk tale says a foreign traveller once visited Chanakya at night. Chanakya was working by the light of one lamp; as soon as his guest sat down he put it out and lit another. Asked why, he said, 'That lamp burns the state's oil, for the state's work. Our conversation is private, so it burns my own oil.' Not taking a single drop of public wealth for oneself, even with power in hand, is true integrity."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "लाच लहान असो वा मोठी, ती विश्वासाचा खून करते.",
+        "hi": "रिश्वत छोटी हो या बड़ी, वह विश्वास का क़त्ल करती है।",
+        "en": "A bribe, small or large, kills trust."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणतेही सरकारी काम असल्यास ते ऑनलाइन किंवा अधिकृत मार्गानेच करा, एजंटद्वारे नाही.",
+        "hi": "आज कोई भी सरकारी काम हो तो उसे ऑनलाइन या अधिकृत रास्ते से ही कीजिए, दलाल से नहीं।",
+        "en": "Today, do any government work online or through official channels, never through a middleman."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "युगें अठ्ठावीस विटेवरी उभा ।\nवामांगीं रखुमाई दिसे दिव्य शोभा ॥"
+      },
+      "meaning": {
+        "mr": "अठ्ठावीस युगांपासून विठ्ठल विटेवर उभा आहे, आणि डाव्या बाजूला रखुमाई दिव्य शोभेने दिसते.",
+        "hi": "अट्ठाईस युगों से विट्ठल ईंट पर खड़े हैं, और बाईं ओर रखुमाई दिव्य शोभा से दिखती हैं।",
+        "en": "For twenty-eight ages Vitthal has stood on the brick, with Rukmini at his left, radiant and divine."
+      }
+    }
+  ]
+}

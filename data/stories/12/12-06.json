@@ -1,0 +1,62 @@
+{
+  "day": "12-06",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1956,
+      "title": {
+        "mr": "महापरिनिर्वाण दिन",
+        "hi": "महापरिनिर्वाण दिवस",
+        "en": "Mahaparinirvan Din"
+      },
+      "text": {
+        "mr": "भारतरत्न डॉ. बाबासाहेब आंबेडकर यांचे ६ डिसेंबर १९५६ रोजी दिल्लीत महापरिनिर्वाण झाले. त्यांचे अंत्यसंस्कार मुंबईत दादर चौपाटीवर झाले, जिथे आज चैत्यभूमी आहे. या दिवशी लाखो अनुयायी तिथे अभिवादन करायला येतात. संविधानाचे शिल्पकार आणि समतेचे महान योद्धे म्हणून ते सदैव स्मरणात राहतील.",
+        "hi": "भारत रत्न डॉ. बाबासाहेब आंबेडकर का 6 दिसंबर 1956 को दिल्ली में महापरिनिर्वाण हुआ। उनका अंतिम संस्कार मुंबई में दादर चौपाटी पर हुआ, जहाँ आज चैत्यभूमि है। इस दिन लाखों अनुयायी वहाँ अभिवादन करने आते हैं। संविधान के शिल्पकार और समता के महान योद्धा के रूप में वे सदा याद किए जाएँगे।",
+        "en": "Bharat Ratna Dr Babasaheb Ambedkar attained mahaparinirvan in Delhi on 6 December 1956. His last rites were held at Dadar Chowpatty in Mumbai, now Chaityabhoomi, where lakhs gather on this day to pay tribute to the architect of the Constitution and great champion of equality."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रंगभूमीवरील कर्ण",
+        "hi": "रंगभूमि में कर्ण",
+        "en": "Karna at the tournament"
+      },
+      "image": "https://bappaapp.com/art/karna-bow.webp",
+      "text": {
+        "mr": "हस्तिनापुरात राजकुमारांच्या शस्त्रविद्येचे प्रदर्शन होते. अर्जुनाने अद्भुत कौशल्य दाखवले. तेवढ्यात एक तेजस्वी तरुण पुढे आला आणि त्याने अर्जुनाचे प्रत्येक कौशल्य तितक्याच सहजतेने करून दाखवले. तो होता कर्ण. पण कृपाचार्यांनी विचारले, 'तुझे कुळ कोणते?' सारथ्याचा मुलगा म्हणून त्याला अर्जुनाशी स्पर्धा करण्याचा हक्क नाकारला गेला. कर्ण मान खाली घालून उभा राहिला. गुणांऐवजी जन्म पाहणारा समाज स्वतःचेच नुकसान करतो; हाच अन्याय पुढे महाभारताच्या मुळाशी राहिला.",
+        "hi": "हस्तिनापुर में राजकुमारों की शस्त्र विद्या का प्रदर्शन था। अर्जुन ने अद्भुत कौशल दिखाया। तभी एक तेजस्वी युवक आगे आया और उसने अर्जुन का हर कौशल उतनी ही सहजता से करके दिखाया। वह था कर्ण। पर कृपाचार्य ने पूछा, 'तुम्हारा कुल कौन-सा है?' सारथी का पुत्र होने के कारण उसे अर्जुन से मुक़ाबले का अधिकार नहीं दिया गया। कर्ण सिर झुकाए खड़ा रहा। गुणों के बजाय जन्म देखने वाला समाज अपना ही नुक़सान करता है; यही अन्याय आगे महाभारत की जड़ में रहा।",
+        "en": "At Hastinapura the princes displayed their skill at arms, and Arjuna dazzled everyone. Then a radiant young man stepped forward and matched every feat with equal ease. It was Karna. But Kripa asked, 'What is your lineage?' As a charioteer's son he was denied the right to compete with Arjuna, and he stood with bowed head. A society that judges birth instead of merit harms itself; that injustice lay at the root of the great war."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शिका, संघटित व्हा, संघर्ष करा.",
+        "hi": "शिक्षित बनो, संगठित रहो, संघर्ष करो।",
+        "en": "Educate, organise, agitate. (Dr Babasaheb Ambedkar)"
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज डॉ. आंबेडकरांच्या लेखनातील किमान एक उतारा वाचा.",
+        "hi": "आज डॉ. आंबेडकर के लेखन का कम से कम एक अंश पढ़िए।",
+        "en": "Today, read at least one passage from Dr Ambedkar's writings."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "दया तिचें नांव भूतांचें पाळण ।\nआणिक निर्दाळण कंटकांचें ॥"
+      },
+      "meaning": {
+        "mr": "सर्व जीवांचे रक्षण करणे यालाच दया म्हणतात, आणि त्यांना त्रास देणाऱ्या कंटकांना दूर करणे हाही दयेचाच भाग आहे.",
+        "hi": "सब जीवों का पालन करना ही दया है, और उन्हें सताने वाले कांटों को हटाना भी दया का ही हिस्सा है।",
+        "en": "Compassion means caring for all beings, and also removing the thorns that harm them."
+      }
+    }
+  ]
+}

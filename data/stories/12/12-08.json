@@ -1,0 +1,61 @@
+{
+  "day": "12-08",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "दत्त जयंती",
+        "hi": "दत्त जयंती",
+        "en": "Datta Jayanti"
+      },
+      "text": {
+        "mr": "मार्गशीर्ष पौर्णिमेला, साधारण डिसेंबरमध्ये, दत्त जयंती साजरी होते. अत्री-अनसूयेचा पुत्र दत्तात्रेय हा ब्रह्मा, विष्णू, महेश यांचे एकत्रित रूप मानला जातो. गाणगापूर, नरसोबाची वाडी, औदुंबर आणि माहूर येथे या दिवशी मोठा उत्सव असतो. 'दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा'चा गजर होतो.",
+        "hi": "मार्गशीर्ष पूर्णिमा को, आमतौर पर दिसंबर में, दत्त जयंती मनाई जाती है। अत्रि-अनसूया के पुत्र दत्तात्रेय को ब्रह्मा, विष्णु, महेश का संयुक्त रूप माना जाता है। गाणगापुर, नरसोबा की वाड़ी, औदुंबर और माहूर में इस दिन बड़ा उत्सव होता है। 'दिगंबरा दिगंबरा श्रीपाद वल्लभ दिगंबरा' की गूँज होती है।",
+        "en": "Datta Jayanti falls on Margashirsha Purnima, usually in December. Dattatreya, son of Atri and Anasuya, is revered as Brahma, Vishnu and Shiva in one. Ganagapur, Narsobachi Wadi, Audumbar and Mahur hold great festivals, ringing with 'Digambara Digambara Shripada Vallabha Digambara'."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अलर्क आणि दत्तात्रेय",
+        "hi": "अलर्क और दत्तात्रेय",
+        "en": "Alarka and Dattatreya"
+      },
+      "image": "https://bappaapp.com/art/dattatreya-three-heads.webp",
+      "text": {
+        "mr": "मदालसेचा पुत्र अलर्क उत्तम राजा झाला, पण राज्य, संपत्ती आणि सुखांत तो गुंतून गेला. त्याच्या भावाने त्याच्यावर स्वारी केली आणि अलर्क हरू लागला. दुःखी होऊन तो दत्तात्रेयांच्या आश्रयाला गेला. दत्तांनी विचारले, 'दुःख कोणाला होते आहे? तुला की तुझ्या शरीराला आणि राज्याला?' त्यांनी त्याला योग आणि विवेकाचा उपदेश केला. अलर्काचे मन शांत झाले, त्याने भावाशी सलोखा केला. आईने रुजवलेले बीज गुरूने फुलवले.",
+        "hi": "मदालसा के पुत्र अलर्क उत्तम राजा बने, पर राज्य, धन और सुखों में उलझ गए। उनके भाई ने उन पर चढ़ाई की और अलर्क हारने लगे। दुखी होकर वे दत्तात्रेय की शरण में गए। दत्त ने पूछा, 'दुख किसे हो रहा है? तुम्हें या तुम्हारे शरीर और राज्य को?' उन्होंने उन्हें योग और विवेक का उपदेश दिया। अलर्क का मन शांत हुआ, उन्होंने भाई से मेल कर लिया। माँ ने बोया बीज गुरु ने खिलाया।",
+        "en": "Madalasa's son Alarka became a fine king but grew entangled in power, wealth and pleasure. When his brother marched against him and he began to lose, he sought refuge with Dattatreya in distress. 'Who is suffering?' asked Datta. 'You, or your body and your kingdom?' He taught him yoga and discernment; Alarka's mind grew calm and he made peace with his brother. The seed his mother had sown, the guru brought to flower."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "गुरू शोधायला दूर जाण्याची गरज नाही; शिकायची तयारी असली की सगळे जग गुरू होते.",
+        "hi": "गुरु ढूँढने दूर जाने की ज़रूरत नहीं; सीखने की तैयारी हो तो सारा संसार गुरु बन जाता है।",
+        "en": "No need to search far for a guru; when you are ready to learn, the whole world teaches."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज 'गुरुचरित्रा'तील किंवा दत्त भक्तीतील एखादे पद वाचा किंवा ऐका.",
+        "hi": "आज 'गुरुचरित्र' या दत्त भक्ति का कोई पद पढ़िए या सुनिए।",
+        "en": "Today, read or listen to a passage from the Gurucharitra or a Datta bhajan."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "चंद्रमे जे अलांछन । मार्तंड जे तापहीन ॥\nते सर्वांही सदा सज्जन । सोयरे होतु ॥"
+      },
+      "meaning": {
+        "mr": "जे डाग नसलेल्या चंद्रासारखे आणि दाह नसलेल्या सूर्यासारखे आहेत, असे सज्जन सर्वांचे सदैव आप्त होवोत.",
+        "hi": "जो बिना दाग के चंद्रमा और बिना ताप के सूर्य जैसे हैं, ऐसे सज्जन सबके सदा आत्मीय बनें।",
+        "en": "Moons without a stain, suns without scorching heat: may such good people be kin to everyone, always."
+      }
+    }
+  ]
+}

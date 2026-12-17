@@ -1,0 +1,63 @@
+{
+  "day": "12-03",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1992,
+      "title": {
+        "mr": "जागतिक दिव्यांग दिन",
+        "hi": "अंतरराष्ट्रीय दिव्यांग दिवस",
+        "en": "International Day of Persons with Disabilities"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी १९९२ मध्ये ३ डिसेंबर हा दिव्यांग व्यक्तींचा आंतरराष्ट्रीय दिवस घोषित केला. रॅम्प, ब्रेल, सांकेतिक भाषा आणि समान संधी मिळाल्या तर कोणतीही व्यक्ती आपली पूर्ण क्षमता दाखवू शकते. अडथळा व्यक्तीत नसतो, तो व्यवस्थेत असतो.",
+        "hi": "संयुक्त राष्ट्र ने 1992 में 3 दिसंबर को दिव्यांगजनों का अंतरराष्ट्रीय दिवस घोषित किया। रैंप, ब्रेल, सांकेतिक भाषा और समान अवसर मिलें तो कोई भी व्यक्ति अपनी पूरी क्षमता दिखा सकता है। बाधा व्यक्ति में नहीं, व्यवस्था में होती है।",
+        "en": "In 1992 the UN proclaimed 3 December the International Day of Persons with Disabilities. With ramps, Braille, sign language and equal opportunity, anyone can show their full ability. The barrier lies not in the person but in the system."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सूरदासांचा कृष्ण",
+        "hi": "सूरदास के कृष्ण",
+        "en": "Surdas sees Krishna"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "संत सूरदास दृष्टिहीन होते, असे परंपरा सांगते. तरीही बाळकृष्णाचे रांगणे, लोणी चोरणे, यशोदेचे रागावणे यांचे त्यांनी इतके जिवंत वर्णन केले की ऐकणारे थक्क व्हायचे. 'मैया मोरी, मैं नहिं माखन खायो' हे त्यांचे पद आजही घराघरांत गायले जाते. लोक विचारत, 'न पाहता हे कसे दिसते?' सूरदास म्हणत, 'डोळ्यांनी नाही, मनाने पाहतो.' खरी दृष्टी हृदयात असते.",
+        "hi": "परंपरा कहती है, संत सूरदास दृष्टिहीन थे। फिर भी बालकृष्ण का घुटनों चलना, माखन चुराना, यशोदा का डाँटना, इनका उन्होंने इतना जीवंत वर्णन किया कि सुनने वाले चकित रह जाते। 'मैया मोरी, मैं नहिं माखन खायो' उनका पद आज भी घर-घर गाया जाता है। लोग पूछते, 'बिना देखे यह कैसे दिखता है?' सूरदास कहते, 'आँखों से नहीं, मन से देखता हूँ।' सच्ची दृष्टि हृदय में होती है।",
+        "en": "Tradition holds that Sant Surdas was blind, yet he described the infant Krishna crawling, stealing butter and being scolded by Yashoda so vividly that listeners were amazed. His song 'Maiya mori, main nahin makhan khayo' is still sung in homes everywhere. Asked how he could see what he had never seen, Surdas said, 'Not with the eyes; with the heart.' True vision lives in the heart."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "दया नको, संधी द्या.",
+        "hi": "दया नहीं, अवसर दीजिए।",
+        "en": "Offer opportunity, not pity."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्या इमारतीत, कार्यालयात किंवा शाळेत व्हीलचेअरने येणे शक्य आहे का, ते पाहा.",
+        "hi": "आज देखिए कि आपकी इमारत, दफ़्तर या स्कूल में व्हीलचेयर से आना संभव है या नहीं।",
+        "en": "Today, check whether your building, office or school can be reached in a wheelchair."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "खेळ मांडियेला वाळवंटीं घाई ।\nनाचती वैष्णव भाई रे ॥"
+      },
+      "meaning": {
+        "mr": "चंद्रभागेच्या वाळवंटात भक्तीचा खेळ रंगला आहे; सारे वैष्णव बंधू आनंदाने नाचत आहेत.",
+        "hi": "चंद्रभागा की रेती पर भक्ति का खेल जमा है; सारे वैष्णव भाई आनंद से नाच रहे हैं।",
+        "en": "On the sands of the Chandrabhaga the game of devotion is on, and all the Vaishnav brothers dance."
+      }
+    }
+  ]
+}

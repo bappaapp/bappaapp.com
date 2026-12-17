@@ -1,0 +1,62 @@
+{
+  "day": "12-15",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1950,
+      "title": {
+        "mr": "सरदार वल्लभभाई पटेल स्मृतिदिन",
+        "hi": "सरदार वल्लभभाई पटेल पुण्यतिथि",
+        "en": "Sardar Patel remembered"
+      },
+      "text": {
+        "mr": "भारताचे पहिले उपपंतप्रधान आणि गृहमंत्री सरदार वल्लभभाई पटेल यांचे १५ डिसेंबर १९५० रोजी मुंबईत निधन झाले. स्वातंत्र्यानंतर पाचशेहून अधिक संस्थानांना भारतात विलीन करून त्यांनी देश एकसंध केला. म्हणून त्यांना 'भारताचे लोहपुरुष' म्हणतात.",
+        "hi": "भारत के पहले उपप्रधानमंत्री और गृहमंत्री सरदार वल्लभभाई पटेल का 15 दिसंबर 1950 को मुंबई में निधन हुआ। स्वतंत्रता के बाद पाँच सौ से अधिक रियासतों को भारत में मिलाकर उन्होंने देश को एकजुट किया। इसलिए उन्हें 'भारत का लौह पुरुष' कहा जाता है।",
+        "en": "Sardar Vallabhbhai Patel, India's first Deputy Prime Minister and Home Minister, died in Mumbai on 15 December 1950. After independence he united the country by integrating more than five hundred princely states, earning the name 'Iron Man of India'."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कृष्णाने परत दिलेले सिंहासन",
+        "hi": "कृष्ण ने लौटाया सिंहासन",
+        "en": "Krishna gives back the throne"
+      },
+      "image": "https://bappaapp.com/art/balarama-plough-mace.webp",
+      "text": {
+        "mr": "कंसाचा वध झाल्यावर मथुरेचे सिंहासन रिकामे झाले. सगळ्यांना वाटले, आता कृष्ण राजा होईल. पण कृष्णाने तुरुंगात खितपत पडलेल्या कंसाच्या वडिलांना, उग्रसेनाला, बाहेर आणले आणि त्यांनाच सिंहासनावर बसवले. स्वतः बलरामासोबत सेवक म्हणून उभा राहिला. विखुरलेल्या यादव कुळांना त्याने पुन्हा एकत्र आणले. सत्तेचा मोह न धरता सगळ्यांना जोडणारा नेता, हेच खरे लोहपुरुषत्व.",
+        "hi": "कंस वध के बाद मथुरा का सिंहासन ख़ाली हुआ। सबको लगा, अब कृष्ण राजा बनेंगे। पर कृष्ण ने कारागार में पड़े कंस के पिता उग्रसेन को बाहर निकाला और उन्हीं को सिंहासन पर बैठाया। ख़ुद बलराम के साथ सेवक बनकर खड़े रहे। बिखरे यादव कुलों को उन्होंने फिर एक किया। सत्ता का मोह न रखकर सबको जोड़ने वाला नेता, यही सच्चा लौहपुरुषत्व है।",
+        "en": "When Kamsa was slain, the throne of Mathura stood empty and everyone expected Krishna to take it. Instead he freed Kamsa's father Ugrasena from prison and seated him on the throne, standing by with Balarama as a servant, and brought the scattered Yadava clans together again. A leader who unites everyone without craving power shows true strength of iron."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "एकी हेच बळ.",
+        "hi": "एकता ही बल है।",
+        "en": "Unity is strength."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज परिसरातील एखाद्या सामूहिक कामात, स्वच्छता किंवा सोसायटी बैठक, सहभागी व्हा.",
+        "hi": "आज आसपास के किसी सामूहिक काम में, सफ़ाई या सोसायटी बैठक में, भाग लीजिए।",
+        "en": "Today, take part in a shared local effort, a clean-up or a society meeting."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "जें जें आपणासि ठावें । तें तें इतरांसि शिकवावें ॥\nशहाणे करूनि सोडावे । सकळ जन ॥"
+      },
+      "meaning": {
+        "mr": "आपल्याला जे जे माहीत आहे ते ते इतरांना शिकवावे आणि सर्व लोकांना शहाणे करून सोडावे.",
+        "hi": "जो-जो तुम्हें आता है, वह-वह दूसरों को सिखाओ और सब लोगों को समझदार बनाओ।",
+        "en": "Whatever you know, teach it to others, and leave everyone wiser."
+      }
+    }
+  ]
+}

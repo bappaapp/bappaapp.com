@@ -1,0 +1,62 @@
+{
+  "day": "12-05",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2014,
+      "title": {
+        "mr": "जागतिक मृदा दिन",
+        "hi": "विश्व मृदा दिवस",
+        "en": "World Soil Day"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी २०१४ पासून ५ डिसेंबर हा जागतिक मृदा दिन म्हणून अधिकृतपणे पाळायला सुरुवात केली. एक इंच सुपीक माती तयार व्हायला शेकडो वर्षे लागतात. आपल्या अन्नाचा बहुतांश भाग मातीतूनच येतो; म्हणून माती जपणे म्हणजे भविष्य जपणे.",
+        "hi": "संयुक्त राष्ट्र ने 2014 से 5 दिसंबर को विश्व मृदा दिवस के रूप में आधिकारिक तौर पर मनाना शुरू किया। एक इंच उपजाऊ मिट्टी बनने में सैकड़ों वर्ष लगते हैं। हमारे भोजन का अधिकांश भाग मिट्टी से ही आता है; इसलिए मिट्टी बचाना भविष्य बचाना है।",
+        "en": "The UN has officially observed 5 December as World Soil Day since 2014. It takes hundreds of years to form an inch of fertile soil, and most of our food comes from it. Protecting soil is protecting the future."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सीता धरणीत परतली",
+        "hi": "सीता धरती में लौटीं",
+        "en": "Sita returns to the earth"
+      },
+      "image": "https://bappaapp.com/art/sita-lotus.webp",
+      "text": {
+        "mr": "सीता नांगराच्या फाळीतून धरणीतून प्रकट झाली होती. आयुष्यभर तिने अपार दुःख सोसले. शेवटी रामाच्या दरबारात पुन्हा परीक्षा मागितली गेली, तेव्हा तिने शांतपणे म्हटले, 'मी मनाने कधीही रामाशिवाय कोणाचा विचार केला नसेल, तर धरणीमाते, मला तुझ्या कुशीत घे.' धरणी दुभंगली, भूदेवी सिंहासनावर प्रकट झाली आणि लेकीला मायेने कवेत घेऊन गेली. माती आई आहे; तिने जन्म दिलेल्यांना ती शेवटी आपल्या कुशीत घेते.",
+        "hi": "सीता हल की फाल से धरती से प्रकट हुई थीं। जीवन भर उन्होंने अपार दुख सहा। अंत में राम के दरबार में फिर परीक्षा माँगी गई, तब उन्होंने शांति से कहा, 'यदि मैंने मन से कभी राम के सिवा किसी का विचार न किया हो, तो धरती माँ, मुझे अपनी गोद में ले लो।' धरती फटी, भूदेवी सिंहासन पर प्रकट हुईं और बेटी को ममता से गोद में लेकर चली गईं। मिट्टी माँ है; जिन्हें वह जन्म देती है, उन्हें अंत में अपनी गोद में ले लेती है।",
+        "en": "Sita had emerged from the earth in a ploughed furrow, and she bore great sorrow all her life. When at last another trial was demanded of her in Rama's court, she said calmly, 'If I have never in my heart thought of any but Rama, Mother Earth, take me into your lap.' The ground opened, the earth goddess rose on a throne and lovingly took her daughter home. The soil is a mother; she gathers back all she has borne."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "माती जपली तर माणूस जगेल.",
+        "hi": "मिट्टी बचेगी तो इंसान बचेगा।",
+        "en": "Save the soil and you save humanity."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज स्वयंपाकघरातील भाजीची साले टाकून न देता कुंडीत किंवा कंपोस्टमध्ये घाला.",
+        "hi": "आज रसोई के सब्ज़ी के छिलके फेंकने के बजाय गमले या कंपोस्ट में डालिए।",
+        "en": "Today, put kitchen vegetable peels into a pot or compost instead of the bin."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना सांग पां रावणा काय जालें ।\nअकस्मात तें राज्य सर्वै बुडालें ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, सांग पाहू रावणाचे काय झाले? अहंकारामुळे त्याचे सारे वैभवशाली राज्य अचानक बुडाले.",
+        "hi": "हे मन, बताओ तो रावण का क्या हुआ? अहंकार के कारण उसका सारा वैभवशाली राज्य अचानक डूब गया।",
+        "en": "Tell me, O mind, what became of Ravana? His whole glorious kingdom sank, all of a sudden, because of his pride."
+      }
+    }
+  ]
+}
