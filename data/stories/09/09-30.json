@@ -1,0 +1,62 @@
+{
+  "day": "09-30",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1993,
+      "title": {
+        "mr": "किल्लारी भूकंप",
+        "hi": "किल्लारी भूकंप",
+        "en": "The Killari earthquake"
+      },
+      "text": {
+        "mr": "३० सप्टेंबर १९९३ रोजी पहाटे लातूर जिल्ह्यातील किल्लारी परिसरात मोठा भूकंप झाला. गणेश विसर्जनानंतर झोपलेल्या हजारो लोकांचा मृत्यू झाला आणि अनेक गावे उद्ध्वस्त झाली. त्यानंतर देशभरातून आलेल्या मदतीने गावे पुन्हा उभी राहिली; आपत्ती व्यवस्थापनाचे अनेक धडे या घटनेतून मिळाले.",
+        "hi": "30 सितंबर 1993 की भोर लातूर ज़िले के किल्लारी क्षेत्र में भीषण भूकंप आया। गणेश विसर्जन के बाद सोए हज़ारों लोग मारे गए और कई गाँव तबाह हो गए। इसके बाद देश भर से आई मदद से गाँव फिर खड़े हुए; आपदा प्रबंधन के कई सबक इस घटना से मिले।",
+        "en": "Before dawn on 30 September 1993 a severe earthquake struck the Killari area of Latur district. Thousands asleep after the Ganesh immersion lost their lives and many villages were destroyed. Help from across the country rebuilt them, and the disaster taught many lessons in disaster management."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "वटपत्रावरील बाळ",
+        "hi": "वटपत्र पर बालक",
+        "en": "The child on the banyan leaf"
+      },
+      "image": "https://bappaapp.com/art/vishnu-four-arms.webp",
+      "text": {
+        "mr": "ऋषी मार्कंडेयांनी प्रलय पाहायची इच्छा व्यक्त केली. एके दिवशी चहूकडे पाणीच पाणी झाले; पर्वत, नगरे, सगळे बुडाले. अथांग अंधारात भटकताना मार्कंडेयांना एका वडाच्या पानावर निवांत झोपलेले, पायाचा अंगठा चोखणारे एक तेजस्वी बाळ दिसले. ते बाळ म्हणजे विष्णूच, बाळमुकुंद. त्या बाळाच्या श्वासाबरोबर मार्कंडेय त्याच्या पोटात गेले आणि तिथे संपूर्ण जग सुरक्षित दिसले. विनाशानंतरही जीवनाचे बीज जिवंत असते; आशा कधी बुडत नाही.",
+        "hi": "ऋषि मार्कंडेय ने प्रलय देखने की इच्छा जताई। एक दिन चारों ओर पानी ही पानी हो गया; पर्वत, नगर, सब डूब गए। अथाह अँधेरे में भटकते हुए मार्कंडेय को एक बरगद के पत्ते पर शांति से सोया, पैर का अँगूठा चूसता एक तेजस्वी बालक दिखा। वह बालक स्वयं विष्णु थे, बालमुकुंद। उस बालक की साँस के साथ मार्कंडेय उसके उदर में गए और वहाँ पूरा संसार सुरक्षित दिखा। विनाश के बाद भी जीवन का बीज जीवित रहता है; आशा कभी नहीं डूबती।",
+        "en": "Sage Markandeya wished to see the great dissolution. One day water covered everything; mountains and cities sank. Wandering in endless darkness, he saw a radiant baby asleep on a banyan leaf, sucking its toe: Vishnu himself as Balamukunda. Drawn in with the child's breath, Markandeya found the entire world safe inside him. Even after destruction the seed of life survives; hope never drowns."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आपत्ती क्षणात येते, पण पुनर्बांधणी अनेक हातांनी होते.",
+        "hi": "आपदा पल में आती है, पर पुनर्निर्माण अनेक हाथों से होता है।",
+        "en": "Disaster strikes in a moment; rebuilding takes many hands."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कुटुंबासोबत भूकंप किंवा आगीच्या वेळी काय करायचे याचा सराव करा आणि आपत्कालीन किट तयार ठेवा.",
+        "hi": "आज परिवार के साथ भूकंप या आग के समय क्या करना है इसका अभ्यास कीजिए और आपातकालीन किट तैयार रखिए।",
+        "en": "Today, practise with your family what to do in an earthquake or fire, and keep an emergency kit ready."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "eknath",
+      "text": {
+        "mr": "माझें माहेर पंढरी ।\nआहे भिवरेच्या तीरीं ॥"
+      },
+      "meaning": {
+        "mr": "भीमा नदीच्या काठी असलेले पंढरपूर हेच माझे माहेर आहे.",
+        "hi": "भीमा नदी के तट पर बसा पंढरपुर ही मेरा मायका है।",
+        "en": "Pandharpur, on the banks of the Bhima, is my mother's home."
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "day": "09-19",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "पितृपक्ष",
+        "hi": "पितृ पक्ष",
+        "en": "Pitru Paksha"
+      },
+      "text": {
+        "mr": "भाद्रपद वद्य पक्ष, साधारण सप्टेंबरमध्ये, पितृपक्ष म्हणून पाळला जातो. या पंधरा दिवसांत पूर्वजांचे स्मरण करून श्राद्ध, अन्नदान आणि दानधर्म केला जातो. आपले अस्तित्व ज्यांच्यामुळे आहे, त्यांच्याप्रती कृतज्ञता व्यक्त करण्याचा हा काळ आहे.",
+        "hi": "भाद्रपद कृष्ण पक्ष, आमतौर पर सितंबर में, पितृ पक्ष के रूप में मनाया जाता है। इन पंद्रह दिनों में पूर्वजों को याद करके श्राद्ध, अन्नदान और दान-धर्म किया जाता है। जिनके कारण हमारा अस्तित्व है, उनके प्रति कृतज्ञता प्रकट करने का यह समय है।",
+        "en": "The dark fortnight of Bhadrapada, usually in September, is Pitru Paksha. For fifteen days families remember their ancestors with shraddha rites, feeding others and giving charity. It is a time to thank those to whom we owe our very existence."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "स्वर्गातील कर्णाचे सोने",
+        "hi": "स्वर्ग में कर्ण का सोना",
+        "en": "Karna's gold in heaven"
+      },
+      "image": "https://bappaapp.com/art/karna-bow.webp",
+      "text": {
+        "mr": "दानशूर कर्ण मृत्यूनंतर स्वर्गात गेला. त्याला भूक लागली, पण ताटात अन्नाऐवजी सोने-रत्ने वाढली गेली. कर्णाने कारण विचारले. उत्तर मिळाले, 'तू आयुष्यभर सोने दान केलेस, पण पूर्वजांच्या नावाने कधी अन्नदान केले नाहीस.' कर्ण म्हणाला, 'मला माझे पूर्वज माहीतच नव्हते.' त्याला पंधरा दिवसांसाठी पृथ्वीवर परत पाठवले; त्याने पूर्वजांसाठी अन्न आणि जलदान केले. हाच काळ पितृपक्ष म्हणून पाळला जातो, अशी कथा आहे. मुळांना पाणी घातल्याशिवाय झाड फुलत नाही.",
+        "hi": "दानवीर कर्ण मृत्यु के बाद स्वर्ग गए। उन्हें भूख लगी, पर थाली में अन्न के बजाय सोना-रत्न परोसे गए। कर्ण ने कारण पूछा। उत्तर मिला, 'तुमने जीवन भर सोना दान किया, पर पूर्वजों के नाम कभी अन्नदान नहीं किया।' कर्ण बोले, 'मुझे अपने पूर्वजों का पता ही नहीं था।' उन्हें पंद्रह दिन के लिए धरती पर वापस भेजा गया; उन्होंने पूर्वजों के लिए अन्न और जल दान किया। यही समय पितृ पक्ष के रूप में मनाया जाता है, ऐसी कथा है। जड़ों को पानी दिए बिना पेड़ नहीं फलता।",
+        "en": "After death, the great giver Karna reached heaven. He was hungry, but his plate was filled with gold and jewels instead of food. Asked why, he was told, 'All your life you gave gold, but never food in your ancestors' names.' 'I never knew who my ancestors were,' said Karna. He was sent back to earth for fifteen days to offer food and water for them, and that period, the story goes, is kept as Pitru Paksha. A tree does not flourish unless its roots are watered."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पूर्वजांचे सर्वात मोठे श्राद्ध म्हणजे त्यांचे चांगले संस्कार पुढे नेणे.",
+        "hi": "पूर्वजों का सबसे बड़ा श्राद्ध उनके अच्छे संस्कार आगे बढ़ाना है।",
+        "en": "The best offering to our ancestors is to carry their good values forward."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आजी-आजोबांच्या किंवा पूर्वजांच्या आठवणी मुलांना सांगा आणि त्यांच्या नावाने अन्नदान करा.",
+        "hi": "आज दादा-दादी या पूर्वजों की यादें बच्चों को सुनाइए और उनके नाम से अन्नदान कीजिए।",
+        "en": "Today, share memories of your grandparents or ancestors with children, and feed someone in their name."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "देहे त्यागितां कीर्ति मागें उरावी ।\nमना सज्जना हेचि क्रीया धरावी ॥"
+      },
+      "meaning": {
+        "mr": "देह गेल्यानंतरही मागे चांगली कीर्ती उरावी, हे सज्जन मना, असेच कर्म कर.",
+        "hi": "देह छूटने के बाद भी पीछे अच्छी कीर्ति बचे, हे सज्जन मन, ऐसा ही कर्म करो।",
+        "en": "Live so that good fame remains when the body is gone; O good mind, let this be your way."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "09-17",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1948,
+      "title": {
+        "mr": "मराठवाडा मुक्तिसंग्राम दिन",
+        "hi": "मराठवाड़ा मुक्ति संग्राम दिवस",
+        "en": "Marathwada Liberation Day"
+      },
+      "text": {
+        "mr": "१७ सप्टेंबर १९४८ रोजी निजामाने शरणागती पत्करली आणि हैदराबाद संस्थान भारतात विलीन झाले. मराठवाडा निजामी राजवटीतून मुक्त झाला. महाराष्ट्रात हा दिवस मराठवाडा मुक्तिसंग्राम दिन म्हणून साजरा होतो. याच दिवशी विश्वकर्मा जयंतीही साजरी होते.",
+        "hi": "17 सितंबर 1948 को निज़ाम ने आत्मसमर्पण किया और हैदराबाद रियासत भारत में विलीन हुई। मराठवाड़ा निज़ामी शासन से मुक्त हुआ। महाराष्ट्र में यह दिन मराठवाड़ा मुक्ति संग्राम दिवस के रूप में मनाया जाता है। इसी दिन विश्वकर्मा जयंती भी मनाई जाती है।",
+        "en": "On 17 September 1948 the Nizam surrendered and Hyderabad State joined India, freeing Marathwada from Nizam rule. Maharashtra marks the day as Marathwada Liberation Day. Vishwakarma Jayanti is also celebrated on this date."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "चांगदेवांचे कोरे पत्र",
+        "hi": "चांगदेव का कोरा पत्र",
+        "en": "Changdev's blank letter"
+      },
+      "image": "https://bappaapp.com/art/dnyaneshwar-sant.webp",
+      "text": {
+        "mr": "योगी चांगदेव चौदाशे वर्षे जगल्याचे सांगितले जाई; त्यांना आपल्या सिद्धींचा गर्व होता. ज्ञानेश्वरांची कीर्ती ऐकून त्यांनी पत्र लिहायचे ठरवले, पण संबोधन काय करावे, 'पूज्य' की 'चिरंजीव', हे न ठरल्याने कोरेच पत्र पाठवले. मुक्ताबाई हसली: 'इतकी वर्षे जगूनही कोरेच राहिले!' ज्ञानेश्वरांनी उत्तरादाखल पासष्ट ओव्यांचे 'चांगदेव पासष्टी' लिहिले. पुढे चांगदेव वाघावर बसून भेटायला आले, तेव्हा ज्ञानेश्वर भावंडे बसलेली भिंतच चालवत त्यांना सामोरे गेली, असे परंपरा सांगते. वयाने नाही, ज्ञानाने माणूस मोठा होतो.",
+        "hi": "योगी चांगदेव के चौदह सौ वर्ष जीने की बात कही जाती थी; उन्हें अपनी सिद्धियों का गर्व था। ज्ञानेश्वर की कीर्ति सुनकर उन्होंने पत्र लिखना चाहा, पर संबोधन क्या हो, 'पूज्य' या 'चिरंजीव', यह तय न होने से कोरा पत्र भेज दिया। मुक्ताबाई हँसीं: 'इतने वर्ष जीकर भी कोरे ही रहे!' ज्ञानेश्वर ने उत्तर में पैंसठ ओवियों की 'चांगदेव पासष्टी' लिखी। आगे चांगदेव बाघ पर बैठकर मिलने आए, तब ज्ञानेश्वर भाई-बहन जिस दीवार पर बैठे थे, उसी को चलाकर उनके सामने गए, ऐसी परंपरा है। उम्र से नहीं, ज्ञान से मनुष्य बड़ा होता है।",
+        "en": "The yogi Changdev was said to have lived fourteen hundred years and was proud of his powers. Hearing of Dnyaneshwar, he wanted to write to him but could not decide whether to address him as an elder or a youngster, so he sent a blank sheet. Muktabai laughed: 'All those years, and still blank!' Dnyaneshwar replied with sixty-five verses, the Changdev Pasashti. When Changdev later came riding a tiger, tradition says the siblings rode out to meet him on the wall they were sitting on. One grows great by wisdom, not by years."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वातंत्र्य प्रत्येक भागात पोहोचले तेव्हाच ते पूर्ण झाले.",
+        "hi": "आज़ादी हर क्षेत्र तक पहुँची तभी वह पूरी हुई।",
+        "en": "Freedom was complete only when it reached every region."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कारागीर, सुतार, लोहार किंवा मेकॅनिक यांच्या कामाचे आभार माना; विश्वकर्म्याचा तो सन्मान.",
+        "hi": "आज कारीगर, बढ़ई, लोहार या मैकेनिक के काम का आभार मानिए; यही विश्वकर्मा का सम्मान है।",
+        "en": "Today, thank a craftsperson, carpenter, smith or mechanic; that honours Vishwakarma."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "वर्षत सकळमंगळीं । ईश्वरनिष्ठांची मांदियाळी ॥\nअनवरत भूमंडळीं । भेटतु भूतां ॥"
+      },
+      "meaning": {
+        "mr": "सर्व मंगलांचा वर्षाव करणारे ईश्वरभक्तांचे समूह पृथ्वीवर सतत सर्व जीवांना भेटत राहोत.",
+        "hi": "सब मंगल बरसाने वाले ईश्वरनिष्ठ भक्तों के समूह धरती पर निरंतर सब जीवों से मिलते रहें।",
+        "en": "May gatherings of the devout, showering every blessing, keep meeting all beings across the earth."
+      }
+    }
+  ]
+}

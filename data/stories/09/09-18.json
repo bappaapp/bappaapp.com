@@ -1,0 +1,62 @@
+{
+  "day": "09-18",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "जागतिक बांबू दिन",
+        "hi": "विश्व बाँस दिवस",
+        "en": "World Bamboo Day"
+      },
+      "text": {
+        "mr": "दरवर्षी १८ सप्टेंबर हा बांबू दिन म्हणून साजरा होतो. बांबू हे जगातील सर्वात वेगाने वाढणाऱ्या वनस्पतींपैकी एक आहे. घर, टोपल्या, फर्निचर ते बासरी; बांबू हजारो कुटुंबांना रोजगार देतो आणि मातीची धूप रोखतो. महाराष्ट्राच्या गडचिरोली-चंद्रपूर भागात बांबूचे मोठे वन आहे.",
+        "hi": "हर वर्ष 18 सितंबर को बाँस दिवस मनाया जाता है। बाँस दुनिया के सबसे तेज़ी से बढ़ने वाले पौधों में से एक है। घर, टोकरियाँ, फ़र्नीचर से लेकर बाँसुरी तक; बाँस हज़ारों परिवारों को रोज़गार देता है और मिट्टी का कटाव रोकता है। महाराष्ट्र के गढ़चिरौली-चंद्रपुर क्षेत्र में बाँस के बड़े वन हैं।",
+        "en": "18 September is World Bamboo Day. Bamboo is among the fastest-growing plants on earth. From houses and baskets to furniture and flutes, it supports thousands of families and holds the soil. Maharashtra's Gadchiroli and Chandrapur districts have large bamboo forests."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बासरी झालेला बांबू",
+        "hi": "बाँसुरी बना बाँस",
+        "en": "The bamboo that became a flute"
+      },
+      "image": "https://bappaapp.com/art/radha-garland.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "एक कथा सांगते, कृष्णाने बागेतील सर्वात लाडक्या बांबूला विचारले, 'मला तुझी गरज आहे; मी तुला कापू का?' बांबू घाबरला, पण म्हणाला, 'तुझ्यासाठी काहीही.' कृष्णाने त्याला कापले, फांद्या छाटल्या आणि अंगात छिद्रे पाडली. वेदना खूप झाल्या. पण मग कृष्णाने त्याला ओठांशी लावले, आणि त्यातून असे मधुर सूर निघाले की राधा, गोपी, गाई आणि संपूर्ण वृंदावन मंत्रमुग्ध झाले. कधी कधी घडवले जाण्याची वेदनाच आपल्याला सुंदर सूर देते.",
+        "hi": "एक कथा कहती है, कृष्ण ने बाग़ के सबसे प्रिय बाँस से पूछा, 'मुझे तुम्हारी ज़रूरत है; क्या मैं तुम्हें काटूँ?' बाँस डरा, पर बोला, 'आपके लिए कुछ भी।' कृष्ण ने उसे काटा, शाखाएँ छाँटीं और शरीर में छेद किए। पीड़ा बहुत हुई। पर फिर कृष्ण ने उसे होंठों से लगाया, और उससे ऐसे मधुर स्वर निकले कि राधा, गोपियाँ, गायें और पूरा वृंदावन मंत्रमुग्ध हो गया। कभी-कभी गढ़े जाने की पीड़ा ही हमें सुंदर स्वर देती है।",
+        "en": "A tale says Krishna asked the dearest bamboo in his garden, 'I need you; may I cut you?' Afraid, the bamboo still said, 'Anything for you.' Krishna cut it, trimmed its branches and bored holes in its body; it hurt deeply. Then he put it to his lips, and such sweet music poured out that Radha, the gopis, the cows and all Vrindavan were enchanted. Sometimes the pain of being shaped is what gives us our music."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जो वाकतो पण मोडत नाही, तो वादळातही टिकतो.",
+        "hi": "जो झुकता है पर टूटता नहीं, वह तूफ़ान में भी टिकता है।",
+        "en": "What bends but does not break survives the storm."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज प्लास्टिकऐवजी बांबू किंवा नैसर्गिक वस्तूंपासून बनलेली एखादी वस्तू वापरा.",
+        "hi": "आज प्लास्टिक की जगह बाँस या प्राकृतिक चीज़ों से बनी कोई वस्तु इस्तेमाल कीजिए।",
+        "en": "Today, use something made of bamboo or natural material instead of plastic."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "राजस सुकुमार मदनाचा पुतळा ।\nरविशशिकळा लोपलिया ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाचे रूप इतके राजस आणि सुकुमार आहे की त्यापुढे सूर्य-चंद्राचे तेजही फिके पडते.",
+        "hi": "विट्ठल का रूप इतना राजसी और सुकोमल है कि उसके आगे सूर्य-चंद्र की आभा भी फीकी पड़ जाती है।",
+        "en": "So regal and tender is Vitthal's form that even the light of sun and moon fades before it."
+      }
+    }
+  ]
+}

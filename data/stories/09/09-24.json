@@ -1,0 +1,62 @@
+{
+  "day": "09-24",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1873,
+      "title": {
+        "mr": "सत्यशोधक समाजाची स्थापना",
+        "hi": "सत्यशोधक समाज की स्थापना",
+        "en": "Satyashodhak Samaj founded"
+      },
+      "text": {
+        "mr": "२४ सप्टेंबर १८७३ रोजी महात्मा जोतिराव फुले यांनी पुण्यात सत्यशोधक समाजाची स्थापना केली. जातिभेद, अंधश्रद्धा आणि शोषणाविरुद्ध लढणे आणि सर्वांना शिक्षण देणे हे त्याचे ध्येय होते. सावित्रीबाई फुले यांनीही या कार्यात मोठा वाटा उचलला.",
+        "hi": "24 सितंबर 1873 को महात्मा ज्योतिराव फुले ने पुणे में सत्यशोधक समाज की स्थापना की। जातिभेद, अंधविश्वास और शोषण के विरुद्ध लड़ना और सबको शिक्षा देना इसका लक्ष्य था। सावित्रीबाई फुले ने भी इस कार्य में बड़ा योगदान दिया।",
+        "en": "On 24 September 1873 Mahatma Jotirao Phule founded the Satyashodhak Samaj, the Society of Truth-Seekers, in Pune, to fight caste discrimination, superstition and exploitation and to bring education to all. Savitribai Phule played a major part in its work."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "दासीपुत्र विदुर",
+        "hi": "दासीपुत्र विदुर",
+        "en": "Vidura, the wisest counsellor"
+      },
+      "image": "https://bappaapp.com/art/yama-death-god.webp",
+      "text": {
+        "mr": "मांडव्य ऋषींना लहानपणी एका कीटकाला टोचल्याबद्दल मोठी शिक्षा मिळाली. ते यमाला म्हणाले, 'लहान मुलाच्या अजाणत्या चुकीसाठी इतकी कठोर शिक्षा हा अन्याय आहे,' आणि त्यांनी यमाला मनुष्यजन्माचा शाप दिला. यम एका दासीच्या पोटी विदुर म्हणून जन्मला. जन्मामुळे त्याला सिंहासन मिळाले नाही, पण तो हस्तिनापुराचा सर्वात ज्ञानी, न्यायी मंत्री झाला. त्याची 'विदुरनीती' आजही वाचली जाते. माणसाची किंमत जन्माने नाही, ज्ञानाने आणि चारित्र्याने ठरते.",
+        "hi": "मांडव्य ऋषि को बचपन में एक कीड़े को चुभोने के लिए बड़ा दंड मिला। उन्होंने यम से कहा, 'छोटे बच्चे की अनजानी भूल के लिए इतना कठोर दंड अन्याय है,' और यम को मनुष्य जन्म का शाप दिया। यम एक दासी के गर्भ से विदुर के रूप में जन्मे। जन्म के कारण उन्हें सिंहासन नहीं मिला, पर वे हस्तिनापुर के सबसे ज्ञानी, न्यायप्रिय मंत्री बने। उनकी 'विदुर नीति' आज भी पढ़ी जाती है। मनुष्य का मूल्य जन्म से नहीं, ज्ञान और चरित्र से तय होता है।",
+        "en": "Sage Mandavya was severely punished for having pricked an insect as a child. He told Yama, 'So harsh a punishment for a child's unknowing fault is unjust,' and cursed him to be born as a man. Yama was born as Vidura, son of a maid. His birth denied him the throne, yet he became the wisest and most just counsellor of Hastinapura, and his Vidura Niti is still read. A person's worth is decided by knowledge and character, not birth."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सत्य शोधणे म्हणजे प्रश्न विचारण्याचे धैर्य बाळगणे.",
+        "hi": "सत्य खोजना यानी प्रश्न पूछने का साहस रखना।",
+        "en": "Seeking truth means having the courage to ask questions."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांना महात्मा फुले आणि सावित्रीबाई यांच्या शाळेची गोष्ट सांगा.",
+        "hi": "आज बच्चों को महात्मा फुले और सावित्रीबाई के स्कूल की कहानी सुनाइए।",
+        "en": "Today, tell children the story of the school founded by Mahatma Phule and Savitribai."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "दया तिचें नांव भूतांचें पाळण ।\nआणिक निर्दाळण कंटकांचें ॥"
+      },
+      "meaning": {
+        "mr": "सर्व जीवांचे रक्षण करणे यालाच दया म्हणतात, आणि त्यांना त्रास देणाऱ्या कंटकांना दूर करणे हाही दयेचाच भाग आहे.",
+        "hi": "सब जीवों का पालन करना ही दया है, और उन्हें सताने वाले कांटों को हटाना भी दया का ही हिस्सा है।",
+        "en": "Compassion means caring for all beings, and also removing the thorns that harm them."
+      }
+    }
+  ]
+}

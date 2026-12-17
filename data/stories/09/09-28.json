@@ -1,0 +1,63 @@
+{
+  "day": "09-28",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1907,
+      "title": {
+        "mr": "भगतसिंग जयंती",
+        "hi": "भगत सिंह जयंती",
+        "en": "Bhagat Singh's birth anniversary"
+      },
+      "text": {
+        "mr": "शहीद भगतसिंग यांचा जन्म २८ सप्टेंबर १९०७ रोजी पंजाबमधील बंगा येथे झाला. 'इन्कलाब जिंदाबाद' हा नारा त्यांनी घराघरांत पोहोचवला आणि अवघ्या तेविसाव्या वर्षी देशासाठी फाशी स्वीकारली. याच दिवशी १९२९ मध्ये गानसम्राज्ञी लता मंगेशकर यांचा जन्म इंदूर येथे झाला.",
+        "hi": "शहीद भगत सिंह का जन्म 28 सितंबर 1907 को पंजाब के बंगा में हुआ। 'इंक़लाब ज़िंदाबाद' का नारा उन्होंने घर-घर पहुँचाया और केवल तेईस वर्ष की आयु में देश के लिए फाँसी स्वीकार की। इसी दिन 1929 में स्वर कोकिला लता मंगेशकर का जन्म इंदौर में हुआ।",
+        "en": "Shaheed Bhagat Singh was born at Banga in Punjab on 28 September 1907. He carried the cry 'Inquilab Zindabad' to every home and accepted the gallows for the nation at just twenty-three. On the same date in 1929, the nightingale of India, Lata Mangeshkar, was born in Indore."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सूर्यास्तापूर्वीची प्रतिज्ञा",
+        "hi": "सूर्यास्त से पहले की प्रतिज्ञा",
+        "en": "Arjuna's vow before sunset"
+      },
+      "image": "https://bappaapp.com/art/arjuna-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "अभिमन्यूच्या मृत्यूनंतर अर्जुनाने प्रतिज्ञा केली: 'उद्या सूर्यास्तापूर्वी जयद्रथाचा वध करीन, नाहीतर अग्निप्रवेश करीन.' दुसऱ्या दिवशी कौरवांनी जयद्रथाला सैन्याच्या सर्वात मागे लपवले. दिवसभर अर्जुन एकेक व्यूह फोडत पुढे गेला. सूर्य मावळतीला आला आणि सगळ्यांना वाटले, अर्जुन हरला. पण कृष्णाच्या युक्तीने जयद्रथ बाहेर आला आणि अर्जुनाने प्रतिज्ञा पूर्ण केली. एकदा दिलेला शब्द पूर्ण करण्यासाठी शेवटच्या क्षणापर्यंत लढत राहा.",
+        "hi": "अभिमन्यु की मृत्यु के बाद अर्जुन ने प्रतिज्ञा की: 'कल सूर्यास्त से पहले जयद्रथ का वध करूँगा, नहीं तो अग्नि में प्रवेश करूँगा।' अगले दिन कौरवों ने जयद्रथ को सेना के सबसे पीछे छिपा दिया। दिन भर अर्जुन एक-एक व्यूह तोड़ते आगे बढ़े। सूर्य ढलने को आया और सबको लगा, अर्जुन हार गए। पर कृष्ण की युक्ति से जयद्रथ बाहर आया और अर्जुन ने प्रतिज्ञा पूरी की। एक बार दिया वचन पूरा करने के लिए अंतिम क्षण तक लड़ते रहिए।",
+        "en": "After Abhimanyu's death Arjuna vowed: 'Before sunset tomorrow I will slay Jayadratha, or enter the fire.' Next day the Kauravas hid Jayadratha at the very rear of their army, and all day Arjuna broke through formation after formation. As the sun seemed to set, everyone thought he had failed, but by Krishna's stratagem Jayadratha came into the open and Arjuna fulfilled his vow. Once you have given your word, keep fighting till the last moment."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "विचारांना फाशी देता येत नाही.",
+        "hi": "विचारों को फाँसी नहीं दी जा सकती।",
+        "en": "Ideas cannot be hanged."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज भगतसिंगांच्या जेलमधील डायरीतील एखादा विचार वाचा, आणि लतादीदींचे 'ऐ मेरे वतन के लोगो' ऐका.",
+        "hi": "आज भगत सिंह की जेल डायरी का कोई विचार पढ़िए, और लता दीदी का 'ऐ मेरे वतन के लोगो' सुनिए।",
+        "en": "Today, read a thought from Bhagat Singh's jail notebook, and listen to Lata Mangeshkar's 'Ae Mere Watan Ke Logo'."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "दिसामाजीं कांहीं तरी तें लिहावें ।\nप्रसंगीं अखंडित वाचीत जावें ॥"
+      },
+      "meaning": {
+        "mr": "दररोज काही ना काही लिहावे आणि जमेल तेव्हा सतत वाचत राहावे.",
+        "hi": "हर दिन कुछ न कुछ लिखो और जब भी अवसर मिले, लगातार पढ़ते रहो।",
+        "en": "Write something every day, and whenever you can, keep reading."
+      }
+    }
+  ]
+}

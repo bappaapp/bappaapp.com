@@ -1,0 +1,62 @@
+{
+  "day": "09-26",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1820,
+      "title": {
+        "mr": "ईश्वरचंद्र विद्यासागर जयंती",
+        "hi": "ईश्वरचंद्र विद्यासागर जयंती",
+        "en": "Ishwar Chandra Vidyasagar's birth anniversary"
+      },
+      "text": {
+        "mr": "समाजसुधारक आणि शिक्षणतज्ज्ञ ईश्वरचंद्र विद्यासागर यांचा जन्म २६ सप्टेंबर १८२० रोजी बंगालमध्ये झाला. त्यांच्या प्रयत्नांमुळे १८५६ मध्ये विधवा पुनर्विवाह कायदा झाला. त्यांनी मुलींसाठी अनेक शाळा सुरू केल्या आणि 'वर्णपरिचय' हे बंगाली बालवाचनाचे पुस्तक लिहिले.",
+        "hi": "समाज सुधारक और शिक्षाविद् ईश्वरचंद्र विद्यासागर का जन्म 26 सितंबर 1820 को बंगाल में हुआ। उनके प्रयासों से 1856 में विधवा पुनर्विवाह क़ानून बना। उन्होंने लड़कियों के लिए कई स्कूल शुरू किए और 'वर्णपरिचय' नामक बांग्ला बाल-पाठ्य पुस्तक लिखी।",
+        "en": "Social reformer and educator Ishwar Chandra Vidyasagar was born in Bengal on 26 September 1820. His efforts led to the Widow Remarriage Act of 1856; he opened many schools for girls and wrote Varnaparichay, the classic Bengali primer."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "मदालसेची अंगाई",
+        "hi": "मदालसा की लोरी",
+        "en": "Madalasa's lullaby"
+      },
+      "image": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "राणी मदालसा आपल्या बाळांना अंगाई गाताना म्हणे, 'बाळा, तू शुद्ध आहेस, ज्ञानी आहेस; हा देह आणि हे जग तात्पुरते आहे.' या अंगायांमुळे तिची पहिली मुले लहान वयातच ज्ञानमार्गी झाली. राजाने विनंती केली, 'एका मुलाला तरी राज्य चालवायला शिकव.' मग तिने अलर्काला राजधर्म, न्याय आणि करुणा यांची गाणी ऐकवली, आणि तो उत्तम राजा झाला. आई हीच पहिली शिक्षिका; तिच्या शब्दांतून मुलाचे आयुष्य घडते.",
+        "hi": "रानी मदालसा अपने बच्चों को लोरी सुनाते हुए कहती, 'बेटा, तुम शुद्ध हो, ज्ञानी हो; यह देह और यह संसार अस्थायी है।' इन लोरियों से उनके पहले पुत्र छोटी आयु में ही ज्ञानमार्गी हो गए। राजा ने विनती की, 'एक पुत्र को तो राज्य चलाना सिखाओ।' तब उन्होंने अलर्क को राजधर्म, न्याय और करुणा के गीत सुनाए, और वह उत्तम राजा बना। माँ ही पहली शिक्षिका है; उसके शब्दों से बच्चे का जीवन बनता है।",
+        "en": "Queen Madalasa sang lullabies telling her babies, 'Child, you are pure, you are wise; this body and this world are passing.' Through those songs her first sons grew up seekers of wisdom while still young. When the king begged her to teach at least one son to rule, she sang to Alarka of justice, duty and compassion, and he became an excellent king. A mother is the first teacher; a child's life is shaped by her words."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मुलीला शिकवणे म्हणजे दोन कुटुंबांना उजळवणे.",
+        "hi": "बेटी को पढ़ाना दो परिवारों को रोशन करना है।",
+        "en": "Educating a daughter lights up two families."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज लहान मुलांना झोपवताना एखादी मूल्य शिकवणारी गोष्ट किंवा अंगाई सांगा.",
+        "hi": "आज छोटे बच्चों को सुलाते समय कोई मूल्य सिखाने वाली कहानी या लोरी सुनाइए।",
+        "en": "Tonight, tell young children a bedtime story or lullaby that teaches a value."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "चंद्रमे जे अलांछन । मार्तंड जे तापहीन ॥\nते सर्वांही सदा सज्जन । सोयरे होतु ॥"
+      },
+      "meaning": {
+        "mr": "जे डाग नसलेल्या चंद्रासारखे आणि दाह नसलेल्या सूर्यासारखे आहेत, असे सज्जन सर्वांचे सदैव आप्त होवोत.",
+        "hi": "जो बिना दाग के चंद्रमा और बिना ताप के सूर्य जैसे हैं, ऐसे सज्जन सबके सदा आत्मीय बनें।",
+        "en": "Moons without a stain, suns without scorching heat: may such good people be kin to everyone, always."
+      }
+    }
+  ]
+}

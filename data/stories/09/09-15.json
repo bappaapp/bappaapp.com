@@ -1,0 +1,62 @@
+{
+  "day": "09-15",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1861,
+      "title": {
+        "mr": "अभियंता दिन",
+        "hi": "अभियंता दिवस",
+        "en": "Engineers' Day"
+      },
+      "text": {
+        "mr": "महान अभियंते सर एम. विश्वेश्वरय्या यांचा जन्म १५ सप्टेंबर १८६१ रोजी कर्नाटकात झाला. पुण्याच्या कॉलेज ऑफ इंजिनिअरिंगमध्ये शिकलेल्या विश्वेश्वरय्यांनी कृष्णराजसागर धरण बांधले आणि पुण्याजवळील खडकवासला धरणावर स्वयंचलित दरवाजे बसवले. १९५५ मध्ये त्यांना 'भारतरत्न' मिळाले.",
+        "hi": "महान अभियंता सर एम. विश्वेश्वरैया का जन्म 15 सितंबर 1861 को कर्नाटक में हुआ। पुणे के कॉलेज ऑफ़ इंजीनियरिंग में पढ़े विश्वेश्वरैया ने कृष्णराजसागर बाँध बनाया और पुणे के पास खड़कवासला बाँध पर स्वचालित फाटक लगाए। 1955 में उन्हें 'भारत रत्न' मिला।",
+        "en": "The great engineer Sir M. Visvesvaraya was born in Karnataka on 15 September 1861. Educated at the College of Engineering, Pune, he built the Krishnaraja Sagar dam and installed automatic sluice gates at Khadakwasla near Pune. He received the Bharat Ratna in 1955."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "समुद्रातील द्वारका",
+        "hi": "समुद्र में द्वारका",
+        "en": "Dwarka on the sea"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "text": {
+        "mr": "जरासंधाच्या सततच्या हल्ल्यांनी मथुरेचे लोक त्रस्त झाले होते. कृष्णाने ठरवले, प्रजेला सुरक्षित जागी न्यायचे. त्याने समुद्राकडून जमीन मागितली आणि देवशिल्पी विश्वकर्म्याने तिथे सुंदर, नियोजनबद्ध द्वारका नगरी उभारली: रुंद रस्ते, बागा, जलाशय आणि मजबूत तटबंदी. एका रात्रीत मथुरेचे लोक नव्या घरात पोहोचले. चांगला अभियंता फक्त इमारती नव्हे, लोकांचे सुरक्षित भविष्य बांधतो.",
+        "hi": "जरासंध के लगातार हमलों से मथुरा के लोग परेशान थे। कृष्ण ने निश्चय किया, प्रजा को सुरक्षित स्थान पर ले जाना है। उन्होंने समुद्र से भूमि माँगी और देवशिल्पी विश्वकर्मा ने वहाँ सुंदर, सुनियोजित द्वारका नगरी बनाई: चौड़े रास्ते, बाग़, जलाशय और मज़बूत परकोटा। एक रात में मथुरा के लोग नए घर पहुँच गए। अच्छा अभियंता केवल इमारतें नहीं, लोगों का सुरक्षित भविष्य बनाता है।",
+        "en": "Mathura's people were worn down by Jarasandha's endless attacks, so Krishna resolved to move them somewhere safe. He asked the sea for land, and Vishwakarma, the divine architect, built there the beautiful, well-planned city of Dwarka, with broad roads, gardens, reservoirs and strong walls. In a single night Mathura's people reached their new home. A good engineer builds not just buildings but a safe future for people."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अभियंता स्वप्नाला आराखडा देतो, आणि आराखड्याला आकार.",
+        "hi": "अभियंता सपने को नक़्शा देता है, और नक़्शे को आकार।",
+        "en": "An engineer turns a dream into a plan, and a plan into reality."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील एखादी तुटलेली वस्तू स्वतः दुरुस्त करून पाहा.",
+        "hi": "आज घर की कोई टूटी चीज़ ख़ुद ठीक करके देखिए।",
+        "en": "Today, try fixing something broken at home yourself."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना श्रेष्ठ धारिष्ट जीवीं धरावें । मना बोलणें नीच सोशीत जावें ॥\nस्वयें सर्वदा नम्र वाचे वदावें । मना सर्व लोकांसि रे नीववावें ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, मनात श्रेष्ठ धैर्य ठेव, लोकांचे कटू बोलणे सहन करत जा. स्वतः सदा नम्र बोलावे आणि सर्व लोकांना शांती द्यावी.",
+        "hi": "हे मन, भीतर श्रेष्ठ धैर्य रखो, लोगों की कटु बातें सहते जाओ। स्वयं सदा नम्र वाणी बोलो और सबको शांति दो।",
+        "en": "O mind, hold noble courage within and bear harsh words patiently. Always speak gently yourself, and bring peace to everyone."
+      }
+    }
+  ]
+}

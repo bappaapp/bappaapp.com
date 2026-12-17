@@ -1,0 +1,61 @@
+{
+  "day": "09-08",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "आंतरराष्ट्रीय साक्षरता दिन",
+        "hi": "अंतरराष्ट्रीय साक्षरता दिवस",
+        "en": "International Literacy Day"
+      },
+      "text": {
+        "mr": "युनेस्कोने १९६६ मध्ये ८ सप्टेंबर हा साक्षरता दिन जाहीर केला. वाचता-लिहिता येणे हे फक्त शिक्षण नाही, तर फसवणुकीपासून संरक्षण, हक्कांची जाणीव आणि आत्मसन्मान आहे. एका प्रौढाला अक्षरओळख करून देणेही मोठे राष्ट्रकार्य आहे.",
+        "hi": "यूनेस्को ने 1966 में 8 सितंबर को साक्षरता दिवस घोषित किया। पढ़ना-लिखना केवल शिक्षा नहीं, बल्कि धोखे से सुरक्षा, अधिकारों की जानकारी और आत्मसम्मान है। एक प्रौढ़ को अक्षर-ज्ञान देना भी बड़ा राष्ट्रकार्य है।",
+        "en": "UNESCO proclaimed 8 September International Literacy Day in 1966. Reading and writing are not just education but protection from fraud, awareness of one's rights and self-respect. Teaching one adult to read is great service to the nation."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "दोरीच्या खुणा",
+        "hi": "रस्सी के निशान",
+        "en": "The marks of the rope"
+      },
+      "image": "https://bappaapp.com/art/saraswati-veena.webp",
+      "text": {
+        "mr": "वरदराज नावाचा मुलगा गुरुकुलात काही केल्या शिकू शकत नव्हता. निराश होऊन तो आश्रम सोडून निघाला. वाटेत तो एका विहिरीजवळ थांबला. त्याने पाहिले, पाणी काढणाऱ्या मऊ दोरीने कठीण दगडावरही खोल खाचा पडल्या होत्या. तो विचारात पडला: 'मऊ दोरी सततच्या घर्षणाने दगड झिजवू शकते, तर सततच्या अभ्यासाने माझी बुद्धी का नाही?' तो परतला आणि पुढे महान व्याकरणकार झाला. 'करत करत अभ्यास के जड़मति होत सुजान.'",
+        "hi": "वरदराज नाम का बालक गुरुकुल में किसी तरह सीख नहीं पा रहा था। निराश होकर वह आश्रम छोड़कर चल पड़ा। रास्ते में वह एक कुएँ के पास रुका। उसने देखा, पानी खींचने वाली नरम रस्सी से कठोर पत्थर पर भी गहरे निशान पड़ गए थे। वह सोच में पड़ गया: 'नरम रस्सी लगातार घिसकर पत्थर घिस सकती है, तो लगातार अभ्यास से मेरी बुद्धि क्यों नहीं?' वह लौटा और आगे महान व्याकरणाचार्य बना। 'करत करत अभ्यास के जड़मति होत सुजान।'",
+        "en": "A boy named Varadaraja could not seem to learn anything at the gurukul and, in despair, left the ashram. On the way he stopped at a well and noticed that the soft rope used to draw water had worn deep grooves into the hard stone. 'If a soft rope can wear down stone by constant rubbing, why can't constant practice sharpen my mind?' He went back and became a great grammarian. As the saying goes, practice makes even a dull mind wise."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अक्षर ओळखणारा माणूस स्वतःचे भविष्य स्वतः वाचू शकतो.",
+        "hi": "अक्षर पहचानने वाला व्यक्ति अपना भविष्य ख़ुद पढ़ सकता है।",
+        "en": "One who can read can read their own future."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरकाम करणाऱ्या किंवा परिचयातील एखाद्या प्रौढाला नाव लिहायला किंवा फोनवर संदेश वाचायला शिकवा.",
+        "hi": "आज घर में काम करने वाले या किसी परिचित प्रौढ़ को नाम लिखना या फ़ोन पर संदेश पढ़ना सिखाइए।",
+        "en": "Today, teach an adult you know to write their name or read a message on a phone."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "मन करा रे प्रसन्न । सर्व सिद्धीचें कारण ॥\nमोक्ष अथवा बंधन । सुख समाधान इच्छा ते ॥"
+      },
+      "meaning": {
+        "mr": "मन प्रसन्न ठेवा, कारण प्रसन्न मन हेच सर्व यशाचे मूळ आहे. बंधन, मोक्ष, सुख आणि समाधान हे सारे मनावरच अवलंबून आहे.",
+        "hi": "मन को प्रसन्न रखो, क्योंकि प्रसन्न मन ही हर सिद्धि की जड़ है। बंधन, मोक्ष, सुख और संतोष, सब मन पर ही निर्भर है।",
+        "en": "Keep the mind cheerful, for it is the root of every achievement. Bondage or freedom, joy or peace: all follow the mind."
+      }
+    }
+  ]
+}

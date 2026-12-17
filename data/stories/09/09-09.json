@@ -1,0 +1,63 @@
+{
+  "day": "09-09",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1850,
+      "title": {
+        "mr": "भारतेंदु हरिश्चंद्र जयंती",
+        "hi": "भारतेंदु हरिश्चंद्र जयंती",
+        "en": "Bharatendu Harishchandra's birth anniversary"
+      },
+      "text": {
+        "mr": "आधुनिक हिंदी साहित्याचे जनक मानले जाणारे भारतेंदु हरिश्चंद्र यांचा जन्म ९ सप्टेंबर १८५० रोजी वाराणसीत झाला. अवघ्या पस्तीस वर्षांच्या आयुष्यात त्यांनी नाटके, कविता आणि पत्रकारितेतून हिंदीला नवे रूप दिले. 'निज भाषा उन्नति अहै, सब उन्नति को मूल' ही त्यांची प्रसिद्ध ओळ.",
+        "hi": "आधुनिक हिंदी साहित्य के जनक माने जाने वाले भारतेंदु हरिश्चंद्र का जन्म 9 सितंबर 1850 को वाराणसी में हुआ। केवल पैंतीस वर्ष के जीवन में उन्होंने नाटकों, कविता और पत्रकारिता से हिंदी को नया रूप दिया। 'निज भाषा उन्नति अहै, सब उन्नति को मूल' उनकी प्रसिद्ध पंक्ति है।",
+        "en": "Bharatendu Harishchandra, regarded as the father of modern Hindi literature, was born in Varanasi on 9 September 1850. In just thirty-five years he reshaped Hindi through plays, poetry and journalism. His famous line: progress in one's own language is the root of all progress."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रामाच्या दरबारात लव-कुश",
+        "hi": "राम के दरबार में लव-कुश",
+        "en": "Lava and Kusha sing in Rama's court"
+      },
+      "image": "https://bappaapp.com/art/valmiki-sage.webp",
+      "scene": "https://bappaapp.com/art/scene-ayodhya.webp",
+      "text": {
+        "mr": "वाल्मीकींनी लव आणि कुश यांना संपूर्ण रामायण मुखोद्गत करायला शिकवले. अश्वमेध यज्ञाच्या वेळी दोघे अयोध्येत आले आणि रस्त्यावर, सभांमध्ये ते गायन करू लागले. त्यांच्या मधुर आवाजातील कथा ऐकून लोक रडू लागले. रामाने त्यांना दरबारात बोलावले आणि आपलीच कथा ऐकत बसला, नकळत आपल्याच मुलांसमोर. कथा सांगणारा आवाज सत्य असेल, तर ती राजालाही आरसा दाखवते.",
+        "hi": "वाल्मीकि ने लव और कुश को पूरा रामायण कंठस्थ कराया। अश्वमेध यज्ञ के समय दोनों अयोध्या आए और रास्तों पर, सभाओं में गायन करने लगे। उनकी मधुर आवाज़ में कथा सुनकर लोग रो पड़े। राम ने उन्हें दरबार में बुलाया और अपनी ही कथा सुनते रहे, अनजाने में अपने ही पुत्रों के सामने। कथा कहने वाली आवाज़ सच्ची हो तो वह राजा को भी आईना दिखाती है।",
+        "en": "Valmiki taught Lava and Kusha the entire Ramayana by heart. During the horse sacrifice the two came to Ayodhya and sang it in the streets and assemblies, and people wept at the story in their sweet voices. Rama invited them to court and sat listening to his own story, unknowingly before his own sons. When the storyteller's voice is true, it holds a mirror even to a king."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आपल्या भाषेत विचार करणारा माणूस मोकळेपणाने स्वप्न पाहतो.",
+        "hi": "अपनी भाषा में सोचने वाला व्यक्ति खुलकर सपने देखता है।",
+        "en": "One who thinks in their own language dreams freely."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांसोबत मातृभाषेत एखादे नाटुकले किंवा संवाद सादर करा.",
+        "hi": "आज बच्चों के साथ मातृभाषा में कोई छोटा नाटक या संवाद प्रस्तुत कीजिए।",
+        "en": "Today, put on a little play or dialogue with children in your mother tongue."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मरे एक त्याचा दुजा शोक वाहे ।\nअकस्मात तोही पुढें जात आहे ॥"
+      },
+      "meaning": {
+        "mr": "एक माणूस जातो तेव्हा दुसरा त्याचा शोक करतो, पण अकस्मात तोही पुढे निघून जातो. जीवन क्षणभंगुर आहे, म्हणून चांगले कर्म आताच करावे.",
+        "hi": "एक व्यक्ति जाता है तो दूसरा उसका शोक करता है, पर अचानक वह भी आगे चला जाता है। जीवन क्षणभंगुर है, इसलिए अच्छा कर्म अभी करो।",
+        "en": "One dies and another mourns him, and suddenly the mourner too moves on. Life is fleeting, so do good now."
+      }
+    }
+  ]
+}

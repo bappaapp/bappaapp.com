@@ -1,0 +1,62 @@
+{
+  "day": "09-16",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1916,
+      "title": {
+        "mr": "एम. एस. सुब्बुलक्ष्मी जयंती",
+        "hi": "एम. एस. सुब्बुलक्ष्मी जयंती",
+        "en": "M. S. Subbulakshmi's birth anniversary"
+      },
+      "text": {
+        "mr": "कर्नाटक संगीतातील महान गायिका एम. एस. सुब्बुलक्ष्मी यांचा जन्म १६ सप्टेंबर १९१६ रोजी मदुराई येथे झाला. भारतरत्न मिळवणाऱ्या त्या पहिल्या संगीतकार होत्या. १९६६ मध्ये संयुक्त राष्ट्रांच्या सभेत गायन करणाऱ्या त्या पहिल्या भारतीय कलाकार ठरल्या. त्यांचे 'सुप्रभातम्' आजही अनेक घरांत पहाटे ऐकू येते.",
+        "hi": "कर्नाटक संगीत की महान गायिका एम. एस. सुब्बुलक्ष्मी का जन्म 16 सितंबर 1916 को मदुरै में हुआ। भारत रत्न पाने वाली वे पहली संगीतकार थीं। 1966 में संयुक्त राष्ट्र महासभा में गायन करने वाली वे पहली भारतीय कलाकार बनीं। उनका 'सुप्रभातम्' आज भी कई घरों में भोर में सुनाई देता है।",
+        "en": "M. S. Subbulakshmi, the great Carnatic singer, was born in Madurai on 16 September 1916. She was the first musician to receive the Bharat Ratna, and in 1966 the first Indian artist to perform at the UN General Assembly. Her Suprabhatam still greets the dawn in many homes."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कनकदासाची खिडकी",
+        "hi": "कनकदास की खिड़की",
+        "en": "Kanakadasa's window"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "text": {
+        "mr": "कर्नाटकातील संत कनकदास उडुपीच्या कृष्णमंदिरात दर्शनाला आले, पण जातीमुळे त्यांना आत जाऊ दिले नाही. ते मंदिराच्या मागच्या भिंतीबाहेर उभे राहून मनापासून कृष्णाची भजने गाऊ लागले. परंपरा सांगते, त्यांच्या भक्तीने भिंतीला तडा गेला आणि आतली कृष्णमूर्ती त्यांच्याकडे वळली. ती खिडकी आजही 'कनकन किंडी' म्हणून ओळखली जाते. खऱ्या सुरापुढे आणि खऱ्या भक्तीपुढे कोणत्याही भिंती टिकत नाहीत.",
+        "hi": "कर्नाटक के संत कनकदास उडुपी के कृष्ण मंदिर में दर्शन को आए, पर जाति के कारण उन्हें भीतर नहीं जाने दिया गया। वे मंदिर की पिछली दीवार के बाहर खड़े होकर मन से कृष्ण के भजन गाने लगे। परंपरा कहती है, उनकी भक्ति से दीवार में दरार पड़ी और भीतर की कृष्ण मूर्ति उनकी ओर मुड़ गई। वह खिड़की आज भी 'कनकन किंडी' कहलाती है। सच्चे सुर और सच्ची भक्ति के आगे कोई दीवार नहीं टिकती।",
+        "en": "Sant Kanakadasa of Karnataka came to the Krishna temple at Udupi but was refused entry because of his caste. He stood outside the back wall and sang to Krishna with his whole heart. Tradition says his devotion cracked the wall and the image of Krishna inside turned to face him. The opening is still called Kanakana Kindi, Kanaka's window. No wall can stand before true music and true devotion."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शुद्ध सूर जात, भाषा, देश ओलांडून थेट मनात पोहोचतो.",
+        "hi": "शुद्ध स्वर जाति, भाषा, देश लाँघकर सीधे मन तक पहुँचता है।",
+        "en": "A pure note crosses caste, language and country to reach the heart directly."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज पहाटे शांतपणे एखादे भक्तिगीत किंवा शास्त्रीय संगीत ऐका.",
+        "hi": "आज भोर में शांति से कोई भक्ति गीत या शास्त्रीय संगीत सुनिए।",
+        "en": "Today, listen quietly to a devotional song or classical music in the early morning."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "उजळावया आलों वाटा ।\nखरा खोटा निवाडा ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही वाट उजळून दाखवायला आलो आहोत, खरे आणि खोटे यांचा निवाडा करायला.",
+        "hi": "हम राह रोशन करने आए हैं, सच और झूठ का फ़ैसला करने।",
+        "en": "We have come to light up the path, and to sort the true from the false."
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "day": "09-03",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "गौरी आवाहन",
+        "hi": "गौरी आवाहन",
+        "en": "Gauri comes home"
+      },
+      "text": {
+        "mr": "गणेशोत्सवात भाद्रपदात ज्येष्ठा-कनिष्ठा गौरींचे आगमन होते. माहेरी आलेल्या लेकीसारखे त्यांचे स्वागत होते; तीन दिवस पुरणपोळी, सोळा भाज्या आणि फराळाचा नैवेद्य असतो. महाराष्ट्रात घरोघरी स्त्रिया हा सण उत्साहाने साजरा करतात.",
+        "hi": "गणेशोत्सव में भाद्रपद में ज्येष्ठा-कनिष्ठा गौरी का आगमन होता है। मायके आई बेटी की तरह उनका स्वागत होता है; तीन दिन पूरनपोली, सोलह सब्ज़ियों और पकवानों का नैवेद्य होता है। महाराष्ट्र में घर-घर स्त्रियाँ यह पर्व उत्साह से मनाती हैं।",
+        "en": "During Ganeshotsav in Bhadrapada, the goddesses Jyeshtha and Kanishtha Gauri arrive. They are welcomed like daughters visiting their mother's home, with three days of puranpoli, sixteen vegetables and festive offerings. Women across Maharashtra celebrate with great joy."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "लक्ष्मीची पावले",
+        "hi": "लक्ष्मी के पदचिह्न",
+        "en": "Lakshmi's footprints"
+      },
+      "image": "https://bappaapp.com/art/mahalakshmi-kolhapur.webp",
+      "text": {
+        "mr": "गौरी आवाहनाच्या दिवशी दारापासून देव्हाऱ्यापर्यंत कुंकवाची पावले काढतात. जुनी कथा सांगते, एकदा देवी गावात फिरत होती. जिथे घर स्वच्छ, अंगण सारवलेले आणि माणसे प्रेमाने राहतात, तिथेच ती थांबली. एका घरात भांडण चालू होते; ती दारातूनच परतली. म्हणून आजही घर स्वच्छ करून, प्रेमाने तिचे स्वागत करतात. देवी सोन्याने नाही, घरातल्या सौहार्दाने आकर्षित होते.",
+        "hi": "गौरी आवाहन के दिन दरवाज़े से पूजाघर तक कुमकुम के पदचिह्न बनाते हैं। पुरानी कथा कहती है, एक बार देवी गाँव में घूम रही थीं। जहाँ घर स्वच्छ, आँगन लिपा और लोग प्रेम से रहते थे, वहीं वे रुकीं। एक घर में झगड़ा चल रहा था; वे दरवाज़े से ही लौट गईं। इसलिए आज भी घर साफ़ करके, प्रेम से उनका स्वागत करते हैं। देवी सोने से नहीं, घर के सौहार्द से आकर्षित होती हैं।",
+        "en": "On the day Gauri is welcomed, footprints are drawn in kumkum from the door to the shrine. An old tale says the Goddess once walked through a village and stopped only where homes were clean, courtyards swept and people lived lovingly; at one house where a quarrel raged, she turned back at the door. So homes are still cleaned and she is welcomed with love. The Goddess is drawn not by gold but by harmony at home."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "माहेरवाशिणीचे स्वागत म्हणजे नात्यांचा उत्सव.",
+        "hi": "मायके आई बेटी का स्वागत रिश्तों का उत्सव है।",
+        "en": "Welcoming a daughter home is a festival of relationships."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील एखादा जुना रुसवा मिटवा; देवी प्रेमाच्या घरी थांबते.",
+        "hi": "आज घर का कोई पुराना रूठना मिटाइए; देवी प्रेम वाले घर में रुकती हैं।",
+        "en": "Today, end an old grudge at home; the Goddess stays where there is love."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "येग येग विठाबाई ।\nमाझे पंढरीचे आई ॥"
+      },
+      "meaning": {
+        "mr": "ये गं विठाबाई, माझ्या पंढरीच्या आई; जनाबाई विठ्ठलाला आईच्या मायेने हाक मारते.",
+        "hi": "आओ विठाबाई, मेरी पंढरी की माँ; जनाबाई विट्ठल को माँ के प्यार से पुकारती हैं।",
+        "en": "Come, Vithabai, my mother of Pandharpur: Janabai calls Vitthal with a child's love for her mother."
+      }
+    }
+  ]
+}

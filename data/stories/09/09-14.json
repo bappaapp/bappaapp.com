@@ -1,0 +1,62 @@
+{
+  "day": "09-14",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1949,
+      "title": {
+        "mr": "हिंदी दिन",
+        "hi": "हिंदी दिवस",
+        "en": "Hindi Diwas"
+      },
+      "text": {
+        "mr": "१४ सप्टेंबर १९४९ रोजी संविधान सभेने देवनागरी लिपीतील हिंदीला संघराज्याची राजभाषा म्हणून स्वीकारले. त्याच्या स्मरणार्थ हा दिवस हिंदी दिन म्हणून साजरा होतो. भारतातील सर्व भाषा एकमेकींच्या भगिनी आहेत; एकीचा सन्मान म्हणजे सगळ्यांचा सन्मान.",
+        "hi": "14 सितंबर 1949 को संविधान सभा ने देवनागरी लिपि में हिंदी को संघ की राजभाषा के रूप में स्वीकार किया। उसकी याद में यह दिन हिंदी दिवस के रूप में मनाया जाता है। भारत की सभी भाषाएँ आपस में बहनें हैं; एक का सम्मान सबका सम्मान है।",
+        "en": "On 14 September 1949 the Constituent Assembly adopted Hindi in the Devanagari script as the official language of the Union, and the day is celebrated as Hindi Diwas. All of India's languages are sisters; honouring one honours all."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "तुलसीदास आणि हनुमान",
+        "hi": "तुलसीदास और हनुमान",
+        "en": "Tulsidas meets Hanuman"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "text": {
+        "mr": "संस्कृतमधील रामायण सामान्य माणसाला समजत नव्हते, म्हणून तुलसीदासांनी ते लोकांच्या अवधी भाषेत लिहायचे ठरवले. परंपरा सांगते, काशीत रोज रामकथा ऐकायला एक वृद्ध माणूस सर्वात आधी येऊन सर्वात शेवटी जायचा. तुलसीदासांनी ओळखले, हा हनुमानच! त्यांनी पाय धरले. हनुमानाने त्यांना चित्रकूटला रामदर्शन घडवले. त्यातून 'रामचरितमानस' आणि 'हनुमान चालीसा' जन्माला आले, जे आजही कोट्यवधी घरांत गायले जातात. लोकांच्या भाषेत सांगितलेले ज्ञान घराघरांत पोहोचते.",
+        "hi": "संस्कृत की रामायण आम आदमी को समझ नहीं आती थी, इसलिए तुलसीदास ने उसे लोगों की अवधी भाषा में लिखने का निश्चय किया। परंपरा कहती है, काशी में रोज़ रामकथा सुनने एक वृद्ध व्यक्ति सबसे पहले आता और सबसे अंत में जाता। तुलसीदास ने पहचाना, ये हनुमान ही हैं! उन्होंने पैर पकड़ लिए। हनुमान ने उन्हें चित्रकूट में राम-दर्शन कराए। उसी से 'रामचरितमानस' और 'हनुमान चालीसा' जन्मे, जो आज भी करोड़ों घरों में गाए जाते हैं। लोगों की भाषा में कहा ज्ञान घर-घर पहुँचता है।",
+        "en": "Ordinary people could not understand the Sanskrit Ramayana, so Tulsidas resolved to write it in Awadhi, the people's language. Tradition says that in Kashi an old man came first to his Rama-katha every day and left last. Tulsidas recognised him as Hanuman and clasped his feet, and Hanuman granted him a vision of Rama at Chitrakoot. From this came the Ramcharitmanas and the Hanuman Chalisa, still sung in crores of homes. Knowledge told in the people's language reaches every home."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "भाषा भिंत नाही, पूल आहे.",
+        "hi": "भाषा दीवार नहीं, पुल है।",
+        "en": "Language is a bridge, not a wall."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज हिंदी किंवा दुसऱ्या भारतीय भाषेतील एक कविता वाचा.",
+        "hi": "आज हिंदी या किसी दूसरी भारतीय भाषा की एक कविता पढ़िए।",
+        "en": "Today, read a poem in Hindi or another Indian language."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "अणुरेणुया थोकडा ।\nतुका आकाशाएवढा ॥"
+      },
+      "meaning": {
+        "mr": "तुकाराम अणुरेणूपेक्षाही लहान झाला, आणि तरीही आकाशाएवढा विशाल झाला. अहंकार सोडला की माणूस खरा मोठा होतो.",
+        "hi": "तुका अणु-रेणु से भी छोटा हुआ, और फिर भी आकाश जितना विशाल। अहंकार छूटते ही मनुष्य सच में बड़ा होता है।",
+        "en": "Tuka became smaller than an atom, and yet as vast as the sky. Let go of ego and you truly grow."
+      }
+    }
+  ]
+}

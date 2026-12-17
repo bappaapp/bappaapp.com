@@ -1,0 +1,61 @@
+{
+  "day": "09-20",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "भोंडला",
+        "hi": "भोंडला (हादगा)",
+        "en": "Bhondla"
+      },
+      "text": {
+        "mr": "हस्त नक्षत्र सुरू झाले की, साधारण सप्टेंबर-ऑक्टोबरमध्ये, महाराष्ट्रातील मुली अंगणात हत्तीचे चित्र काढून भोवती फेर धरत 'ऐलमा पैलमा गणेश देवा' अशी भोंडल्याची गाणी म्हणतात. शेवटी 'खिरापत' ओळखण्याचा खेळ रंगतो. पावसाच्या हस्त नक्षत्राचे स्वागत आणि मैत्रीचा हा उत्सव आहे.",
+        "hi": "हस्त नक्षत्र शुरू होते ही, आमतौर पर सितंबर-अक्टूबर में, महाराष्ट्र की लड़कियाँ आँगन में हाथी का चित्र बनाकर उसके चारों ओर घूमते हुए 'ऐलमा पैलमा गणेश देवा' जैसे भोंडला गीत गाती हैं। अंत में 'खिरापत' (प्रसाद) पहचानने का खेल होता है। वर्षा के हस्त नक्षत्र का स्वागत और मित्रता का यह उत्सव है।",
+        "en": "When the Hasta nakshatra begins, usually in September or October, girls in Maharashtra draw an elephant in the courtyard, circle it singing Bhondla songs like 'Ailama Pailama Ganesh Deva', and end with a game of guessing the hidden treat. It welcomes the Hasta rains and celebrates friendship."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "ऐरावताचे ढग",
+        "hi": "ऐरावत के बादल",
+        "en": "Airavata and the rain clouds"
+      },
+      "image": "https://bappaapp.com/art/airavata-elephant.webp",
+      "text": {
+        "mr": "इंद्राचा पांढरा हत्ती ऐरावत हा पावसाचा सोबती मानला जातो. जुनी कल्पना सांगते, ऐरावत आपल्या सोंडेने पाताळातून पाणी शोषून घेतो आणि आकाशात ढगांवर फवारतो, आणि मग इंद्र ते पृथ्वीवर बरसवतो. म्हणूनच हस्त नक्षत्राच्या पावसाचे स्वागत हत्तीचे चित्र काढून केले जाते. शेतकरी म्हणतात, 'हस्ताचा पाऊस, पिकाला हौस.' निसर्गाच्या चक्रातील प्रत्येक जीव कोणाला तरी जीवन देत असतो.",
+        "hi": "इंद्र का सफ़ेद हाथी ऐरावत वर्षा का साथी माना जाता है। पुरानी कल्पना कहती है, ऐरावत अपनी सूँड से पाताल का पानी खींचता है और आकाश में बादलों पर फुहारता है, और फिर इंद्र उसे धरती पर बरसाते हैं। इसलिए हस्त नक्षत्र की वर्षा का स्वागत हाथी का चित्र बनाकर किया जाता है। किसान कहते हैं, हस्त की बारिश फ़सल को भाती है। प्रकृति के चक्र का हर जीव किसी को जीवन देता है।",
+        "en": "Indra's white elephant Airavata is seen as a companion of the rain. An old belief says Airavata draws water from the underworld with his trunk and sprays it onto the clouds, which Indra then pours upon the earth. That is why the Hasta rains are welcomed by drawing an elephant. Farmers say the Hasta rains delight the crops. Every being in nature's cycle gives life to someone."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सणांच्या गाण्यांतून परंपरा पिढ्यान्पिढ्या चालत राहते.",
+        "hi": "त्योहारों के गीतों से परंपरा पीढ़ी-दर-पीढ़ी चलती रहती है।",
+        "en": "Through festival songs, tradition walks from one generation to the next."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील मुलींना आजीकडून एखादे पारंपरिक गाणे शिकायला सांगा.",
+        "hi": "आज घर की बेटियों से कहिए कि दादी-नानी से कोई पारंपरिक गीत सीखें।",
+        "en": "Today, encourage the girls at home to learn a traditional song from their grandmother."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "विठू माझा लेकुरवाळा ।\nसंगें गोपाळांचा मेळा ॥"
+      },
+      "meaning": {
+        "mr": "माझा विठ्ठल लेकरांनी वेढलेला आहे; त्याच्यासोबत नेहमी भक्तांचा मेळा असतो.",
+        "hi": "मेरे विट्ठल बच्चों से घिरे रहते हैं; उनके साथ सदा भक्तों का मेला रहता है।",
+        "en": "My Vitthal is surrounded by children; a gathering of devotees is always with him."
+      }
+    }
+  ]
+}

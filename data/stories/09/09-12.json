@@ -1,0 +1,62 @@
+{
+  "day": "09-12",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1897,
+      "title": {
+        "mr": "सारागढीची लढाई",
+        "hi": "सारागढ़ी का युद्ध",
+        "en": "The Battle of Saragarhi"
+      },
+      "text": {
+        "mr": "१२ सप्टेंबर १८९७ रोजी आजच्या पाकिस्तानातील सारागढी चौकीवर ३६ व्या शीख पलटणीचे अवघे २१ सैनिक हजारो आदिवासी लढवय्यांसमोर शेवटच्या श्वासापर्यंत लढले. हवालदार ईशरसिंग यांच्या नेतृत्वातील हा पराक्रम जगातील सर्वश्रेष्ठ शौर्यगाथांपैकी एक मानला जातो.",
+        "hi": "12 सितंबर 1897 को आज के पाकिस्तान में सारागढ़ी चौकी पर 36वीं सिख पलटन के केवल 21 सैनिक हज़ारों क़बायली लड़ाकों के सामने अंतिम साँस तक लड़े। हवलदार ईशर सिंह के नेतृत्व में यह पराक्रम दुनिया की सर्वश्रेष्ठ शौर्य गाथाओं में गिना जाता है।",
+        "en": "On 12 September 1897, at the Saragarhi post in present-day Pakistan, just 21 soldiers of the 36th Sikh regiment under Havildar Ishar Singh fought thousands of tribal fighters to their last breath. It is counted among the greatest last stands in military history."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "एकटा अर्जुन",
+        "hi": "अकेले अर्जुन",
+        "en": "Arjuna alone against an army"
+      },
+      "image": "https://bappaapp.com/art/arjuna-bow-arrow.webp",
+      "text": {
+        "mr": "अज्ञातवासाच्या शेवटी कौरवांनी विराटाच्या गाई पळवल्या. राजकुमार उत्तर लढायला निघाला, पण प्रचंड सेना पाहून घाबरला. त्याचा सारथी 'बृहन्नडा', म्हणजे वेशांतरातील अर्जुन, म्हणाला, 'तू रथ चालव, मी लढतो.' शमीच्या झाडावर लपवलेले गांडीव काढून अर्जुन एकटा भीष्म, द्रोण, कर्ण आणि संपूर्ण सेनेसमोर उभा राहिला आणि सर्व गाई परत आणल्या. आत्मविश्वास, कौशल्य आणि योग्य कारण असेल तर संख्या महत्त्वाची ठरत नाही.",
+        "hi": "अज्ञातवास के अंत में कौरवों ने विराट की गायें हर लीं। राजकुमार उत्तर लड़ने निकला, पर विशाल सेना देखकर डर गया। उसका सारथी 'बृहन्नला', यानी वेश बदले अर्जुन, बोला, 'तुम रथ चलाओ, मैं लड़ता हूँ।' शमी के पेड़ पर छिपाया गांडीव निकालकर अर्जुन अकेले भीष्म, द्रोण, कर्ण और पूरी सेना के सामने खड़े हुए और सारी गायें वापस लाए। आत्मविश्वास, कौशल और सही कारण हो तो संख्या मायने नहीं रखती।",
+        "en": "At the end of the Pandavas' year in hiding, the Kauravas raided King Virata's cattle. Prince Uttara rode out to fight but panicked at the sight of the huge army. His charioteer Brihannala, Arjuna in disguise, said, 'You drive; I will fight.' Taking the Gandiva from where it lay hidden in a shami tree, Arjuna stood alone against Bhishma, Drona, Karna and the whole army, and brought every cow back. With confidence, skill and a just cause, numbers do not decide."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शौर्य संख्येत नाही, निर्धारात असते.",
+        "hi": "शौर्य संख्या में नहीं, संकल्प में होता है।",
+        "en": "Courage lies not in numbers but in resolve."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या कठीण परिस्थितीत 'मी एकटा काय करू?' असे न म्हणता पहिले पाऊल उचला.",
+        "hi": "आज किसी कठिन स्थिति में 'मैं अकेला क्या करूँ?' कहने के बजाय पहला कदम उठाइए।",
+        "en": "Today, in a tough situation, take the first step instead of asking 'What can I do alone?'"
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "जे खळांची व्यंकटी सांडो । तयां सत्कर्मीं रती वाढो ॥\nभूतां परस्परें पडो । मैत्र जीवांचें ॥"
+      },
+      "meaning": {
+        "mr": "दुष्टांचा दुष्टपणा नाहीसा होवो, त्यांना सत्कर्माची आवड लागो, आणि सर्व जीवांमध्ये परस्पर मैत्री निर्माण होवो.",
+        "hi": "दुष्टों की कुटिलता मिट जाए, उनमें सत्कर्म की रुचि बढ़े, और सब जीवों में आपसी मैत्री हो।",
+        "en": "May the crookedness of the wicked fall away, may they come to love good deeds, and may all beings be bound in friendship."
+      }
+    }
+  ]
+}

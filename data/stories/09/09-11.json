@@ -1,0 +1,62 @@
+{
+  "day": "09-11",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1895,
+      "title": {
+        "mr": "आचार्य विनोबा भावे जयंती",
+        "hi": "आचार्य विनोबा भावे जयंती",
+        "en": "Acharya Vinoba Bhave's birth anniversary"
+      },
+      "text": {
+        "mr": "भूदान चळवळीचे प्रणेते आचार्य विनोबा भावे यांचा जन्म ११ सप्टेंबर १८९५ रोजी रायगड जिल्ह्यातील गागोदे येथे झाला. पायी देशभर फिरून त्यांनी श्रीमंतांकडून लाखो एकर जमीन भूमिहीनांसाठी दान मिळवली. योगायोगाने याच दिवशी १८९३ मध्ये स्वामी विवेकानंदांनी शिकागोत 'अमेरिकेतील बंधू-भगिनींनो' हे ऐतिहासिक भाषण केले.",
+        "hi": "भूदान आंदोलन के प्रणेता आचार्य विनोबा भावे का जन्म 11 सितंबर 1895 को रायगढ़ ज़िले के गागोदे में हुआ। पैदल देश भर घूमकर उन्होंने संपन्न लोगों से लाखों एकड़ ज़मीन भूमिहीनों के लिए दान में ली। संयोग से इसी दिन 1893 में स्वामी विवेकानंद ने शिकागो में 'अमेरिका के भाइयो और बहनो' वाला ऐतिहासिक भाषण दिया।",
+        "en": "Acharya Vinoba Bhave, pioneer of the Bhoodan movement, was born on 11 September 1895 at Gagode in Raigad district. Walking across India, he persuaded landowners to give lakhs of acres to the landless. On the same date in 1893, Swami Vivekananda delivered his historic 'Sisters and brothers of America' address in Chicago."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रघुराजा आणि कौत्स",
+        "hi": "रघु और कौत्स",
+        "en": "King Raghu and Kautsa"
+      },
+      "image": "https://bappaapp.com/art/kubera-treasure-god.webp",
+      "text": {
+        "mr": "राजा रघुने विश्वजित यज्ञात आपले सर्वस्व दान केले; त्याच्याकडे फक्त मातीची भांडी उरली. तेवढ्यात कौत्स नावाचा शिष्य गुरुदक्षिणेसाठी चौदा कोटी सुवर्णमुद्रा मागायला आला. रघुने त्याला रिकाम्या हाती परत पाठवले नाही; त्याने कुबेरावर स्वारी करायचे ठरवले. घाबरलेल्या कुबेराने रात्रीच रघुच्या खजिन्यात सुवर्णवर्षाव केला. रघुने सगळे सोने कौत्साला देऊ केले, पण कौत्साने फक्त गरजेइतकेच घेतले. देणाऱ्याचे औदार्य आणि घेणाऱ्याचा संयम, दोन्ही मिळाले की समाज सुखी होतो.",
+        "hi": "राजा रघु ने विश्वजित यज्ञ में अपना सर्वस्व दान कर दिया; उनके पास केवल मिट्टी के बर्तन बचे। तभी कौत्स नाम का शिष्य गुरुदक्षिणा के लिए चौदह करोड़ स्वर्ण मुद्राएँ माँगने आया। रघु ने उसे ख़ाली हाथ नहीं लौटाया; उन्होंने कुबेर पर चढ़ाई करने का निश्चय किया। डरे हुए कुबेर ने रात में ही रघु के ख़ज़ाने में स्वर्ण वर्षा कर दी। रघु ने सारा सोना कौत्स को देना चाहा, पर कौत्स ने केवल ज़रूरत भर लिया। देने वाले की उदारता और लेने वाले का संयम, दोनों मिलें तो समाज सुखी होता है।",
+        "en": "King Raghu gave away everything in a great sacrifice, keeping only clay vessels. Just then a student named Kautsa came seeking fourteen crore gold coins for his teacher's fee. Unwilling to send him away empty-handed, Raghu resolved to march on Kubera, and the frightened god of wealth showered gold into Raghu's treasury that very night. Raghu offered it all, but Kautsa took only what he needed. When the giver is generous and the receiver restrained, society thrives."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जमीन, ज्ञान आणि प्रेम, ही वाटली की वाढतात.",
+        "hi": "ज़मीन, ज्ञान और प्रेम, ये बाँटने से बढ़ते हैं।",
+        "en": "Land, knowledge and love grow when they are shared."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्याकडील एखादी वापरात नसलेली वस्तू गरजूला दान करा.",
+        "hi": "आज अपनी कोई बिना उपयोग की वस्तु किसी ज़रूरतमंद को दान कीजिए।",
+        "en": "Today, give something you no longer use to someone who needs it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "अबीर गुलाल उधळीत रंग ।\nनाथाघरीं नाचे माझा सखा पांडुरंग ॥"
+      },
+      "meaning": {
+        "mr": "अबीर-गुलालाचे रंग उधळले जात आहेत; भक्ताच्या घरी माझा सखा पांडुरंग आनंदाने नाचतो आहे.",
+        "hi": "अबीर-गुलाल के रंग उड़ रहे हैं; भक्त के घर में मेरा सखा पांडुरंग आनंद से नाच रहा है।",
+        "en": "Colours of abir and gulal fly through the air; in the devotee's home my friend Pandurang dances with joy."
+      }
+    }
+  ]
+}

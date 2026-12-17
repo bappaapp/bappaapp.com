@@ -1,0 +1,63 @@
+{
+  "day": "09-04",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1825,
+      "title": {
+        "mr": "दादाभाई नौरोजी जयंती",
+        "hi": "दादाभाई नौरोजी जयंती",
+        "en": "Dadabhai Naoroji's birth anniversary"
+      },
+      "text": {
+        "mr": "'भारताचे पितामह' दादाभाई नौरोजी यांचा जन्म ४ सप्टेंबर १८२५ रोजी मुंबईत झाला. एल्फिन्स्टन कॉलेजमधील पहिले भारतीय प्राध्यापक, काँग्रेसचे तीन वेळा अध्यक्ष आणि 'स्वराज्य' हा शब्द काँग्रेसच्या व्यासपीठावरून पहिल्यांदा मांडणारे नेते म्हणून ते ओळखले जातात.",
+        "hi": "'भारत के पितामह' दादाभाई नौरोजी का जन्म 4 सितंबर 1825 को मुंबई में हुआ। एल्फ़िंस्टन कॉलेज के पहले भारतीय प्रोफ़ेसर, तीन बार कांग्रेस अध्यक्ष और कांग्रेस के मंच से पहली बार 'स्वराज' शब्द रखने वाले नेता के रूप में वे जाने जाते हैं।",
+        "en": "Dadabhai Naoroji, the Grand Old Man of India, was born in Bombay on 4 September 1825. He was the first Indian professor at Elphinstone College, three times President of the Congress, and the first to put forward 'Swaraj' from the Congress platform."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "उद्धवाचा निरोप",
+        "hi": "उद्धव का संदेश",
+        "en": "Uddhava's message"
+      },
+      "image": "https://bappaapp.com/art/radha-garland.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "मथुरेला गेल्यावर कृष्णाने आपला ज्ञानी मित्र उद्धव याला गोपींकडे निरोप घेऊन पाठवले. उद्धव त्यांना तत्त्वज्ञान शिकवू लागला: 'कृष्ण सर्वत्र आहे, त्याच्यासाठी रडू नका.' गोपी हसल्या: 'आमचे मन एकच होते, ते कृष्णाबरोबर गेले. आता ज्ञान घ्यायला दुसरे मन कुठून आणू?' त्यांचे निर्मळ प्रेम पाहून उद्धवाचा ज्ञानाचा गर्व विरघळला आणि तो म्हणाला, 'या गोपींच्या पायधुळीतले गवत होणेही भाग्य.' कोरड्या ज्ञानापेक्षा जिवंत प्रेम मोठे.",
+        "hi": "मथुरा जाने के बाद कृष्ण ने अपने ज्ञानी मित्र उद्धव को गोपियों के पास संदेश लेकर भेजा। उद्धव उन्हें तत्त्वज्ञान सिखाने लगे: 'कृष्ण सर्वत्र हैं, उनके लिए मत रोओ।' गोपियाँ हँसीं: 'हमारा मन एक ही था, वह कृष्ण के साथ चला गया। अब ज्ञान लेने को दूसरा मन कहाँ से लाएँ?' उनका निर्मल प्रेम देखकर उद्धव का ज्ञान का गर्व पिघल गया और वे बोले, 'इन गोपियों की चरणधूलि में घास बनना भी सौभाग्य है।' सूखे ज्ञान से जीवंत प्रेम बड़ा है।",
+        "en": "After leaving for Mathura, Krishna sent his learned friend Uddhava with a message for the gopis. Uddhava began teaching them philosophy: 'Krishna is everywhere; do not weep for him.' The gopis laughed: 'We had only one mind, and it went with Krishna. Where shall we find another to take your knowledge?' Their pure love melted Uddhava's pride in learning, and he said, 'Even to be grass in the dust of their feet would be a blessing.' Living love is greater than dry knowledge."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आकडेवारीने सत्य मांडणारा नेता शब्दांपेक्षा जास्त बोलतो.",
+        "hi": "आँकड़ों से सच रखने वाला नेता शब्दों से ज़्यादा बोलता है।",
+        "en": "A leader who shows the truth through facts speaks louder than words."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या मुद्द्यावर मत बनवण्यापूर्वी त्याची खरी आकडेवारी शोधा.",
+        "hi": "आज किसी मुद्दे पर राय बनाने से पहले उसके सही आँकड़े खोजिए।",
+        "en": "Today, look up the real figures before forming an opinion on an issue."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "साधुसंत येती घरा ।\nतोचि दिवाळी दसरा ॥"
+      },
+      "meaning": {
+        "mr": "ज्या दिवशी घरी साधुसंत येतात, तोच आमच्यासाठी दिवाळी-दसऱ्यासारखा सण.",
+        "hi": "जिस दिन घर में साधु-संत आते हैं, वही हमारे लिए दिवाली-दशहरा है।",
+        "en": "The day saints come to our home is our Diwali and Dasara."
+      }
+    }
+  ]
+}

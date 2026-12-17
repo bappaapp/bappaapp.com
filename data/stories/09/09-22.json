@@ -1,0 +1,61 @@
+{
+  "day": "09-22",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "घटस्थापना आणि नवरात्र",
+        "hi": "घटस्थापना और नवरात्रि",
+        "en": "Ghatasthapana and Navratri"
+      },
+      "text": {
+        "mr": "अश्विन शुद्ध प्रतिपदेला, साधारण सप्टेंबर-ऑक्टोबरमध्ये, घटस्थापना करून शारदीय नवरात्र सुरू होते. नऊ दिवस देवीच्या नऊ रूपांची उपासना होते. महाराष्ट्रात तुळजापूर, कोल्हापूर, माहूर आणि वणी ही देवीची साडेतीन शक्तिपीठे या काळात भक्तांनी गजबजतात.",
+        "hi": "आश्विन शुक्ल प्रतिपदा को, आमतौर पर सितंबर-अक्टूबर में, घटस्थापना के साथ शारदीय नवरात्रि शुरू होती है। नौ दिन देवी के नौ रूपों की उपासना होती है। महाराष्ट्र में तुलजापुर, कोल्हापुर, माहूर और वणी, देवी के साढ़े तीन शक्तिपीठ इस समय भक्तों से भर जाते हैं।",
+        "en": "Sharadiya Navratri begins with Ghatasthapana on the first day of Ashvin, usually in September or October, followed by nine days of worship of the Goddess's nine forms. Maharashtra's three and a half Shakti Peeths, Tuljapur, Kolhapur, Mahur and Vani, fill with devotees."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "देवांच्या तेजातून दुर्गा",
+        "hi": "देवताओं के तेज से दुर्गा",
+        "en": "Durga born of the gods' light"
+      },
+      "image": "https://bappaapp.com/art/durga-ten-arms.webp",
+      "text": {
+        "mr": "महिषासुराला वर होता की कोणताही पुरुष त्याला मारू शकणार नाही. देव एकेक करून हरले. तेव्हा ब्रह्मा, विष्णू, महेश आणि सर्व देवांनी आपापले तेज एकत्र केले. त्या प्रकाशातून दहा भुजांची दुर्गा प्रकट झाली. शिवाने त्रिशूळ, विष्णूने चक्र, इंद्राने वज्र, वरुणाने शंख, हिमालयाने सिंह दिला. जे एकट्याने शक्य नव्हते, ते सगळ्यांच्या एकत्रित शक्तीने शक्य झाले. एकजुटीतूनच खरी शक्ती जन्मते.",
+        "hi": "महिषासुर को वर था कि कोई पुरुष उसे नहीं मार सकेगा। देवता एक-एक करके हारे। तब ब्रह्मा, विष्णु, महेश और सब देवताओं ने अपना-अपना तेज एकत्र किया। उस प्रकाश से दस भुजाओं वाली दुर्गा प्रकट हुईं। शिव ने त्रिशूल, विष्णु ने चक्र, इंद्र ने वज्र, वरुण ने शंख, हिमालय ने सिंह दिया। जो अकेले संभव नहीं था, वह सबकी सम्मिलित शक्ति से संभव हुआ। एकता से ही सच्ची शक्ति जन्म लेती है।",
+        "en": "Mahishasura had a boon that no man could slay him, and the gods fell one by one. Then Brahma, Vishnu, Shiva and all the gods pooled their radiance, and from that light the ten-armed Durga arose. Shiva gave her the trident, Vishnu the discus, Indra the thunderbolt, Varuna the conch, the Himalaya a lion. What none could do alone became possible with their combined strength. True power is born of unity."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्त्रीचा सन्मान हीच देवीची खरी पूजा.",
+        "hi": "स्त्री का सम्मान ही देवी की सच्ची पूजा है।",
+        "en": "Honouring women is the truest worship of the Goddess."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "या नवरात्रात रोज घरातील किंवा परिसरातील एका स्त्रीच्या कामाचे मनापासून कौतुक करा.",
+        "hi": "इस नवरात्रि में रोज़ घर या आसपास की किसी एक स्त्री के काम की मन से सराहना कीजिए।",
+        "en": "This Navratri, sincerely appreciate the work of one woman at home or nearby each day."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "चलां कल्पतरूंचे आरव । चेतनाचिंतामणींचें गाव ॥\nबोलते जे अर्णव । पीयूषाचे ॥"
+      },
+      "meaning": {
+        "mr": "संत म्हणजे चालती-फिरती कल्पवृक्षांची बने, जिवंत चिंतामणींची गावे आणि बोलणारे अमृताचे सागर.",
+        "hi": "संत चलते-फिरते कल्पवृक्षों के वन हैं, जीवित चिंतामणियों के गाँव और बोलते हुए अमृत के सागर।",
+        "en": "The saints are walking groves of wish-granting trees, villages of living wish-jewels, oceans of nectar that speak."
+      }
+    }
+  ]
+}

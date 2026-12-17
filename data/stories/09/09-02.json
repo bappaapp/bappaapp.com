@@ -1,0 +1,61 @@
+{
+  "day": "09-02",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "जागतिक नारळ दिन",
+        "hi": "विश्व नारियल दिवस",
+        "en": "World Coconut Day"
+      },
+      "text": {
+        "mr": "दरवर्षी २ सप्टेंबर हा जागतिक नारळ दिन म्हणून पाळला जातो. कोकणात नारळाला 'कल्पवृक्ष' म्हणतात; त्याचे पाणी, खोबरे, तेल, काथ्या, झावळ्या, सगळेच उपयोगी. प्रत्येक शुभकार्याची सुरुवातही नारळ फोडूनच होते.",
+        "hi": "हर वर्ष 2 सितंबर को विश्व नारियल दिवस मनाया जाता है। कोंकण में नारियल को 'कल्पवृक्ष' कहते हैं; उसका पानी, गिरी, तेल, जटा, पत्ते, सब उपयोगी। हर शुभ काम की शुरुआत भी नारियल फोड़कर ही होती है।",
+        "en": "2 September is World Coconut Day. In the Konkan the coconut palm is called kalpavriksha, the wish-fulfilling tree: its water, flesh, oil, coir and fronds are all useful, and every auspicious undertaking begins by breaking a coconut."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "विश्वामित्र आणि त्रिशंकू",
+        "hi": "विश्वामित्र और त्रिशंकु",
+        "en": "Vishwamitra and Trishanku"
+      },
+      "image": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "राजा त्रिशंकूला सदेह स्वर्गात जायचे होते. वसिष्ठांनी नकार दिला, पण विश्वामित्रांनी आपल्या तपोबलाने त्याला वर पाठवले. इंद्राने त्याला स्वर्गातून खाली ढकलले. विश्वामित्रांनी त्याला मधेच थांबवले आणि त्याच्यासाठी नवे आकाश, नवे तारे निर्माण करायला सुरुवात केली. शेवटी देवांनी तडजोड केली आणि त्रिशंकू त्या मधल्या आकाशात राहिला. लोककथा सांगते, त्या वेळी विश्वामित्रांनी नारळाचे झाड घडवले; त्याचे उंच खोड त्रिशंकूला आधार आणि फळ म्हणजे त्याचे मस्तक. दिलेला शब्द पाळण्यासाठी विश्वामित्रांनी नवे जग रचले.",
+        "hi": "राजा त्रिशंकु सशरीर स्वर्ग जाना चाहते थे। वसिष्ठ ने मना किया, पर विश्वामित्र ने अपने तपोबल से उन्हें ऊपर भेजा। इंद्र ने उन्हें स्वर्ग से नीचे धकेल दिया। विश्वामित्र ने उन्हें बीच में ही रोका और उनके लिए नया आकाश, नए तारे रचने लगे। अंत में देवताओं ने समझौता किया और त्रिशंकु उस बीच के आकाश में रहे। लोककथा कहती है, उस समय विश्वामित्र ने नारियल का पेड़ रचा; उसका ऊँचा तना त्रिशंकु का सहारा और फल उनका सिर। दिया वचन निभाने के लिए विश्वामित्र ने नया संसार रच दिया।",
+        "en": "King Trishanku wished to enter heaven in his own body. Vasishtha refused, but Vishwamitra used his power to send him up, and Indra pushed him back down. Vishwamitra halted him midway and began creating a new sky with new stars for him, until the gods agreed to let Trishanku stay in that in-between heaven. A folk tale adds that Vishwamitra made the coconut palm then, its tall trunk to hold Trishanku up and its fruit his head. To keep his word, Vishwamitra built a new world."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "नारळासारखे व्हा: वरून कठीण, आतून गोड.",
+        "hi": "नारियल जैसे बनिए: बाहर से कठोर, भीतर से मीठे।",
+        "en": "Be like the coconut: tough outside, sweet within."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज साखरयुक्त पेयांऐवजी नारळपाणी किंवा साधे पाणी प्या.",
+        "hi": "आज मीठे पेयों की जगह नारियल पानी या सादा पानी पीजिए।",
+        "en": "Today, drink coconut water or plain water instead of sugary drinks."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "जें जें भेटे भूत । तें तें मानिजे भगवंत ॥\nहा भक्तियोगु निश्चित । जाण माझा ॥"
+      },
+      "meaning": {
+        "mr": "जो जो जीव भेटेल, त्याला भगवंत मानावे; हाच माझा खरा भक्तियोग आहे असे भगवान सांगतात.",
+        "hi": "जो भी जीव मिले, उसे भगवान मानो; यही मेरा सच्चा भक्तियोग है, ऐसा भगवान कहते हैं।",
+        "en": "See God in every being you meet; this, says the Lord, is surely my path of devotion."
+      }
+    }
+  ]
+}

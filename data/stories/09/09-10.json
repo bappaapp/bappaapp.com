@@ -1,0 +1,63 @@
+{
+  "day": "09-10",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1887,
+      "title": {
+        "mr": "गोविंद वल्लभ पंत जयंती",
+        "hi": "गोविंद वल्लभ पंत जयंती",
+        "en": "Govind Ballabh Pant's birth anniversary"
+      },
+      "text": {
+        "mr": "स्वातंत्र्यसेनानी आणि उत्तर प्रदेशचे पहिले मुख्यमंत्री गोविंद वल्लभ पंत यांचा जन्म १० सप्टेंबर १८८७ रोजी अल्मोड्याजवळ झाला. नंतर केंद्रीय गृहमंत्री म्हणून त्यांनी भाषावार राज्यपुनर्रचना आणि हिंदीच्या प्रशासकीय वापराला दिशा दिली. १९५७ मध्ये त्यांना 'भारतरत्न' मिळाले.",
+        "hi": "स्वतंत्रता सेनानी और उत्तर प्रदेश के पहले मुख्यमंत्री गोविंद वल्लभ पंत का जन्म 10 सितंबर 1887 को अल्मोड़ा के पास हुआ। बाद में केंद्रीय गृह मंत्री के रूप में उन्होंने भाषाई राज्य पुनर्गठन और हिंदी के प्रशासनिक प्रयोग को दिशा दी। 1957 में उन्हें 'भारत रत्न' मिला।",
+        "en": "Freedom fighter Govind Ballabh Pant, first Chief Minister of Uttar Pradesh, was born near Almora on 10 September 1887. As Union Home Minister he guided the linguistic reorganisation of states and the official use of Hindi. He received the Bharat Ratna in 1957."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "विभीषणाचा राज्याभिषेक",
+        "hi": "विभीषण का राज्याभिषेक",
+        "en": "Vibhishana's crowning"
+      },
+      "image": "https://bappaapp.com/art/vibhishana-rakshasa.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "रावणवधानंतर लंका रामाच्या ताब्यात होती. वानरसेनेतील काहींना वाटले, आता लंका अयोध्येला जोडावी. पण रामाने युद्धापूर्वीच दिलेले वचन पाळले आणि विभीषणाचा लंकेचा राजा म्हणून अभिषेक केला. लक्ष्मणाला तो विधी करायला सांगितले आणि स्वतः वनवासाच्या नियमामुळे नगरात प्रवेश केला नाही. 'मला सोन्याची लंका नको; जननी आणि जन्मभूमी स्वर्गाहूनही श्रेष्ठ,' असे राम म्हणाला. विजयानंतरही दुसऱ्याचा हक्क न हिरावणे हे खरे राजधर्म.",
+        "hi": "रावण वध के बाद लंका राम के अधिकार में थी। वानर सेना में कुछ को लगा, अब लंका अयोध्या से जोड़ दी जाए। पर राम ने युद्ध से पहले दिया वचन निभाया और विभीषण का लंका के राजा के रूप में अभिषेक किया। लक्ष्मण को वह विधि करने कहा और स्वयं वनवास के नियम के कारण नगर में प्रवेश नहीं किया। 'मुझे सोने की लंका नहीं चाहिए; जननी और जन्मभूमि स्वर्ग से भी श्रेष्ठ हैं,' राम ने कहा। विजय के बाद भी दूसरे का हक़ न छीनना ही सच्चा राजधर्म है।",
+        "en": "After Ravana's fall Lanka lay in Rama's hands, and some in the vanara army thought it should be joined to Ayodhya. But Rama kept the promise he had made before the war and had Vibhishana crowned king of Lanka. He asked Lakshmana to perform the rite and, bound by the rules of exile, did not himself enter the city. 'I do not want golden Lanka; mother and motherland are greater than heaven,' said Rama. Not taking what is another's, even after victory, is true kingship."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सत्ता मिळाल्यावर वचन आठवते तोच खरा नेता.",
+        "hi": "सत्ता मिलने पर वचन याद रखे वही सच्चा नेता है।",
+        "en": "A true leader remembers promises after coming to power."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणाला दिलेले एखादे छोटे वचन पूर्ण करा.",
+        "hi": "आज किसी से किया कोई छोटा वादा पूरा कीजिए।",
+        "en": "Today, keep a small promise you made to someone."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "शुद्ध बीजापोटीं ।\nफळें रसाळ गोमटीं ॥"
+      },
+      "meaning": {
+        "mr": "बी शुद्ध असेल तर फळेही रसाळ आणि गोड येतात; चांगल्या विचारातूनच चांगले कर्म जन्मते.",
+        "hi": "बीज शुद्ध हो तो फल भी रसीले और मीठे आते हैं; अच्छे विचार से ही अच्छा कर्म जन्म लेता है।",
+        "en": "From a pure seed come sweet, juicy fruits; good deeds grow from good thoughts."
+      }
+    }
+  ]
+}

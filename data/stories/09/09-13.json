@@ -1,0 +1,63 @@
+{
+  "day": "09-13",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1948,
+      "title": {
+        "mr": "ऑपरेशन पोलो सुरू",
+        "hi": "ऑपरेशन पोलो की शुरुआत",
+        "en": "Operation Polo begins"
+      },
+      "text": {
+        "mr": "निजामाच्या हैदराबाद संस्थानाला भारतात विलीन करण्यासाठी १३ सप्टेंबर १९४८ रोजी भारतीय सैन्याने 'ऑपरेशन पोलो' सुरू केले. मराठवाडा तेव्हा या संस्थानाचा भाग होता. रझाकारांच्या अत्याचारांविरुद्ध स्वामी रामानंद तीर्थ यांच्या नेतृत्वाखाली जनतेनेही मोठा लढा दिला होता.",
+        "hi": "निज़ाम की हैदराबाद रियासत को भारत में मिलाने के लिए 13 सितंबर 1948 को भारतीय सेना ने 'ऑपरेशन पोलो' शुरू किया। मराठवाड़ा तब इस रियासत का हिस्सा था। रज़ाकारों के अत्याचारों के विरुद्ध स्वामी रामानंद तीर्थ के नेतृत्व में जनता ने भी बड़ा संघर्ष किया था।",
+        "en": "On 13 September 1948 the Indian Army launched Operation Polo to integrate the Nizam's Hyderabad State into India. Marathwada was then part of that state, and its people, led by Swami Ramanand Tirth, had long resisted the Razakars' atrocities."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शिशुपालाचे शंभर अपराध",
+        "hi": "शिशुपाल के सौ अपराध",
+        "en": "Shishupala's hundred insults"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "शिशुपालाच्या आईला कृष्णाने वचन दिले होते, 'मी त्याचे शंभर अपराध माफ करीन.' युधिष्ठिराच्या राजसूय यज्ञात कृष्णाला प्रथम मान मिळाला, तेव्हा शिशुपाल भरसभेत त्याला शिव्या देऊ लागला. कृष्ण शांतपणे एकेक अपराध मोजत राहिला. शंभर झाले, तरी शिशुपाल थांबला नाही. एकशे एकाव्या अपराधाला कृष्णाने सुदर्शन चक्र सोडले. सहनशीलतेला सीमा असते; ती ओलांडली की अन्यायाला उत्तर द्यावेच लागते.",
+        "hi": "शिशुपाल की माँ को कृष्ण ने वचन दिया था, 'मैं उसके सौ अपराध क्षमा करूँगा।' युधिष्ठिर के राजसूय यज्ञ में कृष्ण को प्रथम पूजा का सम्मान मिला, तब शिशुपाल भरी सभा में उन्हें गालियाँ देने लगा। कृष्ण शांति से एक-एक अपराध गिनते रहे। सौ हो गए, फिर भी शिशुपाल न रुका। एक सौ एकवें अपराध पर कृष्ण ने सुदर्शन चक्र छोड़ा। सहनशीलता की सीमा होती है; उसे लाँघने पर अन्याय को उत्तर देना ही पड़ता है।",
+        "en": "Krishna had promised Shishupala's mother that he would forgive her son a hundred offences. At Yudhishthira's royal sacrifice, when Krishna was given the first honour, Shishupala began abusing him before the whole assembly. Krishna calmly counted each insult. A hundred came and still Shishupala did not stop; at the hundred and first, Krishna released the Sudarshana discus. Patience has a limit, and when it is crossed injustice must be answered."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "संयम हे दुर्बलतेचे लक्षण नाही, पण अन्याय सहन करणे हे संयम नाही.",
+        "hi": "संयम कमज़ोरी नहीं है, पर अन्याय सहना संयम नहीं है।",
+        "en": "Restraint is not weakness, but tolerating injustice is not restraint."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्या भागाचा स्वातंत्र्योत्तर इतिहास जाणून घ्या आणि मुलांना सांगा.",
+        "hi": "आज अपने क्षेत्र का आज़ादी के बाद का इतिहास जानिए और बच्चों को बताइए।",
+        "en": "Today, learn your region's post-independence history and share it with children."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "देह जावो अथवा राहो ।\nपांडुरंगीं दृढ भावो ॥"
+      },
+      "meaning": {
+        "mr": "हा देह राहो किंवा जावो, पांडुरंगावरची माझी श्रद्धा दृढ राहो.",
+        "hi": "यह देह रहे या जाए, पांडुरंग पर मेरी श्रद्धा अटल रहे।",
+        "en": "Whether this body stays or goes, may my faith in Pandurang stay firm."
+      }
+    }
+  ]
+}

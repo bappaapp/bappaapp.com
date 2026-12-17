@@ -1,0 +1,62 @@
+{
+  "day": "09-23",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1908,
+      "title": {
+        "mr": "रामधारी सिंह 'दिनकर' जयंती",
+        "hi": "रामधारी सिंह 'दिनकर' जयंती",
+        "en": "Ramdhari Singh 'Dinkar''s birth anniversary"
+      },
+      "text": {
+        "mr": "हिंदीचे राष्ट्रकवी रामधारी सिंह 'दिनकर' यांचा जन्म २३ सप्टेंबर १९०८ रोजी बिहारमध्ये झाला. 'रश्मिरथी' (कर्णकथा), 'कुरुक्षेत्र' आणि 'संस्कृति के चार अध्याय' हे त्यांचे प्रसिद्ध साहित्य. 'उर्वशी'साठी त्यांना ज्ञानपीठ पुरस्कार मिळाला.",
+        "hi": "हिंदी के राष्ट्रकवि रामधारी सिंह 'दिनकर' का जन्म 23 सितंबर 1908 को बिहार में हुआ। 'रश्मिरथी' (कर्ण कथा), 'कुरुक्षेत्र' और 'संस्कृति के चार अध्याय' उनकी प्रसिद्ध रचनाएँ हैं। 'उर्वशी' के लिए उन्हें ज्ञानपीठ पुरस्कार मिला।",
+        "en": "Hindi's national poet Ramdhari Singh 'Dinkar' was born in Bihar on 23 September 1908. His famous works include Rashmirathi, the story of Karna, Kurukshetra and Sanskriti ke Char Adhyay, and he won the Jnanpith Award for Urvashi."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कुंतीचे मागणे",
+        "hi": "कुंती का वरदान",
+        "en": "Kunti asks for hardship"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "text": {
+        "mr": "युद्धानंतर कृष्ण द्वारकेला परत निघाला, तेव्हा कुंतीने त्याला वर मागायला सांगितले. ती म्हणाली, 'कृष्णा, आम्हाला पुन्हा संकटे दे.' कृष्ण चकित झाला. कुंती म्हणाली, 'जेव्हा जेव्हा आम्ही संकटात होतो, लाक्षागृह, वनवास, युद्ध, तेव्हा तू सोबत होतास. सुखात आम्ही तुला विसरू, अशी भीती वाटते.' संकटे आपल्याला आठवण करून देतात की खरी साथ कोणाची आहे.",
+        "hi": "युद्ध के बाद कृष्ण द्वारका लौटने लगे, तब कुंती से उन्होंने वर माँगने को कहा। वे बोलीं, 'कृष्ण, हमें फिर से विपत्तियाँ दो।' कृष्ण चकित हुए। कुंती बोलीं, 'जब-जब हम संकट में थे, लाक्षागृह, वनवास, युद्ध, तब तुम साथ थे। सुख में हम तुम्हें भूल जाएँगे, यह डर लगता है।' संकट हमें याद दिलाते हैं कि सच्चा साथ किसका है।",
+        "en": "When Krishna was leaving for Dwarka after the war, he offered Kunti a boon. 'Krishna, give us troubles again,' she said. Krishna was astonished. 'Whenever we were in danger, in the house of lac, in exile, in the war, you were with us,' Kunti explained. 'I fear that in comfort we will forget you.' Hard times remind us whose company is truly ours."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कवीची लेखणी पराभूतालाही न्याय देऊ शकते.",
+        "hi": "कवि की क़लम पराजित को भी न्याय दे सकती है।",
+        "en": "A poet's pen can do justice even to the defeated."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मागच्या कठीण काळात साथ दिलेल्या व्यक्तीला आठवून धन्यवाद द्या.",
+        "hi": "आज पिछले कठिन समय में साथ देने वाले व्यक्ति को याद करके धन्यवाद दीजिए।",
+        "en": "Today, remember someone who stood by you in a hard time and thank them."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना सांग पां रावणा काय जालें ।\nअकस्मात तें राज्य सर्वै बुडालें ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, सांग पाहू रावणाचे काय झाले? अहंकारामुळे त्याचे सारे वैभवशाली राज्य अचानक बुडाले.",
+        "hi": "हे मन, बताओ तो रावण का क्या हुआ? अहंकार के कारण उसका सारा वैभवशाली राज्य अचानक डूब गया।",
+        "en": "Tell me, O mind, what became of Ravana? His whole glorious kingdom sank, all of a sudden, because of his pride."
+      }
+    }
+  ]
+}

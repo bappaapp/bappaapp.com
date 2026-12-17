@@ -1,0 +1,61 @@
+{
+  "day": "09-21",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "आंतरराष्ट्रीय शांतता दिन",
+        "hi": "अंतरराष्ट्रीय शांति दिवस",
+        "en": "International Day of Peace"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी २१ सप्टेंबर हा आंतरराष्ट्रीय शांतता दिन ठरवला आहे; या दिवशी जगभर २४ तास युद्धबंदी आणि अहिंसेचे आवाहन केले जाते. 'सर्वे भवन्तु सुखिनः' ही प्रार्थना याच भावनेची प्राचीन अभिव्यक्ती आहे.",
+        "hi": "संयुक्त राष्ट्र ने 21 सितंबर को अंतरराष्ट्रीय शांति दिवस तय किया है; इस दिन दुनिया भर में 24 घंटे युद्धविराम और अहिंसा का आह्वान किया जाता है। 'सर्वे भवन्तु सुखिनः' प्रार्थना इसी भावना की प्राचीन अभिव्यक्ति है।",
+        "en": "The UN observes 21 September as the International Day of Peace, calling for a 24-hour global ceasefire and non-violence. The ancient prayer 'Sarve bhavantu sukhinah', may all be happy, expresses the same spirit."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "वसिष्ठ आणि विश्वामित्र",
+        "hi": "वसिष्ठ और विश्वामित्र",
+        "en": "Vasishtha and Vishwamitra"
+      },
+      "image": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "राजा विश्वामित्र आणि ऋषी वसिष्ठ यांचे वैर अनेक वर्षे चालले. विश्वामित्रांनी वसिष्ठांचे पुत्र गमावले जाण्यास कारणीभूत ठरले, तरी वसिष्ठांनी शाप दिला नाही. विश्वामित्र कठोर तप करून 'ब्रह्मर्षी' होऊ इच्छित होते, पण वसिष्ठ त्यांना फक्त 'राजर्षी' म्हणत. एका रात्री विश्वामित्र वसिष्ठांना मारण्यासाठी लपून बसले होते, आणि त्यांनी ऐकले, वसिष्ठ पत्नीला त्यांच्या तपाची स्तुती करत होते. विश्वामित्रांचे शस्त्र गळून पडले आणि ते पाया पडले. वसिष्ठांनी त्यांना उठवले: 'ब्रह्मर्षी, उठा.' अहंकार सोडल्याच्या क्षणी शत्रुत्व संपते.",
+        "hi": "राजा विश्वामित्र और ऋषि वसिष्ठ का बैर अनेक वर्षों तक चला। विश्वामित्र वसिष्ठ के पुत्रों की मृत्यु के कारण बने, फिर भी वसिष्ठ ने शाप नहीं दिया। विश्वामित्र कठोर तप करके 'ब्रह्मर्षि' बनना चाहते थे, पर वसिष्ठ उन्हें केवल 'राजर्षि' कहते। एक रात विश्वामित्र वसिष्ठ को मारने छिपकर बैठे थे, और उन्होंने सुना, वसिष्ठ पत्नी से उनके तप की प्रशंसा कर रहे थे। विश्वामित्र का शस्त्र गिर गया और वे चरणों में गिर पड़े। वसिष्ठ ने उन्हें उठाया: 'ब्रह्मर्षि, उठिए।' अहंकार छोड़ने के क्षण शत्रुता समाप्त होती है।",
+        "en": "The feud between King Vishwamitra and sage Vasishtha lasted years. Even when Vishwamitra caused the death of Vasishtha's sons, Vasishtha did not curse him. Vishwamitra did fierce penance to be called a Brahmarshi, yet Vasishtha only called him a royal sage. One night, hiding to kill Vasishtha, Vishwamitra overheard him praising Vishwamitra's austerity to his wife. The weapon fell from his hand and he fell at Vasishtha's feet. Vasishtha raised him: 'Rise, Brahmarshi.' Enmity ends the moment pride is let go."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शांतता युद्ध नसणे एवढीच नाही, मनात द्वेष नसणे हीसुद्धा.",
+        "hi": "शांति केवल युद्ध का न होना नहीं, मन में द्वेष का न होना भी है।",
+        "en": "Peace is not only the absence of war but the absence of hatred in the heart."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एका मिनिटाचे मौन ठेवून जगातील शांततेसाठी प्रार्थना करा.",
+        "hi": "आज एक मिनट का मौन रखकर दुनिया में शांति के लिए प्रार्थना कीजिए।",
+        "en": "Today, keep a minute's silence and pray for peace in the world."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "खेळ मांडियेला वाळवंटीं घाई ।\nनाचती वैष्णव भाई रे ॥"
+      },
+      "meaning": {
+        "mr": "चंद्रभागेच्या वाळवंटात भक्तीचा खेळ रंगला आहे; सारे वैष्णव बंधू आनंदाने नाचत आहेत.",
+        "hi": "चंद्रभागा की रेती पर भक्ति का खेल जमा है; सारे वैष्णव भाई आनंद से नाच रहे हैं।",
+        "en": "On the sands of the Chandrabhaga the game of devotion is on, and all the Vaishnav brothers dance."
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "day": "09-29",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "जागतिक हृदय दिन",
+        "hi": "विश्व हृदय दिवस",
+        "en": "World Heart Day"
+      },
+      "text": {
+        "mr": "दरवर्षी २९ सप्टेंबर हा जागतिक हृदय दिन म्हणून पाळला जातो. भारतात हृदयरोग हे मृत्यूचे प्रमुख कारण बनले आहे. रोज चालणे, कमी मीठ-तेल, धूम्रपान टाळणे, ताण कमी करणे आणि नियमित तपासणी यांनी बहुतांश धोका टाळता येतो.",
+        "hi": "हर वर्ष 29 सितंबर को विश्व हृदय दिवस मनाया जाता है। भारत में हृदय रोग मृत्यु का प्रमुख कारण बन गया है। रोज़ टहलना, कम नमक-तेल, धूम्रपान से दूरी, तनाव कम करना और नियमित जाँच से अधिकांश ख़तरा टाला जा सकता है।",
+        "en": "29 September is World Heart Day. Heart disease has become a leading cause of death in India, yet daily walks, less salt and oil, no smoking, less stress and regular check-ups prevent most of the risk."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "दक्षाचा यज्ञ",
+        "hi": "दक्ष का यज्ञ",
+        "en": "Daksha's sacrifice"
+      },
+      "image": "https://bappaapp.com/art/shiva-standing-trishul.webp",
+      "text": {
+        "mr": "राजा दक्षाची कन्या सतीने शिवाशी विवाह केला, पण दक्षाला शिव आवडत नव्हते. त्याने मोठा यज्ञ केला आणि शिवाला मुद्दाम बोलावले नाही. सती न बोलावता माहेरी गेली, आणि सभेत पतीचा अपमान ऐकून तिचे हृदय तुटले; तिने यज्ञाग्नीत देह त्यागला. दुःखी शिवाच्या क्रोधाने यज्ञ उद्ध्वस्त झाला. नंतर शिवाने दक्षाला क्षमा केली. अहंकाराने केलेला एक अपमान कितीतरी हृदये तोडतो; मनात द्वेष ठेवणे हृदयासाठीही घातक.",
+        "hi": "राजा दक्ष की पुत्री सती ने शिव से विवाह किया, पर दक्ष को शिव पसंद नहीं थे। उन्होंने बड़ा यज्ञ किया और शिव को जान-बूझकर नहीं बुलाया। सती बिना बुलाए मायके गईं, और सभा में पति का अपमान सुनकर उनका हृदय टूट गया; उन्होंने यज्ञ की अग्नि में देह त्याग दी। दुखी शिव के क्रोध से यज्ञ नष्ट हो गया। बाद में शिव ने दक्ष को क्षमा कर दिया। अहंकार से किया एक अपमान कितने ही हृदय तोड़ता है; मन में द्वेष रखना हृदय के लिए भी घातक है।",
+        "en": "King Daksha's daughter Sati married Shiva, whom Daksha disliked. He held a grand sacrifice and deliberately left Shiva out. Sati went uninvited to her father's house and, hearing her husband insulted before the assembly, was heartbroken and gave up her body in the sacrificial fire. Shiva's grief and fury destroyed the sacrifice, though later he forgave Daksha. One insult born of pride breaks many hearts; holding on to hatred harms the heart as well."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "हृदय निरोगी ठेवायचे तर ते हलके ठेवा: रागाने नाही, हसण्याने भरलेले.",
+        "hi": "हृदय स्वस्थ रखना है तो उसे हल्का रखिए: क्रोध से नहीं, हँसी से भरा।",
+        "en": "To keep your heart healthy, keep it light: filled with laughter, not anger."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज लिफ्टऐवजी जिना वापरा आणि जेवणातील मीठ थोडे कमी करा.",
+        "hi": "आज लिफ़्ट की जगह सीढ़ियाँ लीजिए और भोजन में नमक थोड़ा कम कीजिए।",
+        "en": "Today, take the stairs instead of the lift and cut back a little on salt."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्ही वैकुंठवासी । आलों याचि कारणासी ॥\nबोलिले जे ऋषी । साच भावें वर्ताया ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही वैकुंठवासी याच कारणासाठी पृथ्वीवर आलो आहोत: ऋषींनी जे सांगितले ते खऱ्या भावाने आचरणात आणण्यासाठी.",
+        "hi": "हम वैकुंठवासी इसी कारण धरती पर आए हैं: ऋषियों ने जो कहा, उसे सच्चे भाव से आचरण में लाने के लिए।",
+        "en": "We dwellers of Vaikuntha have come for this one purpose: to live out, sincerely, what the sages taught."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "09-01",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "राष्ट्रीय पोषण सप्ताह",
+        "hi": "राष्ट्रीय पोषण सप्ताह",
+        "en": "National Nutrition Week"
+      },
+      "text": {
+        "mr": "दरवर्षी १ ते ७ सप्टेंबर हा राष्ट्रीय पोषण सप्ताह म्हणून पाळला जातो. महागडे अन्न म्हणजे पोषक अन्न नव्हे; डाळ, भाजी, नाचणी, ज्वारी, शेंगदाणे, दूध आणि हंगामी फळे हा आपला पारंपरिक आहारच उत्तम पोषण देतो.",
+        "hi": "हर वर्ष 1 से 7 सितंबर राष्ट्रीय पोषण सप्ताह के रूप में मनाया जाता है। महँगा भोजन यानी पौष्टिक भोजन नहीं; दाल, सब्ज़ी, रागी, ज्वार, मूँगफली, दूध और मौसमी फल, हमारा पारंपरिक आहार ही उत्तम पोषण देता है।",
+        "en": "1 to 7 September is National Nutrition Week. Expensive food is not the same as nourishing food: dal, vegetables, ragi, jowar, groundnuts, milk and seasonal fruit, our traditional diet, provides excellent nutrition."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बल्लव भीम",
+        "hi": "रसोइया भीम",
+        "en": "Bhima the cook"
+      },
+      "image": "https://bappaapp.com/art/bhima-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "अज्ञातवासात महाबली भीम विराट राजाच्या स्वयंपाकघरात 'बल्लव' नावाने आचारी झाला. सगळ्यांना वाटले, हा फक्त खाणारा आहे. पण त्याच्या हातचे जेवण इतके रुचकर आणि पौष्टिक होते की संपूर्ण राजवाडा त्याचे कौतुक करू लागला. भीम म्हणे, 'ज्याला भूक कळते, त्यालाच दुसऱ्याचे पोट भरायची कला कळते.' योग्य अन्न प्रेमाने वाढले की ते औषधासारखे काम करते.",
+        "hi": "अज्ञातवास में महाबली भीम राजा विराट की रसोई में 'बल्लव' नाम से रसोइया बने। सबको लगा, यह तो केवल खाने वाला है। पर उनके हाथ का भोजन इतना स्वादिष्ट और पौष्टिक था कि पूरा राजमहल उनकी प्रशंसा करने लगा। भीम कहते, 'जिसे भूख समझ आती है, उसी को दूसरों का पेट भरने की कला आती है।' सही भोजन प्रेम से परोसा जाए तो वह औषधि का काम करता है।",
+        "en": "During the year in hiding, mighty Bhima became the cook Ballava in King Virata's kitchen. Everyone assumed he only knew how to eat, but his food was so tasty and nourishing that the whole palace praised it. 'Only one who understands hunger knows the art of feeding others,' Bhima said. Good food served with love works like medicine."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "ताट रंगीत असेल तर आरोग्य उजळ असते.",
+        "hi": "थाली रंगीन हो तो सेहत उजली रहती है।",
+        "en": "A colourful plate means bright health."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जेवणात किमान तीन रंगांच्या भाज्या किंवा फळे घ्या.",
+        "hi": "आज भोजन में कम से कम तीन रंगों की सब्ज़ियाँ या फल लीजिए।",
+        "en": "Today, eat vegetables or fruit of at least three colours."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना चंदनाचे परी त्वां झिजावें ।\nपरी अंतरीं सज्जना नीववावें ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, चंदनाप्रमाणे स्वतः झिजावे आणि सुगंधाप्रमाणे सज्जनांचे अंतःकरण शांत करावे.",
+        "hi": "हे मन, चंदन की तरह स्वयं घिसो और सुगंध की तरह सज्जनों के अंतर्मन को शीतल करो।",
+        "en": "O mind, wear yourself away like sandalwood, and like its fragrance bring coolness to the hearts of good people."
+      }
+    }
+  ]
+}

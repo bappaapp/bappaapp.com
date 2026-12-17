@@ -1,0 +1,63 @@
+{
+  "day": "09-05",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1888,
+      "title": {
+        "mr": "शिक्षक दिन",
+        "hi": "शिक्षक दिवस",
+        "en": "Teachers' Day"
+      },
+      "text": {
+        "mr": "तत्त्वज्ञ आणि भारताचे दुसरे राष्ट्रपती डॉ. सर्वपल्ली राधाकृष्णन यांचा जन्म ५ सप्टेंबर १८८८ रोजी झाला. विद्यार्थ्यांनी त्यांचा वाढदिवस साजरा करण्याची इच्छा दाखवली तेव्हा ते म्हणाले, 'हा दिवस शिक्षक दिन म्हणून साजरा केलात तर मला अभिमान वाटेल.' तेव्हापासून १९६२ पासून हा दिवस शिक्षक दिन आहे.",
+        "hi": "दार्शनिक और भारत के दूसरे राष्ट्रपति डॉ. सर्वपल्ली राधाकृष्णन का जन्म 5 सितंबर 1888 को हुआ। विद्यार्थियों ने उनका जन्मदिन मनाने की इच्छा जताई तो वे बोले, 'यह दिन शिक्षक दिवस के रूप में मनाओ तो मुझे गर्व होगा।' तब से 1962 से यह दिन शिक्षक दिवस है।",
+        "en": "Philosopher and India's second President, Dr Sarvepalli Radhakrishnan, was born on 5 September 1888. When students wished to celebrate his birthday, he said he would be proud if they marked it as Teachers' Day instead, and so it has been since 1962."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "परशुरामांचे शिष्य",
+        "hi": "परशुराम के शिष्य",
+        "en": "Parashurama's three pupils"
+      },
+      "image": "https://bappaapp.com/art/parashurama-axe-bow.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "महाभारतातील तीन महान योद्धे, भीष्म, द्रोण आणि कर्ण, हे तिघेही परशुरामांचे शिष्य होते. एकच गुरु, एकच विद्या; पण तिघांनी ती वेगवेगळ्या प्रकारे वापरली. भीष्मांनी ती प्रतिज्ञा पाळण्यासाठी, द्रोणांनी ती पुढच्या पिढीला शिकवण्यासाठी, आणि कर्णाने ती मैत्री निभावण्यासाठी. गुरु विद्या देतो; त्या विद्येचा उपयोग कसा करायचा हे शिष्याच्या चारित्र्यावर अवलंबून असते.",
+        "hi": "महाभारत के तीन महान योद्धा, भीष्म, द्रोण और कर्ण, तीनों परशुराम के शिष्य थे। एक ही गुरु, एक ही विद्या; पर तीनों ने उसे अलग-अलग तरह से उपयोग किया। भीष्म ने प्रतिज्ञा निभाने के लिए, द्रोण ने उसे अगली पीढ़ी को सिखाने के लिए, और कर्ण ने मित्रता निभाने के लिए। गुरु विद्या देता है; उसका उपयोग कैसे हो, यह शिष्य के चरित्र पर निर्भर करता है।",
+        "en": "Three great warriors of the Mahabharata, Bhishma, Drona and Karna, were all pupils of Parashurama. One teacher, one body of knowledge, yet each used it differently: Bhishma to keep his vow, Drona to teach the next generation, and Karna to honour his friendship. A teacher gives knowledge; how it is used depends on the pupil's character."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "चांगला शिक्षक उत्तर देत नाही, प्रश्न विचारायला शिकवतो.",
+        "hi": "अच्छा शिक्षक उत्तर नहीं देता, प्रश्न पूछना सिखाता है।",
+        "en": "A good teacher does not give answers but teaches you to ask questions."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्या आवडत्या शिक्षकांना संदेश पाठवून त्यांनी शिकवलेली एक गोष्ट सांगा.",
+        "hi": "आज अपने प्रिय शिक्षक को संदेश भेजकर उनकी सिखाई एक बात बताइए।",
+        "en": "Today, message a favourite teacher and tell them one thing they taught you."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "सदा सर्वदा प्रीति रामीं धरावी । दुखाची स्वयें सांडि जीवीं करावी ॥\nदेहेदुःख तें सूख मानीत जावें । विवेकें सदा स्वस्वरूपीं भरावें ॥"
+      },
+      "meaning": {
+        "mr": "सदैव रामावर प्रेम ठेवावे आणि दुःखाचा त्याग करावा. देहाचे दुःखही सुख मानून सहन करावे आणि विवेकाने आत्मस्वरूपात रमावे.",
+        "hi": "सदा-सर्वदा राम में प्रीति रखो और दुख का त्याग करो। देह के दुख को भी सुख मानकर सहो और विवेक से आत्मस्वरूप में रमो।",
+        "en": "Always keep your love on Rama and put sorrow aside. Bear the body's pains as if they were pleasures, and with discernment rest in your true self."
+      }
+    }
+  ]
+}

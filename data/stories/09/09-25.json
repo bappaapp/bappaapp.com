@@ -1,0 +1,62 @@
+{
+  "day": "09-25",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1916,
+      "title": {
+        "mr": "पंडित दीनदयाळ उपाध्याय जयंती",
+        "hi": "पंडित दीनदयाल उपाध्याय जयंती",
+        "en": "Pandit Deendayal Upadhyaya's birth anniversary"
+      },
+      "text": {
+        "mr": "विचारवंत पंडित दीनदयाळ उपाध्याय यांचा जन्म २५ सप्टेंबर १९१६ रोजी झाला. समाजातील शेवटच्या माणसाचा उदय, म्हणजे 'अंत्योदय', हा विचार त्यांनी मांडला. विकासाचे यश शेवटच्या माणसापर्यंत पोहोचले का, यावरून ठरते, असे ते म्हणत.",
+        "hi": "विचारक पंडित दीनदयाल उपाध्याय का जन्म 25 सितंबर 1916 को हुआ। समाज के अंतिम व्यक्ति का उदय, यानी 'अंत्योदय', यह विचार उन्होंने रखा। विकास की सफलता इससे तय होती है कि वह अंतिम व्यक्ति तक पहुँचा या नहीं, वे कहते थे।",
+        "en": "Thinker Pandit Deendayal Upadhyaya was born on 25 September 1916. He put forward the idea of Antyodaya, the rise of the last person in society, holding that development succeeds only if it reaches the very last person."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शेत राखणारे तुकोबा",
+        "hi": "खेत की रखवाली करते तुकाराम",
+        "en": "Tukaram guards the field"
+      },
+      "image": "https://bappaapp.com/art/tukaram-sant.webp",
+      "text": {
+        "mr": "एका शेतकऱ्याने तुकारामांना आपल्या ज्वारीच्या शेताची राखण करायला ठेवले, पाखरे हाकलण्यासाठी. तुकोबा माळ्यावर बसले. पाखरे आली आणि दाणे खाऊ लागली. तुकोबांना वाटले, 'हीसुद्धा विठ्ठलाचीच लेकरे, भुकेली आहेत,' आणि ते अभंग गात राहिले. शेतकरी चिडला आणि नुकसानभरपाई मागितली. परंपरा सांगते, कापणीच्या वेळी त्याच शेतात इतरांपेक्षा दुप्पट पीक आले. सर्वात लहान जिवालाही वाटा देणाऱ्याचे कोठार कधी रिकामे राहत नाही.",
+        "hi": "एक किसान ने तुकाराम को अपने ज्वार के खेत की रखवाली पर रखा, चिड़ियाँ उड़ाने के लिए। तुकाराम मचान पर बैठे। चिड़ियाँ आईं और दाने खाने लगीं। तुकाराम को लगा, 'ये भी विट्ठल की संतानें हैं, भूखी हैं,' और वे अभंग गाते रहे। किसान नाराज़ हुआ और हर्जाना माँगा। परंपरा कहती है, कटाई के समय उसी खेत में दूसरों से दुगनी फ़सल हुई। सबसे छोटे जीव को भी हिस्सा देने वाले का कोठार कभी ख़ाली नहीं रहता।",
+        "en": "A farmer hired Tukaram to guard his jowar field and drive the birds away. Tukaram sat on the platform, and when the birds came to eat, he thought, 'They too are Vitthal's children, and hungry,' and went on singing abhangs. The angry farmer demanded compensation, but tradition says that at harvest that field yielded twice as much as any other. The granary of one who shares even with the smallest creature never stays empty."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "रांगेत शेवटी उभ्या माणसाकडे पाहूनच विकास मोजावा.",
+        "hi": "क़तार में आख़िरी खड़े व्यक्ति को देखकर ही विकास मापना चाहिए।",
+        "en": "Measure progress by looking at the person at the end of the line."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज पक्ष्यांसाठी बाल्कनीत किंवा अंगणात दाणे आणि पाणी ठेवा.",
+        "hi": "आज पक्षियों के लिए बालकनी या आँगन में दाना और पानी रखिए।",
+        "en": "Today, put out grain and water for birds on your balcony or in your yard."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "विठ्ठल आमुचें जीवन । आगमनिगमाचें स्थान ॥\nविठ्ठल सिद्धीचें साधन । विठ्ठल ध्यान विसावा ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठल हेच आमचे जीवन, सर्व वेद-शास्त्रांचे स्थान. विठ्ठलच साधना आणि विठ्ठलच ध्यानातील विसावा.",
+        "hi": "विट्ठल ही हमारा जीवन है, सारे वेद-शास्त्रों का धाम। विट्ठल ही साधना है और विट्ठल ही ध्यान का विश्राम।",
+        "en": "Vitthal is our very life, the home of all scripture. Vitthal is the means to every attainment, and the rest we find in meditation."
+      }
+    }
+  ]
+}

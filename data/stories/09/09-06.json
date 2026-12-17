@@ -1,0 +1,61 @@
+{
+  "day": "09-06",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "अनंत चतुर्दशी",
+        "hi": "अनंत चतुर्दशी",
+        "en": "Anant Chaturdashi"
+      },
+      "text": {
+        "mr": "भाद्रपद शुद्ध चतुर्दशीला गणेशोत्सवाची सांगता होते. ढोल-ताशांच्या गजरात 'गणपती बाप्पा मोरया, पुढच्या वर्षी लवकर या!' म्हणत गणरायाला निरोप दिला जातो. पुणे-मुंबईतील विसर्जन मिरवणुका रात्रभर चालतात.",
+        "hi": "भाद्रपद शुक्ल चतुर्दशी को गणेशोत्सव का समापन होता है। ढोल-ताशों की गूँज में 'गणपति बप्पा मोरया, अगले बरस तू जल्दी आ!' कहते हुए गणपति को विदा किया जाता है। पुणे-मुंबई की विसर्जन यात्राएँ रात भर चलती हैं।",
+        "en": "Ganeshotsav ends on Anant Chaturdashi, the fourteenth day of Bhadrapada. To the beat of dhol and tasha, people bid Ganesha farewell crying 'Ganpati Bappa Morya, come back soon next year!' The immersion processions in Pune and Mumbai go on all night."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बाप्पाचे विसर्जन का?",
+        "hi": "बप्पा का विसर्जन क्यों?",
+        "en": "Why Bappa is immersed"
+      },
+      "image": "https://bappaapp.com/art/ganesha-standing.webp",
+      "text": {
+        "mr": "एक लोककथा सांगते, व्यासांनी गणेश चतुर्थीपासून गणपतीला महाभारत सांगायला सुरुवात केली. गणपती न थांबता दहा दिवस लिहीत राहिला. सलग श्रमाने त्याचे अंग तापले. अनंत चतुर्दशीला लेखन पूर्ण झाले, तेव्हा व्यासांनी त्याला थंड करण्यासाठी पाण्यात स्नान घातले. म्हणून दहाव्या दिवशी विसर्जन, अशी श्रद्धा आहे. काम पूर्ण झाल्यावर विश्रांती आणि निरोपही तितकाच महत्त्वाचा; पुढच्या वर्षी तो पुन्हा येतो.",
+        "hi": "एक लोककथा कहती है, व्यास ने गणेश चतुर्थी से गणपति को महाभारत सुनाना शुरू किया। गणपति बिना रुके दस दिन लिखते रहे। लगातार श्रम से उनका शरीर तप गया। अनंत चतुर्दशी को लेखन पूरा हुआ, तब व्यास ने उन्हें ठंडा करने के लिए जल में स्नान कराया। इसलिए दसवें दिन विसर्जन, ऐसी श्रद्धा है। काम पूरा होने पर विश्राम और विदाई भी उतनी ही ज़रूरी है; अगले वर्ष वे फिर आते हैं।",
+        "en": "A folk tale says Vyasa began dictating the Mahabharata to Ganesha on Ganesh Chaturthi, and Ganesha wrote without pause for ten days until his body burned with the effort. When the writing was finished on Anant Chaturdashi, Vyasa bathed him in water to cool him. Hence, it is believed, the immersion on the tenth day. When work is done, rest and farewell matter too; he comes again next year."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "निरोपात दुःख असले तरी पुन्हा भेटीची आशा असते.",
+        "hi": "विदाई में दुःख हो तब भी फिर मिलने की आशा होती है।",
+        "en": "Every farewell carries the hope of meeting again."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज विसर्जन कृत्रिम तलावात करा किंवा घरीच बादलीत करून ती माती झाडांना द्या.",
+        "hi": "आज विसर्जन कृत्रिम तालाब में कीजिए या घर पर बाल्टी में करके वह मिट्टी पौधों को दीजिए।",
+        "en": "Today, immerse the idol in an artificial tank or a bucket at home and give the clay to your plants."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आलिया भोगासी असावें सादर ।\nदेवावरी भार ठेवूनियां ॥"
+      },
+      "meaning": {
+        "mr": "जे भोग वाट्याला येतील ते धैर्याने स्वीकारावेत आणि सगळा भार देवावर सोडावा.",
+        "hi": "जो भोग हिस्से में आए, उसे धैर्य से स्वीकार करो और सारा भार भगवान पर छोड़ दो।",
+        "en": "Meet whatever comes your way with readiness, leaving the burden on God."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "09-07",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2020,
+      "title": {
+        "mr": "स्वच्छ हवा दिन",
+        "hi": "स्वच्छ वायु दिवस",
+        "en": "International Day of Clean Air"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी ७ सप्टेंबर हा 'निळ्या आकाशासाठी स्वच्छ हवा दिन' जाहीर केला आणि २०२० पासून तो साजरा होतो. भारतातील अनेक शहरांत हवेचे प्रदूषण आरोग्यासाठी मोठा धोका आहे. झाडे, सार्वजनिक वाहतूक आणि कचरा न जाळणे यानेच हवा सुधारू शकते.",
+        "hi": "संयुक्त राष्ट्र ने 7 सितंबर को 'नीले आसमान के लिए स्वच्छ वायु दिवस' घोषित किया और 2020 से यह मनाया जाता है। भारत के कई शहरों में वायु प्रदूषण सेहत के लिए बड़ा ख़तरा है। पेड़, सार्वजनिक परिवहन और कचरा न जलाना ही हवा सुधार सकते हैं।",
+        "en": "The UN named 7 September the International Day of Clean Air for Blue Skies, observed since 2020. Air pollution is a serious health threat in many Indian cities; trees, public transport and not burning waste are what can clean the air."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "वृंदा आणि तुळस",
+        "hi": "वृंदा और तुलसी",
+        "en": "Vrinda becomes Tulsi"
+      },
+      "image": "https://bappaapp.com/art/vishnu-four-arms.webp",
+      "text": {
+        "mr": "वृंदा ही जालंधर असुराची पतिव्रता पत्नी होती. तिच्या पुण्यामुळे जालंधर अजेय झाला होता आणि तो देवांना त्रास देत होता. विष्णूने युक्तीने तिचे व्रत भंग केले, आणि जालंधराचा अंत झाला. सत्य कळताच वृंदेने विष्णूला शाप दिला आणि स्वतः देह त्यागला. पश्चात्तापी विष्णूने तिला वरदान दिले: 'तू तुळस होऊन प्रत्येक अंगणात पूजली जाशील, आणि तुझ्याशिवाय माझी पूजा पूर्ण होणार नाही.' आजही अंगणातील तुळस घरात शुद्धता आणि आरोग्याचे प्रतीक मानली जाते.",
+        "hi": "वृंदा जालंधर असुर की पतिव्रता पत्नी थीं। उनके पुण्य से जालंधर अजेय हो गया था और देवताओं को सताता था। विष्णु ने युक्ति से उनका व्रत भंग किया, और जालंधर का अंत हुआ। सत्य जानकर वृंदा ने विष्णु को शाप दिया और स्वयं देह त्याग दी। पश्चाताप से भरे विष्णु ने उन्हें वरदान दिया: 'तुम तुलसी बनकर हर आँगन में पूजी जाओगी, और तुम्हारे बिना मेरी पूजा पूरी नहीं होगी।' आज भी आँगन की तुलसी घर में शुद्धता और स्वास्थ्य का प्रतीक मानी जाती है।",
+        "en": "Vrinda was the devoted wife of the asura Jalandhara, and her virtue made him invincible as he tormented the gods. Vishnu broke her vow by a trick, and Jalandhara fell. Learning the truth, Vrinda cursed Vishnu and gave up her body. Repentant, Vishnu blessed her: 'You will be the tulsi, worshipped in every courtyard, and no worship of mine will be complete without you.' The tulsi in the courtyard is still seen as a sign of purity and health in the home."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "श्वास मोफत मिळतो, पण स्वच्छ हवा जपावी लागते.",
+        "hi": "साँस मुफ़्त मिलती है, पर साफ़ हवा सँभालनी पड़ती है।",
+        "en": "Breath is free, but clean air must be protected."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरात किंवा बाल्कनीत एक तुळस किंवा हवा शुद्ध करणारे रोप लावा.",
+        "hi": "आज घर या बालकनी में एक तुलसी या हवा साफ़ करने वाला पौधा लगाइए।",
+        "en": "Today, plant a tulsi or another air-cleaning plant at home or on your balcony."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "आतां विश्वात्मकें देवें । येणें वाग्यज्ञें तोषावें ॥\nतोषोनि मज ज्ञावें । पसायदान हें ॥"
+      },
+      "meaning": {
+        "mr": "पसायदानाची सुरुवात: विश्वरूप देवाने या वाणीच्या यज्ञाने प्रसन्न व्हावे आणि प्रसन्न होऊन मला हे प्रसाद-दान द्यावे.",
+        "hi": "पसायदान का आरंभ: विश्वरूप भगवान इस वाणी-यज्ञ से प्रसन्न हों और प्रसन्न होकर मुझे यह प्रसाद-दान दें।",
+        "en": "The start of the Pasayadan: may the God who is the universe be pleased by this offering of words, and, pleased, grant me this gift of grace."
+      }
+    }
+  ]
+}

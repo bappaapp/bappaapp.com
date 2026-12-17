@@ -1,0 +1,62 @@
+{
+  "day": "09-27",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1980,
+      "title": {
+        "mr": "जागतिक पर्यटन दिन",
+        "hi": "विश्व पर्यटन दिवस",
+        "en": "World Tourism Day"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांच्या जागतिक पर्यटन संघटनेने १९८० पासून २७ सप्टेंबर हा पर्यटन दिन म्हणून साजरा करायला सुरुवात केली. महाराष्ट्रात अजिंठा-वेरूळ, गड-किल्ले, कोकण किनारा आणि सह्याद्रीसारखा अफाट वारसा आहे. जबाबदार पर्यटन स्थानिक लोकांना रोजगार देते आणि वारसा जपते.",
+        "hi": "संयुक्त राष्ट्र के विश्व पर्यटन संगठन ने 1980 से 27 सितंबर को पर्यटन दिवस मनाना शुरू किया। महाराष्ट्र में अजंता-एलोरा, गढ़-क़िले, कोंकण तट और सह्याद्रि जैसी अपार धरोहर है। ज़िम्मेदार पर्यटन स्थानीय लोगों को रोज़गार देता है और धरोहर सहेजता है।",
+        "en": "The UN World Tourism Organization has marked 27 September as World Tourism Day since 1980. Maharashtra has an immense heritage: Ajanta and Ellora, its hill forts, the Konkan coast and the Sahyadri. Responsible tourism provides local jobs and protects that heritage."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बलरामाची तीर्थयात्रा",
+        "hi": "बलराम की तीर्थयात्रा",
+        "en": "Balarama's pilgrimage"
+      },
+      "image": "https://bappaapp.com/art/balarama-plough-mace.webp",
+      "text": {
+        "mr": "कुरुक्षेत्राचे युद्ध ठरले, तेव्हा बलराम द्विधेत पडला; दोन्ही बाजूंना त्याचे प्रियजन होते. कोणाचीच बाजू न घेता त्याने तीर्थयात्रेला जायचे ठरवले. सरस्वती नदीच्या काठाने तो अनेक तीर्थे, आश्रम आणि गावे फिरला; ऋषींच्या कथा ऐकल्या, लोकांच्या चालीरीती पाहिल्या. युद्धाच्या शेवटी तो परतला तेव्हा त्याच्याकडे अनुभवांचा खजिना होता. प्रवास फक्त ठिकाणे पाहणे नाही; तो मन मोठे करण्याचा मार्ग आहे.",
+        "hi": "कुरुक्षेत्र का युद्ध तय हुआ, तब बलराम दुविधा में पड़े; दोनों ओर उनके प्रियजन थे। किसी का पक्ष लिए बिना उन्होंने तीर्थयात्रा पर जाने का निश्चय किया। सरस्वती नदी के किनारे वे अनेक तीर्थ, आश्रम और गाँव घूमे; ऋषियों की कथाएँ सुनीं, लोगों के रीति-रिवाज देखे। युद्ध के अंत में लौटे तो उनके पास अनुभवों का ख़ज़ाना था। यात्रा केवल स्थान देखना नहीं; वह मन बड़ा करने का मार्ग है।",
+        "en": "When the Kurukshetra war was decided, Balarama was torn, for he loved people on both sides. Taking neither side, he set out on pilgrimage. Along the Sarasvati river he visited many holy places, hermitages and villages, listening to sages' stories and observing people's customs. When he returned at the war's end he carried a treasury of experience. Travel is not just seeing places; it is a way of enlarging the mind."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "प्रवासी म्हणून जा, पाहुणा म्हणून वागा, आणि आठवणींशिवाय काही मागे सोडू नका.",
+        "hi": "यात्री बनकर जाइए, मेहमान बनकर रहिए, और यादों के सिवा कुछ पीछे मत छोड़िए।",
+        "en": "Go as a traveller, behave as a guest, and leave nothing behind but memories."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज तुमच्या जिल्ह्यातील न पाहिलेल्या एखाद्या ठिकाणाची सहल ठरवा.",
+        "hi": "आज अपने ज़िले की किसी अनदेखी जगह की सैर तय कीजिए।",
+        "en": "Today, plan a trip to a place in your own district that you have never seen."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "युगें अठ्ठावीस विटेवरी उभा ।\nवामांगीं रखुमाई दिसे दिव्य शोभा ॥"
+      },
+      "meaning": {
+        "mr": "अठ्ठावीस युगांपासून विठ्ठल विटेवर उभा आहे, आणि डाव्या बाजूला रखुमाई दिव्य शोभेने दिसते.",
+        "hi": "अट्ठाईस युगों से विट्ठल ईंट पर खड़े हैं, और बाईं ओर रखुमाई दिव्य शोभा से दिखती हैं।",
+        "en": "For twenty-eight ages Vitthal has stood on the brick, with Rukmini at his left, radiant and divine."
+      }
+    }
+  ]
+}
