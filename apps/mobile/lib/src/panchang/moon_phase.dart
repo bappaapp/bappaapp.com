@@ -40,7 +40,8 @@ class _MoonPainter extends CustomPainter {
         ).createShader(Rect.fromCircle(center: c, radius: r)),
     );
     final moon = r * 0.72;
-    canvas.drawCircle(c, moon, Paint()..color = const Color(0xFF2A2F4A));
+    // The dark side as a shadow, so it suits any background.
+    canvas.drawCircle(c, moon, Paint()..color = const Color(0x59000000));
 
     // The lit part: a half disc on the lit side, with the terminator an
     // ellipse that adds (gibbous) or cuts (crescent).

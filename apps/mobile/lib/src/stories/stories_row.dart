@@ -240,9 +240,5 @@ class StoryCircle extends StatelessWidget {
   }
 }
 
-/// The panchang story's night sky.
-const panchangGradient = LinearGradient(
-  begin: Alignment.topCenter,
-  end: Alignment.bottomCenter,
-  colors: [Color(0xFF2B2A5C), Color(0xFF1B1838), Color(0xFF0F0C1E)],
-);
+/// The panchang story's colours: the same kumkum as the home panchang card.
+const panchangGradient = Gradients.kumkum;
