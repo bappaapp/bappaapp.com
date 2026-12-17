@@ -1,0 +1,63 @@
+{
+  "day": "01-27",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1880,
+      "title": {
+        "mr": "एडिसनच्या दिव्याला पेटंट",
+        "hi": "एडिसन के बल्ब को पेटेंट",
+        "en": "Edison's light bulb is patented"
+      },
+      "text": {
+        "mr": "थॉमस एडिसन यांना २७ जानेवारी १८८० रोजी विजेच्या दिव्याचे पेटंट मिळाले. हजारो अयशस्वी प्रयोगांनंतर ते म्हणाले, 'मी हरलो नाही, फक्त न चालणारे मार्ग शोधले.'",
+        "hi": "थॉमस एडिसन को 27 जनवरी 1880 को बिजली के बल्ब का पेटेंट मिला। हज़ारों असफल प्रयोगों के बाद उन्होंने कहा, 'मैं हारा नहीं, बस वे रास्ते खोजे जो काम नहीं करते।'",
+        "en": "Thomas Edison received a patent for his electric lamp on 27 January 1880. After thousands of failed attempts he is said to have remarked that he had not failed, only found ways that didn't work."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "दारावर बसलेला नंदी",
+        "hi": "द्वार पर बैठे नंदी",
+        "en": "Nandi at the door"
+      },
+      "image": "https://bappaapp.com/art/nandi-bull-vahana.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "शिवमंदिरात नंदी नेहमी गाभाऱ्याकडे तोंड करून शांत बसलेला दिसतो. एकदा ऋषींनी नंदीला विचारले, 'तू इतका वेळ वाट कसा पाहतोस?' नंदी म्हणाला, 'मी वाट पाहत नाही, मी फक्त त्याच्याकडे पाहतो. त्याची आज्ञा केव्हाही येऊ दे, मी तयार असतो.' म्हणून भक्त नंदीच्या कानात आपली इच्छा सांगतात. संयम म्हणजे निष्क्रिय बसणे नव्हे, तर सजग राहून योग्य क्षणाची तयारी ठेवणे.",
+        "hi": "शिव मंदिर में नंदी हमेशा गर्भगृह की ओर मुख करके शांत बैठे दिखते हैं। एक बार ऋषियों ने नंदी से पूछा, 'तुम इतनी देर प्रतीक्षा कैसे करते हो?' नंदी बोले, 'मैं प्रतीक्षा नहीं करता, बस उन्हें देखता हूँ। उनकी आज्ञा कभी भी आए, मैं तैयार रहता हूँ।' इसीलिए भक्त नंदी के कान में अपनी इच्छा कहते हैं। धैर्य का अर्थ निष्क्रिय बैठना नहीं, सजग रहकर सही क्षण की तैयारी रखना है।",
+        "en": "In every Shiva temple Nandi sits quietly facing the sanctum. Once some sages asked him, 'How do you wait so long?' Nandi said, 'I am not waiting; I am simply looking at him. Whenever his command comes, I am ready.' That is why devotees whisper their wishes into Nandi's ear. Patience is not sitting idle; it is staying alert and ready for the right moment."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अपयश म्हणजे यशाकडे जाणारी पायरी.",
+        "hi": "असफलता सफलता की ओर जाने वाली सीढ़ी है।",
+        "en": "Failure is a step on the way to success."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जे जमले नाही, ते उद्या नव्या पद्धतीने करून पाहा.",
+        "hi": "आज जो नहीं हुआ, उसे कल नए तरीक़े से करके देखिए।",
+        "en": "What didn't work today, try a new way tomorrow."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "जें जें भेटे भूत । तें तें मानिजे भगवंत ॥\nहा भक्तियोगु निश्चित । जाण माझा ॥"
+      },
+      "meaning": {
+        "mr": "जो जो जीव भेटेल, त्याला भगवंत मानावे; हाच माझा खरा भक्तियोग आहे असे भगवान सांगतात.",
+        "hi": "जो भी जीव मिले, उसे भगवान मानो; यही मेरा सच्चा भक्तियोग है, ऐसा भगवान कहते हैं।",
+        "en": "See God in every being you meet; this, says the Lord, is surely my path of devotion."
+      }
+    }
+  ]
+}

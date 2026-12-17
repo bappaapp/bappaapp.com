@@ -1,0 +1,63 @@
+{
+  "day": "02-01",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1977,
+      "title": {
+        "mr": "भारतीय तटरक्षक दल दिन",
+        "hi": "भारतीय तटरक्षक दिवस",
+        "en": "Indian Coast Guard Day"
+      },
+      "text": {
+        "mr": "भारतीय तटरक्षक दलाची स्थापना १ फेब्रुवारी १९७७ रोजी झाली. देशाच्या लांबच लांब किनाऱ्यांचे आणि समुद्रातील जीवांचे रक्षण हे दल करते.",
+        "hi": "भारतीय तटरक्षक बल की स्थापना 1 फ़रवरी 1977 को हुई। यह बल देश के लंबे तटों और समुद्र में जीवन की रक्षा करता है।",
+        "en": "The Indian Coast Guard was set up on 1 February 1977. It guards the country's long coastline and the lives at sea."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "समुद्राने दिलेली वाट",
+        "hi": "समुद्र ने दी राह",
+        "en": "The ocean makes way"
+      },
+      "image": "https://bappaapp.com/art/varuna-water-god.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "लंकेला जाण्यासाठी रामाने तीन दिवस समुद्रकिनारी बसून समुद्रदेवाची प्रार्थना केली, पण उत्तर आले नाही. शेवटी रामाने धनुष्यावर बाण चढवला. तेव्हा वरुण, समुद्राचा देव, हात जोडून प्रकट झाला आणि म्हणाला, 'माझ्या स्वभावाविरुद्ध मी आटू शकत नाही, पण नल-नील जे दगड टाकतील ते मी तरंगत ठेवीन.' सेतू बांधला गेला. आधी विनंती, मग दृढता, आणि दोघांतही मर्यादा.",
+        "hi": "लंका जाने के लिए राम ने तीन दिन समुद्र तट पर बैठकर समुद्र देव की प्रार्थना की, पर उत्तर नहीं आया। अंत में राम ने धनुष पर बाण चढ़ाया। तब वरुण, समुद्र के देवता, हाथ जोड़कर प्रकट हुए और बोले, 'अपने स्वभाव के विरुद्ध मैं सूख नहीं सकता, पर नल-नील जो पत्थर डालेंगे, उन्हें मैं तैराए रखूँगा।' सेतु बन गया। पहले विनती, फिर दृढ़ता, और दोनों में मर्यादा।",
+        "en": "To reach Lanka, Rama sat on the shore for three days praying to the ocean, but no answer came. At last he fitted an arrow to his bow. Then Varuna, god of the sea, appeared with folded hands: 'I cannot go against my nature and dry up, but whatever stones Nala and Nila place, I will keep afloat.' The bridge was built. First a request, then firmness, and dignity in both."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "रक्षण करणारे हात नेहमी पडद्यामागे असतात.",
+        "hi": "रक्षा करने वाले हाथ हमेशा पर्दे के पीछे होते हैं।",
+        "en": "The hands that protect us usually work out of sight."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "नव्या महिन्याची सुरुवात एका ठरवलेल्या सवयीने करा.",
+        "hi": "नए महीने की शुरुआत एक तय आदत से कीजिए।",
+        "en": "Begin the new month with one chosen habit."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "आतां विश्वात्मकें देवें । येणें वाग्यज्ञें तोषावें ॥\nतोषोनि मज ज्ञावें । पसायदान हें ॥"
+      },
+      "meaning": {
+        "mr": "पसायदानाची सुरुवात: विश्वरूप देवाने या वाणीच्या यज्ञाने प्रसन्न व्हावे आणि प्रसन्न होऊन मला हे प्रसाद-दान द्यावे.",
+        "hi": "पसायदान का आरंभ: विश्वरूप भगवान इस वाणी-यज्ञ से प्रसन्न हों और प्रसन्न होकर मुझे यह प्रसाद-दान दें।",
+        "en": "The start of the Pasayadan: may the God who is the universe be pleased by this offering of words, and, pleased, grant me this gift of grace."
+      }
+    }
+  ]
+}

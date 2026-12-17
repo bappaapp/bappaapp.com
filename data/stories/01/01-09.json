@@ -1,0 +1,63 @@
+{
+  "day": "01-09",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1915,
+      "title": {
+        "mr": "प्रवासी भारतीय दिवस",
+        "hi": "प्रवासी भारतीय दिवस",
+        "en": "Pravasi Bharatiya Divas"
+      },
+      "text": {
+        "mr": "महात्मा गांधी ९ जानेवारी १९१५ रोजी दक्षिण आफ्रिकेतून भारतात परतले. त्यांच्या स्मरणार्थ जगभरातील भारतीयांच्या योगदानाचा गौरव करणारा प्रवासी भारतीय दिवस साजरा होतो.",
+        "hi": "महात्मा गांधी 9 जनवरी 1915 को दक्षिण अफ़्रीका से भारत लौटे। उनकी स्मृति में दुनिया भर के भारतीयों के योगदान का सम्मान करने वाला प्रवासी भारतीय दिवस मनाया जाता है।",
+        "en": "Mahatma Gandhi returned to India from South Africa on 9 January 1915. In memory of that day, Pravasi Bharatiya Divas honours Indians around the world."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "लक्ष्मणाची चौदा वर्षांची जागरणे",
+        "hi": "लक्ष्मण का चौदह वर्ष का जागरण",
+        "en": "Lakshmana's fourteen years awake"
+      },
+      "image": "https://bappaapp.com/art/lakshmana-bow.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "वनवासात राम-सीतेचे रक्षण करण्यासाठी लक्ष्मणाने निद्रादेवीला विनंती केली, 'चौदा वर्षे मला झोप देऊ नकोस.' निद्रादेवी म्हणाली, 'तुझ्या वाट्याची झोप कोणाला तरी घ्यावी लागेल.' अयोध्येत लक्ष्मणाची पत्नी ऊर्मिलेने ती झोप स्वीकारली. लक्ष्मण चौदा वर्षे पहारा देत राहिला. प्रत्येक मोठ्या त्यागामागे कोणाचा तरी शांत त्याग असतो.",
+        "hi": "वनवास में राम-सीता की रक्षा के लिए लक्ष्मण ने निद्रा देवी से विनती की, 'चौदह वर्ष मुझे नींद मत देना।' निद्रा देवी बोलीं, 'तुम्हारे हिस्से की नींद किसी को तो लेनी होगी।' अयोध्या में लक्ष्मण की पत्नी उर्मिला ने वह नींद स्वीकार की। लक्ष्मण चौदह वर्ष पहरा देते रहे। हर बड़े त्याग के पीछे किसी का मौन त्याग होता है।",
+        "en": "To guard Rama and Sita in exile, Lakshmana asked the goddess of sleep not to come to him for fourteen years. She said, 'Someone must take your share of sleep.' In Ayodhya his wife Urmila accepted it. Lakshmana kept watch for fourteen years. Behind every great sacrifice is someone's quiet sacrifice."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जिथे जाल तिथे आपल्या संस्कृतीचा सुगंध घेऊन जा.",
+        "hi": "जहाँ भी जाएँ, अपनी संस्कृति की सुगंध साथ ले जाएँ।",
+        "en": "Wherever you go, carry the fragrance of your culture with you."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "जे तुमच्यासाठी शांतपणे झटतात, त्यांचे आज आभार माना.",
+        "hi": "जो आपके लिए चुपचाप मेहनत करते हैं, आज उनका आभार मानिए।",
+        "en": "Thank the people who quietly work hard for you."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "डोईचा पदर आला खांद्यावरी ।\nभरल्या बाजारीं जाईन मी ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाच्या प्रेमात लोकलाजेची पर्वा उरली नाही; डोक्यावरचा पदर खांद्यावर आला तरी भरल्या बाजारात मी जाईन.",
+        "hi": "विट्ठल के प्रेम में लोकलाज की परवाह नहीं रही; सिर का पल्लू कंधे पर आ गया, फिर भी भरे बाज़ार में जाऊँगी।",
+        "en": "In love with Vitthal I no longer care what people say; my veil has slipped to my shoulder, and still I will walk through the crowded market."
+      }
+    }
+  ]
+}

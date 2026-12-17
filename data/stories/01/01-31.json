@@ -1,0 +1,63 @@
+{
+  "day": "01-31",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1969,
+      "title": {
+        "mr": "मेहेरबाबा अमरतिथी",
+        "hi": "मेहेर बाबा अमरतिथि",
+        "en": "Meher Baba's Amartithi"
+      },
+      "text": {
+        "mr": "पुण्यात जन्मलेले आध्यात्मिक गुरू मेहेरबाबा यांनी ३१ जानेवारी १९६९ रोजी देह ठेवला. अनेक दशके मौन पाळूनही त्यांनी प्रेम आणि सेवेचा संदेश जगभर पोहोचवला. अहमदनगरजवळील मेहेराबाद येथे त्यांची समाधी आहे.",
+        "hi": "पुणे में जन्मे आध्यात्मिक गुरु मेहेर बाबा ने 31 जनवरी 1969 को देह त्यागी। दशकों तक मौन रहकर भी उन्होंने प्रेम और सेवा का संदेश दुनिया भर में पहुँचाया। अहमदनगर के पास मेहेराबाद में उनकी समाधि है।",
+        "en": "Meher Baba, the spiritual master born in Pune, passed away on 31 January 1969. Though he kept silence for decades, he carried a message of love and service around the world. His samadhi is at Meherabad near Ahmednagar."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कुंभकर्णाची झोप",
+        "hi": "कुंभकर्ण की नींद",
+        "en": "Kumbhakarna's sleep"
+      },
+      "image": "https://bappaapp.com/art/kumbhakarna-rakshasa.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "कुंभकर्णाने ब्रह्मदेवाची घोर तपश्चर्या केली. त्याला 'इंद्रासन' मागायचे होते, पण देवांच्या विनंतीने सरस्वती त्याच्या जिभेवर बसली आणि तो 'निद्रासन' मागून बसला. वर मिळाला आणि तो सहा-सहा महिने झोपू लागला. केवढी शक्ती, केवढे तप, पण एका चुकीच्या शब्दाने सारे वाया गेले. बोलण्याआधी विचार करा, आणि आपल्याला खरे काय हवे आहे हे नीट जाणा.",
+        "hi": "कुंभकर्ण ने ब्रह्मा की घोर तपस्या की। वह 'इंद्रासन' माँगना चाहता था, पर देवताओं की विनती पर सरस्वती उसकी जीभ पर बैठ गईं और वह 'निद्रासन' माँग बैठा। वर मिला और वह छह-छह महीने सोने लगा। इतनी शक्ति, इतना तप, पर एक ग़लत शब्द से सब व्यर्थ हो गया। बोलने से पहले सोचिए, और ठीक से जानिए कि आपको सच में क्या चाहिए।",
+        "en": "Kumbhakarna performed fierce penance to Brahma. He meant to ask for Indra's throne, 'Indrasana', but at the gods' request Saraswati sat on his tongue and he asked for 'Nidrasana', endless sleep, instead. The boon was granted, and he slept six months at a time. All that strength and austerity, undone by one wrong word. Think before you speak, and know clearly what you truly want."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मौनातही प्रेम बोलते.",
+        "hi": "मौन में भी प्रेम बोलता है।",
+        "en": "Even in silence, love speaks."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "महिन्याचा शेवट: या महिन्यात काय शिकलो, ते एका ओळीत लिहा.",
+        "hi": "महीने का अंत: इस महीने क्या सीखा, एक पंक्ति में लिखिए।",
+        "en": "Month's end: write one line on what you learned this month."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आलिया भोगासी असावें सादर ।\nदेवावरी भार ठेवूनियां ॥"
+      },
+      "meaning": {
+        "mr": "जे भोग वाट्याला येतील ते धैर्याने स्वीकारावेत आणि सगळा भार देवावर सोडावा.",
+        "hi": "जो भोग हिस्से में आए, उसे धैर्य से स्वीकार करो और सारा भार भगवान पर छोड़ दो।",
+        "en": "Meet whatever comes your way with readiness, leaving the burden on God."
+      }
+    }
+  ]
+}

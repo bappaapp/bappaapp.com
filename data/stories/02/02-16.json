@@ -1,0 +1,63 @@
+{
+  "day": "02-16",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1944,
+      "title": {
+        "mr": "दादासाहेब फाळके पुण्यतिथी",
+        "hi": "दादासाहेब फाल्के पुण्यतिथि",
+        "en": "Dadasaheb Phalke's death anniversary"
+      },
+      "text": {
+        "mr": "पहिला भारतीय पूर्ण लांबीचा चित्रपट 'राजा हरिश्चंद्र' (१९१३) बनवणारे दादासाहेब फाळके यांचे १६ फेब्रुवारी १९४४ रोजी नाशिक येथे निधन झाले. भारतीय चित्रपटसृष्टीचे ते जनक मानले जातात.",
+        "hi": "पहली भारतीय फ़ीचर फ़िल्म 'राजा हरिश्चंद्र' (1913) बनाने वाले दादासाहेब फाल्के का 16 फ़रवरी 1944 को नासिक में निधन हुआ। उन्हें भारतीय सिनेमा का जनक माना जाता है।",
+        "en": "Dadasaheb Phalke, who made India's first full-length feature film 'Raja Harishchandra' (1913), died in Nashik on 16 February 1944. He is called the father of Indian cinema."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सत्यवादी हरिश्चंद्र",
+        "hi": "सत्यवादी हरिश्चंद्र",
+        "en": "Harishchandra, the truthful king"
+      },
+      "image": "https://bappaapp.com/art/vishnu-four-arms.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "राजा हरिश्चंद्राने स्वप्नात दिलेले वचन पाळण्यासाठी विश्वामित्रांना संपूर्ण राज्य दान केले. दक्षिणा पूर्ण करण्यासाठी त्याने पत्नी-मुलाला विकले आणि स्वतः स्मशानात चांडाळाची नोकरी केली. एके दिवशी त्याची पत्नी मृत मुलाला घेऊन आली, आणि नियमाप्रमाणे त्याने तिच्याकडेही कर मागितला. त्याचे सत्यपालन पाहून देव प्रकट झाले आणि सर्व काही परत मिळाले. हीच कथा फाळक्यांनी पडद्यावर आणली.",
+        "hi": "राजा हरिश्चंद्र ने स्वप्न में दिया वचन निभाने के लिए विश्वामित्र को पूरा राज्य दान कर दिया। दक्षिणा पूरी करने के लिए उन्होंने पत्नी-पुत्र को बेचा और स्वयं श्मशान में चांडाल की नौकरी की। एक दिन उनकी पत्नी मृत पुत्र को लेकर आई, और नियम के अनुसार उन्होंने उससे भी कर माँगा। उनका सत्यपालन देखकर देवता प्रकट हुए और सब कुछ लौट आया। यही कथा फाल्के ने पर्दे पर उतारी।",
+        "en": "King Harishchandra gave his entire kingdom to Vishwamitra to keep a promise made in a dream. To pay the remaining fee he sold his wife and son, and himself worked as a keeper at the cremation ground. One day his wife came carrying their dead son, and as the rules required he asked even her for the fee. Seeing his devotion to truth, the gods appeared and everything was restored. This was the story Phalke brought to the screen."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वप्न मोठे असेल तर साधने आपोआप जमतात.",
+        "hi": "सपना बड़ा हो तो साधन अपने आप जुटते हैं।",
+        "en": "Dream big enough and the means will gather."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एक वचन द्या आणि ते पाळा, ते कितीही लहान असो.",
+        "hi": "आज एक वचन दीजिए और उसे निभाइए, चाहे वह कितना भी छोटा हो।",
+        "en": "Make one promise today and keep it, however small."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "चलां कल्पतरूंचे आरव । चेतनाचिंतामणींचें गाव ॥\nबोलते जे अर्णव । पीयूषाचे ॥"
+      },
+      "meaning": {
+        "mr": "संत म्हणजे चालती-फिरती कल्पवृक्षांची बने, जिवंत चिंतामणींची गावे आणि बोलणारे अमृताचे सागर.",
+        "hi": "संत चलते-फिरते कल्पवृक्षों के वन हैं, जीवित चिंतामणियों के गाँव और बोलते हुए अमृत के सागर।",
+        "en": "The saints are walking groves of wish-granting trees, villages of living wish-jewels, oceans of nectar that speak."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "01-18",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1842,
+      "title": {
+        "mr": "न्यायमूर्ती रानडे जयंती",
+        "hi": "न्यायमूर्ति रानडे जयंती",
+        "en": "Justice Ranade's birth anniversary"
+      },
+      "text": {
+        "mr": "समाजसुधारक, न्यायमूर्ती महादेव गोविंद रानडे यांचा जन्म १८ जानेवारी १८४२ रोजी निफाड येथे झाला. विधवा पुनर्विवाह, स्त्रीशिक्षण आणि आर्थिक विचारांसाठी ते ओळखले जातात.",
+        "hi": "समाज सुधारक, न्यायमूर्ति महादेव गोविंद रानडे का जन्म 18 जनवरी 1842 को निफाड में हुआ। विधवा पुनर्विवाह, स्त्री शिक्षा और आर्थिक चिंतन के लिए वे जाने जाते हैं।",
+        "en": "Justice Mahadev Govind Ranade, judge and social reformer, was born at Niphad on 18 January 1842. He is remembered for championing widow remarriage, women's education and economic thought."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सुग्रीव आणि रामाची मैत्री",
+        "hi": "सुग्रीव और राम की मित्रता",
+        "en": "Sugriva and Rama's friendship"
+      },
+      "image": "https://bappaapp.com/art/sugriva-vanara-king.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "भावाने, वालीने राज्यातून हाकलून दिलेला सुग्रीव ऋष्यमूक पर्वतावर लपून राहत होता. सीतेच्या शोधात आलेल्या रामाशी हनुमानाने त्याची भेट घडवली. अग्नीच्या साक्षीने दोघांनी मैत्री केली: राम सुग्रीवाला न्याय देणार आणि सुग्रीव सीतेच्या शोधात मदत करणार. दोघांनी दिलेला शब्द पाळला. दुःखात सापडलेले दोन मित्र एकत्र आले तर दोघांचेही दुःख हलके होते.",
+        "hi": "भाई वाली द्वारा राज्य से निकाले गए सुग्रीव ऋष्यमूक पर्वत पर छिपकर रहते थे। सीता की खोज में आए राम से हनुमान ने उनकी भेंट कराई। अग्नि को साक्षी मानकर दोनों ने मित्रता की: राम सुग्रीव को न्याय दिलाएँगे और सुग्रीव सीता की खोज में मदद करेंगे। दोनों ने अपना वचन निभाया। दुख में पड़े दो मित्र साथ आएँ तो दोनों का दुख हल्का हो जाता है।",
+        "en": "Driven from his kingdom by his brother Vali, Sugriva was hiding on Rishyamuka hill. Hanuman brought him to meet Rama, who was searching for Sita. With fire as witness they swore friendship: Rama would win Sugriva justice, and Sugriva would help find Sita. Both kept their word. When two friends in sorrow join hands, both burdens grow lighter."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "समाज बदलायचा असेल तर सुरुवात आपल्या घरापासून करावी.",
+        "hi": "समाज बदलना हो तो शुरुआत अपने घर से करनी चाहिए।",
+        "en": "To change society, begin in your own home."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणाला तरी मदतीचा हात द्या; उद्या तोच हात तुम्हाला सावरेल.",
+        "hi": "आज किसी को मदद का हाथ दीजिए; कल वही हाथ आपको संभालेगा।",
+        "en": "Lend someone a hand today; tomorrow that hand may steady you."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "माझा मराठाचि बोलु कवतिकें । परि अमृतातेंहि पैजा जिंके ॥\nऐसीं अक्षरें रसिकें । मेळवीन ॥"
+      },
+      "meaning": {
+        "mr": "माझी मराठी भाषा इतकी गोड आहे की ती अमृतालाही पैजेत जिंकेल; अशी रसाळ अक्षरे मी गुंफीन.",
+        "hi": "मेरी मराठी भाषा इतनी मधुर है कि अमृत को भी होड़ में जीत ले; ऐसे रसीले अक्षर मैं पिरोऊँगा।",
+        "en": "My Marathi is so sweet it could win a wager against nectar itself; such delightful words will I string together."
+      }
+    }
+  ]
+}

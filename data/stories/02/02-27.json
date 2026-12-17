@@ -1,0 +1,63 @@
+{
+  "day": "02-27",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1912,
+      "title": {
+        "mr": "मराठी भाषा गौरव दिन",
+        "hi": "मराठी भाषा गौरव दिवस",
+        "en": "Marathi Language Day"
+      },
+      "text": {
+        "mr": "ज्ञानपीठ विजेते कवी कुसुमाग्रज, म्हणजे वि. वा. शिरवाडकर, यांचा जन्म २७ फेब्रुवारी १९१२ रोजी झाला. त्यांच्या जन्मदिनी मराठी भाषा गौरव दिन साजरा होतो.",
+        "hi": "ज्ञानपीठ विजेता कवि कुसुमाग्रज, यानी वि. वा. शिरवाडकर, का जन्म 27 फ़रवरी 1912 को हुआ। उनके जन्मदिन पर मराठी भाषा गौरव दिवस मनाया जाता है।",
+        "en": "The Jnanpith-winning poet Kusumagraj, V. V. Shirwadkar, was born on 27 February 1912. His birthday is celebrated as Marathi Language Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "वाल्मीकींना सुचलेला पहिला श्लोक",
+        "hi": "वाल्मीकि का पहला श्लोक",
+        "en": "Valmiki's first verse"
+      },
+      "image": "https://bappaapp.com/art/valmiki-sage.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "तमसा नदीकाठी वाल्मीकी ऋषी क्रौंच पक्ष्यांची जोडी प्रेमाने खेळताना पाहत होते. अचानक एका शिकाऱ्याच्या बाणाने नर पक्षी मारला गेला, आणि मादी आक्रोश करू लागली. ते दुःख पाहून वाल्मीकींच्या मुखातून आपोआप शब्द बाहेर पडले, लयबद्ध, छंदात. तोच जगातील पहिला श्लोक मानला जातो. शोकातून श्लोक जन्मला, आणि त्यातूनच रामायण घडले. करुणा हीच काव्याची जननी.",
+        "hi": "तमसा नदी के किनारे वाल्मीकि ऋषि क्रौंच पक्षियों के जोड़े को प्रेम से खेलते देख रहे थे। अचानक एक शिकारी के बाण से नर पक्षी मारा गया, और मादा विलाप करने लगी। वह दुख देखकर वाल्मीकि के मुख से अपने आप शब्द निकले, लयबद्ध, छंद में। वही संसार का पहला श्लोक माना जाता है। शोक से श्लोक जन्मा, और उसी से रामायण बनी। करुणा ही काव्य की जननी है।",
+        "en": "On the bank of the Tamasa, Sage Valmiki was watching a pair of krauncha birds at play. Suddenly a hunter's arrow killed the male, and the female cried out in grief. Seeing that sorrow, words poured from Valmiki's lips in rhythm and metre. It is said to be the first verse ever composed. From grief (shoka) came verse (shloka), and from it the Ramayana. Compassion is the mother of poetry."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "माझ्या मराठीची बोलू कौतुके.",
+        "hi": "मेरी मराठी की मधुरता का क्या कहना।",
+        "en": "Let us sing the praises of our Marathi."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखादी मराठी कविता वाचा आणि कोणाला तरी पाठवा.",
+        "hi": "आज कोई मराठी कविता पढ़िए और किसी को भेजिए।",
+        "en": "Read a Marathi poem today and send it to someone."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "जें जें आपणासि ठावें । तें तें इतरांसि शिकवावें ॥\nशहाणे करूनि सोडावे । सकळ जन ॥"
+      },
+      "meaning": {
+        "mr": "आपल्याला जे जे माहीत आहे ते ते इतरांना शिकवावे आणि सर्व लोकांना शहाणे करून सोडावे.",
+        "hi": "जो-जो तुम्हें आता है, वह-वह दूसरों को सिखाओ और सब लोगों को समझदार बनाओ।",
+        "en": "Whatever you know, teach it to others, and leave everyone wiser."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "01-11",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1966,
+      "title": {
+        "mr": "लालबहादूर शास्त्री पुण्यतिथी",
+        "hi": "लाल बहादुर शास्त्री पुण्यतिथि",
+        "en": "Lal Bahadur Shastri's death anniversary"
+      },
+      "text": {
+        "mr": "'जय जवान, जय किसान' चा नारा देणारे पंतप्रधान लालबहादूर शास्त्री यांचे ११ जानेवारी १९६६ रोजी ताश्कंद येथे निधन झाले. साधेपणा आणि प्रामाणिकपणा ही त्यांची ओळख होती.",
+        "hi": "'जय जवान, जय किसान' का नारा देने वाले प्रधानमंत्री लाल बहादुर शास्त्री का 11 जनवरी 1966 को ताशकंद में निधन हुआ। सादगी और ईमानदारी उनकी पहचान थी।",
+        "en": "Prime Minister Lal Bahadur Shastri, who gave the call 'Jai Jawan, Jai Kisan', died in Tashkent on 11 January 1966. Simplicity and honesty were his hallmarks."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गजेंद्र मोक्ष",
+        "hi": "गजेंद्र मोक्ष",
+        "en": "The rescue of Gajendra"
+      },
+      "image": "https://bappaapp.com/art/airavata-elephant.webp",
+      "scene": "https://bappaapp.com/art/scene-vaikuntha.webp",
+      "text": {
+        "mr": "गजेंद्र नावाचा बलाढ्य हत्ती सरोवरात पाणी पीत असताना मगरीने त्याचा पाय पकडला. वर्षानुवर्षे झुंज चालली; कुटुंब, मित्र सगळे सोडून गेले, ताकद संपली. शेवटी गजेंद्राने सोंडेत कमळ घेऊन मनापासून हरीचा धावा केला. विष्णू गरुडावरून धावत आले आणि सुदर्शन चक्राने त्याची सुटका केली. जेव्हा सगळे आधार सुटतात, तेव्हा प्रार्थना हा शेवटचा आणि सर्वात खरा आधार असतो.",
+        "hi": "गजेंद्र नाम का बलवान हाथी सरोवर में पानी पी रहा था कि मगर ने उसका पैर पकड़ लिया। बरसों संघर्ष चला; परिवार, साथी सब छोड़ गए, शक्ति समाप्त हो गई। अंत में गजेंद्र ने सूँड़ में कमल लेकर मन से हरि को पुकारा। विष्णु गरुड़ पर दौड़े आए और सुदर्शन चक्र से उसे मुक्त किया। जब सब सहारे छूट जाते हैं, तब प्रार्थना ही अंतिम और सबसे सच्चा सहारा होती है।",
+        "en": "The mighty elephant Gajendra was drinking at a lake when a crocodile seized his leg. The struggle went on for years; family and friends left, and his strength ran out. At last Gajendra raised a lotus in his trunk and called on Hari with all his heart. Vishnu rushed on Garuda and freed him with his discus. When every support has gone, prayer is the last and truest one."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "साधे राहणे आणि उच्च विचार करणे हेच मोठेपण.",
+        "hi": "सादा जीवन और उच्च विचार ही बड़प्पन है।",
+        "en": "Simple living and high thinking: that is true greatness."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "शेतकरी आणि जवान यांच्यामुळे आपण सुरक्षित आणि तृप्त आहोत; त्यांना विसरू नका.",
+        "hi": "किसान और जवान के कारण ही हम सुरक्षित और तृप्त हैं; उन्हें मत भूलिए।",
+        "en": "We are fed and safe because of farmers and soldiers; never forget them."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना पापसंकल्प सोडूनि द्यावा ।\nमना सत्यसंकल्प जीवीं धरावा ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, पापाचे संकल्प सोडून दे आणि सत्याचा संकल्प मनात घट्ट धर.",
+        "hi": "हे मन, पाप के संकल्प छोड़ दो और सत्य का संकल्प मन में दृढ़ता से धरो।",
+        "en": "O mind, let go of every sinful intention, and hold fast to the resolve of truth."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "02-06",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2022,
+      "title": {
+        "mr": "लता मंगेशकर स्मृतिदिन",
+        "hi": "लता मंगेशकर स्मृति दिवस",
+        "en": "Lata Mangeshkar's death anniversary"
+      },
+      "text": {
+        "mr": "गानसम्राज्ञी भारतरत्न लता मंगेशकर यांचे ६ फेब्रुवारी २०२२ रोजी निधन झाले. सात दशके त्यांच्या आवाजाने देशाच्या सुख-दुःखाला सूर दिला. 'ऐ मेरे वतन के लोगों' आजही डोळे पाणावते.",
+        "hi": "स्वर कोकिला भारत रत्न लता मंगेशकर का 6 फ़रवरी 2022 को निधन हुआ। सात दशकों तक उनकी आवाज़ ने देश के सुख-दुख को सुर दिया। 'ऐ मेरे वतन के लोगों' आज भी आँखें नम कर देता है।",
+        "en": "Lata Mangeshkar, the Nightingale of India and a Bharat Ratna, died on 6 February 2022. For seven decades her voice gave music to the nation's joys and sorrows. 'Aye mere watan ke logon' still brings tears to the eyes."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "राधा आणि कृष्णाची बासरी",
+        "hi": "राधा और कृष्ण की बाँसुरी",
+        "en": "Radha and Krishna's flute"
+      },
+      "image": "https://bappaapp.com/art/radha-garland.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "एकदा राधेने बासरीला विचारले, 'कृष्ण तुला सतत ओठांशी धरतो, असे तुझ्यात काय आहे?' बासरी म्हणाली, 'माझ्यात काहीच नाही, मी आतून पूर्ण रिकामी आहे. म्हणूनच तो जे सूर फुंकतो, ते जसेच्या तसे बाहेर येतात.' राधा हसली. जो मनातून अहंकार रिकामा करतो, त्याच्यातूनच देवाचे संगीत वाहते.",
+        "hi": "एक बार राधा ने बाँसुरी से पूछा, 'कृष्ण तुम्हें सदा होठों से लगाए रखते हैं, तुममें ऐसा क्या है?' बाँसुरी बोली, 'मुझमें कुछ नहीं, मैं भीतर से पूरी ख़ाली हूँ। इसीलिए वे जो सुर फूँकते हैं, वे ज्यों के त्यों बाहर आते हैं।' राधा मुस्कुराईं। जो मन से अहंकार ख़ाली करता है, उसी से भगवान का संगीत बहता है।",
+        "en": "Radha once asked the flute, 'Krishna keeps you always at his lips. What is so special about you?' The flute said, 'There is nothing in me; I am completely empty inside. So whatever he breathes into me comes out just as it is.' Radha smiled. The one who empties himself of ego becomes the instrument of God's music."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आवाज हरपला तरी सूर अमर राहतात.",
+        "hi": "आवाज़ खो जाए, पर सुर अमर रहते हैं।",
+        "en": "Voices fall silent; melodies live on."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखादे आवडते जुने गाणे मनापासून ऐका.",
+        "hi": "आज कोई पसंदीदा पुराना गीत मन से सुनिए।",
+        "en": "Listen to a favourite old song today, with your whole heart."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "जे खळांची व्यंकटी सांडो । तयां सत्कर्मीं रती वाढो ॥\nभूतां परस्परें पडो । मैत्र जीवांचें ॥"
+      },
+      "meaning": {
+        "mr": "दुष्टांचा दुष्टपणा नाहीसा होवो, त्यांना सत्कर्माची आवड लागो, आणि सर्व जीवांमध्ये परस्पर मैत्री निर्माण होवो.",
+        "hi": "दुष्टों की कुटिलता मिट जाए, उनमें सत्कर्म की रुचि बढ़े, और सब जीवों में आपसी मैत्री हो।",
+        "en": "May the crookedness of the wicked fall away, may they come to love good deeds, and may all beings be bound in friendship."
+      }
+    }
+  ]
+}

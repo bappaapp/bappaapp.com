@@ -1,0 +1,62 @@
+{
+  "day": "02-17",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1883,
+      "title": {
+        "mr": "वासुदेव बळवंत फडके स्मृतिदिन",
+        "hi": "वासुदेव बलवंत फड़के स्मृति दिवस",
+        "en": "Vasudev Balwant Phadke's death anniversary"
+      },
+      "text": {
+        "mr": "सशस्त्र क्रांतीचे आद्य प्रणेते वासुदेव बळवंत फडके यांचे १७ फेब्रुवारी १८८३ रोजी एडनच्या तुरुंगात निधन झाले. ब्रिटिशांविरुद्ध लढण्यासाठी त्यांनी शेतकरी आणि आदिवासींना संघटित केले.",
+        "hi": "सशस्त्र क्रांति के आद्य प्रणेता वासुदेव बलवंत फड़के का 17 फ़रवरी 1883 को अदन की जेल में निधन हुआ। अंग्रेज़ों से लड़ने के लिए उन्होंने किसानों और आदिवासियों को संगठित किया।",
+        "en": "Vasudev Balwant Phadke, a pioneer of armed revolt against British rule, died in prison at Aden on 17 February 1883. He organised farmers and tribal communities to fight the British."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "दुर्गा आणि महिषासुर",
+        "hi": "दुर्गा और महिषासुर",
+        "en": "Durga and Mahishasura"
+      },
+      "image": "https://bappaapp.com/art/durga-ten-arms.webp",
+      "text": {
+        "mr": "महिषासुराला वर होता की कोणताही पुरुष त्याला मारू शकणार नाही. त्याने स्वर्गावर कब्जा केला. तेव्हा सर्व देवांच्या तेजातून दुर्गा प्रकटली; प्रत्येक देवाने तिला आपले शस्त्र दिले. सिंहावर आरूढ होऊन ती नऊ दिवस लढली आणि दहाव्या दिवशी महिषासुराचा वध केला. सर्वांचे बळ एकत्र आले की सर्वात मोठ्या संकटावरही विजय मिळतो.",
+        "hi": "महिषासुर को वर था कि कोई पुरुष उसे नहीं मार सकेगा। उसने स्वर्ग पर अधिकार कर लिया। तब सब देवताओं के तेज से दुर्गा प्रकट हुईं; हर देवता ने उन्हें अपना शस्त्र दिया। सिंह पर सवार होकर वे नौ दिन लड़ीं और दसवें दिन महिषासुर का वध किया। सबकी शक्ति एक हो जाए तो सबसे बड़े संकट पर भी विजय मिलती है।",
+        "en": "Mahishasura had a boon that no man could kill him, and he seized heaven. Then from the radiance of all the gods arose Durga; each god gave her his weapon. Riding a lion she fought for nine days, and on the tenth she slew Mahishasura. When everyone's strength comes together, even the greatest danger is overcome."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वातंत्र्याचे बीज ज्यांनी पेरले, त्यांचे स्मरण ठेवा.",
+        "hi": "आज़ादी का बीज जिन्होंने बोया, उन्हें याद रखिए।",
+        "en": "Remember those who sowed the seeds of freedom."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "एकट्याने सुरुवात करा; साथीदार मागून येतील.",
+        "hi": "अकेले शुरुआत कीजिए; साथी पीछे से आएँगे।",
+        "en": "Start alone if you must; companions will follow."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना सांग पां रावणा काय जालें ।\nअकस्मात तें राज्य सर्वै बुडालें ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, सांग पाहू रावणाचे काय झाले? अहंकारामुळे त्याचे सारे वैभवशाली राज्य अचानक बुडाले.",
+        "hi": "हे मन, बताओ तो रावण का क्या हुआ? अहंकार के कारण उसका सारा वैभवशाली राज्य अचानक डूब गया।",
+        "en": "Tell me, O mind, what became of Ravana? His whole glorious kingdom sank, all of a sudden, because of his pride."
+      }
+    }
+  ]
+}

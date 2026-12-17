@@ -1,0 +1,62 @@
+{
+  "day": "02-19",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1630,
+      "title": {
+        "mr": "शिवजयंती",
+        "hi": "शिवाजी जयंती",
+        "en": "Shiv Jayanti"
+      },
+      "text": {
+        "mr": "छत्रपती शिवाजी महाराजांचा जन्म १९ फेब्रुवारी १६३० रोजी शिवनेरी किल्ल्यावर झाला. स्वराज्य, न्याय आणि रयतेचे कल्याण हीच त्यांच्या राज्याची ओळख होती.",
+        "hi": "छत्रपति शिवाजी महाराज का जन्म 19 फ़रवरी 1630 को शिवनेरी क़िले पर हुआ। स्वराज्य, न्याय और प्रजा का कल्याण ही उनके राज्य की पहचान थी।",
+        "en": "Chhatrapati Shivaji Maharaj was born at Shivneri fort on 19 February 1630. Self-rule, justice and the welfare of the people were the marks of his reign."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "तुळजाभवानीची भवानी तलवार",
+        "hi": "तुलजा भवानी की तलवार",
+        "en": "Tulja Bhavani's sword"
+      },
+      "image": "https://bappaapp.com/art/tulja-bhavani.webp",
+      "text": {
+        "mr": "तुळजापूरची भवानी माता छत्रपती शिवरायांची कुलदेवता. लोककथा सांगते की स्वराज्याच्या कठीण काळात देवीने शिवरायांना दर्शन दिले आणि एक तेजस्वी तलवार दिली, जी 'भवानी तलवार' म्हणून ओळखली जाते. देवीचा आशीर्वाद आणि आई जिजाऊंचे संस्कार घेऊन शिवरायांनी स्वराज्य उभे केले. श्रद्धा आणि पराक्रम एकत्र आले की इतिहास घडतो.",
+        "hi": "तुलजापुर की भवानी माता छत्रपति शिवाजी की कुलदेवी हैं। लोककथा कहती है कि स्वराज्य के कठिन समय में देवी ने शिवाजी को दर्शन दिए और एक तेजस्वी तलवार दी, जो 'भवानी तलवार' कहलाती है। देवी का आशीर्वाद और माँ जिजाऊ के संस्कार लेकर शिवाजी ने स्वराज्य खड़ा किया। श्रद्धा और पराक्रम साथ आएँ तो इतिहास बनता है।",
+        "en": "Bhavani of Tuljapur was the family goddess of Chhatrapati Shivaji. Folk tradition says that in a hard time for Swarajya the goddess appeared to him and gave him a shining sword, known as the Bhavani sword. With the goddess's blessing and the values of his mother Jijau, Shivaji built Swarajya. When faith and valour meet, history is made."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "राज्य हे राजासाठी नव्हे, रयतेसाठी असते.",
+        "hi": "राज्य राजा के लिए नहीं, प्रजा के लिए होता है।",
+        "en": "A kingdom exists for its people, not its king."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या किल्ल्याची किंवा इतिहासाची गोष्ट मुलांना सांगा.",
+        "hi": "आज बच्चों को किसी क़िले या इतिहास की कहानी सुनाइए।",
+        "en": "Tell the children a story of a fort or of history today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "विठ्ठल आमुचें जीवन । आगमनिगमाचें स्थान ॥\nविठ्ठल सिद्धीचें साधन । विठ्ठल ध्यान विसावा ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठल हेच आमचे जीवन, सर्व वेद-शास्त्रांचे स्थान. विठ्ठलच साधना आणि विठ्ठलच ध्यानातील विसावा.",
+        "hi": "विट्ठल ही हमारा जीवन है, सारे वेद-शास्त्रों का धाम। विट्ठल ही साधना है और विट्ठल ही ध्यान का विश्राम।",
+        "en": "Vitthal is our very life, the home of all scripture. Vitthal is the means to every attainment, and the rest we find in meditation."
+      }
+    }
+  ]
+}

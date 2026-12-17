@@ -1,0 +1,62 @@
+{
+  "day": "01-24",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1950,
+      "title": {
+        "mr": "राष्ट्रगीत स्वीकारले; राष्ट्रीय बालिका दिन",
+        "hi": "राष्ट्रगान अपनाया गया; राष्ट्रीय बालिका दिवस",
+        "en": "National anthem adopted; National Girl Child Day"
+      },
+      "text": {
+        "mr": "२४ जानेवारी १९५० रोजी संविधान सभेने 'जन गण मन' हे राष्ट्रगीत आणि 'वंदे मातरम्' हे राष्ट्रीय गीत म्हणून स्वीकारले. आज राष्ट्रीय बालिका दिनही साजरा होतो.",
+        "hi": "24 जनवरी 1950 को संविधान सभा ने 'जन गण मन' को राष्ट्रगान और 'वंदे मातरम्' को राष्ट्रगीत के रूप में अपनाया। आज राष्ट्रीय बालिका दिवस भी मनाया जाता है।",
+        "en": "On 24 January 1950 the Constituent Assembly adopted 'Jana Gana Mana' as the national anthem and 'Vande Mataram' as the national song. Today is also National Girl Child Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "मत्स्य अवतार",
+        "hi": "मत्स्य अवतार",
+        "en": "The fish avatar"
+      },
+      "image": "https://bappaapp.com/art/matsya-fish-avatar.webp",
+      "text": {
+        "mr": "राजा मनू नदीत अर्घ्य देत असताना एक छोटा मासा त्याच्या ओंजळीत आला आणि म्हणाला, 'मला वाचव.' मनूने त्याला कमंडलूत ठेवले. मासा वाढतच गेला; मनूने त्याला विहिरीत, तलावात आणि शेवटी समुद्रात सोडले. तेव्हा मासा म्हणाला, 'मी विष्णू आहे. महाप्रलय येणार आहे; नाव तयार ठेव.' प्रलयात मत्स्याने मनूची नाव, सप्तर्षी आणि बीजे सुरक्षित नेली. लहान जीवावर दाखवलेली दया मोठे फळ देते.",
+        "hi": "राजा मनु नदी में अर्घ्य दे रहे थे कि एक नन्ही मछली उनकी अंजलि में आई और बोली, 'मुझे बचाओ।' मनु ने उसे कमंडल में रखा। मछली बढ़ती गई; मनु ने उसे कुएँ, तालाब और अंत में समुद्र में छोड़ा। तब मछली बोली, 'मैं विष्णु हूँ। महाप्रलय आने वाला है; नाव तैयार रखो।' प्रलय में मत्स्य ने मनु की नाव, सप्तर्षियों और बीजों को सुरक्षित पहुँचाया। छोटे जीव पर की गई दया बड़ा फल देती है।",
+        "en": "As King Manu offered water at the river, a tiny fish swam into his cupped hands and begged, 'Save me.' Manu put it in his water pot. The fish kept growing; he moved it to a well, a lake, and finally the ocean. Then it said, 'I am Vishnu. A great flood is coming; prepare a boat.' In the flood the fish towed Manu's boat, with the seven sages and the seeds of life, to safety. Kindness to a small creature bears great fruit."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मुलगी शिकली, प्रगती झाली.",
+        "hi": "बेटी पढ़ी, तो प्रगति हुई।",
+        "en": "When a daughter learns, everyone progresses."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एका मुलीच्या स्वप्नाला प्रोत्साहन द्या.",
+        "hi": "आज किसी बेटी के सपने को प्रोत्साहन दीजिए।",
+        "en": "Encourage a girl's dream today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "हेंचि दान देगा देवा । तुझा विसर न व्हावा ॥\nगुण गाईन आवडी । हेंचि माझी सर्व जोडी ॥"
+      },
+      "meaning": {
+        "mr": "देवा, मला एवढेच दान दे की तुझा कधी विसर पडू नये. आवडीने तुझे गुण गाणे हीच माझी खरी कमाई.",
+        "hi": "हे प्रभु, बस यही दान दो कि तुम्हें कभी न भूलूँ। प्रेम से तुम्हारे गुण गाना ही मेरी सच्ची कमाई है।",
+        "en": "Grant me only this, O Lord: that I never forget you. Singing your glories with love is all the wealth I want."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "01-03",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1831,
+      "title": {
+        "mr": "सावित्रीबाई फुले जयंती",
+        "hi": "सावित्रीबाई फुले जयंती",
+        "en": "Savitribai Phule's birth anniversary"
+      },
+      "text": {
+        "mr": "भारतातील पहिल्या महिला शिक्षिका सावित्रीबाई फुले यांचा जन्म ३ जानेवारी १८३१ रोजी नायगाव येथे झाला. शाळेत जाताना लोक शेण-दगड फेकत, तरी त्या दुसरी साडी सोबत घेऊन रोज शिकवायला जात.",
+        "hi": "भारत की पहली महिला शिक्षिका सावित्रीबाई फुले का जन्म 3 जनवरी 1831 को नायगाँव में हुआ। स्कूल जाते समय लोग गोबर-पत्थर फेंकते, फिर भी वे दूसरी साड़ी साथ लेकर रोज़ पढ़ाने जातीं।",
+        "en": "Savitribai Phule, India's first woman teacher, was born on 3 January 1831 at Naigaon. People threw dung and stones at her on the way to school, so she carried a second sari and went to teach every day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अशोकवनातील सीता",
+        "hi": "अशोक वाटिका में सीता",
+        "en": "Sita in the Ashoka grove"
+      },
+      "image": "https://bappaapp.com/art/sita-lotus.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "रावणाने सीतेला लंकेच्या अशोकवनात ठेवले. सोन्याची लंका, दासींचे पहारे, धमक्या आणि प्रलोभने सगळे होते. तरी सीतेने रावणाकडे नजर वर करून पाहिले नाही; हातात गवताची काडी धरून ती त्याच्याशी बोलत असे. एके दिवशी झाडावरून हनुमानाने रामाची मुद्रिका टाकली आणि सीतेची आशा पुन्हा फुलली. संकटात धैर्य टिकवणाऱ्याला शेवटी प्रकाश भेटतोच.",
+        "hi": "रावण ने सीता को लंका की अशोक वाटिका में रखा। सोने की लंका, दासियों का पहरा, धमकियाँ और प्रलोभन सब थे। फिर भी सीता ने रावण की ओर आँख उठाकर नहीं देखा; हाथ में तिनका रखकर ही उससे बात करतीं। एक दिन पेड़ से हनुमान ने राम की मुद्रिका गिराई और सीता की आशा फिर खिल उठी। संकट में धैर्य रखने वाले को अंत में प्रकाश मिलता ही है।",
+        "en": "Ravana kept Sita in the Ashoka grove of Lanka. There was a city of gold, guards, threats and temptations. Yet Sita never raised her eyes to Ravana; she spoke to him only with a blade of grass held between them. One day Hanuman dropped Rama's ring from a tree, and her hope bloomed again. Those who keep their courage in hard times do find the light."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "एक शिक्षित स्त्री संपूर्ण कुटुंबाला शिक्षित करते.",
+        "hi": "एक शिक्षित स्त्री पूरे परिवार को शिक्षित करती है।",
+        "en": "Educate a woman and you educate a whole family."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "लोक काय म्हणतील यापेक्षा, आपण काय करू शकतो याचा विचार करा.",
+        "hi": "लोग क्या कहेंगे, इससे ज़्यादा सोचिए कि हम क्या कर सकते हैं।",
+        "en": "Think less about what people will say and more about what you can do."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "मोगरा फुलला मोगरा फुलला ।\nफुलें वेचितां बहरु कळियांसी आला ॥"
+      },
+      "meaning": {
+        "mr": "मनात भक्तीचा मोगरा फुलला आहे; फुले वेचावी तितक्या नव्या कळ्या उमलतात. भक्तीचा आनंद वाटला की वाढतच जातो.",
+        "hi": "मन में भक्ति का मोगरा खिला है; फूल चुनते-चुनते कलियों में और बहार आ जाती है। भक्ति का आनंद बाँटने से बढ़ता ही है।",
+        "en": "The jasmine has bloomed; the more flowers you pick, the more buds burst open. The joy of devotion only grows as you share it."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "02-07",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1812,
+      "title": {
+        "mr": "चार्ल्स डिकन्स जन्मदिन",
+        "hi": "चार्ल्स डिकेंस जन्मदिवस",
+        "en": "Charles Dickens's birthday"
+      },
+      "text": {
+        "mr": "'ऑलिव्हर ट्विस्ट' आणि 'अ ख्रिसमस कॅरल' चे लेखक चार्ल्स डिकन्स यांचा जन्म ७ फेब्रुवारी १८१२ रोजी झाला. बालपणी कारखान्यात काम करावे लागलेल्या डिकन्सनी गरिबांचे दुःख शब्दांत मांडले.",
+        "hi": "'ऑलिवर ट्विस्ट' और 'अ क्रिसमस कैरल' के लेखक चार्ल्स डिकेंस का जन्म 7 फ़रवरी 1812 को हुआ। बचपन में कारख़ाने में काम कर चुके डिकेंस ने ग़रीबों का दुख शब्दों में उतारा।",
+        "en": "Charles Dickens, author of 'Oliver Twist' and 'A Christmas Carol', was born on 7 February 1812. Having worked in a factory as a boy, he gave words to the suffering of the poor."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कालियामर्दन",
+        "hi": "कालिय मर्दन",
+        "en": "Krishna and the serpent Kaliya"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "यमुनेच्या एका डोहात कालिया नावाचा विषारी नाग राहत होता. त्याच्या विषाने पाणी काळे झाले, गाई-गुरे आणि पक्षी मरू लागले. बाळकृष्णाने कदंबाच्या झाडावरून डोहात उडी घेतली. कालियाने त्याला विळखा घातला, पण कृष्ण त्याच्या फण्यांवर चढून नाचू लागला. थकलेल्या कालियाने शरणागती पत्करली. कृष्णाने त्याला मारले नाही, तर समुद्राकडे निघून जायला सांगितले. वाईटाचा नाश नव्हे, वाईटपणाचा नाश हेच खरे लक्ष्य.",
+        "hi": "यमुना के एक कुंड में कालिय नाम का विषैला नाग रहता था। उसके विष से पानी काला हो गया, गाय-बछड़े और पक्षी मरने लगे। बाल कृष्ण कदंब के पेड़ से कुंड में कूद पड़े। कालिय ने उन्हें लपेट लिया, पर कृष्ण उसके फनों पर चढ़कर नाचने लगे। थका हुआ कालिय शरण में आ गया। कृष्ण ने उसे मारा नहीं, बल्कि समुद्र की ओर चले जाने को कहा। बुरे का नहीं, बुराई का नाश ही सच्चा लक्ष्य है।",
+        "en": "In a pool of the Yamuna lived the venomous serpent Kaliya. His poison turned the water black, and cattle and birds began to die. Young Krishna leapt into the pool from a kadamba tree. Kaliya coiled around him, but Krishna climbed onto his hoods and danced. Exhausted, Kaliya surrendered. Krishna did not kill him but told him to go away to the sea. The aim is to destroy the evil, not the one who did it."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "दुःखाची गोष्ट सांगितली की ती हलकी होते.",
+        "hi": "दुख की कहानी कही जाए तो हल्की हो जाती है।",
+        "en": "A sorrow shared as a story grows lighter."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणाची तरी गोष्ट शांतपणे ऐकून घ्या.",
+        "hi": "आज किसी की कहानी शांति से सुनिए।",
+        "en": "Listen quietly to someone's story today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "देह जावो अथवा राहो ।\nपांडुरंगीं दृढ भावो ॥"
+      },
+      "meaning": {
+        "mr": "हा देह राहो किंवा जावो, पांडुरंगावरची माझी श्रद्धा दृढ राहो.",
+        "hi": "यह देह रहे या जाए, पांडुरंग पर मेरी श्रद्धा अटल रहे।",
+        "en": "Whether this body stays or goes, may my faith in Pandurang stay firm."
+      }
+    }
+  ]
+}

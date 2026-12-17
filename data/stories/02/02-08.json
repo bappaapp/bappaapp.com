@@ -1,0 +1,63 @@
+{
+  "day": "02-08",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1897,
+      "title": {
+        "mr": "डॉ. झाकिर हुसेन जयंती",
+        "hi": "डॉ. ज़ाकिर हुसैन जयंती",
+        "en": "Dr Zakir Husain's birth anniversary"
+      },
+      "text": {
+        "mr": "शिक्षणतज्ज्ञ आणि भारताचे तिसरे राष्ट्रपती डॉ. झाकिर हुसेन यांचा जन्म ८ फेब्रुवारी १८९७ रोजी हैदराबाद येथे झाला. जामिया मिलिया इस्लामियाच्या उभारणीत त्यांचे मोठे योगदान होते.",
+        "hi": "शिक्षाविद् और भारत के तीसरे राष्ट्रपति डॉ. ज़ाकिर हुसैन का जन्म 8 फ़रवरी 1897 को हैदराबाद में हुआ। जामिया मिल्लिया इस्लामिया के निर्माण में उनका बड़ा योगदान था।",
+        "en": "Dr Zakir Husain, educationist and India's third President, was born in Hyderabad on 8 February 1897. He played a major part in building Jamia Millia Islamia."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अश्वत्थाम्याचे दूध",
+        "hi": "अश्वत्थामा का दूध",
+        "en": "Ashwatthama's milk"
+      },
+      "image": "https://bappaapp.com/art/drona-acharya.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "गुरू द्रोणाचार्य एके काळी अतिशय गरीब होते. लहान अश्वत्थाम्याने इतर मुलांना दूध पिताना पाहिले आणि आईकडे हट्ट धरला. घरात दूध नव्हते; आईने पिठात पाणी मिसळून दिले, आणि अश्वत्थामा 'दूध मिळाले' म्हणून आनंदाने नाचू लागला. ते पाहून द्रोणांचे हृदय पिळवटले. याच गरिबीतून त्यांनी विद्येचा मार्ग धरला आणि पुढे कुरुवंशाचे गुरू झाले. परिस्थिती कठीण असली तरी ज्ञानाचा मार्ग नेहमी खुला असतो.",
+        "hi": "गुरु द्रोणाचार्य एक समय बहुत निर्धन थे। नन्हे अश्वत्थामा ने दूसरे बच्चों को दूध पीते देखा और माँ से ज़िद की। घर में दूध नहीं था; माँ ने आटे में पानी घोलकर दे दिया, और अश्वत्थामा 'दूध मिला' कहकर ख़ुशी से नाचने लगा। यह देखकर द्रोण का हृदय भर आया। इसी ग़रीबी से उन्होंने विद्या का मार्ग पकड़ा और आगे कुरुवंश के गुरु बने। परिस्थिति कठिन हो, तब भी ज्ञान का मार्ग सदा खुला है।",
+        "en": "Drona was once very poor. Little Ashwatthama saw other children drinking milk and begged his mother for some. There was none in the house, so she mixed flour in water, and Ashwatthama danced with joy, saying he had got milk. Seeing it, Drona's heart broke. From that poverty he took up the path of learning, and later became teacher to the Kuru princes. However hard life is, the road of knowledge is always open."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शिक्षण माणसाला केवळ कमावणे नव्हे, जगणे शिकवते.",
+        "hi": "शिक्षा मनुष्य को केवल कमाना नहीं, जीना सिखाती है।",
+        "en": "Education teaches us not just to earn, but to live."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "शिकण्याचे वय कधीच संपत नाही; आज काहीतरी नवे वाचा.",
+        "hi": "सीखने की उम्र कभी ख़त्म नहीं होती; आज कुछ नया पढ़िए।",
+        "en": "You are never too old to learn; read something new today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "अणुरेणुया थोकडा ।\nतुका आकाशाएवढा ॥"
+      },
+      "meaning": {
+        "mr": "तुकाराम अणुरेणूपेक्षाही लहान झाला, आणि तरीही आकाशाएवढा विशाल झाला. अहंकार सोडला की माणूस खरा मोठा होतो.",
+        "hi": "तुका अणु-रेणु से भी छोटा हुआ, और फिर भी आकाश जितना विशाल। अहंकार छूटते ही मनुष्य सच में बड़ा होता है।",
+        "en": "Tuka became smaller than an atom, and yet as vast as the sky. Let go of ego and you truly grow."
+      }
+    }
+  ]
+}

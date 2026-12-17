@@ -1,0 +1,62 @@
+{
+  "day": "02-13",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1879,
+      "title": {
+        "mr": "सरोजिनी नायडू जयंती: राष्ट्रीय महिला दिन",
+        "hi": "सरोजिनी नायडू जयंती: राष्ट्रीय महिला दिवस",
+        "en": "Sarojini Naidu's birth anniversary: National Women's Day"
+      },
+      "text": {
+        "mr": "'भारताची कोकिळा' कवयित्री सरोजिनी नायडू यांचा जन्म १३ फेब्रुवारी १८७९ रोजी हैदराबाद येथे झाला. काँग्रेसच्या अध्यक्ष आणि स्वतंत्र भारतातील पहिल्या महिला राज्यपाल म्हणून त्यांनी इतिहास घडवला.",
+        "hi": "'भारत कोकिला' कवयित्री सरोजिनी नायडू का जन्म 13 फ़रवरी 1879 को हैदराबाद में हुआ। कांग्रेस अध्यक्ष और स्वतंत्र भारत की पहली महिला राज्यपाल के रूप में उन्होंने इतिहास रचा।",
+        "en": "Poet Sarojini Naidu, the 'Nightingale of India', was born in Hyderabad on 13 February 1879. She made history as President of the Congress and as free India's first woman governor."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गणपती आणि चंद्राला शाप",
+        "hi": "गणेश और चंद्रमा का शाप",
+        "en": "Ganesha and the moon"
+      },
+      "image": "https://bappaapp.com/art/chandra-moon-god.webp",
+      "text": {
+        "mr": "एका रात्री भरपेट मोदक खाऊन गणपती मूषकावर बसून जात होता. मूषक साप पाहून दचकला आणि गणपती खाली पडला. ते पाहून आकाशातील चंद्र खो-खो हसला. गणपतीने शाप दिला, 'तू कोणालाही दिसणार नाहीस!' चंद्र निस्तेज झाला आणि क्षमा मागू लागला. गणपतीने शाप सौम्य केला: चंद्र कलेकलेने कमी-जास्त होईल. दुसऱ्याच्या फजितीवर हसू नये; सौंदर्याचा गर्व टिकत नाही.",
+        "hi": "एक रात भरपेट मोदक खाकर गणेश मूषक पर बैठे जा रहे थे। मूषक साँप देखकर चौंका और गणेश नीचे गिर पड़े। यह देखकर आकाश में चंद्रमा ठहाका लगाकर हँसा। गणेश ने शाप दिया, 'तुम किसी को दिखाई नहीं दोगे!' चंद्रमा निस्तेज हो गया और क्षमा माँगने लगा। गणेश ने शाप नरम किया: चंद्रमा कला-कला घटेगा-बढ़ेगा। दूसरे की फ़ज़ीहत पर हँसना नहीं चाहिए; सुंदरता का घमंड टिकता नहीं।",
+        "en": "One night, full of modaks, Ganesha was riding his mouse when it took fright at a snake, and Ganesha tumbled off. The moon in the sky burst out laughing. Ganesha cursed him: 'No one will see you!' The moon lost its light and begged forgiveness. Ganesha softened the curse: the moon would wax and wane. Never laugh at another's mishap; pride in beauty doesn't last."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्त्री सक्षम झाली तर समाज सक्षम होतो.",
+        "hi": "स्त्री सशक्त हो तो समाज सशक्त होता है।",
+        "en": "When women are strong, society is strong."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील स्त्रियांच्या कष्टाचे मनापासून आभार माना.",
+        "hi": "आज घर की महिलाओं की मेहनत का दिल से आभार मानिए।",
+        "en": "Thank the women at home for their work today, from the heart."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "देहे त्यागितां कीर्ति मागें उरावी ।\nमना सज्जना हेचि क्रीया धरावी ॥"
+      },
+      "meaning": {
+        "mr": "देह गेल्यानंतरही मागे चांगली कीर्ती उरावी, हे सज्जन मना, असेच कर्म कर.",
+        "hi": "देह छूटने के बाद भी पीछे अच्छी कीर्ति बचे, हे सज्जन मन, ऐसा ही कर्म करो।",
+        "en": "Live so that good fame remains when the body is gone; O good mind, let this be your way."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "02-29",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1896,
+      "title": {
+        "mr": "मोरारजी देसाई जयंती",
+        "hi": "मोरारजी देसाई जयंती",
+        "en": "Morarji Desai's birth anniversary"
+      },
+      "text": {
+        "mr": "भारताचे चौथे पंतप्रधान मोरारजी देसाई यांचा जन्म २९ फेब्रुवारी १८९६ रोजी झाला. चार वर्षांतून एकदा येणारा वाढदिवस असलेले ते शिस्तप्रिय आणि साधे नेते होते.",
+        "hi": "भारत के चौथे प्रधानमंत्री मोरारजी देसाई का जन्म 29 फ़रवरी 1896 को हुआ। चार साल में एक बार आने वाले जन्मदिन वाले वे अनुशासनप्रिय और सादे नेता थे।",
+        "en": "Morarji Desai, India's fourth Prime Minister, was born on 29 February 1896. A leader known for discipline and simplicity, he had a birthday only once every four years."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बहुला गाईचे सत्य",
+        "hi": "बहुला गाय का सत्य",
+        "en": "Bahula, the truthful cow"
+      },
+      "image": "https://bappaapp.com/art/kamadhenu-cow.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "बहुला नावाची गाय रानात चरत असताना वाघाने तिला अडवले. ती म्हणाली, 'घरी माझे वासरू भुकेले आहे. त्याला शेवटचे दूध पाजून मी परत येते, वचन देते.' वाघाला विश्वास बसला नाही, तरी त्याने तिला जाऊ दिले. वासराला पाजून बहुला खरोखर परत आली. तिचे सत्य पाहून वाघ थक्क झाला आणि त्याने तिला सोडून दिले. सत्य हेच सर्वात मोठे संरक्षण.",
+        "hi": "बहुला नाम की गाय जंगल में चर रही थी कि बाघ ने उसे रोक लिया। वह बोली, 'घर पर मेरा बछड़ा भूखा है। उसे आख़िरी बार दूध पिलाकर मैं लौट आऊँगी, वचन देती हूँ।' बाघ को भरोसा नहीं हुआ, फिर भी उसने उसे जाने दिया। बछड़े को दूध पिलाकर बहुला सचमुच लौट आई। उसका सत्य देखकर बाघ चकित रह गया और उसे छोड़ दिया। सत्य ही सबसे बड़ी रक्षा है।",
+        "en": "A cow named Bahula was grazing in the forest when a tiger blocked her way. 'My calf is hungry at home,' she said. 'Let me feed it one last time and I will come back; I promise.' The tiger doubted her but let her go. After feeding her calf, Bahula truly returned. Amazed by her truthfulness, the tiger set her free. Truth is the greatest protection."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "दुर्मिळ दिवस, दुर्मिळ संधी: तिचा उपयोग करा.",
+        "hi": "दुर्लभ दिन, दुर्लभ अवसर: उसका उपयोग कीजिए।",
+        "en": "A rare day is a rare chance; use it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज असे एक काम करा जे चार वर्षांनी आठवेल.",
+        "hi": "आज ऐसा एक काम कीजिए जो चार साल बाद भी याद रहे।",
+        "en": "Do one thing today you'll remember four years from now."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "ऊंस डोंगा परी रस नोहे डोंगा ।\nकाय भुललासी वरलिया रंगा ॥"
+      },
+      "meaning": {
+        "mr": "ऊस वाकडा असला तरी त्याचा रस वाकडा नसतो; मग बाहेरच्या रंगाला का भुलतोस?",
+        "hi": "गन्ना टेढ़ा हो, पर उसका रस टेढ़ा नहीं होता; फिर बाहरी रंग पर क्यों मोहित होते हो?",
+        "en": "The sugarcane may be crooked, but its juice is not; why be fooled by the colour on the outside?"
+      }
+    }
+  ]
+}

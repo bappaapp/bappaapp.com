@@ -1,0 +1,62 @@
+{
+  "day": "02-25",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1894,
+      "title": {
+        "mr": "मेहेरबाबा जयंती",
+        "hi": "मेहेर बाबा जयंती",
+        "en": "Meher Baba's birth anniversary"
+      },
+      "text": {
+        "mr": "आध्यात्मिक गुरू मेहेरबाबा यांचा जन्म २५ फेब्रुवारी १८९४ रोजी पुण्यात झाला. 'काळजी करू नका, आनंदी राहा' हा त्यांचा प्रसिद्ध संदेश आहे.",
+        "hi": "आध्यात्मिक गुरु मेहेर बाबा का जन्म 25 फ़रवरी 1894 को पुणे में हुआ। 'चिंता मत करो, प्रसन्न रहो' उनका प्रसिद्ध संदेश है।",
+        "en": "The spiritual master Meher Baba was born in Pune on 25 February 1894. 'Don't worry, be happy' is his best-known message."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "खंडोबा आणि मणी-मल्ल",
+        "hi": "खंडोबा और मणि-मल्ल",
+        "en": "Khandoba and the demons Mani and Malla"
+      },
+      "image": "https://bappaapp.com/art/khandoba-with-mhalsa.webp",
+      "text": {
+        "mr": "मणी आणि मल्ल नावाचे असुर ऋषीमुनींना छळत होते. त्यांच्या रक्षणासाठी शिवाने मार्तंड भैरवाचे, म्हणजे खंडोबाचे रूप घेतले. घोड्यावर बसून, हातात खड्ग घेऊन खंडोबाने दोघांचा पराभव केला. मणीने शेवटी क्षमा मागितली आणि म्हणाला, 'माझे मस्तक तुझ्या चरणी राहू दे, आणि लोकांचे कल्याण होऊ दे.' जेजुरीत आजही 'येळकोट येळकोट जय मल्हार' चा गजर होतो.",
+        "hi": "मणि और मल्ल नाम के असुर ऋषि-मुनियों को सताते थे। उनकी रक्षा के लिए शिव ने मार्तंड भैरव यानी खंडोबा का रूप लिया। घोड़े पर सवार, हाथ में खड्ग लिए खंडोबा ने दोनों को परास्त किया। अंत में मणि ने क्षमा माँगी और कहा, 'मेरा मस्तक आपके चरणों में रहे, और लोगों का कल्याण हो।' जेजुरी में आज भी 'येळकोट येळकोट जय मल्हार' का जयघोष होता है।",
+        "en": "The demons Mani and Malla were tormenting the sages. To protect them, Shiva took the form of Martand Bhairav, Khandoba. Riding a horse, sword in hand, Khandoba defeated them both. At the end Mani begged forgiveness and asked that his head rest at the Lord's feet and that people be blessed. At Jejuri the cry 'Yelkot yelkot jai Malhar' still rings out."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "काळजीने उद्याचे दुःख कमी होत नाही, आजचे सुख मात्र कमी होते.",
+        "hi": "चिंता से कल का दुख कम नहीं होता, आज का सुख ज़रूर कम होता है।",
+        "en": "Worry doesn't empty tomorrow of sorrow; it empties today of joy."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एक काळजी कागदावर लिहा आणि तिच्यावर एक उपाय शोधा.",
+        "hi": "आज एक चिंता काग़ज़ पर लिखिए और उसका एक उपाय खोजिए।",
+        "en": "Write down one worry today and find one step to address it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "किंबहुना सर्वसुखीं । पूर्ण होऊनि तिहीं लोकीं ॥\nभजिजो आदिपुरुषीं । अखंडित ॥"
+      },
+      "meaning": {
+        "mr": "फार काय सांगावे, तिन्ही लोक सर्व सुखांनी परिपूर्ण होऊन आदिपुरुषाची अखंड भक्ती करोत.",
+        "hi": "अधिक क्या कहें, तीनों लोक सब सुखों से भरपूर होकर आदिपुरुष की अखंड भक्ति करें।",
+        "en": "In short, may the three worlds be filled with every happiness and worship the Primal Being without end."
+      }
+    }
+  ]
+}

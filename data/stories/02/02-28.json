@@ -1,0 +1,62 @@
+{
+  "day": "02-28",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1928,
+      "title": {
+        "mr": "राष्ट्रीय विज्ञान दिन",
+        "hi": "राष्ट्रीय विज्ञान दिवस",
+        "en": "National Science Day"
+      },
+      "text": {
+        "mr": "सी. व्ही. रामन यांनी २८ फेब्रुवारी १९२८ रोजी 'रामन परिणाम' चा शोध जाहीर केला. या शोधासाठी त्यांना १९३० चे भौतिकशास्त्राचे नोबेल मिळाले. म्हणून आज राष्ट्रीय विज्ञान दिन.",
+        "hi": "सी. वी. रमन ने 28 फ़रवरी 1928 को 'रमन प्रभाव' की खोज की घोषणा की। इसके लिए उन्हें 1930 का भौतिकी का नोबेल मिला। इसलिए आज राष्ट्रीय विज्ञान दिवस है।",
+        "en": "On 28 February 1928 C. V. Raman announced the discovery of the Raman effect, which won him the 1930 Nobel Prize in Physics. The day is National Science Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कासव आणि दोन हंस",
+        "hi": "कछुआ और दो हंस",
+        "en": "The tortoise and the two swans"
+      },
+      "image": "https://bappaapp.com/art/hamsa-swan-vahana.webp",
+      "text": {
+        "mr": "एका तलावात एक बडबड्या कासव आणि त्याचे दोन हंस मित्र राहत. दुष्काळात तलाव आटू लागला. हंसांनी युक्ती काढली: एक काठी, तिची दोन टोके दोघांच्या चोचीत आणि मधोमध कासवाने तोंडाने धरायची. 'मात्र वाटेत तोंड उघडू नकोस,' त्यांनी बजावले. उडताना खालच्या लोकांनी थट्टा केली, आणि कासव उत्तर द्यायला तोंड उघडताच खाली पडले. योग्य वेळी गप्प बसणे हेही शहाणपण आहे.",
+        "hi": "एक तालाब में एक बातूनी कछुआ और उसके दो हंस मित्र रहते थे। सूखे में तालाब सूखने लगा। हंसों ने युक्ति निकाली: एक डंडी, उसके दोनों सिरे दोनों की चोंच में और बीच में कछुआ मुँह से पकड़ेगा। 'पर रास्ते में मुँह मत खोलना,' उन्होंने चेताया। उड़ते समय नीचे लोगों ने मज़ाक उड़ाया, और कछुए ने जवाब देने को मुँह खोला कि नीचे गिर पड़ा। सही समय पर चुप रहना भी समझदारी है।",
+        "en": "A chatty tortoise lived in a lake with two swan friends. In a drought the lake began to dry up. The swans had a plan: they would hold the ends of a stick in their beaks and the tortoise would grip the middle with his mouth. 'Just don't open your mouth on the way,' they warned. As they flew, people below jeered, and the moment the tortoise opened his mouth to answer, he fell. Knowing when to keep quiet is wisdom too."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कुतूहल हीच विज्ञानाची खरी प्रयोगशाळा.",
+        "hi": "जिज्ञासा ही विज्ञान की सच्ची प्रयोगशाला है।",
+        "en": "Curiosity is science's real laboratory."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "मुलांसोबत आज एक छोटा प्रयोग करून पाहा.",
+        "hi": "आज बच्चों के साथ एक छोटा प्रयोग करके देखिए।",
+        "en": "Try a small experiment with the children today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "सुंदर तें ध्यान उभें विटेवरी ।\nकर कटावरी ठेवूनियां ॥"
+      },
+      "meaning": {
+        "mr": "विटेवर उभा, कमरेवर हात ठेवलेला विठ्ठल — त्याचे ते रूप किती सुंदर आहे!",
+        "hi": "ईंट पर खड़े, कमर पर हाथ रखे विट्ठल का रूप कितना सुंदर है।",
+        "en": "How beautiful is Vitthal's form, standing on the brick with his hands on his hips."
+      }
+    }
+  ]
+}

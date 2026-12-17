@@ -1,0 +1,62 @@
+{
+  "day": "02-04",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1922,
+      "title": {
+        "mr": "पंडित भीमसेन जोशी जयंती",
+        "hi": "पंडित भीमसेन जोशी जयंती",
+        "en": "Pandit Bhimsen Joshi's birth anniversary"
+      },
+      "text": {
+        "mr": "किराणा घराण्याचे महान गायक, भारतरत्न पंडित भीमसेन जोशी यांचा जन्म ४ फेब्रुवारी १९२२ रोजी झाला. त्यांनी गायलेले 'माझे माहेर पंढरी' आणि अभंगवाणी घराघरांत पोहोचली.",
+        "hi": "किराना घराने के महान गायक, भारत रत्न पंडित भीमसेन जोशी का जन्म 4 फ़रवरी 1922 को हुआ। उनकी गाई अभंगवाणी और 'माझे माहेर पंढरी' घर-घर पहुँचे।",
+        "en": "Pandit Bhimsen Joshi, the great singer of the Kirana gharana and a Bharat Ratna, was born on 4 February 1922. His abhangs, such as 'Majhe maher Pandhari', reached every home."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सरस्वतीची वीणा",
+        "hi": "सरस्वती की वीणा",
+        "en": "Saraswati's veena"
+      },
+      "image": "https://bappaapp.com/art/saraswati-veena.webp",
+      "text": {
+        "mr": "ब्रह्मदेवांनी सृष्टी निर्माण केली: पर्वत, नद्या, झाडे, प्राणी. पण सर्व काही शांत, निःशब्द होते. काहीतरी अपुरे वाटत होते. तेव्हा ब्रह्मदेवांच्या इच्छेतून हातात वीणा घेतलेली सरस्वती प्रकटली. तिने वीणेची तार छेडताच नद्या खळखळू लागल्या, पक्षी गाऊ लागले, वारा गुणगुणू लागला आणि माणसाला वाणी मिळाली. ज्ञान आणि संगीतानेच जग जिवंत होते.",
+        "hi": "ब्रह्मा ने सृष्टि रची: पर्वत, नदियाँ, पेड़, प्राणी। पर सब कुछ शांत, निःशब्द था। कुछ अधूरा-सा लगता था। तब ब्रह्मा की इच्छा से हाथ में वीणा लिए सरस्वती प्रकट हुईं। उन्होंने वीणा का तार छेड़ा तो नदियाँ कलकल करने लगीं, पक्षी गाने लगे, हवा गुनगुनाने लगी और मनुष्य को वाणी मिली। ज्ञान और संगीत से ही संसार जीवंत होता है।",
+        "en": "Brahma created the world: mountains, rivers, trees and creatures. But everything was still and silent, and something felt incomplete. From his wish arose Saraswati, a veena in her hands. As she plucked its strings, rivers began to murmur, birds to sing, the wind to hum, and people received speech. Knowledge and music bring the world to life."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सूर मनापासून लागला की तो थेट हृदयाला भिडतो.",
+        "hi": "सुर मन से लगे तो सीधे हृदय तक पहुँचता है।",
+        "en": "A note sung from the heart goes straight to the heart."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "रियाज रोजचा असेल तर यश आपोआप येते.",
+        "hi": "रियाज़ रोज़ का हो तो सफलता अपने आप आती है।",
+        "en": "Practise every day and success arrives on its own."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "शुद्ध बीजापोटीं ।\nफळें रसाळ गोमटीं ॥"
+      },
+      "meaning": {
+        "mr": "बी शुद्ध असेल तर फळेही रसाळ आणि गोड येतात; चांगल्या विचारातूनच चांगले कर्म जन्मते.",
+        "hi": "बीज शुद्ध हो तो फल भी रसीले और मीठे आते हैं; अच्छे विचार से ही अच्छा कर्म जन्म लेता है।",
+        "en": "From a pure seed come sweet, juicy fruits; good deeds grow from good thoughts."
+      }
+    }
+  ]
+}

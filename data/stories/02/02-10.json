@@ -1,0 +1,62 @@
+{
+  "day": "02-10",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1910,
+      "title": {
+        "mr": "दुर्गा भागवत जयंती",
+        "hi": "दुर्गा भागवत जयंती",
+        "en": "Durga Bhagwat's birth anniversary"
+      },
+      "text": {
+        "mr": "निर्भीड लेखिका आणि लोकसंस्कृतीच्या अभ्यासक दुर्गा भागवत यांचा जन्म १० फेब्रुवारी १९१० रोजी झाला. 'व्यासपर्व' आणि 'ऋतुचक्र' ही त्यांची गाजलेली पुस्तके आहेत.",
+        "hi": "निर्भीक लेखिका और लोक संस्कृति की अध्येता दुर्गा भागवत का जन्म 10 फ़रवरी 1910 को हुआ। 'व्यासपर्व' और 'ऋतुचक्र' उनकी प्रसिद्ध पुस्तकें हैं।",
+        "en": "Durga Bhagwat, the fearless Marathi writer and scholar of folk culture, was born on 10 February 1910. 'Vyasparva' and 'Rutuchakra' are among her best-known books."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अग्नी आणि गवताची काडी",
+        "hi": "अग्नि और घास का तिनका",
+        "en": "Agni and the blade of grass"
+      },
+      "image": "https://bappaapp.com/art/agni-fire-god.webp",
+      "text": {
+        "mr": "असुरांवर विजय मिळाल्यावर देवांना गर्व झाला. तेव्हा त्यांच्यासमोर एक तेजस्वी यक्ष प्रकटला. अग्नी पुढे गेला, 'मी सर्व काही जाळू शकतो.' यक्षाने एक गवताची काडी ठेवली; अग्नीने सारी शक्ती लावली, पण काडी जळली नाही. वायूलाही ती उडवता आली नाही. शेवटी उमा प्रकटली आणि म्हणाली, 'तो ब्रह्म होता. तुमची शक्ती त्याचीच देणगी आहे.' आपल्याकडची शक्ती उसनी आहे, हे विसरू नये.",
+        "hi": "असुरों पर विजय के बाद देवताओं को घमंड हो गया। तब उनके सामने एक तेजस्वी यक्ष प्रकट हुआ। अग्नि आगे बढ़े, 'मैं सब कुछ जला सकता हूँ।' यक्ष ने घास का एक तिनका रखा; अग्नि ने पूरी शक्ति लगाई, पर तिनका नहीं जला। वायु भी उसे उड़ा न सके। अंत में उमा प्रकट हुईं और बोलीं, 'वह ब्रह्म था। तुम्हारी शक्ति उसी की देन है।' हमारी शक्ति उधार की है, यह नहीं भूलना चाहिए।",
+        "en": "After defeating the demons, the gods grew proud. A radiant being appeared before them. Agni stepped forward: 'I can burn anything.' The being set down a single blade of grass; Agni tried with all his might but could not burn it. Vayu could not blow it away either. Then the goddess Uma appeared and said, 'That was Brahman. Your power is its gift.' Never forget that our strength is borrowed."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "निर्भयपणे लिहिलेले सत्य काळाच्या पलीकडे जाते.",
+        "hi": "निर्भय होकर लिखा सत्य समय के पार जाता है।",
+        "en": "Truth written fearlessly outlives its time."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "निसर्गात फिरायला जा आणि एक गोष्ट नव्याने पाहा.",
+        "hi": "प्रकृति में घूमने जाइए और कोई एक चीज़ नए सिरे से देखिए।",
+        "en": "Take a walk in nature and see one thing anew."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "उजळावया आलों वाटा ।\nखरा खोटा निवाडा ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही वाट उजळून दाखवायला आलो आहोत, खरे आणि खोटे यांचा निवाडा करायला.",
+        "hi": "हम राह रोशन करने आए हैं, सच और झूठ का फ़ैसला करने।",
+        "en": "We have come to light up the path, and to sort the true from the false."
+      }
+    }
+  ]
+}

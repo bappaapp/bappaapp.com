@@ -1,0 +1,63 @@
+{
+  "day": "01-13",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1949,
+      "title": {
+        "mr": "राकेश शर्मा जन्मदिन",
+        "hi": "राकेश शर्मा जन्मदिवस",
+        "en": "Rakesh Sharma's birthday"
+      },
+      "text": {
+        "mr": "अंतराळात जाणारे पहिले भारतीय राकेश शर्मा यांचा जन्म १३ जानेवारी १९४९ रोजी झाला. अंतराळातून भारत कसा दिसतो, असे विचारल्यावर त्यांनी उत्तर दिले, 'सारे जहाँ से अच्छा.'",
+        "hi": "अंतरिक्ष में जाने वाले पहले भारतीय राकेश शर्मा का जन्म 13 जनवरी 1949 को हुआ। अंतरिक्ष से भारत कैसा दिखता है, यह पूछे जाने पर उन्होंने कहा, 'सारे जहाँ से अच्छा।'",
+        "en": "Rakesh Sharma, the first Indian in space, was born on 13 January 1949. Asked how India looked from space, he replied, 'Saare jahan se achha', better than the whole world."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कार्तिकेय आणि तारकासुर",
+        "hi": "कार्तिकेय और तारकासुर",
+        "en": "Kartikeya and Tarakasura"
+      },
+      "image": "https://bappaapp.com/art/kartikeya-vel-spear.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "तारकासुराला वर होता की फक्त शिवपुत्रच त्याचा वध करू शकेल. त्याच्या अत्याचाराने देव त्रस्त झाले. शिव-पार्वतीचा पुत्र कार्तिकेय जन्मला आणि लहान वयातच देवांचा सेनापती झाला. मोरावर बसून, हातात शक्ती घेऊन तो रणांगणात उतरला आणि तारकासुराचा पराभव केला. वय लहान असले तरी धैर्य आणि तयारी मोठी असेल तर विजय निश्चित असतो.",
+        "hi": "तारकासुर को वर था कि केवल शिवपुत्र ही उसका वध कर सकेगा। उसके अत्याचार से देवता त्रस्त थे। शिव-पार्वती के पुत्र कार्तिकेय का जन्म हुआ और कम उम्र में ही वे देवताओं के सेनापति बने। मोर पर सवार, हाथ में शक्ति लिए वे रणभूमि में उतरे और तारकासुर को परास्त किया। उम्र कम हो, पर साहस और तैयारी बड़ी हो, तो विजय निश्चित है।",
+        "en": "The demon Taraka had a boon that only a son of Shiva could kill him, and the gods suffered under him. Kartikeya, son of Shiva and Parvati, was born and while still young became commander of the gods' army. Riding his peacock, spear in hand, he went into battle and defeated Taraka. Young you may be, but with courage and preparation, victory is sure."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "उंच भरारी घेण्यासाठी आधी जमिनीवर पाय घट्ट हवेत.",
+        "hi": "ऊँची उड़ान के लिए पहले पैर ज़मीन पर मज़बूत होने चाहिए।",
+        "en": "To fly high, first keep your feet firmly on the ground."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "स्वप्ने आकाशाएवढी ठेवा आणि मेहनत रोजची.",
+        "hi": "सपने आकाश जितने रखिए और मेहनत रोज़ की।",
+        "en": "Keep your dreams as big as the sky, and your effort daily."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "जोहार मायबाप जोहार ।\nतुमच्या महाराचा मी महार ॥"
+      },
+      "meaning": {
+        "mr": "मायबाप, तुम्हाला जोहार! चोखामेळा अत्यंत नम्रतेने स्वतःला देवाच्या दासांचाही दास म्हणवतो.",
+        "hi": "माई-बाप, आपको जोहार! चोखामेला अत्यंत विनम्रता से स्वयं को भगवान के दासों का भी दास कहते हैं।",
+        "en": "Salutations, mother and father! With deep humility Chokhamela calls himself the servant of the Lord's servants."
+      }
+    }
+  ]
+}

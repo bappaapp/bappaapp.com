@@ -1,0 +1,62 @@
+{
+  "day": "02-18",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1836,
+      "title": {
+        "mr": "रामकृष्ण परमहंस जयंती",
+        "hi": "रामकृष्ण परमहंस जयंती",
+        "en": "Ramakrishna Paramahamsa's birth anniversary"
+      },
+      "text": {
+        "mr": "स्वामी विवेकानंदांचे गुरू श्री रामकृष्ण परमहंस यांचा जन्म १८ फेब्रुवारी १८३६ रोजी बंगालमधील कामारपुकुर येथे झाला. 'जितके मत, तितके पथ' हा त्यांचा संदेश होता.",
+        "hi": "स्वामी विवेकानंद के गुरु श्री रामकृष्ण परमहंस का जन्म 18 फ़रवरी 1836 को बंगाल के कामारपुकुर में हुआ। 'जितने मत, उतने पथ' उनका संदेश था।",
+        "en": "Sri Ramakrishna Paramahamsa, Swami Vivekananda's guru, was born at Kamarpukur in Bengal on 18 February 1836. 'As many faiths, so many paths' was his message."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "काली आणि रक्तबीज",
+        "hi": "काली और रक्तबीज",
+        "en": "Kali and Raktabija"
+      },
+      "image": "https://bappaapp.com/art/kali-sword-trishul.webp",
+      "text": {
+        "mr": "रक्तबीज असुराच्या रक्ताचा एक थेंब जमिनीवर पडला की तितकेच नवे असुर जन्माला येत. देवी लढत होती, पण प्रत्येक घावाने शत्रू वाढतच होते. तेव्हा देवीच्या कपाळातून काली प्रकटली. तिने आपली जीभ पसरली आणि रक्ताचा एकही थेंब जमिनीवर पडू दिला नाही. अखेर रक्तबीज संपला. वाईटाचे मूळ ओळखा; नाहीतर ते पुन्हा पुन्हा उगवते.",
+        "hi": "रक्तबीज असुर के रक्त की एक बूँद भी धरती पर गिरती तो उतने ही नए असुर जन्म लेते। देवी लड़ रही थीं, पर हर वार से शत्रु बढ़ते ही जाते। तब देवी के ललाट से काली प्रकट हुईं। उन्होंने अपनी जीभ फैलाई और रक्त की एक भी बूँद धरती पर न गिरने दी। अंततः रक्तबीज का अंत हुआ। बुराई की जड़ पहचानो; वरना वह बार-बार उगती है।",
+        "en": "Every drop of the demon Raktabija's blood that touched the ground gave birth to another demon. The goddess fought, but every blow only multiplied her enemies. Then Kali sprang from her brow. She spread her tongue and let not a single drop reach the earth. At last Raktabija was finished. Find the root of a problem, or it keeps growing back."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "देव एकच, मार्ग अनेक.",
+        "hi": "ईश्वर एक, मार्ग अनेक।",
+        "en": "God is one; the paths are many."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज वेगळा विचार असलेल्या व्यक्तीला समजून घेण्याचा प्रयत्न करा.",
+        "hi": "आज अलग विचार वाले व्यक्ति को समझने की कोशिश कीजिए।",
+        "en": "Try to understand someone who thinks differently today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "दया तिचें नांव भूतांचें पाळण ।\nआणिक निर्दाळण कंटकांचें ॥"
+      },
+      "meaning": {
+        "mr": "सर्व जीवांचे रक्षण करणे यालाच दया म्हणतात, आणि त्यांना त्रास देणाऱ्या कंटकांना दूर करणे हाही दयेचाच भाग आहे.",
+        "hi": "सब जीवों का पालन करना ही दया है, और उन्हें सताने वाले कांटों को हटाना भी दया का ही हिस्सा है।",
+        "en": "Compassion means caring for all beings, and also removing the thorns that harm them."
+      }
+    }
+  ]
+}

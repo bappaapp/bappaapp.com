@@ -1,0 +1,63 @@
+{
+  "day": "01-22",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2024,
+      "title": {
+        "mr": "अयोध्येत रामलल्ला प्राणप्रतिष्ठा",
+        "hi": "अयोध्या में रामलला प्राण प्रतिष्ठा",
+        "en": "Ram Lalla consecrated at Ayodhya"
+      },
+      "text": {
+        "mr": "२२ जानेवारी २०२४ रोजी अयोध्येतील नव्या राममंदिरात रामलल्लाच्या मूर्तीची प्राणप्रतिष्ठा झाली. देशभर दिवे लावून हा क्षण साजरा करण्यात आला.",
+        "hi": "22 जनवरी 2024 को अयोध्या के नए राम मंदिर में रामलला की मूर्ति की प्राण प्रतिष्ठा हुई। देश भर में दीप जलाकर यह क्षण मनाया गया।",
+        "en": "On 22 January 2024 the idol of Ram Lalla was consecrated in the new Ram temple at Ayodhya. Lamps were lit across the country to mark the moment."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सेतू बांधणारी खारुताई",
+        "hi": "सेतु बनाने वाली गिलहरी",
+        "en": "The squirrel who helped build the bridge"
+      },
+      "image": "https://bappaapp.com/art/rama-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-ayodhya.webp",
+      "text": {
+        "mr": "लंकेला जाण्यासाठी वानरसेना मोठमोठे दगड समुद्रात टाकून सेतू बांधत होती. एक छोटी खारुताई पाण्यात भिजून वाळूत लोळायची आणि ती वाळू सेतूवर झटकायची. एका वानराने तिची थट्टा केली. रामाने खारुताईला हातात घेतले आणि प्रेमाने तिच्या पाठीवरून बोटे फिरवली. म्हणतात, तेव्हापासून खारीच्या पाठीवर तीन रेषा आहेत. मोठ्या कामात प्रत्येकाचा वाटा मोलाचा असतो.",
+        "hi": "लंका जाने के लिए वानर सेना बड़े-बड़े पत्थर समुद्र में डालकर सेतु बना रही थी। एक नन्ही गिलहरी पानी में भीगकर रेत में लोटती और वह रेत सेतु पर झाड़ देती। एक वानर ने उसका मज़ाक उड़ाया। राम ने गिलहरी को हाथ में उठाया और प्रेम से उसकी पीठ पर उँगलियाँ फेरीं। कहते हैं, तभी से गिलहरी की पीठ पर तीन धारियाँ हैं। बड़े काम में हर किसी का योगदान अनमोल होता है।",
+        "en": "To reach Lanka, the monkey army was building a bridge by hurling huge rocks into the sea. A tiny squirrel would wet itself in the water, roll in the sand and shake the sand onto the bridge. A monkey laughed at her. Rama picked up the squirrel and gently stroked her back. They say that is why squirrels have three stripes. In a great task, every share counts."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "राम हे नाव नव्हे, मर्यादेचा आदर्श आहे.",
+        "hi": "राम केवल नाम नहीं, मर्यादा का आदर्श हैं।",
+        "en": "Rama is not only a name; he is the ideal of right conduct."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "तुमचा वाटा लहान वाटला तरी तो द्यायला थांबू नका.",
+        "hi": "आपका योगदान छोटा लगे, तब भी उसे देने से रुकिए मत।",
+        "en": "Even if your share seems small, keep giving it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "ॐ नमोजी आद्या । वेदप्रतिपाद्या ॥\nजय जय स्वसंवेद्या । आत्मरूपा ॥"
+      },
+      "meaning": {
+        "mr": "ज्ञानेश्वरीची सुरुवात: आदिरूप, वेदांनी वर्णिलेल्या, स्वतःलाच जाणवणाऱ्या आत्मरूप परमेश्वराला नमस्कार.",
+        "hi": "ज्ञानेश्वरी का आरंभ: आदिरूप, वेदों में वर्णित, स्वयं को ही अनुभव होने वाले आत्मरूप परमेश्वर को नमन।",
+        "en": "The opening of the Dnyaneshwari: salutations to the Primal One, whom the Vedas describe, who is known only by experience, the very Self."
+      }
+    }
+  ]
+}

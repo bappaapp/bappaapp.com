@@ -1,0 +1,63 @@
+{
+  "day": "01-20",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1988,
+      "title": {
+        "mr": "सरहद्द गांधी पुण्यतिथी",
+        "hi": "सीमांत गांधी पुण्यतिथि",
+        "en": "Frontier Gandhi's death anniversary"
+      },
+      "text": {
+        "mr": "अहिंसेच्या मार्गाने स्वातंत्र्यासाठी लढलेले 'सरहद्द गांधी' खान अब्दुल गफ्फार खान यांचे २० जानेवारी १९८८ रोजी निधन झाले. त्यांना १९८७ मध्ये भारतरत्न मिळाले होते.",
+        "hi": "अहिंसा के मार्ग से आज़ादी के लिए लड़े 'सीमांत गांधी' ख़ान अब्दुल ग़फ़्फ़ार ख़ान का 20 जनवरी 1988 को निधन हुआ। उन्हें 1987 में भारत रत्न मिला था।",
+        "en": "Khan Abdul Ghaffar Khan, the 'Frontier Gandhi' who fought for freedom through non-violence, died on 20 January 1988. He had received the Bharat Ratna in 1987."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "द्रौपदीची अक्षय थाळी",
+        "hi": "द्रौपदी की अक्षय थाली",
+        "en": "Draupadi's inexhaustible plate"
+      },
+      "image": "https://bappaapp.com/art/draupadi.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "वनवासात सूर्यदेवांनी द्रौपदीला अक्षय पात्र दिले होते; ती जेवेपर्यंत त्यातील अन्न संपत नसे. एके दिवशी सर्वांचे जेवण झाल्यावर दुर्वास ऋषी शिष्यांसह आले. द्रौपदी घाबरली आणि तिने कृष्णाचा धावा केला. कृष्णाने थाळीला चिकटलेले भाजीचे एक पान खाल्ले आणि म्हणाला, 'मी तृप्त झालो.' त्याच क्षणी नदीवर स्नान करत असलेल्या ऋषींची भूकही शमली. श्रद्धेने केलेली हाक कधीच वाया जात नाही.",
+        "hi": "वनवास में सूर्यदेव ने द्रौपदी को अक्षय पात्र दिया था; उनके भोजन करने तक उसका अन्न ख़त्म नहीं होता था। एक दिन सबके भोजन के बाद दुर्वासा ऋषि शिष्यों के साथ आ पहुँचे। द्रौपदी घबराईं और कृष्ण को पुकारा। कृष्ण ने थाली में चिपका साग का एक पत्ता खाया और बोले, 'मैं तृप्त हुआ।' उसी क्षण नदी पर स्नान कर रहे ऋषियों की भूख भी मिट गई। श्रद्धा से की गई पुकार कभी व्यर्थ नहीं जाती।",
+        "en": "In exile the sun god had given Draupadi a vessel whose food never ran out until she herself had eaten. One day, after everyone had eaten, Sage Durvasa arrived with his disciples. Frightened, Draupadi called on Krishna. Krishna ate a single leaf stuck to the plate and said, 'I am satisfied.' At that moment the sages bathing in the river felt full too. A call made in faith is never wasted."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अहिंसा हे दुर्बळाचे नव्हे, तर बलवानाचे शस्त्र आहे.",
+        "hi": "अहिंसा कमज़ोर का नहीं, बलवान का शस्त्र है।",
+        "en": "Non-violence is the weapon of the strong, not the weak."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "घरी आलेल्याला रिकाम्या हाताने परत पाठवू नका.",
+        "hi": "घर आए को ख़ाली हाथ मत लौटाइए।",
+        "en": "Never send a guest away empty-handed."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "ठेविलें अनंतें तैसेंचि राहावें ।\nचित्तीं असों द्यावें समाधान ॥"
+      },
+      "meaning": {
+        "mr": "ईश्वराने ज्या स्थितीत ठेवले आहे त्यात आनंदाने राहावे आणि मनात समाधान ठेवावे.",
+        "hi": "ईश्वर ने जिस हाल में रखा है, उसी में प्रसन्न रहो और मन में संतोष रखो।",
+        "en": "Live as the Infinite has placed you, and keep contentment in your heart."
+      }
+    }
+  ]
+}

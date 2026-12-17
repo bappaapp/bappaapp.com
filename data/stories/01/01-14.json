@@ -1,0 +1,61 @@
+{
+  "day": "01-14",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "मकर संक्रांत",
+        "hi": "मकर संक्रांति",
+        "en": "Makar Sankranti"
+      },
+      "text": {
+        "mr": "सूर्याच्या मकर राशीतील प्रवेशाचा सण, मकर संक्रांत, साधारण याच दिवशी येतो. 'तिळगूळ घ्या, गोड गोड बोला' म्हणत आपण नात्यांतील कटुता विसरून गोडवा वाटतो.",
+        "hi": "सूर्य के मकर राशि में प्रवेश का पर्व, मकर संक्रांति, लगभग इसी दिन आता है। तिल-गुड़ बाँटकर हम रिश्तों की कड़वाहट भूलकर मिठास बाँटते हैं।",
+        "en": "Makar Sankranti, the festival of the sun entering Capricorn, falls around this day. Sharing sesame and jaggery, we say 'tilgul ghya, god god bola': take this sweet and speak sweetly."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सूर्याचा शिष्य हनुमान",
+        "hi": "सूर्य के शिष्य हनुमान",
+        "en": "Hanuman, the sun's student"
+      },
+      "image": "https://bappaapp.com/art/surya-sun-god.webp",
+      "text": {
+        "mr": "हनुमानाला वेदशास्त्र शिकायचे होते. सूर्यदेव म्हणाले, 'मी क्षणभरही थांबत नाही, मग तुला कसे शिकवू?' हनुमान म्हणाले, 'तुम्ही चालत राहा, मी तुमच्यासमोर उलट्या दिशेने चालत शिकेन.' दिवसामागून दिवस हनुमान सूर्यासोबत आकाशात फिरत ज्ञान घेत राहिले. गुरुदक्षिणा म्हणून त्यांनी पुढे सूर्यपुत्र सुग्रीवाची साथ दिली. शिकण्याची खरी इच्छा असेल तर मार्ग सापडतोच.",
+        "hi": "हनुमान वेद-शास्त्र सीखना चाहते थे। सूर्यदेव बोले, 'मैं पल भर भी नहीं रुकता, फिर तुम्हें कैसे पढ़ाऊँ?' हनुमान बोले, 'आप चलते रहिए, मैं आपके सामने उल्टी दिशा में चलते हुए सीखूँगा।' दिन-प्रतिदिन हनुमान सूर्य के साथ आकाश में घूमते हुए ज्ञान लेते रहे। गुरुदक्षिणा में उन्होंने आगे सूर्यपुत्र सुग्रीव का साथ दिया। सीखने की सच्ची इच्छा हो तो राह मिल ही जाती है।",
+        "en": "Hanuman wanted to learn the scriptures. Surya said, 'I never stop for a moment; how can I teach you?' Hanuman replied, 'Keep moving; I will walk backwards before you and learn.' Day after day he travelled across the sky with the sun, taking in knowledge. As his fee to his teacher, he later stood by Surya's son Sugriva. Where there is a real wish to learn, a way appears."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "गोड बोलणे हे सर्वात स्वस्त आणि सर्वात मौल्यवान दान आहे.",
+        "hi": "मीठा बोलना सबसे सस्ता और सबसे क़ीमती दान है।",
+        "en": "A sweet word costs nothing and is worth the most."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखादा जुना रुसवा तिळगुळासोबत संपवा.",
+        "hi": "आज कोई पुरानी नाराज़गी तिल-गुड़ के साथ ख़त्म कीजिए।",
+        "en": "End one old grudge today, with a piece of tilgul."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "देवाचिये द्वारीं उभा क्षणभरी । तेणें मुक्ति चारी साधियेल्या ॥\nहरि मुखें म्हणा हरि मुखें म्हणा । पुण्याची गणना कोण करी ॥"
+      },
+      "meaning": {
+        "mr": "देवाच्या दारी क्षणभर जरी मनापासून उभा राहिलास तरी चारी मुक्ती साधतात. मुखाने हरिनाम घ्या; त्याच्या पुण्याची गणना कोणी करू शकत नाही.",
+        "hi": "भगवान के द्वार पर पल भर भी मन से खड़े हो जाओ तो चारों मुक्तियाँ सध जाती हैं। मुख से हरि का नाम लो; उसके पुण्य की गिनती कोई नहीं कर सकता।",
+        "en": "Stand at God's door even for a moment, with your whole heart, and all four kinds of liberation are won. Say Hari's name; who can count its merit?"
+      }
+    }
+  ]
+}

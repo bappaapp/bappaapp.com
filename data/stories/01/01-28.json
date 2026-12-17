@@ -1,0 +1,63 @@
+{
+  "day": "01-28",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1865,
+      "title": {
+        "mr": "लाला लजपतराय जयंती",
+        "hi": "लाला लाजपत राय जयंती",
+        "en": "Lala Lajpat Rai's birth anniversary"
+      },
+      "text": {
+        "mr": "'पंजाब केसरी' लाला लजपतराय यांचा जन्म २८ जानेवारी १८६५ रोजी झाला. सायमन कमिशनविरोधी आंदोलनात लाठीमार सहन करताना ते म्हणाले, 'माझ्यावर पडलेला प्रत्येक घाव ब्रिटिश राजवटीच्या शवपेटीतील खिळा ठरेल.'",
+        "hi": "'पंजाब केसरी' लाला लाजपत राय का जन्म 28 जनवरी 1865 को हुआ। साइमन कमीशन विरोधी आंदोलन में लाठियाँ सहते हुए उन्होंने कहा, 'मुझ पर पड़ी हर चोट ब्रिटिश राज के ताबूत की कील साबित होगी।'",
+        "en": "Lala Lajpat Rai, the 'Lion of Punjab', was born on 28 January 1865. Beaten during the protest against the Simon Commission, he declared that every blow on him would be a nail in the coffin of British rule."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गजमुखासुर आणि मूषक",
+        "hi": "गजमुखासुर और मूषक",
+        "en": "Gajamukhasura and the mouse"
+      },
+      "image": "https://bappaapp.com/art/mushaka-mouse-vahana.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "गजमुखासुर नावाचा असुर वराच्या बळावर सर्वांना त्रास देऊ लागला. गणपतीने त्याच्याशी युद्ध केले. पराभव दिसताच असुराने मोठ्या उंदराचे रूप घेतले आणि गणपतीवर धावून आला. गणपतीने त्याला पकडले आणि त्याचा अहंकार नम्रतेत बदलला. तोच उंदीर पुढे गणपतीचे वाहन, मूषक झाला. सर्वात लहान जीवही सर्वात मोठ्या देवाचा सोबती होऊ शकतो, अहंकार सुटला की.",
+        "hi": "गजमुखासुर नाम का असुर वरदान के बल पर सबको सताने लगा। गणेश ने उससे युद्ध किया। हार दिखते ही असुर ने बड़े चूहे का रूप लिया और गणेश पर झपटा। गणेश ने उसे पकड़ लिया और उसका अहंकार विनम्रता में बदल गया। वही चूहा आगे गणेश का वाहन, मूषक बना। सबसे छोटा जीव भी सबसे बड़े देवता का साथी बन सकता है, अहंकार छूटते ही।",
+        "en": "The demon Gajamukhasura, made strong by a boon, began tormenting everyone. Ganesha fought him. Seeing defeat coming, the demon turned into a huge mouse and charged. Ganesha caught him, and his arrogance turned to humility. That mouse became Ganesha's mount, Mushaka. Even the smallest creature can be the companion of the greatest god, once pride is gone."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "देशासाठी सहन केलेले दुःख व्यर्थ जात नाही.",
+        "hi": "देश के लिए सहा गया दुख व्यर्थ नहीं जाता।",
+        "en": "Pain borne for one's country is never wasted."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "छोट्या गोष्टींना कमी लेखू नका; त्या मोठे काम करतात.",
+        "hi": "छोटी चीज़ों को कम मत आँकिए; वे बड़े काम करती हैं।",
+        "en": "Don't underestimate small things; they do big work."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "येग येग विठाबाई ।\nमाझे पंढरीचे आई ॥"
+      },
+      "meaning": {
+        "mr": "ये गं विठाबाई, माझ्या पंढरीच्या आई; जनाबाई विठ्ठलाला आईच्या मायेने हाक मारते.",
+        "hi": "आओ विठाबाई, मेरी पंढरी की माँ; जनाबाई विट्ठल को माँ के प्यार से पुकारती हैं।",
+        "en": "Come, Vithabai, my mother of Pandharpur: Janabai calls Vitthal with a child's love for her mother."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "02-22",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1944,
+      "title": {
+        "mr": "कस्तुरबा गांधी पुण्यतिथी",
+        "hi": "कस्तूरबा गांधी पुण्यतिथि",
+        "en": "Kasturba Gandhi's death anniversary"
+      },
+      "text": {
+        "mr": "महात्मा गांधींच्या पत्नी आणि स्वातंत्र्यसैनिक कस्तुरबा गांधी यांचे २२ फेब्रुवारी १९४४ रोजी पुण्याच्या आगाखान पॅलेसमध्ये बंदिवासात निधन झाले. तेथेच त्यांची समाधी आहे.",
+        "hi": "महात्मा गांधी की पत्नी और स्वतंत्रता सेनानी कस्तूरबा गांधी का 22 फ़रवरी 1944 को पुणे के आग़ा ख़ाँ पैलेस में नज़रबंदी में निधन हुआ। वहीं उनकी समाधि है।",
+        "en": "Kasturba Gandhi, freedom fighter and wife of Mahatma Gandhi, died in detention at the Aga Khan Palace in Pune on 22 February 1944. Her samadhi is there."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कृष्णाची तुला",
+        "hi": "कृष्ण का तुलाभार",
+        "en": "Weighing Krishna"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "सत्यभामेला वाटे, कृष्णावर सर्वाधिक प्रेम आपलेच. नारदांच्या सांगण्यावरून तिने कृष्णाला तराजूत बसवले आणि दुसऱ्या पारड्यात आपले सारे दागिने ओतले, पण पारडे हलले नाही. सारा खजिना ओतला तरी कृष्ण जड. मग रुक्मिणी आली आणि प्रेमाने एक तुळशीचे पान पारड्यात ठेवले. क्षणात पारडे खाली गेले. देवाला सोने नव्हे, प्रेमाचे एक पान पुरेसे असते.",
+        "hi": "सत्यभामा को लगता था कि कृष्ण से सबसे अधिक प्रेम उन्हीं का है। नारद के कहने पर उन्होंने कृष्ण को तराज़ू में बिठाया और दूसरे पलड़े में अपने सारे गहने डाल दिए, पर पलड़ा नहीं हिला। सारा ख़ज़ाना डालने पर भी कृष्ण भारी। फिर रुक्मिणी आईं और प्रेम से एक तुलसी का पत्ता पलड़े में रखा। पल भर में पलड़ा झुक गया। भगवान को सोना नहीं, प्रेम का एक पत्ता काफ़ी है।",
+        "en": "Satyabhama believed no one loved Krishna more than she did. At Narada's suggestion she seated Krishna on a scale and poured all her jewels into the other pan, but it would not move. Even her whole treasury could not outweigh him. Then Rukmini came and lovingly placed a single tulsi leaf on the pan. At once the scale tipped. God needs no gold; one leaf given with love is enough."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "साथ देणे हेही मोठे शौर्य आहे.",
+        "hi": "साथ निभाना भी बड़ा साहस है।",
+        "en": "Standing by someone is a kind of bravery too."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जे काही द्याल, ते प्रेमाने द्या.",
+        "hi": "आज जो भी दीजिए, प्रेम से दीजिए।",
+        "en": "Whatever you give today, give it with love."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "दिसामाजीं कांहीं तरी तें लिहावें ।\nप्रसंगीं अखंडित वाचीत जावें ॥"
+      },
+      "meaning": {
+        "mr": "दररोज काही ना काही लिहावे आणि जमेल तेव्हा सतत वाचत राहावे.",
+        "hi": "हर दिन कुछ न कुछ लिखो और जब भी अवसर मिले, लगातार पढ़ते रहो।",
+        "en": "Write something every day, and whenever you can, keep reading."
+      }
+    }
+  ]
+}

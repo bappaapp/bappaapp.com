@@ -1,0 +1,63 @@
+{
+  "day": "01-07",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1610,
+      "title": {
+        "mr": "गुरूचे चंद्र दिसले",
+        "hi": "बृहस्पति के चंद्रमा दिखे",
+        "en": "Jupiter's moons are seen"
+      },
+      "text": {
+        "mr": "गॅलिलिओ गॅलिली यांनी ७ जानेवारी १६१० रोजी आपल्या दुर्बिणीतून गुरू ग्रहाभोवती फिरणारे चंद्र पाहिले. सर्व काही पृथ्वीभोवती फिरत नाही, हे दाखवणारा हा मोठा शोध होता.",
+        "hi": "गैलीलियो गैलिली ने 7 जनवरी 1610 को अपनी दूरबीन से बृहस्पति के चारों ओर घूमते चंद्रमा देखे। यह खोज दिखाती थी कि सब कुछ पृथ्वी के चारों ओर नहीं घूमता।",
+        "en": "On 7 January 1610 Galileo Galilei saw through his telescope moons circling Jupiter. It was a great discovery: not everything goes round the earth."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गरुड आणि अमृतकलश",
+        "hi": "गरुड़ और अमृत कलश",
+        "en": "Garuda and the pot of nectar"
+      },
+      "image": "https://bappaapp.com/art/garuda-eagle-vahana.webp",
+      "scene": "https://bappaapp.com/art/scene-vaikuntha.webp",
+      "text": {
+        "mr": "गरुडाची आई विनता नागांची दासी झाली होती. नाग म्हणाले, 'स्वर्गातून अमृत आणून दिलेस तर आईला सोडू.' गरुडाने देवांशी झुंज देऊन अमृतकलश मिळवला, पण स्वतः एक थेंबही चाखला नाही. त्याच्या निःस्वार्थ निष्ठेवर प्रसन्न होऊन विष्णूंनी त्याला आपले वाहन केले. गरुडाने युक्तीने आईची सुटका केली आणि अमृत नागांच्या हाती लागूही दिले नाही. आईसाठीची निष्ठा देवालाही प्रिय असते.",
+        "hi": "गरुड़ की माँ विनता नागों की दासी बन गई थीं। नागों ने कहा, 'स्वर्ग से अमृत ला दो तो माँ को छोड़ देंगे।' गरुड़ ने देवताओं से लड़कर अमृत कलश पाया, पर स्वयं एक बूँद भी नहीं चखी। उसकी निःस्वार्थ निष्ठा से प्रसन्न होकर विष्णु ने उसे अपना वाहन बनाया। गरुड़ ने युक्ति से माँ को मुक्त कराया और अमृत नागों के हाथ भी न लगने दिया। माँ के प्रति निष्ठा भगवान को भी प्रिय है।",
+        "en": "Garuda's mother Vinata had become a slave of the serpents. They said, 'Bring us nectar from heaven and we will free her.' Garuda fought the gods and won the pot of nectar, yet did not taste a single drop. Pleased by his selflessness, Vishnu made him his mount. With cleverness Garuda freed his mother without letting the serpents drink the nectar. Devotion to one's mother is dear even to God."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "प्रश्न विचारणे हीच ज्ञानाची पहिली पायरी.",
+        "hi": "प्रश्न पूछना ही ज्ञान की पहली सीढ़ी है।",
+        "en": "Asking questions is the first step to knowledge."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आकाशाकडे पाहा; तुमची स्वप्ने त्यापेक्षा मोठी असू द्या.",
+        "hi": "आकाश की ओर देखिए; अपने सपने उससे भी बड़े रखिए।",
+        "en": "Look up at the sky, and let your dreams be bigger still."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "पैल तो गे काऊ कोकताहे ।\nशकुन गे माये सांगताहे ॥"
+      },
+      "meaning": {
+        "mr": "तो पाहा कावळा ओरडतो आहे; जणू शुभशकुन सांगतो आहे की प्रिय विठ्ठल लवकरच भेटणार.",
+        "hi": "देखो, वह कौआ बोल रहा है; मानो शुभ शकुन दे रहा है कि प्रिय विट्ठल जल्द मिलेंगे।",
+        "en": "Look, the crow is calling over there; it brings the good omen that the beloved Lord is coming."
+      }
+    }
+  ]
+}

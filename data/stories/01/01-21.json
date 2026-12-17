@@ -1,0 +1,63 @@
+{
+  "day": "01-21",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1972,
+      "title": {
+        "mr": "मणिपूर, मेघालय, त्रिपुरा स्थापना दिन",
+        "hi": "मणिपुर, मेघालय, त्रिपुरा स्थापना दिवस",
+        "en": "Statehood Day of Manipur, Meghalaya and Tripura"
+      },
+      "text": {
+        "mr": "२१ जानेवारी १९७२ रोजी मणिपूर, मेघालय आणि त्रिपुरा यांना पूर्ण राज्याचा दर्जा मिळाला. ईशान्य भारताची समृद्ध संस्कृती हा देशाचा अनमोल ठेवा आहे.",
+        "hi": "21 जनवरी 1972 को मणिपुर, मेघालय और त्रिपुरा को पूर्ण राज्य का दर्जा मिला। पूर्वोत्तर भारत की समृद्ध संस्कृति देश की अनमोल धरोहर है।",
+        "en": "On 21 January 1972 Manipur, Meghalaya and Tripura became full states. The rich cultures of the North-East are a treasure of the whole country."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "चक्रव्यूहातील अभिमन्यू",
+        "hi": "चक्रव्यूह में अभिमन्यु",
+        "en": "Abhimanyu in the chakravyuha"
+      },
+      "image": "https://bappaapp.com/art/abhimanyu.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "आईच्या पोटात असतानाच अभिमन्यूने अर्जुनाकडून चक्रव्यूहात शिरण्याची विद्या ऐकली होती, पण बाहेर पडण्याचा भाग ऐकण्याआधीच सुभद्रा झोपी गेली. कुरुक्षेत्रावर द्रोणाचार्यांनी चक्रव्यूह रचला आणि अर्जुन दूर होता. सोळा वर्षांचा अभिमन्यू निर्भयपणे आत शिरला आणि एकटा अनेक महारथींशी लढला. तो परत आला नाही, पण त्याचे शौर्य अमर झाले. अर्धवट ज्ञान धोकादायक असते, पण धैर्य कधीच अर्धवट नसावे.",
+        "hi": "माँ के गर्भ में ही अभिमन्यु ने अर्जुन से चक्रव्यूह में घुसने की विद्या सुनी थी, पर निकलने का भाग सुनने से पहले सुभद्रा सो गईं। कुरुक्षेत्र में द्रोणाचार्य ने चक्रव्यूह रचा और अर्जुन दूर थे। सोलह वर्ष का अभिमन्यु निडर होकर भीतर गया और अकेले कई महारथियों से लड़ा। वह लौटा नहीं, पर उसका शौर्य अमर हो गया। अधूरा ज्ञान ख़तरनाक होता है, पर साहस कभी अधूरा न हो।",
+        "en": "While still in his mother's womb, Abhimanyu heard Arjuna explain how to enter the chakravyuha formation, but Subhadra fell asleep before the part about getting out. At Kurukshetra Drona set up the formation while Arjuna was away. Sixteen-year-old Abhimanyu rode in fearlessly and fought many great warriors alone. He did not come back, but his courage became immortal. Half-knowledge is dangerous; let your courage never be half."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "विविधतेत एकता हीच भारताची ओळख.",
+        "hi": "विविधता में एकता ही भारत की पहचान है।",
+        "en": "Unity in diversity is India's identity."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "कोणतेही काम सुरू करण्याआधी ते पूर्ण कसे करणार, हेही शिका.",
+        "hi": "कोई भी काम शुरू करने से पहले उसे पूरा कैसे करेंगे, यह भी सीखिए।",
+        "en": "Before you start something, learn how you will finish it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "जनीं सर्वसूखी असा कोण आहे । विचारें मना तूंचि शोधूनि पाहें ॥\nमना त्वांचि रे पूर्वसंचीत केलें । तयासारिखें भोगणें प्राप्त झालें ॥"
+      },
+      "meaning": {
+        "mr": "या जगात पूर्ण सुखी कोण आहे, हे मना, तूच विचार करून शोधून पाहा. जे कर्म तू पूर्वी केलेस, त्याप्रमाणेच भोग वाट्याला येतात.",
+        "hi": "इस जगत में पूरी तरह सुखी कौन है, हे मन, तुम ही विचार कर खोजकर देखो। जो कर्म तुमने पहले किए, उन्हीं के अनुसार भोग मिलते हैं।",
+        "en": "Who in this world is wholly happy? Think it over, O mind, and search for yourself. What you did before is what you now receive."
+      }
+    }
+  ]
+}

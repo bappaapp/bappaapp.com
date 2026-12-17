@@ -1,0 +1,63 @@
+{
+  "day": "02-15",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1564,
+      "title": {
+        "mr": "गॅलिलिओ जन्मदिन",
+        "hi": "गैलीलियो जन्मदिवस",
+        "en": "Galileo's birthday"
+      },
+      "text": {
+        "mr": "आधुनिक विज्ञानाचे जनक मानले जाणारे गॅलिलिओ गॅलिली यांचा जन्म १५ फेब्रुवारी १५६४ रोजी इटलीत झाला. निरीक्षण आणि प्रयोगावर आधारित विज्ञानाचा पाया त्यांनी घातला.",
+        "hi": "आधुनिक विज्ञान के जनक माने जाने वाले गैलीलियो गैलिली का जन्म 15 फ़रवरी 1564 को इटली में हुआ। उन्होंने अवलोकन और प्रयोग पर आधारित विज्ञान की नींव रखी।",
+        "en": "Galileo Galilei, often called the father of modern science, was born in Italy on 15 February 1564. He laid the foundation of science built on observation and experiment."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "ऐरावत आणि दुर्वासांची माळ",
+        "hi": "ऐरावत और दुर्वासा की माला",
+        "en": "Airavata and Durvasa's garland"
+      },
+      "image": "https://bappaapp.com/art/airavata-elephant.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "दुर्वास ऋषींनी इंद्राला प्रसादाची दिव्य फुलांची माळ दिली. गर्वात असलेल्या इंद्राने ती ऐरावताच्या मस्तकावर ठेवली, आणि ऐरावताने ती सोंडेने खाली टाकून पायाखाली तुडवली. दुर्वास संतापले, 'ज्या वैभवाचा तुला गर्व आहे, ते नष्ट होईल!' इंद्र श्रीहीन झाला, आणि ती लक्ष्मी परत मिळवण्यासाठी पुढे समुद्रमंथन करावे लागले. मिळालेल्या आशीर्वादाचा अनादर करू नये.",
+        "hi": "दुर्वासा ऋषि ने इंद्र को प्रसाद की दिव्य फूलों की माला दी। घमंड में डूबे इंद्र ने उसे ऐरावत के मस्तक पर रख दिया, और ऐरावत ने उसे सूँड़ से गिराकर पैरों तले रौंद दिया। दुर्वासा क्रोधित हुए, 'जिस वैभव का तुम्हें घमंड है, वह नष्ट हो जाएगा!' इंद्र श्रीहीन हो गए, और वह लक्ष्मी लौटाने के लिए आगे समुद्र मंथन करना पड़ा। मिले हुए आशीर्वाद का अनादर नहीं करना चाहिए।",
+        "en": "Sage Durvasa gave Indra a garland of divine flowers as a blessing. Proud Indra placed it on Airavata's head, and the elephant flung it down and trampled it. Durvasa was furious: 'The splendour you are so proud of will be lost!' Indra lost his fortune, and the ocean had to be churned later to win Lakshmi back. Never disrespect a blessing you have received."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जे दिसते त्यावर प्रश्न विचारणे हीच विज्ञानाची सुरुवात.",
+        "hi": "जो दिखता है उस पर प्रश्न पूछना ही विज्ञान की शुरुआत है।",
+        "en": "Science begins by questioning what we see."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "एखादी गोष्ट स्वतः तपासून पाहा, मगच विश्वास ठेवा.",
+        "hi": "कोई बात ख़ुद जाँचकर देखिए, तभी भरोसा कीजिए।",
+        "en": "Check something for yourself before you believe it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "खेळ मांडियेला वाळवंटीं घाई ।\nनाचती वैष्णव भाई रे ॥"
+      },
+      "meaning": {
+        "mr": "चंद्रभागेच्या वाळवंटात भक्तीचा खेळ रंगला आहे; सारे वैष्णव बंधू आनंदाने नाचत आहेत.",
+        "hi": "चंद्रभागा की रेती पर भक्ति का खेल जमा है; सारे वैष्णव भाई आनंद से नाच रहे हैं।",
+        "en": "On the sands of the Chandrabhaga the game of devotion is on, and all the Vaishnav brothers dance."
+      }
+    }
+  ]
+}

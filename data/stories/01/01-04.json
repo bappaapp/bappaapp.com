@@ -1,0 +1,63 @@
+{
+  "day": "01-04",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1809,
+      "title": {
+        "mr": "जागतिक ब्रेल दिन",
+        "hi": "विश्व ब्रेल दिवस",
+        "en": "World Braille Day"
+      },
+      "text": {
+        "mr": "अंध व्यक्तींसाठी स्पर्शाने वाचता येणारी लिपी शोधणारे लुई ब्रेल यांचा जन्म ४ जानेवारी १८०९ रोजी फ्रान्समध्ये झाला. स्वतः लहानपणी दृष्टी गमावलेल्या ब्रेल यांनी लाखो लोकांना वाचनाचे डोळे दिले.",
+        "hi": "दृष्टिहीनों के लिए स्पर्श से पढ़ी जाने वाली लिपि बनाने वाले लुई ब्रेल का जन्म 4 जनवरी 1809 को फ्रांस में हुआ। बचपन में स्वयं दृष्टि खो चुके ब्रेल ने लाखों लोगों को पढ़ने की आँखें दीं।",
+        "en": "Louis Braille, who created the touch-reading script for the blind, was born in France on 4 January 1809. Blind himself from childhood, he gave millions the eyes to read."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नचिकेत आणि यम",
+        "hi": "नचिकेता और यम",
+        "en": "Nachiketa and Yama"
+      },
+      "image": "https://bappaapp.com/art/yama-death-god.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "वाजश्रवस ऋषी यज्ञात म्हाताऱ्या गाई दान देत होते. लहान नचिकेताने विचारले, 'बाबा, मला कोणाला देणार?' रागाने ते म्हणाले, 'यमाला!' नचिकेत यमाच्या दारी गेला आणि तीन दिवस उपाशी वाट पाहिली. प्रसन्न होऊन यमाने तीन वर दिले. नचिकेताने धन, राज्य नाकारले आणि मृत्यूनंतर काय, हे ज्ञान मागितले. यमाने त्याला आत्मज्ञान दिले. खरा जिज्ञासू सोन्यापेक्षा सत्याला मोठे मानतो.",
+        "hi": "ऋषि वाजश्रवस यज्ञ में बूढ़ी गायें दान कर रहे थे। नन्हे नचिकेता ने पूछा, 'पिताजी, मुझे किसे देंगे?' क्रोध में वे बोले, 'यम को!' नचिकेता यम के द्वार गया और तीन दिन भूखा प्रतीक्षा करता रहा। प्रसन्न होकर यम ने तीन वर दिए। नचिकेता ने धन और राज्य ठुकराकर मृत्यु के बाद क्या है, यह ज्ञान माँगा। यम ने उसे आत्मज्ञान दिया। सच्चा जिज्ञासु सोने से बड़ा सत्य को मानता है।",
+        "en": "Sage Vajashravas was giving away old cows at his sacrifice. Young Nachiketa asked, 'Father, to whom will you give me?' In anger he said, 'To Yama!' Nachiketa went to Death's door and waited three days without food. Pleased, Yama granted him three boons. Nachiketa refused wealth and kingdoms and asked what lies beyond death. Yama taught him the knowledge of the Self. A true seeker values truth above gold."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अंधार डोळ्यांत असू शकतो, मनात नाही.",
+        "hi": "अँधेरा आँखों में हो सकता है, मन में नहीं।",
+        "en": "Darkness may be in the eyes, but never let it into the mind."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "तुमची मर्यादा हीच तुमची नवी वाट बनू शकते.",
+        "hi": "आपकी सीमा ही आपकी नई राह बन सकती है।",
+        "en": "Your limitation can become your new path."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आनंदाचे डोहीं आनंद तरंग ।\nआनंदचि अंग आनंदाचें ॥"
+      },
+      "meaning": {
+        "mr": "आनंदाच्या डोहात आनंदाच्याच लहरी उठतात; भक्तीत रंगलेल्याचे सारे अंगच आनंदमय होते.",
+        "hi": "आनंद के सरोवर में आनंद की ही लहरें उठती हैं; भक्ति में रंगे व्यक्ति का पूरा अस्तित्व आनंदमय हो जाता है।",
+        "en": "In a pool of joy rise only waves of joy; the one steeped in devotion becomes joy through and through."
+      }
+    }
+  ]
+}

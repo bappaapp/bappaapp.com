@@ -1,0 +1,63 @@
+{
+  "day": "01-01",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1848,
+      "title": {
+        "mr": "मुलींची पहिली शाळा",
+        "hi": "लड़कियों का पहला स्कूल",
+        "en": "The first school for girls"
+      },
+      "text": {
+        "mr": "महात्मा जोतिराव फुले आणि सावित्रीबाई फुले यांनी १ जानेवारी १८४८ रोजी पुण्यातील भिडेवाड्यात मुलींची पहिली शाळा सुरू केली. नव्या वर्षाची सुरुवात ज्ञानाच्या दिव्याने झाली.",
+        "hi": "महात्मा जोतिराव फुले और सावित्रीबाई फुले ने 1 जनवरी 1848 को पुणे के भिडेवाड़ा में लड़कियों का पहला स्कूल शुरू किया। नए साल की शुरुआत ज्ञान के दीप से हुई।",
+        "en": "On 1 January 1848 Mahatma Jyotirao Phule and Savitribai Phule opened a school for girls at Bhide Wada in Pune. A new year began with the lamp of learning."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गणपती आणि कुबेराचे भोजन",
+        "hi": "गणेश और कुबेर का भोज",
+        "en": "Ganesha and Kubera's feast"
+      },
+      "image": "https://bappaapp.com/art/kubera-treasure-god.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "धनाचा देव कुबेर आपले वैभव दाखवण्यासाठी शिवशंकराला भोजनाला बोलावायला गेला. शंकरांनी बाळ गणपतीला पाठवले. गणपती जेवायला बसला आणि कुबेराचे सारे अन्न संपले, तरी त्याची भूक शमेना. शेवटी कुबेर शरण गेला. शंकरांनी दिलेला मूठभर प्रेमाचा प्रसाद खाताच गणपती तृप्त झाला. अहंकाराने दिलेले भरपूर अन्नही अपुरे पडते, प्रेमाने दिलेला घासही पुरतो.",
+        "hi": "धन के देवता कुबेर अपना वैभव दिखाने के लिए शिवजी को भोज पर बुलाने गए। शिवजी ने बाल गणेश को भेज दिया। गणेश भोजन करने बैठे और कुबेर का सारा अन्न समाप्त हो गया, फिर भी भूख न मिटी। अंत में कुबेर शरण में आए। शिवजी का दिया मुट्ठी भर प्रेम का प्रसाद खाते ही गणेश तृप्त हो गए। अहंकार से दिया ढेर सारा अन्न भी कम पड़ता है, प्रेम से दिया एक कौर भी काफ़ी है।",
+        "en": "Kubera, god of wealth, went to invite Shiva to a feast, wanting to show off his riches. Shiva sent young Ganesha instead. Ganesha sat down to eat and finished all of Kubera's food, yet stayed hungry. At last Kubera came begging for help. A handful of prasad given by Shiva with love, and Ganesha was satisfied at once. A feast given in pride falls short; a mouthful given with love is enough."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "ज्ञान हा असा दिवा आहे जो दुसऱ्याला दिल्याने कमी होत नाही.",
+        "hi": "ज्ञान ऐसा दीपक है जो दूसरों को देने से कम नहीं होता।",
+        "en": "Knowledge is a lamp that does not dim when you light another with it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "नवे वर्ष, नवी पाने. पहिली ओळ आज लिहा.",
+        "hi": "नया साल, नए पन्ने। पहली पंक्ति आज लिखिए।",
+        "en": "A new year, fresh pages. Write the first line today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "नाहीं निर्मळ जीवन । काय करील साबण ॥\nतैसी चित्तशुद्धी नाहीं । तेथें बोध करील काई ॥"
+      },
+      "meaning": {
+        "mr": "मनच निर्मळ नसेल तर साबण काय करणार? तसेच चित्त शुद्ध नसेल तर उपदेशाचा काही उपयोग होत नाही.",
+        "hi": "जब मन ही निर्मल न हो तो साबुन क्या करेगा? वैसे ही चित्त शुद्ध न हो तो उपदेश का कोई असर नहीं होता।",
+        "en": "If the heart itself is not clean, what can soap do? In the same way, where the mind is not pure, no teaching can take root."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "01-05",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1893,
+      "title": {
+        "mr": "परमहंस योगानंद जयंती",
+        "hi": "परमहंस योगानंद जयंती",
+        "en": "Paramahansa Yogananda's birth anniversary"
+      },
+      "text": {
+        "mr": "'ऑटोबायोग्राफी ऑफ अ योगी' चे लेखक परमहंस योगानंद यांचा जन्म ५ जानेवारी १८९३ रोजी गोरखपूर येथे झाला. त्यांनी क्रियायोग आणि भारतीय ध्यानपरंपरा पाश्चात्त्य जगापर्यंत पोहोचवली.",
+        "hi": "'ऑटोबायोग्राफी ऑफ़ अ योगी' के लेखक परमहंस योगानंद का जन्म 5 जनवरी 1893 को गोरखपुर में हुआ। उन्होंने क्रियायोग और भारतीय ध्यान परंपरा को पश्चिमी जगत तक पहुँचाया।",
+        "en": "Paramahansa Yogananda, author of 'Autobiography of a Yogi', was born in Gorakhpur on 5 January 1893. He carried Kriya Yoga and India's tradition of meditation to the West."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "युधिष्ठिर आणि यक्षाचे प्रश्न",
+        "hi": "युधिष्ठिर और यक्ष के प्रश्न",
+        "en": "Yudhishthira and the Yaksha"
+      },
+      "image": "https://bappaapp.com/art/yudhishthira.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "वनवासात तहानलेले पांडव एका सरोवरावर पोहोचले. यक्षाने आधी प्रश्नांची उत्तरे द्या म्हटले, पण चौघा भावांनी पाणी प्यायले आणि ते बेशुद्ध पडले. युधिष्ठिराने नम्रपणे उत्तरे दिली. 'पृथ्वीहून जड काय?' 'माता.' 'आकाशाहून उंच काय?' 'पिता.' 'सर्वात मोठे आश्चर्य?' 'रोज माणसे मरताना पाहूनही प्रत्येकाला वाटते, मी कायम राहीन.' प्रसन्न यक्षाने सर्व भावांना जिवंत केले. शांत विचार संकटातूनही मार्ग काढतो.",
+        "hi": "वनवास में प्यासे पांडव एक सरोवर पर पहुँचे। यक्ष ने कहा, पहले प्रश्नों के उत्तर दो, पर चारों भाइयों ने पानी पी लिया और अचेत हो गए। युधिष्ठिर ने विनम्रता से उत्तर दिए। 'पृथ्वी से भारी क्या?' 'माता।' 'आकाश से ऊँचा क्या?' 'पिता।' 'सबसे बड़ा आश्चर्य?' 'रोज़ लोगों को मरते देखकर भी हर कोई सोचता है कि मैं सदा रहूँगा।' प्रसन्न यक्ष ने सब भाइयों को जीवित कर दिया। शांत विचार संकट से भी राह निकालता है।",
+        "en": "In exile the thirsty Pandavas reached a lake. A Yaksha told them to answer his questions first, but four brothers drank anyway and fell senseless. Yudhishthira answered humbly. 'What is heavier than the earth?' 'A mother.' 'Higher than the sky?' 'A father.' 'The greatest wonder?' 'Every day people die, yet everyone thinks he will live for ever.' Pleased, the Yaksha brought all the brothers back to life. A calm mind finds a way even through trouble."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शांत मन हेच सर्वात मोठे बळ आहे.",
+        "hi": "शांत मन ही सबसे बड़ी शक्ति है।",
+        "en": "A calm mind is the greatest strength."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "रोज काही मिनिटे स्वतःसोबत शांत बसा; उत्तरे तिथेच मिळतात.",
+        "hi": "रोज़ कुछ मिनट अपने साथ शांत बैठिए; उत्तर वहीं मिलते हैं।",
+        "en": "Sit quietly with yourself for a few minutes each day; that is where answers come."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्हां घरीं धन शब्दांचीं रत्नें । शब्दांचींच शस्त्रें यत्न करूं ॥\nशब्दचि आमुच्या जीवांचें जीवन । शब्दें वांटूं धन जनलोकां ॥"
+      },
+      "meaning": {
+        "mr": "आमच्या घरी शब्दांचीच रत्ने हेच धन आहे आणि शब्द हीच आमची शस्त्रे. शब्दच आमचे जीवन आहे, आणि हेच धन आम्ही लोकांत वाटतो.",
+        "hi": "हमारे घर में शब्दों के रत्न ही धन हैं और शब्द ही हमारे शस्त्र। शब्द ही हमारा जीवन है और यही धन हम लोगों में बाँटते हैं।",
+        "en": "In our house the only wealth is jewels of words, and words are our weapons too. Words are the life of our life, and this wealth we share with everyone."
+      }
+    }
+  ]
+}

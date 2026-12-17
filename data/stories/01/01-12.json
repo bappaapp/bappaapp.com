@@ -1,0 +1,63 @@
+{
+  "day": "01-12",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1863,
+      "title": {
+        "mr": "राष्ट्रीय युवा दिन आणि जिजाऊ जयंती",
+        "hi": "राष्ट्रीय युवा दिवस और जिजाऊ जयंती",
+        "en": "National Youth Day and Jijau Jayanti"
+      },
+      "text": {
+        "mr": "स्वामी विवेकानंद यांचा जन्म १२ जानेवारी १८६३ रोजी कोलकात्यात झाला; हा दिवस राष्ट्रीय युवा दिन म्हणून साजरा होतो. याच दिवशी छत्रपती शिवरायांना घडवणाऱ्या राजमाता जिजाऊंची जयंतीही साजरी होते.",
+        "hi": "स्वामी विवेकानंद का जन्म 12 जनवरी 1863 को कोलकाता में हुआ; यह दिन राष्ट्रीय युवा दिवस के रूप में मनाया जाता है। इसी दिन छत्रपति शिवाजी को गढ़ने वाली राजमाता जिजाऊ की जयंती भी मनाई जाती है।",
+        "en": "Swami Vivekananda was born in Kolkata on 12 January 1863, and the day is National Youth Day. The same day Maharashtra marks the birth anniversary of Rajmata Jijau, who shaped Chhatrapati Shivaji."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गंगावतरण",
+        "hi": "गंगा अवतरण",
+        "en": "The descent of the Ganga"
+      },
+      "image": "https://bappaapp.com/art/ganga-water-pot.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "राजा भगीरथाला आपल्या पूर्वजांच्या उद्धारासाठी स्वर्गातील गंगा पृथ्वीवर आणायची होती. त्याने अनेक वर्षे तप केले. गंगा प्रसन्न झाली, पण म्हणाली, 'माझा वेग पृथ्वी सहन करू शकणार नाही.' भगीरथाने शिवाची आराधना केली. शिवाने गंगेला आपल्या जटांमध्ये झेलले आणि हळुवार धारेने पृथ्वीवर सोडले. आजही कठीण प्रयत्नांना 'भगीरथ प्रयत्न' म्हणतात.",
+        "hi": "राजा भगीरथ अपने पूर्वजों के उद्धार के लिए स्वर्ग की गंगा को धरती पर लाना चाहते थे। उन्होंने बरसों तप किया। गंगा प्रसन्न हुईं, पर बोलीं, 'मेरा वेग धरती सह नहीं पाएगी।' भगीरथ ने शिव की आराधना की। शिव ने गंगा को अपनी जटाओं में थाम लिया और कोमल धारा में धरती पर छोड़ा। आज भी कठिन प्रयास को 'भगीरथ प्रयास' कहते हैं।",
+        "en": "King Bhagiratha wanted to bring the heavenly Ganga to earth to free the souls of his ancestors. He performed penance for years. The Ganga agreed, but warned that the earth could not bear the force of her fall. Bhagiratha prayed to Shiva, who caught the river in his matted hair and let her down in gentle streams. To this day a great effort is called a 'Bhagiratha effort'."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "उठा, जागे व्हा आणि ध्येय गाठेपर्यंत थांबू नका.",
+        "hi": "उठो, जागो और लक्ष्य प्राप्ति तक रुको मत।",
+        "en": "Arise, awake, and stop not till the goal is reached."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "तरुण मनात असलेली ऊर्जा देश बदलू शकते. ती योग्य दिशेला लावा.",
+        "hi": "युवा मन की ऊर्जा देश बदल सकती है। उसे सही दिशा दीजिए।",
+        "en": "The energy of a young mind can change a nation. Point it the right way."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "भले तरी देऊं कासेची लंगोटी ।\nनाठाळाचे माथीं हाणूं काठी ॥"
+      },
+      "meaning": {
+        "mr": "सज्जनासाठी अंगावरचे वस्त्रही देऊ, पण उद्दामपणा करणाऱ्याला धडा शिकवायलाही मागे हटणार नाही.",
+        "hi": "सज्जन के लिए तन का वस्त्र भी दे देंगे, पर दुष्ट को सबक सिखाने से भी पीछे नहीं हटेंगे।",
+        "en": "For the good we would give even the cloth we wear; for the wicked, we will not hesitate to raise the stick."
+      }
+    }
+  ]
+}

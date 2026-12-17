@@ -1,0 +1,63 @@
+{
+  "day": "01-30",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1948,
+      "title": {
+        "mr": "हुतात्मा दिन",
+        "hi": "शहीद दिवस",
+        "en": "Martyrs' Day"
+      },
+      "text": {
+        "mr": "३० जानेवारी १९४८ रोजी दिल्लीत प्रार्थनासभेला जात असताना महात्मा गांधी यांची हत्या झाली. देशासाठी प्राण अर्पण करणाऱ्या सर्व हुतात्म्यांना आज दोन मिनिटे मौन पाळून श्रद्धांजली वाहिली जाते.",
+        "hi": "30 जनवरी 1948 को दिल्ली में प्रार्थना सभा जाते समय महात्मा गांधी की हत्या हुई। देश के लिए प्राण देने वाले सभी शहीदों को आज दो मिनट का मौन रखकर श्रद्धांजलि दी जाती है।",
+        "en": "On 30 January 1948 Mahatma Gandhi was assassinated in Delhi on his way to a prayer meeting. Today the nation keeps two minutes' silence for all who gave their lives for India."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कृष्णाची शिष्टाई",
+        "hi": "कृष्ण का शांति प्रस्ताव",
+        "en": "Krishna's peace mission"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "युद्ध टाळण्यासाठी कृष्ण स्वतः हस्तिनापूरला गेला. तो म्हणाला, 'पांडवांना फक्त पाच गावे द्या, युद्ध होणार नाही.' अहंकारी दुर्योधन म्हणाला, 'सुईच्या टोकाएवढी जमीनही देणार नाही!' त्याने कृष्णालाच कैद करण्याचा प्रयत्न केला. कृष्णाने विश्वरूप दाखवले आणि सभा थक्क झाली. शांतीचा शेवटपर्यंत प्रयत्न करणे हा कमकुवतपणा नव्हे, तर मोठेपणा आहे.",
+        "hi": "युद्ध टालने के लिए कृष्ण स्वयं हस्तिनापुर गए। वे बोले, 'पांडवों को केवल पाँच गाँव दे दो, युद्ध नहीं होगा।' अहंकारी दुर्योधन बोला, 'सुई की नोक जितनी ज़मीन भी नहीं दूँगा!' उसने कृष्ण को ही बंदी बनाने की कोशिश की। कृष्ण ने विश्वरूप दिखाया और सभा स्तब्ध रह गई। अंत तक शांति का प्रयास करना कमज़ोरी नहीं, बड़प्पन है।",
+        "en": "To prevent war, Krishna went to Hastinapur himself. 'Give the Pandavas just five villages,' he said, 'and there will be no war.' Proud Duryodhana replied, 'Not even as much land as a needle's point!' He even tried to take Krishna prisoner. Krishna revealed his cosmic form and the court stood stunned. Trying for peace to the very end is not weakness; it is greatness."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "डोळ्याच्या बदल्यात डोळा घेतला तर सारे जग आंधळे होईल.",
+        "hi": "आँख के बदले आँख से तो सारी दुनिया अंधी हो जाएगी।",
+        "en": "An eye for an eye would leave the whole world blind."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणाशी तरी वाद न घालता शांतपणे ऐकून घ्या.",
+        "hi": "आज किसी से बहस किए बिना शांति से उसकी बात सुनिए।",
+        "en": "Today, listen to someone calmly instead of arguing."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "सदा सर्वदा प्रीति रामीं धरावी । दुखाची स्वयें सांडि जीवीं करावी ॥\nदेहेदुःख तें सूख मानीत जावें । विवेकें सदा स्वस्वरूपीं भरावें ॥"
+      },
+      "meaning": {
+        "mr": "सदैव रामावर प्रेम ठेवावे आणि दुःखाचा त्याग करावा. देहाचे दुःखही सुख मानून सहन करावे आणि विवेकाने आत्मस्वरूपात रमावे.",
+        "hi": "सदा-सर्वदा राम में प्रीति रखो और दुख का त्याग करो। देह के दुख को भी सुख मानकर सहो और विवेक से आत्मस्वरूप में रमो।",
+        "en": "Always keep your love on Rama and put sorrow aside. Bear the body's pains as if they were pleasures, and with discernment rest in your true self."
+      }
+    }
+  ]
+}

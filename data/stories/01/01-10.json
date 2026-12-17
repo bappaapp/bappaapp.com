@@ -1,0 +1,63 @@
+{
+  "day": "01-10",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1975,
+      "title": {
+        "mr": "जागतिक हिंदी दिवस",
+        "hi": "विश्व हिंदी दिवस",
+        "en": "World Hindi Day"
+      },
+      "text": {
+        "mr": "पहिले जागतिक हिंदी संमेलन १० जानेवारी १९७५ रोजी नागपूर येथे भरले. त्याच्या स्मरणार्थ हा दिवस जागतिक हिंदी दिवस म्हणून साजरा होतो.",
+        "hi": "पहला विश्व हिंदी सम्मेलन 10 जनवरी 1975 को नागपुर में हुआ। उसकी स्मृति में यह दिन विश्व हिंदी दिवस के रूप में मनाया जाता है।",
+        "en": "The first World Hindi Conference opened in Nagpur on 10 January 1975. The day is now marked as World Hindi Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "हंसाचा विवेक",
+        "hi": "हंस का विवेक",
+        "en": "The swan's discernment"
+      },
+      "image": "https://bappaapp.com/art/hamsa-swan-vahana.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "सरस्वतीचे वाहन हंस. प्राचीन कथा सांगतात की दूध आणि पाणी एकत्र केले तरी हंस फक्त दूध वेगळे करून पितो. म्हणून विद्येच्या देवतेने त्याची निवड केली. ज्ञानाचा खरा अर्थ भरपूर माहिती गोळा करणे नव्हे, तर चांगले-वाईट, सार-असार ओळखणे. हंसासारखा विवेक असलेले मन गोंधळातही योग्य तेच निवडते.",
+        "hi": "सरस्वती का वाहन हंस है। पुरानी कथाएँ कहती हैं कि दूध और पानी मिला दें तो भी हंस केवल दूध अलग करके पीता है। इसीलिए विद्या की देवी ने उसे चुना। ज्ञान का सच्चा अर्थ ढेर सारी जानकारी जुटाना नहीं, बल्कि अच्छा-बुरा, सार-असार पहचानना है। हंस जैसा विवेक रखने वाला मन उलझन में भी सही ही चुनता है।",
+        "en": "The swan is Saraswati's mount. Old stories say that if milk and water are mixed, the swan drinks only the milk. That is why the goddess of learning chose it. Real knowledge is not piling up information but telling good from bad, the essential from the empty. A mind with the swan's discernment chooses well even in confusion."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "भाषा ही मनांना जोडणारा पूल आहे.",
+        "hi": "भाषा मनों को जोड़ने वाला पुल है।",
+        "en": "Language is the bridge between hearts."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एक नवा शब्द शिका आणि तो वापरा.",
+        "hi": "आज एक नया शब्द सीखिए और उसे प्रयोग कीजिए।",
+        "en": "Learn one new word today, and use it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "मऊ मेणाहूनि आम्ही विष्णुदास ।\nकठिण वज्रास भेदूं ऐसे ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाचे दास मेणापेक्षा मऊ असतात, पण वेळ आली तर वज्रालाही भेदण्याइतके कठोर होतात.",
+        "hi": "विष्णु के दास मोम से भी कोमल होते हैं, पर समय आने पर वज्र को भी भेद दें, इतने कठोर भी।",
+        "en": "We servants of Vishnu are softer than wax, yet hard enough, when needed, to pierce a thunderbolt."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "02-14",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2019,
+      "title": {
+        "mr": "पुलवामा हुतात्मा स्मरण",
+        "hi": "पुलवामा शहीद स्मरण",
+        "en": "Remembering the Pulwama martyrs"
+      },
+      "text": {
+        "mr": "१४ फेब्रुवारी २०१९ रोजी जम्मू-काश्मीरमधील पुलवामा येथे दहशतवादी हल्ल्यात सीआरपीएफचे ४० जवान हुतात्मा झाले. देशाचे रक्षण करताना प्राण अर्पण करणाऱ्या वीरांना आज नमन.",
+        "hi": "14 फ़रवरी 2019 को जम्मू-कश्मीर के पुलवामा में आतंकी हमले में सीआरपीएफ़ के 40 जवान शहीद हुए। देश की रक्षा में प्राण देने वाले वीरों को आज नमन।",
+        "en": "On 14 February 2019, forty CRPF personnel were killed in a terrorist attack at Pulwama in Jammu and Kashmir. Today we bow to those who gave their lives guarding the nation."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सावित्री आणि यम",
+        "hi": "सावित्री और यम",
+        "en": "Savitri and Yama"
+      },
+      "image": "https://bappaapp.com/art/yama-death-god.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "राजकन्या सावित्रीने सत्यवानाशी विवाह केला, जरी त्याचे आयुष्य फक्त एक वर्ष उरले होते हे तिला माहीत होते. ठरलेल्या दिवशी यम सत्यवानाचे प्राण घेऊन निघाला, आणि सावित्री त्याच्यामागे चालत राहिली. तिच्या ज्ञानपूर्ण बोलण्यावर प्रसन्न होऊन यमाने तिला वर दिले, फक्त सत्यवानाचे प्राण सोडून. सावित्रीने मागितले, 'मला सत्यवानापासून शंभर पुत्र व्हावेत.' यम हसला आणि सत्यवानाला जीवनदान दिले. प्रेम, बुद्धी आणि चिकाटीपुढे मृत्यूही नमतो.",
+        "hi": "राजकुमारी सावित्री ने सत्यवान से विवाह किया, जबकि वह जानती थी कि उसकी आयु केवल एक वर्ष बची है। निश्चित दिन यम सत्यवान के प्राण लेकर चले, और सावित्री उनके पीछे चलती रही। उसकी ज्ञानपूर्ण बातों से प्रसन्न होकर यम ने उसे वर दिए, सत्यवान के प्राण छोड़कर। सावित्री ने माँगा, 'मुझे सत्यवान से सौ पुत्र हों।' यम मुस्कुराए और सत्यवान को जीवनदान दे दिया। प्रेम, बुद्धि और लगन के आगे मृत्यु भी झुकती है।",
+        "en": "Princess Savitri married Satyavan knowing he had only a year to live. On the fated day Yama took Satyavan's life and set off, and Savitri kept walking behind him. Pleased by her wise words, Yama offered her boons, anything except Satyavan's life. Savitri asked, 'Let me have a hundred sons by Satyavan.' Yama smiled and gave Satyavan back his life. Even death bows to love, wisdom and perseverance."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "खरे प्रेम म्हणजे शेवटपर्यंत साथ देणे.",
+        "hi": "सच्चा प्रेम यानी अंत तक साथ निभाना।",
+        "en": "True love is staying by someone to the end."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जे प्रिय आहेत त्यांना सांगा की ते तुमच्यासाठी किती महत्त्वाचे आहेत.",
+        "hi": "आज अपने प्रियजनों को बताइए कि वे आपके लिए कितने अहम हैं।",
+        "en": "Tell the people you love how much they matter to you."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "विठू माझा लेकुरवाळा ।\nसंगें गोपाळांचा मेळा ॥"
+      },
+      "meaning": {
+        "mr": "माझा विठ्ठल लेकरांनी वेढलेला आहे; त्याच्यासोबत नेहमी भक्तांचा मेळा असतो.",
+        "hi": "मेरे विट्ठल बच्चों से घिरे रहते हैं; उनके साथ सदा भक्तों का मेला रहता है।",
+        "en": "My Vitthal is surrounded by children; a gathering of devotees is always with him."
+      }
+    }
+  ]
+}

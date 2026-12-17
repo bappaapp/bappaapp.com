@@ -1,0 +1,63 @@
+{
+  "day": "02-20",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1987,
+      "title": {
+        "mr": "अरुणाचल प्रदेश आणि मिझोराम स्थापना दिन",
+        "hi": "अरुणाचल प्रदेश और मिज़ोरम स्थापना दिवस",
+        "en": "Statehood Day of Arunachal Pradesh and Mizoram"
+      },
+      "text": {
+        "mr": "२० फेब्रुवारी १९८७ रोजी अरुणाचल प्रदेश आणि मिझोराम यांना पूर्ण राज्याचा दर्जा मिळाला. भारतात सूर्याची पहिली किरणे अरुणाचलमध्येच पडतात.",
+        "hi": "20 फ़रवरी 1987 को अरुणाचल प्रदेश और मिज़ोरम को पूर्ण राज्य का दर्जा मिला। भारत में सूर्य की पहली किरणें अरुणाचल में ही पड़ती हैं।",
+        "en": "On 20 February 1987 Arunachal Pradesh and Mizoram became full states. The first rays of the sun in India fall on Arunachal."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "विठ्ठल विटेवर का उभा?",
+        "hi": "विट्ठल ईंट पर क्यों खड़े हैं?",
+        "en": "Why Vitthal stands on a brick"
+      },
+      "image": "https://bappaapp.com/art/vitthal-with-rukmini.webp",
+      "scene": "https://bappaapp.com/art/scene-pandharpur.webp",
+      "text": {
+        "mr": "पंढरपुरात पुंडलिक आपल्या आई-वडिलांची मनोभावे सेवा करत होता. एके दिवशी स्वतः श्रीकृष्ण त्याला भेटायला दारी आले. पुंडलिक तेव्हा वडिलांचे पाय चेपत होता. त्याने एक वीट मागे फेकली आणि म्हणाला, 'देवा, या विटेवर थोडे थांबा; आई-वडिलांची सेवा आटोपून येतो.' भक्ताच्या त्या सेवेवर प्रसन्न होऊन देव कमरेवर हात ठेवून विटेवर उभे राहिले, आणि आजही विठ्ठल म्हणून उभे आहेत.",
+        "hi": "पंढरपुर में पुंडलीक अपने माता-पिता की मन से सेवा करते थे। एक दिन स्वयं श्रीकृष्ण उनसे मिलने द्वार पर आए। पुंडलीक उस समय पिता के पैर दबा रहे थे। उन्होंने एक ईंट पीछे फेंकी और बोले, 'प्रभु, इस ईंट पर थोड़ा रुकिए; माता-पिता की सेवा पूरी करके आता हूँ।' भक्त की उस सेवा से प्रसन्न होकर भगवान कमर पर हाथ रखकर ईंट पर खड़े हो गए, और आज भी विट्ठल के रूप में खड़े हैं।",
+        "en": "In Pandharpur, Pundalik served his parents with complete devotion. One day Krishna himself came to his door. Pundalik was massaging his father's feet. He tossed a brick behind him and said, 'Lord, please wait on this brick; I will come once I finish serving my parents.' Delighted by this devotion, the Lord stood on the brick with his hands on his hips, and still stands there today as Vitthal."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आई-वडिलांची सेवा हीच पहिली पूजा.",
+        "hi": "माता-पिता की सेवा ही पहली पूजा है।",
+        "en": "Serving your parents is the first worship."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आई-वडिलांसोबत निवांत वेळ घालवा.",
+        "hi": "आज माता-पिता के साथ फ़ुर्सत का समय बिताइए।",
+        "en": "Spend unhurried time with your parents today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "चंद्रमे जे अलांछन । मार्तंड जे तापहीन ॥\nते सर्वांही सदा सज्जन । सोयरे होतु ॥"
+      },
+      "meaning": {
+        "mr": "जे डाग नसलेल्या चंद्रासारखे आणि दाह नसलेल्या सूर्यासारखे आहेत, असे सज्जन सर्वांचे सदैव आप्त होवोत.",
+        "hi": "जो बिना दाग के चंद्रमा और बिना ताप के सूर्य जैसे हैं, ऐसे सज्जन सबके सदा आत्मीय बनें।",
+        "en": "Moons without a stain, suns without scorching heat: may such good people be kin to everyone, always."
+      }
+    }
+  ]
+}

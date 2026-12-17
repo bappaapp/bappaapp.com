@@ -1,0 +1,63 @@
+{
+  "day": "02-24",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1986,
+      "title": {
+        "mr": "रुक्मिणीदेवी अरुंडेल पुण्यतिथी",
+        "hi": "रुक्मिणी देवी अरुंडेल पुण्यतिथि",
+        "en": "Rukmini Devi Arundale's death anniversary"
+      },
+      "text": {
+        "mr": "भरतनाट्यमला नवा सन्मान मिळवून देणाऱ्या नृत्यांगना रुक्मिणीदेवी अरुंडेल यांचे २४ फेब्रुवारी १९८६ रोजी निधन झाले. चेन्नईतील 'कलाक्षेत्र' ही संस्था त्यांनी स्थापन केली.",
+        "hi": "भरतनाट्यम को नया सम्मान दिलाने वाली नृत्यांगना रुक्मिणी देवी अरुंडेल का 24 फ़रवरी 1986 को निधन हुआ। चेन्नई की 'कलाक्षेत्र' संस्था उन्होंने स्थापित की।",
+        "en": "Rukmini Devi Arundale, the dancer who restored Bharatanatyam to honour, died on 24 February 1986. She founded the Kalakshetra academy in Chennai."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शिवाचे तांडव",
+        "hi": "शिव का तांडव",
+        "en": "Shiva's cosmic dance"
+      },
+      "image": "https://bappaapp.com/art/shiva-standing-trishul.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "नटराज रूपातील शिव आनंदाने तांडव नृत्य करतात. त्यांच्या एका हातात डमरू आहे, ज्याच्या नादातून सृष्टी जन्मते; दुसऱ्या हातात अग्नी, जो जुने संपवतो; तिसरा हात अभय देतो; आणि त्यांच्या पायाखाली अज्ञानाचा राक्षस दबलेला आहे. सृष्टी, स्थिती आणि लय हा एकाच नृत्याचा ताल आहे. बदल घाबरण्याची गोष्ट नाही; तो जीवनाचा नाच आहे.",
+        "hi": "नटराज रूप में शिव आनंद से तांडव नृत्य करते हैं। उनके एक हाथ में डमरू है, जिसकी ध्वनि से सृष्टि जन्मती है; दूसरे हाथ में अग्नि, जो पुराने को समाप्त करती है; तीसरा हाथ अभय देता है; और उनके पैरों तले अज्ञान का राक्षस दबा है। सृष्टि, स्थिति और लय एक ही नृत्य की ताल है। बदलाव डरने की चीज़ नहीं; वह जीवन का नृत्य है।",
+        "en": "As Nataraja, Shiva dances the tandava in bliss. In one hand is the damaru, whose beat gives birth to creation; in another, fire that ends the old; a third hand says 'fear not'; and beneath his foot lies the demon of ignorance. Creation, preservation and dissolution are the rhythm of one dance. Change is nothing to fear; it is the dance of life."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कला मनाला देवाशी जोडणारा धागा आहे.",
+        "hi": "कला मन को ईश्वर से जोड़ने वाला धागा है।",
+        "en": "Art is the thread that ties the heart to God."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज दहा मिनिटे आवडीच्या गाण्यावर मनमोकळे नाचा.",
+        "hi": "आज दस मिनट पसंदीदा गाने पर खुलकर नाचिए।",
+        "en": "Dance freely to a song you love for ten minutes today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "eknath",
+      "text": {
+        "mr": "माझें माहेर पंढरी ।\nआहे भिवरेच्या तीरीं ॥"
+      },
+      "meaning": {
+        "mr": "भीमा नदीच्या काठी असलेले पंढरपूर हेच माझे माहेर आहे.",
+        "hi": "भीमा नदी के तट पर बसा पंढरपुर ही मेरा मायका है।",
+        "en": "Pandharpur, on the banks of the Bhima, is my mother's home."
+      }
+    }
+  ]
+}

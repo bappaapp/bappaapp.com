@@ -1,0 +1,63 @@
+{
+  "day": "01-16",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1681,
+      "title": {
+        "mr": "छत्रपती संभाजी महाराज राज्याभिषेक",
+        "hi": "छत्रपति संभाजी महाराज राज्याभिषेक",
+        "en": "Chhatrapati Sambhaji Maharaj's coronation"
+      },
+      "text": {
+        "mr": "छत्रपती शिवाजी महाराजांचे पुत्र संभाजी महाराज यांचा राज्याभिषेक १६ जानेवारी १६८१ रोजी रायगडावर झाला. शूर योद्धा आणि संस्कृतचे जाणकार कवी म्हणून ते ओळखले जातात.",
+        "hi": "छत्रपति शिवाजी महाराज के पुत्र संभाजी महाराज का राज्याभिषेक 16 जनवरी 1681 को रायगढ़ पर हुआ। वे वीर योद्धा और संस्कृत के विद्वान कवि के रूप में जाने जाते हैं।",
+        "en": "Sambhaji Maharaj, son of Chhatrapati Shivaji Maharaj, was crowned at Raigad on 16 January 1681. He is remembered as a fearless warrior and a learned Sanskrit poet."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सुदाम्याचे पोहे",
+        "hi": "सुदामा के चिउड़े",
+        "en": "Sudama's handful of rice"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "गरीब सुदामा आपल्या बालमित्र कृष्णाला भेटायला द्वारकेला गेला. भेट म्हणून त्याच्याकडे फक्त फाटक्या कापडात बांधलेले थोडे पोहे होते. राजवाड्यातील वैभव पाहून त्याला ते देण्याची लाज वाटली. पण कृष्णाने स्वतः पुडी ओढून घेतली आणि प्रेमाने पोहे खाल्ले. सुदामा घरी परतला तेव्हा झोपडीच्या जागी महाल उभा होता. देव भेटीची किंमत नव्हे, तर त्यामागचे प्रेम पाहतो.",
+        "hi": "निर्धन सुदामा अपने बचपन के मित्र कृष्ण से मिलने द्वारका गए। भेंट में उनके पास फटे कपड़े में बँधे थोड़े से चिउड़े ही थे। महल का वैभव देखकर उन्हें देने में संकोच हुआ। पर कृष्ण ने स्वयं पोटली खींच ली और प्रेम से चिउड़े खाए। सुदामा घर लौटे तो झोपड़ी की जगह महल खड़ा था। भगवान भेंट की क़ीमत नहीं, उसके पीछे का प्रेम देखते हैं।",
+        "en": "Poor Sudama went to Dwarka to see his childhood friend Krishna. His only gift was a little flattened rice tied in a torn cloth. Seeing the splendour of the palace, he was ashamed to offer it. But Krishna pulled the bundle from him and ate the rice with love. When Sudama returned home, a mansion stood where his hut had been. God looks not at the price of a gift but at the love behind it."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "खरी मैत्री वैभव पाहत नाही, मन पाहते.",
+        "hi": "सच्ची मित्रता वैभव नहीं, मन देखती है।",
+        "en": "True friendship looks at the heart, not at wealth."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या जुन्या मित्राला फोन करा.",
+        "hi": "आज किसी पुराने मित्र को फ़ोन कीजिए।",
+        "en": "Call an old friend today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "नको रे मना क्रोध हा खेदकारी । नको रे मना काम नाना विकारी ॥\nनको रे मना लोभ हा अंगिकारूं । नको रे मना मत्सरू दंभ भारू ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, दुःख देणारा क्रोध नको, अनेक विकार जन्माला घालणारा काम नको; लोभ अंगीकारू नकोस आणि मत्सर-दंभाचे ओझे वाहू नकोस.",
+        "hi": "हे मन, दुख देने वाला क्रोध न करो, अनेक विकार जगाने वाली कामना न रखो; लोभ मत अपनाओ और ईर्ष्या-दंभ का बोझ मत ढोओ।",
+        "en": "O mind, no anger, which only brings grief; no lust, the root of many ills; do not take up greed, and do not carry the load of envy and pride."
+      }
+    }
+  ]
+}

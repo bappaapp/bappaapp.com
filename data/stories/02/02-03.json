@@ -1,0 +1,63 @@
+{
+  "day": "02-03",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1928,
+      "title": {
+        "mr": "सायमन कमिशन भारतात",
+        "hi": "साइमन कमीशन भारत में",
+        "en": "The Simon Commission arrives"
+      },
+      "text": {
+        "mr": "एकही भारतीय सदस्य नसलेले सायमन कमिशन ३ फेब्रुवारी १९२८ रोजी मुंबईत उतरले. देशभर 'सायमन, गो बॅक!' च्या घोषणांनी त्याचे स्वागत झाले.",
+        "hi": "एक भी भारतीय सदस्य के बिना साइमन कमीशन 3 फ़रवरी 1928 को बंबई पहुँचा। देश भर में 'साइमन, गो बैक!' के नारों से उसका स्वागत हुआ।",
+        "en": "The Simon Commission, with not a single Indian member, landed in Bombay on 3 February 1928. It was met across the country with cries of 'Simon, go back!'"
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रावण आणि कैलास",
+        "hi": "रावण और कैलाश",
+        "en": "Ravana lifts Kailash"
+      },
+      "image": "https://bappaapp.com/art/ravana-ten-heads.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "बलाच्या गर्वात रावणाने कैलास पर्वतच उचलून लंकेला नेण्याचे ठरवले. त्याने पर्वत हलवताच पार्वती घाबरली. शिवाने फक्त पायाचा अंगठा हलकेच दाबला आणि रावणाचे हात पर्वताखाली अडकले. वेदनेने रावणाने शिवस्तुती गायली; तेच शिवतांडव स्तोत्र. प्रसन्न शिवाने त्याला सोडले. बळ कितीही असो, नम्रतेशिवाय ते ओझेच ठरते.",
+        "hi": "बल के घमंड में रावण ने कैलाश पर्वत ही उठाकर लंका ले जाने की ठानी। उसने पर्वत हिलाया तो पार्वती घबरा गईं। शिव ने केवल पैर का अँगूठा हल्का-सा दबाया और रावण के हाथ पर्वत के नीचे दब गए। पीड़ा में रावण ने शिव स्तुति गाई; वही शिव तांडव स्तोत्र है। प्रसन्न होकर शिव ने उसे छोड़ दिया। बल कितना भी हो, विनम्रता के बिना वह बोझ ही है।",
+        "en": "Proud of his strength, Ravana decided to lift Mount Kailash and carry it to Lanka. As the mountain shook, Parvati was alarmed. Shiva simply pressed down with his big toe, and Ravana's arms were pinned beneath it. In pain Ravana sang Shiva's praises; that hymn is the Shiva Tandava Stotram. Pleased, Shiva set him free. However great your strength, without humility it is only a burden."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आपल्याबद्दलचे निर्णय आपल्याशिवाय होऊ नयेत.",
+        "hi": "हमारे बारे में फ़ैसले हमारे बिना नहीं होने चाहिए।",
+        "en": "Decisions about us should not be made without us."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आवाज उठवायचा तर तो शांत पण ठाम असावा.",
+        "hi": "आवाज़ उठानी हो तो वह शांत पर दृढ़ हो।",
+        "en": "If you raise your voice, let it be calm but firm."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मरे एक त्याचा दुजा शोक वाहे ।\nअकस्मात तोही पुढें जात आहे ॥"
+      },
+      "meaning": {
+        "mr": "एक माणूस जातो तेव्हा दुसरा त्याचा शोक करतो, पण अकस्मात तोही पुढे निघून जातो. जीवन क्षणभंगुर आहे, म्हणून चांगले कर्म आताच करावे.",
+        "hi": "एक व्यक्ति जाता है तो दूसरा उसका शोक करता है, पर अचानक वह भी आगे चला जाता है। जीवन क्षणभंगुर है, इसलिए अच्छा कर्म अभी करो।",
+        "en": "One dies and another mourns him, and suddenly the mourner too moves on. Life is fleeting, so do good now."
+      }
+    }
+  ]
+}

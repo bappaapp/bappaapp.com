@@ -1,0 +1,63 @@
+{
+  "day": "01-06",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1832,
+      "title": {
+        "mr": "मराठी पत्रकार दिन",
+        "hi": "मराठी पत्रकार दिवस",
+        "en": "Marathi Journalism Day"
+      },
+      "text": {
+        "mr": "आचार्य बाळशास्त्री जांभेकर यांनी ६ जानेवारी १८३२ रोजी 'दर्पण' हे पहिले मराठी वृत्तपत्र सुरू केले. योगायोगाने त्यांचा जन्मदिनही ६ जानेवारीच. म्हणून हा दिवस मराठी पत्रकार दिन म्हणून साजरा होतो.",
+        "hi": "आचार्य बालशास्त्री जांभेकर ने 6 जनवरी 1832 को 'दर्पण' नाम का पहला मराठी अख़बार शुरू किया। संयोग से उनका जन्मदिन भी 6 जनवरी ही है। इसलिए यह दिन मराठी पत्रकार दिवस के रूप में मनाया जाता है।",
+        "en": "On 6 January 1832 Acharya Balshastri Jambhekar started 'Darpan', the first Marathi newspaper. By coincidence, 6 January was also his birthday. The day is marked as Marathi Journalism Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नारद आणि तेलाचा कटोरा",
+        "hi": "नारद और तेल का कटोरा",
+        "en": "Narada and the bowl of oil"
+      },
+      "image": "https://bappaapp.com/art/narada-sage-vina.webp",
+      "scene": "https://bappaapp.com/art/scene-vaikuntha.webp",
+      "text": {
+        "mr": "नारदांना वाटे, आपल्यासारखा भक्त कोणी नाही. विष्णूंनी त्यांना काठोकाठ तेलाचा कटोरा देऊन सांगितले, 'एक थेंबही न सांडता पृथ्वीला प्रदक्षिणा घाला.' नारद परत आले; एक थेंबही सांडला नव्हता. विष्णूंनी विचारले, 'या काळात मला किती वेळा आठवलेत?' नारद म्हणाले, 'एकदाही नाही, लक्ष कटोऱ्यावर होते.' विष्णू हसले, 'एक शेतकरी संसाराचा भार सांभाळूनही दिवसातून तीनदा माझे नाव घेतो.' नारदांचा अहंकार गळून पडला.",
+        "hi": "नारद को लगता था कि उनके जैसा भक्त कोई नहीं। विष्णु ने उन्हें लबालब तेल का कटोरा देकर कहा, 'एक बूँद भी गिराए बिना पृथ्वी की परिक्रमा करो।' नारद लौटे; एक बूँद भी नहीं गिरी थी। विष्णु ने पूछा, 'इस बीच मुझे कितनी बार याद किया?' नारद बोले, 'एक बार भी नहीं, ध्यान कटोरे पर था।' विष्णु मुस्कुराए, 'एक किसान घर-गृहस्थी का भार उठाते हुए भी दिन में तीन बार मेरा नाम लेता है।' नारद का अहंकार उतर गया।",
+        "en": "Narada believed no devotee was greater than he. Vishnu handed him a bowl filled to the brim with oil and said, 'Go round the earth without spilling a drop.' Narada returned with not a drop spilled. Vishnu asked, 'How many times did you remember me?' 'Not once,' said Narada, 'my mind was on the bowl.' Vishnu smiled: 'A farmer carries the whole weight of his household, and still says my name three times a day.' Narada's pride fell away."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सत्य निर्भयपणे मांडणे हे लेखणीचे खरे काम.",
+        "hi": "सत्य को निर्भय होकर रखना ही क़लम का सच्चा काम है।",
+        "en": "The true work of the pen is to set down the truth without fear."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "कामात व्यस्त असतानाही मनाचा एक कोपरा देवासाठी ठेवा.",
+        "hi": "काम में व्यस्त रहते हुए भी मन का एक कोना भगवान के लिए रखिए।",
+        "en": "However busy you are, keep one corner of your mind for God."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना वासना दुष्ट कामा न ये रे । मना सर्वथा पापबुद्धी नको रे ॥\nमना धर्मता नीति सोडूं नको हो । मना अंतरीं सार वीचार राहो ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, दुष्ट वासना काही कामाच्या नाहीत, पापबुद्धी नकोच. धर्म आणि नीती सोडू नकोस, अंतरात सारासार विचार जागा ठेव.",
+        "hi": "हे मन, दुष्ट वासनाएँ किसी काम की नहीं, पापबुद्धि बिल्कुल न रखो। धर्म और नीति मत छोड़ो, भीतर सही-गलत का विवेक जगाए रखो।",
+        "en": "O mind, wicked desires are of no use; have nothing to do with sinful thoughts. Never give up righteousness and right conduct, and keep clear judgement alive within."
+      }
+    }
+  ]
+}

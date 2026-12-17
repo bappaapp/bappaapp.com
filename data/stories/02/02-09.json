@@ -1,0 +1,63 @@
+{
+  "day": "02-09",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2008,
+      "title": {
+        "mr": "बाबा आमटे पुण्यतिथी",
+        "hi": "बाबा आमटे पुण्यतिथि",
+        "en": "Baba Amte's death anniversary"
+      },
+      "text": {
+        "mr": "कुष्ठरोग्यांसाठी 'आनंदवन' उभारणारे समाजसेवक बाबा आमटे यांचे ९ फेब्रुवारी २००८ रोजी निधन झाले. समाजाने नाकारलेल्यांना त्यांनी सन्मानाचे आयुष्य दिले.",
+        "hi": "कुष्ठ रोगियों के लिए 'आनंदवन' बसाने वाले समाजसेवी बाबा आमटे का 9 फ़रवरी 2008 को निधन हुआ। समाज ने जिन्हें ठुकराया, उन्हें उन्होंने सम्मान का जीवन दिया।",
+        "en": "Baba Amte, who built Anandwan for people with leprosy, died on 9 February 2008. He gave a life of dignity to those society had cast out."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "केवटाची नाव",
+        "hi": "केवट की नाव",
+        "en": "The boatman Kevat"
+      },
+      "image": "https://bappaapp.com/art/rama-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "वनवासाला निघालेल्या रामाला गंगा पार करायची होती. केवट नावाड्याने आधी रामाचे पाय धुतले आणि म्हणाला, 'तुमच्या पायाच्या धुळीने दगडाची अहल्या झाली; माझी नाव स्त्री झाली तर माझे पोट कसे भरणार?' राम हसले. पलीकडे पोहोचल्यावर सीतेने अंगठी देऊ केली, पण केवट म्हणाला, 'एका नावाड्याने दुसऱ्या नावाड्याकडून मजुरी घेत नाहीत. तुम्ही मला भवसागर पार करवा.' प्रेमाने केलेली सेवा मोल मागत नाही.",
+        "hi": "वनवास को निकले राम को गंगा पार करनी थी। केवट मल्लाह ने पहले राम के पैर धोए और बोला, 'आपके पैरों की धूल से पत्थर अहल्या बन गई; मेरी नाव स्त्री बन गई तो मेरा पेट कैसे भरेगा?' राम मुस्कुराए। उस पार पहुँचने पर सीता ने अंगूठी देनी चाही, पर केवट बोला, 'एक मल्लाह दूसरे मल्लाह से मज़दूरी नहीं लेता। आप मुझे भवसागर पार करा देना।' प्रेम से की गई सेवा मोल नहीं माँगती।",
+        "en": "Going into exile, Rama had to cross the Ganga. The boatman Kevat first washed Rama's feet, saying, 'The dust of your feet turned a stone into Ahalya; if my boat turns into a woman, how will I earn my living?' Rama smiled. On the far bank Sita offered a ring, but Kevat said, 'One ferryman doesn't take fees from another. You will ferry me across the ocean of life.' Service done with love asks no price."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जिथे कोणी जात नाही, तिथे सेवा करायला जा.",
+        "hi": "जहाँ कोई नहीं जाता, वहाँ सेवा करने जाइए।",
+        "en": "Go and serve where no one else goes."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या उपेक्षित व्यक्तीशी आदराने बोला.",
+        "hi": "आज किसी उपेक्षित व्यक्ति से आदर से बात कीजिए।",
+        "en": "Speak with respect today to someone usually ignored."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना श्रेष्ठ धारिष्ट जीवीं धरावें । मना बोलणें नीच सोशीत जावें ॥\nस्वयें सर्वदा नम्र वाचे वदावें । मना सर्व लोकांसि रे नीववावें ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, मनात श्रेष्ठ धैर्य ठेव, लोकांचे कटू बोलणे सहन करत जा. स्वतः सदा नम्र बोलावे आणि सर्व लोकांना शांती द्यावी.",
+        "hi": "हे मन, भीतर श्रेष्ठ धैर्य रखो, लोगों की कटु बातें सहते जाओ। स्वयं सदा नम्र वाणी बोलो और सबको शांति दो।",
+        "en": "O mind, hold noble courage within and bear harsh words patiently. Always speak gently yourself, and bring peace to everyone."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "02-23",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1876,
+      "title": {
+        "mr": "संत गाडगे महाराज जयंती",
+        "hi": "संत गाडगे महाराज जयंती",
+        "en": "Sant Gadge Maharaj's birth anniversary"
+      },
+      "text": {
+        "mr": "स्वच्छतेचे दूत संत गाडगे महाराज यांचा जन्म २३ फेब्रुवारी १८७६ रोजी अमरावती जिल्ह्यातील शेणगाव येथे झाला. दिवसा गाव झाडायचे आणि रात्री कीर्तनातून लोकांचे मन स्वच्छ करायचे, हे त्यांचे व्रत होते.",
+        "hi": "स्वच्छता के दूत संत गाडगे महाराज का जन्म 23 फ़रवरी 1876 को अमरावती ज़िले के शेणगाँव में हुआ। दिन में गाँव बुहारना और रात में कीर्तन से लोगों का मन साफ़ करना, यही उनका व्रत था।",
+        "en": "Sant Gadge Maharaj, the apostle of cleanliness, was born at Shendgaon in Amravati district on 23 February 1876. Sweeping villages by day and cleansing minds through kirtan by night was his lifelong vow."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "तुकोबांची गाथा तरली",
+        "hi": "तुकाराम की गाथा तैर आई",
+        "en": "Tukaram's verses float back"
+      },
+      "image": "https://bappaapp.com/art/tukaram-sant.webp",
+      "scene": "https://bappaapp.com/art/scene-pandharpur.webp",
+      "text": {
+        "mr": "तुकोबांचे अभंग लोकांना जागे करत होते, हे काही प्रतिष्ठितांना आवडले नाही. त्यांनी तुकोबांना आपल्या अभंगांच्या वह्या इंद्रायणीत बुडवायला लावल्या. दुःखी तुकोबा नदीकाठी तेरा दिवस अन्नपाण्याशिवाय बसून राहिले. तेराव्या दिवशी वह्या पाण्यावर तरंगत वर आल्या, एकही अक्षर न पुसता. लोकांनी जयजयकार केला. सत्य बुडवता येत नाही, ते पुन्हा वर येतेच.",
+        "hi": "तुकाराम के अभंग लोगों को जगा रहे थे, यह कुछ प्रतिष्ठित लोगों को पसंद नहीं आया। उन्होंने तुकाराम से उनके अभंगों की बहियाँ इंद्रायणी में डुबवा दीं। दुखी तुकाराम नदी किनारे तेरह दिन बिना अन्न-जल बैठे रहे। तेरहवें दिन बहियाँ पानी पर तैरती ऊपर आ गईं, एक भी अक्षर मिटे बिना। लोगों ने जय-जयकार की। सत्य को डुबोया नहीं जा सकता, वह फिर ऊपर आता है।",
+        "en": "Tukaram's abhangs were waking people up, and some powerful men did not like it. They made him sink his notebooks of verses in the Indrayani river. Grieving, Tukaram sat on the bank without food or water for thirteen days. On the thirteenth day the notebooks floated up, not a letter washed away. The people cheered. Truth cannot be drowned; it always rises again."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वच्छता हीच खरी ईश्वरसेवा.",
+        "hi": "स्वच्छता ही सच्ची ईश्वर सेवा है।",
+        "en": "Cleanliness is true service of God."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आपल्या घराबाहेरचा एक कोपरा स्वच्छ करा.",
+        "hi": "आज अपने घर के बाहर का एक कोना साफ़ कीजिए।",
+        "en": "Clean one corner outside your home today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्ही वैकुंठवासी । आलों याचि कारणासी ॥\nबोलिले जे ऋषी । साच भावें वर्ताया ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही वैकुंठवासी याच कारणासाठी पृथ्वीवर आलो आहोत: ऋषींनी जे सांगितले ते खऱ्या भावाने आचरणात आणण्यासाठी.",
+        "hi": "हम वैकुंठवासी इसी कारण धरती पर आए हैं: ऋषियों ने जो कहा, उसे सच्चे भाव से आचरण में लाने के लिए।",
+        "en": "We dwellers of Vaikuntha have come for this one purpose: to live out, sincerely, what the sages taught."
+      }
+    }
+  ]
+}

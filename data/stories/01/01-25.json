@@ -1,0 +1,62 @@
+{
+  "day": "01-25",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1950,
+      "title": {
+        "mr": "राष्ट्रीय मतदार दिन",
+        "hi": "राष्ट्रीय मतदाता दिवस",
+        "en": "National Voters' Day"
+      },
+      "text": {
+        "mr": "भारतीय निवडणूक आयोगाची स्थापना २५ जानेवारी १९५० रोजी झाली. त्यानिमित्त राष्ट्रीय मतदार दिन साजरा होतो. मतदान हा केवळ हक्क नाही, तर कर्तव्यही आहे.",
+        "hi": "भारत निर्वाचन आयोग की स्थापना 25 जनवरी 1950 को हुई। इसी उपलक्ष्य में राष्ट्रीय मतदाता दिवस मनाया जाता है। मतदान केवल अधिकार नहीं, कर्तव्य भी है।",
+        "en": "The Election Commission of India was set up on 25 January 1950, and the day is National Voters' Day. Voting is not only a right but a duty."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "वराह अवतार",
+        "hi": "वराह अवतार",
+        "en": "The boar avatar"
+      },
+      "image": "https://bappaapp.com/art/varaha-boar-avatar.webp",
+      "text": {
+        "mr": "हिरण्याक्ष नावाच्या असुराने पृथ्वीला समुद्राच्या तळाशी नेऊन लपवले. सृष्टी संकटात सापडली. तेव्हा विष्णूंनी वराहाचे रूप घेतले आणि अथांग समुद्रात सूर मारला. हजार वर्षांच्या युद्धानंतर हिरण्याक्षाचा पराभव झाला आणि वराहाने पृथ्वीला आपल्या दातांवर अलगद उचलून पुन्हा तिच्या जागी ठेवले. आपली धरती आई आहे; तिचे रक्षण करणे हे आपले कर्तव्य.",
+        "hi": "हिरण्याक्ष नाम के असुर ने पृथ्वी को समुद्र की तह में ले जाकर छिपा दिया। सृष्टि संकट में आ गई। तब विष्णु ने वराह का रूप लिया और अथाह समुद्र में गोता लगाया। हज़ार वर्षों के युद्ध के बाद हिरण्याक्ष हारा और वराह ने पृथ्वी को अपने दाँतों पर हौले से उठाकर फिर उसके स्थान पर रख दिया। धरती हमारी माँ है; उसकी रक्षा करना हमारा कर्तव्य है।",
+        "en": "The demon Hiranyaksha dragged the earth to the bottom of the ocean and hid it. Creation was in danger. Vishnu took the form of a boar and dived into the endless sea. After a thousand years of battle Hiranyaksha was defeated, and Varaha gently lifted the earth on his tusks and set it back in its place. The earth is our mother; protecting her is our duty."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "एक मत लहान वाटते, पण देश त्यानेच घडतो.",
+        "hi": "एक वोट छोटा लगता है, पर देश उसी से बनता है।",
+        "en": "One vote looks small, but a nation is built of them."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "निर्णय घेण्याचा अधिकार मिळाला आहे, तर तो विचारपूर्वक वापरा.",
+        "hi": "निर्णय लेने का अधिकार मिला है, तो उसे सोच-समझकर उपयोग कीजिए।",
+        "en": "You have been given the right to choose; use it thoughtfully."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "जेथें जातों तेथें तूं माझा सांगाती ।\nचालविसी हातीं धरूनियां ॥"
+      },
+      "meaning": {
+        "mr": "मी जिथे जातो तिथे तू माझा सोबती असतोस; माझा हात धरून तूच मला चालवतोस.",
+        "hi": "मैं जहाँ जाता हूँ, वहाँ तुम मेरे साथी हो; मेरा हाथ पकड़कर तुम ही मुझे चलाते हो।",
+        "en": "Wherever I go, you are my companion; you hold my hand and lead me along."
+      }
+    }
+  ]
+}

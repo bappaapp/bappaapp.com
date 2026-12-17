@@ -1,0 +1,63 @@
+{
+  "day": "01-29",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1780,
+      "title": {
+        "mr": "भारतातील पहिले वृत्तपत्र",
+        "hi": "भारत का पहला अख़बार",
+        "en": "India's first newspaper"
+      },
+      "text": {
+        "mr": "जेम्स ऑगस्टस हिकी यांनी २९ जानेवारी १७८० रोजी कोलकात्यात 'हिकीज बेंगाल गॅझेट' सुरू केले. हे भारतातील पहिले छापील वृत्तपत्र मानले जाते.",
+        "hi": "जेम्स ऑगस्टस हिकी ने 29 जनवरी 1780 को कोलकाता में 'हिकीज़ बंगाल गज़ट' शुरू किया। इसे भारत का पहला छपा अख़बार माना जाता है।",
+        "en": "On 29 January 1780 James Augustus Hicky started 'Hicky's Bengal Gazette' in Calcutta. It is regarded as India's first printed newspaper."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "लक्ष्मी कुठे राहते?",
+        "hi": "लक्ष्मी कहाँ रहती हैं?",
+        "en": "Where does Lakshmi live?"
+      },
+      "image": "https://bappaapp.com/art/lakshmi-lotus-coins.webp",
+      "scene": "https://bappaapp.com/art/scene-vaikuntha.webp",
+      "text": {
+        "mr": "एकदा इंद्राने लक्ष्मीला विचारले, 'तू कोणाच्या घरी कायम राहतेस?' लक्ष्मी म्हणाली, 'जिथे कष्ट करणारे हात आहेत, जिथे सत्य बोलले जाते, जिथे स्वच्छता आहे, जिथे वडीलधाऱ्यांचा आदर होतो आणि जिथे भांडण-तंटा नसतो, तिथे मी राहते. जिथे आळस, खोटेपणा आणि अहंकार येतो, तिथून मी हळूच निघून जाते.' धन मिळवण्याआधी ते टिकवणारे गुण मिळवावेत.",
+        "hi": "एक बार इंद्र ने लक्ष्मी से पूछा, 'आप किसके घर सदा रहती हैं?' लक्ष्मी बोलीं, 'जहाँ मेहनत करने वाले हाथ हैं, जहाँ सच बोला जाता है, जहाँ स्वच्छता है, जहाँ बड़ों का आदर होता है और जहाँ कलह नहीं होती, वहाँ मैं रहती हूँ। जहाँ आलस, झूठ और अहंकार आता है, वहाँ से मैं चुपचाप चली जाती हूँ।' धन पाने से पहले उसे टिकाने वाले गुण पाने चाहिए।",
+        "en": "Once Indra asked Lakshmi, 'In whose home do you stay for ever?' Lakshmi said, 'Where hands work hard, where truth is spoken, where there is cleanliness, where elders are respected and where there is no quarrelling, there I live. Where laziness, lies and arrogance enter, I quietly leave.' Before seeking wealth, seek the virtues that keep it."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सत्य सांगणारी लेखणी ही समाजाचा आरसा असते.",
+        "hi": "सच लिखने वाली क़लम समाज का दर्पण होती है।",
+        "en": "A pen that tells the truth is society's mirror."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आजचा दिवस कष्टाने सजवा; समृद्धी मागोमाग येईल.",
+        "hi": "आज का दिन मेहनत से सजाइए; समृद्धि पीछे-पीछे आएगी।",
+        "en": "Fill today with honest work; prosperity will follow."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "साधुसंत येती घरा ।\nतोचि दिवाळी दसरा ॥"
+      },
+      "meaning": {
+        "mr": "ज्या दिवशी घरी साधुसंत येतात, तोच आमच्यासाठी दिवाळी-दसऱ्यासारखा सण.",
+        "hi": "जिस दिन घर में साधु-संत आते हैं, वही हमारे लिए दिवाली-दशहरा है।",
+        "en": "The day saints come to our home is our Diwali and Dasara."
+      }
+    }
+  ]
+}

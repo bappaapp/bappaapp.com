@@ -1,0 +1,63 @@
+{
+  "day": "01-08",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1942,
+      "title": {
+        "mr": "स्टीफन हॉकिंग जन्मदिन",
+        "hi": "स्टीफ़न हॉकिंग जन्मदिवस",
+        "en": "Stephen Hawking's birthday"
+      },
+      "text": {
+        "mr": "ब्रह्मांडाचे रहस्य उलगडणारे वैज्ञानिक स्टीफन हॉकिंग यांचा जन्म ८ जानेवारी १९४२ रोजी झाला. शरीर जवळजवळ पूर्ण थकले असतानाही त्यांचे मन आयुष्यभर ताऱ्यांपर्यंत प्रवास करत राहिले.",
+        "hi": "ब्रह्मांड के रहस्य खोलने वाले वैज्ञानिक स्टीफ़न हॉकिंग का जन्म 8 जनवरी 1942 को हुआ। शरीर लगभग पूरी तरह थक जाने पर भी उनका मन जीवन भर तारों तक यात्रा करता रहा।",
+        "en": "Stephen Hawking, the scientist who explored the secrets of the universe, was born on 8 January 1942. Though his body grew almost completely still, his mind travelled to the stars all his life."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "संजीवनीचा पर्वत",
+        "hi": "संजीवनी का पर्वत",
+        "en": "The mountain of Sanjeevani"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "युद्धात लक्ष्मण मूर्च्छित पडला. वैद्य सुषेण म्हणाले, 'सूर्योदयापूर्वी हिमालयातील संजीवनी आणली तरच तो वाचेल.' हनुमान क्षणात उडाले. पर्वतावर पोहोचले, पण नेमकी वनस्पती ओळखता येईना. वेळ घालवण्याऐवजी त्यांनी अख्खा पर्वतच उचलला आणि वेळेत परत आले. लक्ष्मण शुद्धीवर आला. जेव्हा उत्तर सापडत नाही, तेव्हा थांबू नका; पूर्ण ताकदीने प्रयत्न करा.",
+        "hi": "युद्ध में लक्ष्मण मूर्छित हो गए। वैद्य सुषेण बोले, 'सूर्योदय से पहले हिमालय से संजीवनी आई, तभी वे बचेंगे।' हनुमान पल भर में उड़ चले। पर्वत पर पहुँचे, पर सही बूटी पहचान न सके। समय गँवाने के बजाय उन्होंने पूरा पर्वत ही उठा लिया और समय पर लौट आए। लक्ष्मण होश में आ गए। जब उत्तर न मिले तो रुको मत; पूरी शक्ति से प्रयत्न करो।",
+        "en": "Lakshmana fell senseless in battle. The healer Sushena said, 'Only the Sanjeevani herb from the Himalaya, brought before sunrise, can save him.' Hanuman flew off at once. On the mountain he could not tell which herb it was. Rather than lose time, he lifted the whole mountain and returned in time. Lakshmana woke. When you cannot find the answer, don't stop; give it everything you have."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शरीराला मर्यादा असतात, कल्पनेला नाहीत.",
+        "hi": "शरीर की सीमाएँ होती हैं, कल्पना की नहीं।",
+        "en": "The body has limits; the imagination does not."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जे अशक्य वाटते, ते उद्याचे यश असू शकते.",
+        "hi": "आज जो असंभव लगता है, वह कल की सफलता हो सकती है।",
+        "en": "What looks impossible today may be tomorrow's success."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "अमृताहुनी गोड नाम तुझें देवा ।\nमन माझें केशवा कां बा नेघे ॥"
+      },
+      "meaning": {
+        "mr": "देवा, तुझे नाम अमृतापेक्षाही गोड आहे, तरीही माझे मन ते का घेत नाही, केशवा?",
+        "hi": "हे प्रभु, तुम्हारा नाम अमृत से भी मीठा है, फिर भी मेरा मन उसे क्यों नहीं लेता, केशव?",
+        "en": "Your name is sweeter than nectar, Lord; why then, Keshava, does my mind not take it up?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "02-26",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1966,
+      "title": {
+        "mr": "स्वातंत्र्यवीर सावरकर आत्मार्पण दिन",
+        "hi": "स्वातंत्र्यवीर सावरकर पुण्यतिथि",
+        "en": "Veer Savarkar's death anniversary"
+      },
+      "text": {
+        "mr": "स्वातंत्र्यवीर विनायक दामोदर सावरकर यांनी २६ फेब्रुवारी १९६६ रोजी मुंबईत देह ठेवला. अंदमानच्या काळ्या पाण्याची शिक्षा भोगलेल्या सावरकरांनी 'जयोस्तुते' सारख्या कविताही लिहिल्या.",
+        "hi": "स्वातंत्र्यवीर विनायक दामोदर सावरकर ने 26 फ़रवरी 1966 को मुंबई में देह त्यागी। अंडमान में काला पानी की सज़ा भोग चुके सावरकर ने 'जयोस्तुते' जैसी कविताएँ भी लिखीं।",
+        "en": "Vinayak Damodar Savarkar, who endured imprisonment in the Andaman cellular jail, died in Mumbai on 26 February 1966. He also wrote poems such as 'Jayostute'."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "महालक्ष्मी आणि कोल्हासुर",
+        "hi": "महालक्ष्मी और कोल्हासुर",
+        "en": "Mahalakshmi and Kolhasura"
+      },
+      "image": "https://bappaapp.com/art/mahalakshmi-kolhapur.webp",
+      "text": {
+        "mr": "करवीर नगरीत कोल्हासुर नावाच्या असुराने लोकांना त्रस्त केले होते. लोकांच्या प्रार्थनेवरून महालक्ष्मीने त्याच्याशी घनघोर युद्ध केले आणि त्याचा पराभव केला. मरताना कोल्हासुराने वर मागितला की या नगरीला त्याचे नाव मिळावे; म्हणून ती कोल्हापूर झाली, आणि देवी तिथेच 'अंबाबाई' म्हणून राहिली. शत्रूलाही शेवटी दया दाखवणे, हे देवत्व.",
+        "hi": "करवीर नगरी में कोल्हासुर नाम के असुर ने लोगों को त्रस्त कर रखा था। लोगों की प्रार्थना पर महालक्ष्मी ने उससे घोर युद्ध किया और उसे परास्त किया। मरते समय कोल्हासुर ने वर माँगा कि इस नगरी को उसका नाम मिले; इसलिए यह कोल्हापुर बनी, और देवी वहीं 'अंबाबाई' के रूप में बस गईं। शत्रु पर भी अंत में दया दिखाना, यही देवत्व है।",
+        "en": "In the city of Karvir, a demon named Kolhasura was tormenting the people. Answering their prayers, Mahalakshmi fought a fierce battle and defeated him. As he died, Kolhasura asked that the city bear his name, and so it became Kolhapur, where the goddess stayed on as Ambabai. Showing mercy even to an enemy at the end: that is divinity."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "देशप्रेम हे शब्दांत नव्हे, त्यागात दिसते.",
+        "hi": "देशप्रेम शब्दों में नहीं, त्याग में दिखता है।",
+        "en": "Love of country shows in sacrifice, not in words."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज देशासाठी एखादे लहान चांगले काम करा.",
+        "hi": "आज देश के लिए कोई छोटा अच्छा काम कीजिए।",
+        "en": "Do one small good thing for your country today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "सत्य असत्यासीं मन केलें ग्वाही ।\nमानियेलें नाहीं बहुमता ॥"
+      },
+      "meaning": {
+        "mr": "सत्य आणि असत्य ठरवताना मी माझ्या मनालाच साक्षी केले; केवळ बहुमत आहे म्हणून काही मानले नाही.",
+        "hi": "सत्य और असत्य तय करने में मैंने अपने मन को साक्षी बनाया; केवल बहुमत के कारण कुछ नहीं माना।",
+        "en": "In judging true from false I made my own conscience the witness; I did not accept anything just because the many said so."
+      }
+    }
+  ]
+}

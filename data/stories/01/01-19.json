@@ -1,0 +1,63 @@
+{
+  "day": "01-19",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1736,
+      "title": {
+        "mr": "जेम्स वॅट जन्मदिन",
+        "hi": "जेम्स वॉट जन्मदिवस",
+        "en": "James Watt's birthday"
+      },
+      "text": {
+        "mr": "वाफेच्या इंजिनात मोठी सुधारणा करणारे स्कॉटिश अभियंता जेम्स वॅट यांचा जन्म १९ जानेवारी १७३६ रोजी झाला. शक्तीचे एकक 'वॅट' त्यांच्या नावावरून आहे.",
+        "hi": "भाप इंजन में बड़ा सुधार करने वाले स्कॉटिश इंजीनियर जेम्स वॉट का जन्म 19 जनवरी 1736 को हुआ। शक्ति की इकाई 'वॉट' उन्हीं के नाम पर है।",
+        "en": "James Watt, the Scottish engineer who greatly improved the steam engine, was born on 19 January 1736. The unit of power, the watt, is named after him."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बिभीषणाला शरण",
+        "hi": "विभीषण की शरणागति",
+        "en": "Vibhishana seeks refuge"
+      },
+      "image": "https://bappaapp.com/art/vibhishana-rakshasa.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "रावणाचा धाकटा भाऊ बिभीषण त्याला वारंवार सांगत होता, 'सीतेला सन्मानाने परत कर.' रावणाने संतापून त्याला सभेतून हाकलले. बिभीषण समुद्र पार करून रामाकडे आला. वानर सेना म्हणाली, 'हा शत्रूचा भाऊ आहे, विश्वास ठेवू नका.' राम म्हणाले, 'जो शरण येतो, त्याला मी कधीच नाकारत नाही.' त्यांनी बिभीषणाचा स्वीकार केला. सत्याची बाजू घेणाऱ्याला शेवटी आधार मिळतोच.",
+        "hi": "रावण का छोटा भाई विभीषण उसे बार-बार कहता था, 'सीता को सम्मान से लौटा दो।' रावण ने क्रोध में उसे सभा से निकाल दिया। विभीषण समुद्र पार कर राम के पास आए। वानर सेना बोली, 'यह शत्रु का भाई है, भरोसा मत कीजिए।' राम बोले, 'जो शरण में आता है, उसे मैं कभी नहीं ठुकराता।' उन्होंने विभीषण को अपना लिया। सत्य का पक्ष लेने वाले को अंत में सहारा मिलता ही है।",
+        "en": "Ravana's younger brother Vibhishana kept urging him to return Sita with honour. Enraged, Ravana threw him out of the court. Vibhishana crossed the sea to Rama. The monkey army said, 'He is the enemy's brother; don't trust him.' Rama said, 'I never turn away one who seeks refuge.' He welcomed Vibhishana. Whoever takes the side of truth finds support in the end."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "लहान सुधारणा रोज केल्या तर मोठे बदल घडतात.",
+        "hi": "छोटे सुधार रोज़ किए जाएँ तो बड़े बदलाव होते हैं।",
+        "en": "Small improvements made every day add up to great change."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "योग्य वाटते ते करा, जरी त्यासाठी एकटे उभे राहावे लागले तरी.",
+        "hi": "जो सही लगे वह कीजिए, भले ही उसके लिए अकेले खड़ा होना पड़े।",
+        "en": "Do what is right, even if you must stand alone."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "eknath",
+      "text": {
+        "mr": "काया ही पंढरी आत्मा हा विठ्ठल ।\nनांदतो केवळ पांडुरंग ॥"
+      },
+      "meaning": {
+        "mr": "हा देहच पंढरी आहे आणि आत्मा हाच विठ्ठल; आपल्या आतच पांडुरंग नांदतो.",
+        "hi": "यह देह ही पंढरी है और आत्मा ही विट्ठल; हमारे भीतर ही पांडुरंग बसते हैं।",
+        "en": "This body is Pandharpur and the soul is Vitthal; Pandurang lives right within us."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "02-02",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1971,
+      "title": {
+        "mr": "जागतिक पाणथळ भूमी दिन",
+        "hi": "विश्व आर्द्रभूमि दिवस",
+        "en": "World Wetlands Day"
+      },
+      "text": {
+        "mr": "पाणथळ जागांच्या संरक्षणासाठीचा रामसर करार २ फेब्रुवारी १९७१ रोजी इराणमधील रामसर येथे झाला. तलाव, दलदली आणि खाड्या हजारो पक्ष्यांचे आणि जीवांचे घर आहेत.",
+        "hi": "आर्द्रभूमि के संरक्षण के लिए रामसर समझौता 2 फ़रवरी 1971 को ईरान के रामसर में हुआ। झीलें, दलदल और खाड़ियाँ हज़ारों पक्षियों और जीवों का घर हैं।",
+        "en": "The Ramsar Convention to protect wetlands was signed at Ramsar, Iran, on 2 February 1971. Lakes, marshes and creeks are home to countless birds and creatures."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नीलकंठ",
+        "hi": "नीलकंठ",
+        "en": "Neelkanth, the blue-throated one"
+      },
+      "image": "https://bappaapp.com/art/shiva-standing-trishul.webp",
+      "scene": "https://bappaapp.com/art/scene-samudra-manthan.webp",
+      "text": {
+        "mr": "समुद्रमंथनातून अमृताआधी हलाहल नावाचे भयंकर विष बाहेर आले. त्याच्या दाहाने तिन्ही लोक होरपळू लागले. देव आणि असुर दोघेही मागे हटले. तेव्हा शिवशंकरांनी सर्व जगाच्या कल्याणासाठी ते विष प्राशन केले. पार्वतीने त्यांचा कंठ धरला म्हणून विष तिथेच थांबले आणि कंठ निळा झाला. दुसऱ्यांचे दुःख स्वतः पचवणारा तोच खरा महादेव.",
+        "hi": "समुद्र मंथन से अमृत से पहले हलाहल नाम का भयंकर विष निकला। उसकी जलन से तीनों लोक झुलसने लगे। देवता और असुर दोनों पीछे हट गए। तब शिवजी ने सारे जगत के कल्याण के लिए वह विष पी लिया। पार्वती ने उनका कंठ थाम लिया, इसलिए विष वहीं रुक गया और कंठ नीला हो गया। दूसरों का दुख स्वयं पचाने वाला ही सच्चा महादेव है।",
+        "en": "When the ocean was churned, a terrible poison, Halahala, rose before the nectar. Its heat began to scorch the three worlds, and gods and demons alike drew back. Then Shiva drank the poison for the good of all. Parvati held his throat, so it stopped there and turned his throat blue. The one who swallows the pain of others is the true Mahadeva."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "निसर्ग जपला तर निसर्ग आपल्याला जपतो.",
+        "hi": "प्रकृति को सहेजें तो प्रकृति हमें सहेजती है।",
+        "en": "Care for nature and nature cares for you."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज पाण्याचा एक थेंबही वाया घालवू नका.",
+        "hi": "आज पानी की एक बूँद भी बर्बाद मत कीजिए।",
+        "en": "Don't waste a single drop of water today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "मन करा रे प्रसन्न । सर्व सिद्धीचें कारण ॥\nमोक्ष अथवा बंधन । सुख समाधान इच्छा ते ॥"
+      },
+      "meaning": {
+        "mr": "मन प्रसन्न ठेवा, कारण प्रसन्न मन हेच सर्व यशाचे मूळ आहे. बंधन, मोक्ष, सुख आणि समाधान हे सारे मनावरच अवलंबून आहे.",
+        "hi": "मन को प्रसन्न रखो, क्योंकि प्रसन्न मन ही हर सिद्धि की जड़ है। बंधन, मोक्ष, सुख और संतोष, सब मन पर ही निर्भर है।",
+        "en": "Keep the mind cheerful, for it is the root of every achievement. Bondage or freedom, joy or peace: all follow the mind."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "02-05",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2008,
+      "title": {
+        "mr": "महर्षी महेश योगी पुण्यतिथी",
+        "hi": "महर्षि महेश योगी पुण्यतिथि",
+        "en": "Maharishi Mahesh Yogi's death anniversary"
+      },
+      "text": {
+        "mr": "भावातीत ध्यानाचा प्रसार जगभर करणारे महर्षी महेश योगी यांचे ५ फेब्रुवारी २००८ रोजी निधन झाले. त्यांनी भारतीय ध्यानपरंपरा लाखो लोकांपर्यंत पोहोचवली.",
+        "hi": "भावातीत ध्यान का प्रसार दुनिया भर में करने वाले महर्षि महेश योगी का 5 फ़रवरी 2008 को निधन हुआ। उन्होंने भारतीय ध्यान परंपरा को लाखों लोगों तक पहुँचाया।",
+        "en": "Maharishi Mahesh Yogi, who spread Transcendental Meditation around the world, died on 5 February 2008. He brought India's tradition of meditation to millions."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "पार्वतीचे तप",
+        "hi": "पार्वती का तप",
+        "en": "Parvati's penance"
+      },
+      "image": "https://bappaapp.com/art/parvati-lotus.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "हिमालयकन्या पार्वतीला शिवाशीच विवाह करायचा होता, पण शिव ध्यानमग्न होते आणि जगापासून दूर. पार्वतीने राजवस्त्रे सोडली आणि कठोर तप सुरू केले. आधी फळे, मग पाने, शेवटी पानेही सोडली; म्हणून तिला 'अपर्णा' म्हणतात. तिची परीक्षा घ्यायला शिव ब्राह्मणवेशात आले आणि शिवाची निंदा केली, पण पार्वती डगमगली नाही. शिव प्रसन्न झाले. ध्येयावरची अढळ निष्ठा अशक्यालाही शक्य करते.",
+        "hi": "हिमालय की पुत्री पार्वती शिव से ही विवाह करना चाहती थीं, पर शिव ध्यानमग्न और संसार से दूर थे। पार्वती ने राजवस्त्र त्यागे और कठोर तप शुरू किया। पहले फल, फिर पत्ते, अंत में पत्ते भी छोड़ दिए; इसीलिए उन्हें 'अपर्णा' कहते हैं। उनकी परीक्षा लेने शिव ब्राह्मण वेश में आए और शिव की निंदा की, पर पार्वती नहीं डिगीं। शिव प्रसन्न हुए। लक्ष्य पर अटल निष्ठा असंभव को भी संभव करती है।",
+        "en": "Parvati, daughter of the Himalaya, wished to marry only Shiva, but he was lost in meditation, far from the world. She gave up royal clothes and began a severe penance: first living on fruit, then leaves, then not even leaves, which is why she is called Aparna. To test her, Shiva came disguised as a brahmin and spoke ill of Shiva, but she did not waver. Shiva was pleased. Unshakeable devotion to a goal makes the impossible possible."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "ध्यान म्हणजे मनाला घरी परत आणणे.",
+        "hi": "ध्यान यानी मन को घर वापस लाना।",
+        "en": "Meditation is bringing the mind back home."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज पाच मिनिटे डोळे मिटून फक्त श्वासाकडे लक्ष द्या.",
+        "hi": "आज पाँच मिनट आँखें बंद कर केवल साँस पर ध्यान दीजिए।",
+        "en": "Today, close your eyes for five minutes and just watch your breath."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "अबीर गुलाल उधळीत रंग ।\nनाथाघरीं नाचे माझा सखा पांडुरंग ॥"
+      },
+      "meaning": {
+        "mr": "अबीर-गुलालाचे रंग उधळले जात आहेत; भक्ताच्या घरी माझा सखा पांडुरंग आनंदाने नाचतो आहे.",
+        "hi": "अबीर-गुलाल के रंग उड़ रहे हैं; भक्त के घर में मेरा सखा पांडुरंग आनंद से नाच रहा है।",
+        "en": "Colours of abir and gulal fly through the air; in the devotee's home my friend Pandurang dances with joy."
+      }
+    }
+  ]
+}

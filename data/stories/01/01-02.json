@@ -1,0 +1,63 @@
+{
+  "day": "01-02",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1954,
+      "title": {
+        "mr": "भारतरत्न पुरस्काराची स्थापना",
+        "hi": "भारत रत्न की स्थापना",
+        "en": "The Bharat Ratna is instituted"
+      },
+      "text": {
+        "mr": "देशाचा सर्वोच्च नागरी सन्मान 'भारतरत्न' २ जानेवारी १९५४ रोजी सुरू झाला. कला, साहित्य, विज्ञान आणि लोकसेवेत असामान्य कार्य करणाऱ्यांना तो दिला जातो.",
+        "hi": "देश का सर्वोच्च नागरिक सम्मान 'भारत रत्न' 2 जनवरी 1954 को शुरू हुआ। कला, साहित्य, विज्ञान और जनसेवा में असाधारण कार्य करने वालों को यह दिया जाता है।",
+        "en": "India's highest civilian honour, the Bharat Ratna, was instituted on 2 January 1954. It honours exceptional service in the arts, literature, science and public life."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "ध्रुवाचा निश्चय",
+        "hi": "ध्रुव का संकल्प",
+        "en": "Dhruva's resolve"
+      },
+      "image": "https://bappaapp.com/art/vishnu-four-arms.webp",
+      "scene": "https://bappaapp.com/art/scene-vaikuntha.webp",
+      "text": {
+        "mr": "लहानग्या ध्रुवाला सावत्र आईने वडिलांच्या मांडीवरून उठवले. दुखावलेला ध्रुव आईकडे गेला; आई म्हणाली, 'जो सगळ्यांचा पिता आहे, त्या विष्णूची प्रार्थना कर.' पाच वर्षांचा ध्रुव वनात गेला आणि नारदांनी दिलेला मंत्र जपत अढळ तप केले. विष्णू प्रकट झाले आणि त्याला कधीही न ढळणारे स्थान दिले. आजही आकाशातील ध्रुवतारा त्याच्या निश्चयाची आठवण देतो.",
+        "hi": "नन्हे ध्रुव को सौतेली माँ ने पिता की गोद से उठा दिया। आहत ध्रुव माँ के पास गया; माँ बोली, 'जो सबके पिता हैं, उन विष्णु की प्रार्थना करो।' पाँच वर्ष का ध्रुव वन गया और नारद के दिए मंत्र का जप करते हुए अटल तप किया। विष्णु प्रकट हुए और उसे कभी न डिगने वाला स्थान दिया। आज भी आकाश का ध्रुव तारा उसके संकल्प की याद दिलाता है।",
+        "en": "Little Dhruva was pulled off his father's lap by his stepmother. Hurt, he ran to his mother, who said, 'Pray to Vishnu, the father of all.' The five-year-old went to the forest and, chanting the mantra Narada gave him, meditated without wavering. Vishnu appeared and gave him a place that would never move. The Pole Star still reminds us of his resolve."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सन्मान मागून मिळत नाही, तो कर्माने कमवावा लागतो.",
+        "hi": "सम्मान माँगने से नहीं मिलता, कर्म से कमाना पड़ता है।",
+        "en": "Honour is not asked for; it is earned by deeds."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "ध्येय लहान असो वा मोठे, निश्चय अढळ ठेवा.",
+        "hi": "लक्ष्य छोटा हो या बड़ा, संकल्प अटल रखिए।",
+        "en": "Whatever the size of your goal, let your resolve be unshakeable."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "गणाधीश जो ईश सर्वां गुणांचा । मुळारंभ आरंभ तो निर्गुणाचा ॥\nनमूं शारदा मूळ चत्वार वाचा । गमूं पंथ आनंत या राघवाचा ॥"
+      },
+      "meaning": {
+        "mr": "मनाच्या श्लोकांचा पहिला श्लोक: सर्व गुणांचा स्वामी, निर्गुणाचाही आरंभ असलेल्या गणेशाला आणि वाणीची मूळ शारदेला नमन करून रामाचा अनंत मार्ग चालू.",
+        "hi": "मनाचे श्लोक का पहला श्लोक: सब गुणों के स्वामी, निर्गुण के भी आरंभ गणेश को और वाणी की मूल शारदा को नमन कर, राम के अनंत पथ पर चलें।",
+        "en": "The first of the Manache Shlok: bowing to Ganesha, lord of all virtues and beginning of the formless, and to Sharada, source of speech, let us walk Rama's endless path."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "02-11",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1990,
+      "title": {
+        "mr": "नेल्सन मंडेला यांची सुटका",
+        "hi": "नेल्सन मंडेला की रिहाई",
+        "en": "Nelson Mandela walks free"
+      },
+      "text": {
+        "mr": "वर्णभेदाविरुद्ध लढणारे नेल्सन मंडेला २७ वर्षांच्या कारावासानंतर ११ फेब्रुवारी १९९० रोजी तुरुंगातून बाहेर आले. पुढे ते दक्षिण आफ्रिकेचे राष्ट्राध्यक्ष झाले आणि क्षमेचा मार्ग निवडला.",
+        "hi": "रंगभेद के विरुद्ध लड़ने वाले नेल्सन मंडेला 27 वर्षों की क़ैद के बाद 11 फ़रवरी 1990 को जेल से बाहर आए। आगे वे दक्षिण अफ़्रीका के राष्ट्रपति बने और क्षमा का मार्ग चुना।",
+        "en": "Nelson Mandela, who fought apartheid, walked out of prison on 11 February 1990 after 27 years. He later became South Africa's president and chose the path of forgiveness."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "युधिष्ठिराचा कुत्रा",
+        "hi": "युधिष्ठिर का कुत्ता",
+        "en": "Yudhishthira and the dog"
+      },
+      "image": "https://bappaapp.com/art/yudhishthira.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "राज्य सोडून पांडव हिमालयाकडे निघाले. वाटेत एकेक करत सर्व भाऊ आणि द्रौपदी पडले; फक्त युधिष्ठिर आणि त्याच्यासोबत आलेला एक कुत्रा उरला. इंद्र रथ घेऊन आला, 'स्वर्गात चल, पण कुत्रा नाही.' युधिष्ठिर म्हणाला, 'ज्याने शेवटपर्यंत साथ दिली, त्याला सोडून मी स्वर्गही नाकारतो.' तेव्हा कुत्र्याने खरे रूप घेतले; ते स्वतः धर्मदेव होते. निष्ठेला निष्ठेनेच उत्तर द्यावे.",
+        "hi": "राज्य छोड़कर पांडव हिमालय की ओर चले। राह में एक-एक कर सब भाई और द्रौपदी गिर पड़े; केवल युधिष्ठिर और उनके साथ चला एक कुत्ता बचा। इंद्र रथ लेकर आए, 'स्वर्ग चलो, पर कुत्ता नहीं।' युधिष्ठिर बोले, 'जिसने अंत तक साथ दिया, उसे छोड़कर मैं स्वर्ग भी ठुकराता हूँ।' तब कुत्ते ने असली रूप लिया; वे स्वयं धर्मदेव थे। निष्ठा का उत्तर निष्ठा से ही देना चाहिए।",
+        "en": "Leaving their kingdom, the Pandavas set out for the Himalaya. One by one the brothers and Draupadi fell on the way; only Yudhishthira remained, with a dog that had followed him. Indra arrived in his chariot: 'Come to heaven, but not the dog.' Yudhishthira said, 'I refuse even heaven if I must abandon the one who stayed with me to the end.' The dog then showed its true form: it was Dharma himself. Answer loyalty with loyalty."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "क्षमा करणे म्हणजे भूतकाळाच्या तुरुंगातून स्वतःची सुटका करणे.",
+        "hi": "क्षमा करना यानी अतीत की क़ैद से ख़ुद को आज़ाद करना।",
+        "en": "To forgive is to set yourself free from the prison of the past."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणाला तरी मनापासून माफ करा.",
+        "hi": "आज किसी को मन से माफ़ कीजिए।",
+        "en": "Forgive someone today, from the heart."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "वर्षत सकळमंगळीं । ईश्वरनिष्ठांची मांदियाळी ॥\nअनवरत भूमंडळीं । भेटतु भूतां ॥"
+      },
+      "meaning": {
+        "mr": "सर्व मंगलांचा वर्षाव करणारे ईश्वरभक्तांचे समूह पृथ्वीवर सतत सर्व जीवांना भेटत राहोत.",
+        "hi": "सब मंगल बरसाने वाले ईश्वरनिष्ठ भक्तों के समूह धरती पर निरंतर सब जीवों से मिलते रहें।",
+        "en": "May gatherings of the devout, showering every blessing, keep meeting all beings across the earth."
+      }
+    }
+  ]
+}

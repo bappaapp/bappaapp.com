@@ -1,0 +1,63 @@
+{
+  "day": "01-26",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1950,
+      "title": {
+        "mr": "प्रजासत्ताक दिन",
+        "hi": "गणतंत्र दिवस",
+        "en": "Republic Day"
+      },
+      "text": {
+        "mr": "२६ जानेवारी १९५० रोजी भारताचे संविधान लागू झाले आणि भारत सार्वभौम प्रजासत्ताक बनला. डॉ. बाबासाहेब आंबेडकर संविधानाच्या मसुदा समितीचे अध्यक्ष होते.",
+        "hi": "26 जनवरी 1950 को भारत का संविधान लागू हुआ और भारत संप्रभु गणराज्य बना। डॉ. बाबासाहेब आंबेडकर संविधान की प्रारूप समिति के अध्यक्ष थे।",
+        "en": "On 26 January 1950 the Constitution came into force and India became a sovereign republic. Dr B. R. Ambedkar chaired the committee that drafted it."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "वसिष्ठांची कामधेनू",
+        "hi": "वसिष्ठ की कामधेनु",
+        "en": "Vasishtha's wish-granting cow"
+      },
+      "image": "https://bappaapp.com/art/kamadhenu-cow.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "राजा विश्वामित्र सैन्यासह वसिष्ठ ऋषींच्या आश्रमात आले. वसिष्ठांनी कामधेनूच्या कृपेने संपूर्ण सैन्याला भोजन दिले. ते पाहून राजाला कामधेनू हवीशी वाटली. वसिष्ठांनी नकार दिला; राजाने बळाने ती नेण्याचा प्रयत्न केला, पण कामधेनूच्या शक्तीपुढे सैन्य हरले. पराभूत विश्वामित्रांनी जाणले की तपाचे बळ शस्त्रांपेक्षा मोठे आहे, आणि ते स्वतः तपस्वी होऊन पुढे ब्रह्मर्षी झाले.",
+        "hi": "राजा विश्वामित्र सेना सहित वसिष्ठ ऋषि के आश्रम आए। वसिष्ठ ने कामधेनु की कृपा से पूरी सेना को भोजन कराया। यह देखकर राजा को कामधेनु चाहिए थी। वसिष्ठ ने मना किया; राजा ने बलपूर्वक उसे ले जाना चाहा, पर कामधेनु की शक्ति के आगे सेना हार गई। पराजित विश्वामित्र ने समझा कि तप का बल शस्त्र से बड़ा है, और स्वयं तपस्वी बनकर आगे ब्रह्मर्षि हुए।",
+        "en": "King Vishwamitra arrived at Sage Vasishtha's hermitage with his army. Through the grace of Kamadhenu, Vasishtha fed every soldier. The king wanted the cow for himself. Vasishtha refused; the king tried to take her by force, but his army was beaten by Kamadhenu's power. Vishwamitra understood that the strength of austerity is greater than weapons; he became an ascetic himself and in time a great sage."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "संविधान हे केवळ पुस्तक नाही, तर आपल्या एकत्र राहण्याचे वचन आहे.",
+        "hi": "संविधान केवल किताब नहीं, साथ रहने का हमारा वचन है।",
+        "en": "The Constitution is not just a book; it is our promise to live together."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "हक्कांसोबत कर्तव्येही लक्षात ठेवा.",
+        "hi": "अधिकारों के साथ कर्तव्य भी याद रखिए।",
+        "en": "Remember your duties along with your rights."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना चंदनाचे परी त्वां झिजावें ।\nपरी अंतरीं सज्जना नीववावें ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, चंदनाप्रमाणे स्वतः झिजावे आणि सुगंधाप्रमाणे सज्जनांचे अंतःकरण शांत करावे.",
+        "hi": "हे मन, चंदन की तरह स्वयं घिसो और सुगंध की तरह सज्जनों के अंतर्मन को शीतल करो।",
+        "en": "O mind, wear yourself away like sandalwood, and like its fragrance bring coolness to the hearts of good people."
+      }
+    }
+  ]
+}

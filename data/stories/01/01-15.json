@@ -1,0 +1,63 @@
+{
+  "day": "01-15",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1949,
+      "title": {
+        "mr": "भारतीय लष्कर दिन",
+        "hi": "भारतीय सेना दिवस",
+        "en": "Indian Army Day"
+      },
+      "text": {
+        "mr": "१५ जानेवारी १९४९ रोजी जनरल के. एम. करिअप्पा भारतीय लष्कराचे पहिले भारतीय सरसेनापती झाले. देशाचे रक्षण करणाऱ्या जवानांना सलाम करण्याचा हा दिवस.",
+        "hi": "15 जनवरी 1949 को जनरल के. एम. करिअप्पा भारतीय सेना के पहले भारतीय कमांडर-इन-चीफ़ बने। यह दिन देश की रक्षा करने वाले जवानों को सलाम करने का है।",
+        "en": "On 15 January 1949 General K. M. Cariappa became the first Indian Commander-in-Chief of the Indian Army. It is a day to salute the soldiers who guard the country."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "भीम आणि म्हाताऱ्या वानराची शेपूट",
+        "hi": "भीम और बूढ़े वानर की पूँछ",
+        "en": "Bhima and the old monkey's tail"
+      },
+      "image": "https://bappaapp.com/art/bhima-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "द्रौपदीसाठी सुगंधी कमळ आणायला निघालेल्या भीमाच्या वाटेत एक म्हातारा वानर शेपूट पसरून बसला होता. भीम गर्वाने म्हणाला, 'शेपूट बाजूला कर!' वानर म्हणाला, 'मी थकलो आहे, तूच बाजूला कर.' भीमाने सर्व ताकद लावली, पण शेपूट हललीही नाही. तो वानर म्हणजे हनुमान होते. भीमाने नम्रपणे नमस्कार केला. बळाचा गर्व करू नये; जगात आपल्यापेक्षा मोठे कोणी तरी असतेच.",
+        "hi": "द्रौपदी के लिए सुगंधित कमल लाने निकले भीम के रास्ते में एक बूढ़ा वानर पूँछ फैलाए बैठा था। भीम ने घमंड से कहा, 'पूँछ हटाओ!' वानर बोला, 'मैं थका हूँ, तुम ही हटा दो।' भीम ने पूरी ताक़त लगाई, पर पूँछ हिली तक नहीं। वह वानर हनुमान थे। भीम ने विनम्रता से प्रणाम किया। बल का घमंड नहीं करना चाहिए; दुनिया में हमसे बड़ा कोई न कोई होता ही है।",
+        "en": "On his way to fetch a fragrant lotus for Draupadi, Bhima found an old monkey lying across the path, its tail stretched out. 'Move your tail!' Bhima said proudly. 'I'm tired,' said the monkey, 'you move it.' Bhima strained with all his might, but the tail did not budge. The monkey was Hanuman. Bhima bowed humbly. Never be proud of your strength; there is always someone stronger."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "धैर्य म्हणजे भीती नसणे नव्हे, तर भीतीवर मात करणे.",
+        "hi": "साहस का अर्थ डर का न होना नहीं, डर पर जीत पाना है।",
+        "en": "Courage is not the absence of fear, but mastery over it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एका सैनिकाच्या कुटुंबाचा विचार करा आणि मनापासून आभार माना.",
+        "hi": "आज किसी सैनिक के परिवार के बारे में सोचिए और मन से आभार मानिए।",
+        "en": "Think of a soldier's family today, and give thanks from the heart."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "पुण्य पर उपकार पाप ते परपीडा ।\nआणिक नाहीं जोडा दुजा यासी ॥"
+      },
+      "meaning": {
+        "mr": "दुसऱ्यावर उपकार करणे हेच पुण्य आणि दुसऱ्याला दुःख देणे हेच पाप. धर्माचे सार यापेक्षा वेगळे नाही.",
+        "hi": "दूसरों पर उपकार ही पुण्य है और दूसरों को पीड़ा देना ही पाप। धर्म का सार इससे अलग नहीं।",
+        "en": "Helping others is virtue; hurting others is sin. There is nothing else to set beside this."
+      }
+    }
+  ]
+}

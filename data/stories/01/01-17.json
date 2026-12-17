@@ -1,0 +1,63 @@
+{
+  "day": "01-17",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1706,
+      "title": {
+        "mr": "बेंजामिन फ्रँकलिन जन्मदिन",
+        "hi": "बेंजामिन फ़्रैंकलिन जन्मदिवस",
+        "en": "Benjamin Franklin's birthday"
+      },
+      "text": {
+        "mr": "वैज्ञानिक, लेखक आणि अमेरिकेच्या स्वातंत्र्यलढ्यातील नेते बेंजामिन फ्रँकलिन यांचा जन्म १७ जानेवारी १७०६ रोजी झाला. पतंगाच्या प्रयोगातून त्यांनी विजेचे स्वरूप समजावून दिले.",
+        "hi": "वैज्ञानिक, लेखक और अमेरिका के स्वतंत्रता संग्राम के नेता बेंजामिन फ़्रैंकलिन का जन्म 17 जनवरी 1706 को हुआ। पतंग के प्रयोग से उन्होंने बिजली का स्वरूप समझाया।",
+        "en": "Benjamin Franklin, scientist, writer and a leader of American independence, was born on 17 January 1706. His kite experiment helped show the nature of lightning."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "जटायूचे बलिदान",
+        "hi": "जटायु का बलिदान",
+        "en": "Jatayu's sacrifice"
+      },
+      "image": "https://bappaapp.com/art/jatayu-vulture.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "रावण सीतेला पळवून नेत असताना वृद्ध गिधाड जटायूने तिचा आक्रोश ऐकला. आपण म्हातारे आहोत, रावण बलाढ्य आहे, हे माहीत असूनही जटायू त्याच्यावर तुटून पडला. रावणाने त्याचे पंख छाटले. रामाला सीता कोणत्या दिशेला नेली हे सांगेपर्यंत जटायूने प्राण धरून ठेवले. रामाने स्वतः त्याचे अंत्यसंस्कार केले. अन्यायाविरुद्ध उभे राहणे हेच खरे शौर्य, विजय मिळो वा न मिळो.",
+        "hi": "रावण सीता को हरकर ले जा रहा था, तब बूढ़े गिद्ध जटायु ने उनकी पुकार सुनी। वह बूढ़ा है और रावण बलवान, यह जानते हुए भी जटायु उस पर टूट पड़े। रावण ने उनके पंख काट दिए। राम को यह बताने तक कि सीता किस दिशा में ले जाई गईं, जटायु ने प्राण थामे रखे। राम ने स्वयं उनका अंतिम संस्कार किया। अन्याय के विरुद्ध खड़ा होना ही सच्चा शौर्य है, जीत मिले या न मिले।",
+        "en": "As Ravana carried Sita away, the old vulture Jatayu heard her cry. Though he was old and Ravana mighty, Jatayu flew at him. Ravana cut off his wings. Jatayu held on to life until he could tell Rama which way Sita had been taken. Rama himself performed his last rites. Standing up to injustice is true bravery, whether or not you win."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "लहान माणूसही मोठे काम करू शकतो, फक्त सुरुवात करायला हवी.",
+        "hi": "छोटा व्यक्ति भी बड़ा काम कर सकता है, बस शुरुआत करनी होती है।",
+        "en": "A small person can do a great thing; it only takes a start."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "चुकीचे दिसले तर गप्प बसू नका.",
+        "hi": "ग़लत दिखे तो चुप मत रहिए।",
+        "en": "If you see something wrong, don't stay silent."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "लहानपण दे गा देवा । मुंगी साखरेचा रवा ॥\nऐरावत रत्न थोर । त्यासी अंकुशाचा मार ॥"
+      },
+      "meaning": {
+        "mr": "देवा, मला लहानपण दे. लहान मुंगीला साखरेचा कण मिळतो, पण मोठ्या ऐरावतालाही अंकुशाचा मार खावा लागतो. नम्रतेतच खरे सुख आहे.",
+        "hi": "हे प्रभु, मुझे छोटापन दो। नन्ही चींटी को शक्कर का दाना मिलता है, पर विशाल ऐरावत को भी अंकुश की मार सहनी पड़ती है। विनम्रता में ही सच्चा सुख है।",
+        "en": "Lord, give me smallness. The tiny ant gets a grain of sugar, while even mighty Airavata must bear the goad. True ease lies in humility."
+      }
+    }
+  ]
+}

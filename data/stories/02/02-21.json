@@ -1,0 +1,63 @@
+{
+  "day": "02-21",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1952,
+      "title": {
+        "mr": "आंतरराष्ट्रीय मातृभाषा दिन",
+        "hi": "अंतरराष्ट्रीय मातृभाषा दिवस",
+        "en": "International Mother Language Day"
+      },
+      "text": {
+        "mr": "२१ फेब्रुवारी १९५२ रोजी ढाक्यात बांगला भाषेच्या हक्कासाठी विद्यार्थ्यांनी बलिदान दिले. त्यांच्या स्मरणार्थ युनेस्कोने हा दिवस आंतरराष्ट्रीय मातृभाषा दिन म्हणून घोषित केला.",
+        "hi": "21 फ़रवरी 1952 को ढाका में बांग्ला भाषा के अधिकार के लिए छात्रों ने बलिदान दिया। उनकी स्मृति में यूनेस्को ने इसे अंतरराष्ट्रीय मातृभाषा दिवस घोषित किया।",
+        "en": "On 21 February 1952 students in Dhaka gave their lives for the right to their Bengali language. In their memory UNESCO declared the day International Mother Language Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "ज्ञानेश्वरांचे रेड्यामुखी वेद",
+        "hi": "ज्ञानेश्वर और वेद बोलता भैंसा",
+        "en": "Dnyaneshwar and the buffalo who recited the Vedas"
+      },
+      "image": "https://bappaapp.com/art/dnyaneshwar-sant.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "संन्याशाची मुले म्हणून पैठणच्या ब्राह्मणांनी ज्ञानेश्वर आणि भावंडांना वेदाधिकार नाकारला. ज्ञानेश्वर म्हणाले, 'सर्वांमध्ये एकच आत्मा आहे.' कोणीतरी चेष्टेने समोरच्या रेड्याकडे बोट दाखवले, 'मग याच्याकडून वेद म्हणवून दाखव!' ज्ञानेश्वरांनी रेड्याच्या पाठीवर हात ठेवला आणि रेडा स्पष्ट वेद म्हणू लागला. सर्वजण नतमस्तक झाले. ज्ञान कोणा एकाची मक्तेदारी नाही.",
+        "hi": "संन्यासी की संतान होने के कारण पैठण के ब्राह्मणों ने ज्ञानेश्वर और उनके भाई-बहनों को वेद का अधिकार नहीं दिया। ज्ञानेश्वर बोले, 'सबमें एक ही आत्मा है।' किसी ने मज़ाक में सामने खड़े भैंसे की ओर इशारा किया, 'तो इससे वेद बुलवाकर दिखाओ!' ज्ञानेश्वर ने भैंसे की पीठ पर हाथ रखा और भैंसा स्पष्ट वेद बोलने लगा। सब नतमस्तक हो गए। ज्ञान किसी एक की बपौती नहीं।",
+        "en": "Because they were children of a monk who had returned to family life, the brahmins of Paithan denied Dnyaneshwar and his siblings the right to the Vedas. Dnyaneshwar said, 'The same Self is in everyone.' Someone mockingly pointed to a buffalo: 'Then make this one recite the Vedas!' Dnyaneshwar placed his hand on its back, and the buffalo began to chant the Vedas clearly. Everyone bowed. Knowledge is no one's private property."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मातृभाषा ही मनाची पहिली भाषा.",
+        "hi": "मातृभाषा मन की पहली भाषा है।",
+        "en": "The mother tongue is the first language of the heart."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांशी मातृभाषेत एखादी कविता म्हणा.",
+        "hi": "आज बच्चों के साथ मातृभाषा में कोई कविता गाइए।",
+        "en": "Recite a poem in your mother tongue with the children today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "युगें अठ्ठावीस विटेवरी उभा ।\nवामांगीं रखुमाई दिसे दिव्य शोभा ॥"
+      },
+      "meaning": {
+        "mr": "अठ्ठावीस युगांपासून विठ्ठल विटेवर उभा आहे, आणि डाव्या बाजूला रखुमाई दिव्य शोभेने दिसते.",
+        "hi": "अट्ठाईस युगों से विट्ठल ईंट पर खड़े हैं, और बाईं ओर रखुमाई दिव्य शोभा से दिखती हैं।",
+        "en": "For twenty-eight ages Vitthal has stood on the brick, with Rukmini at his left, radiant and divine."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "01-23",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1897,
+      "title": {
+        "mr": "पराक्रम दिवस: नेताजी सुभाषचंद्र बोस जयंती",
+        "hi": "पराक्रम दिवस: नेताजी सुभाषचंद्र बोस जयंती",
+        "en": "Parakram Diwas: Netaji Subhas Chandra Bose's birth anniversary"
+      },
+      "text": {
+        "mr": "'तुम मुझे खून दो, मैं तुम्हें आज़ादी दूँगा' अशी हाक देणारे नेताजी सुभाषचंद्र बोस यांचा जन्म २३ जानेवारी १८९७ रोजी कटक येथे झाला. त्यांनी आझाद हिंद सेनेचे नेतृत्व केले.",
+        "hi": "'तुम मुझे ख़ून दो, मैं तुम्हें आज़ादी दूँगा' का आह्वान करने वाले नेताजी सुभाषचंद्र बोस का जन्म 23 जनवरी 1897 को कटक में हुआ। उन्होंने आज़ाद हिंद फ़ौज का नेतृत्व किया।",
+        "en": "Netaji Subhas Chandra Bose, who called 'Give me blood and I will give you freedom', was born in Cuttack on 23 January 1897. He led the Azad Hind Fauj."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "परशुराम आणि गणपतीचा दात",
+        "hi": "परशुराम और गणेश का दाँत",
+        "en": "Parashurama and Ganesha's tusk"
+      },
+      "image": "https://bappaapp.com/art/parashurama-axe-bow.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "परशुराम शिवदर्शनासाठी कैलासावर आले, पण शिव ध्यानात होते आणि दारावर गणपती पहारा देत होता. गणपतीने त्यांना अडवले. संतापलेल्या परशुरामांनी शिवाने दिलेला परशू फेकला. पित्याच्या शस्त्राचा मान राखण्यासाठी गणपतीने तो प्रहार आपल्या दातावर झेलला आणि एक दात तुटला. म्हणून गणपती 'एकदंत' झाला. कर्तव्य आणि आदर एकाच वेळी जपणे हेच खरे शहाणपण.",
+        "hi": "परशुराम शिव दर्शन के लिए कैलाश आए, पर शिव ध्यान में थे और द्वार पर गणेश पहरा दे रहे थे। गणेश ने उन्हें रोक दिया। क्रोधित परशुराम ने शिव का दिया परशु फेंका। पिता के शस्त्र का मान रखने के लिए गणेश ने वह प्रहार अपने दाँत पर सह लिया और एक दाँत टूट गया। इसलिए गणेश 'एकदंत' कहलाए। कर्तव्य और आदर एक साथ निभाना ही सच्ची समझदारी है।",
+        "en": "Parashurama came to Kailash to see Shiva, but Shiva was in meditation and Ganesha was guarding the door. Ganesha stopped him. In anger Parashurama threw the axe Shiva had given him. To honour his father's weapon, Ganesha took the blow on his tusk, and it broke. That is why he is called Ekadanta, the one-tusked. Keeping both duty and respect at once is true wisdom."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वातंत्र्य मिळवण्याइतकेच ते जपणेही महत्त्वाचे.",
+        "hi": "आज़ादी पाने जितना ही उसे सँभालना भी ज़रूरी है।",
+        "en": "Guarding freedom matters as much as winning it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "भीती वाटली तरी पहिले पाऊल टाका; धैर्य मागून येते.",
+        "hi": "डर लगे तब भी पहला क़दम बढ़ाइए; साहस पीछे से आता है।",
+        "en": "Take the first step even when afraid; courage follows."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "तीर्थ विठ्ठल क्षेत्र विठ्ठल ।\nदेव विठ्ठल देवपूजा विठ्ठल ॥"
+      },
+      "meaning": {
+        "mr": "माझे तीर्थ विठ्ठल, माझे क्षेत्र विठ्ठल; देवही विठ्ठल आणि देवपूजाही विठ्ठलच.",
+        "hi": "मेरा तीर्थ विट्ठल, मेरा क्षेत्र विट्ठल; देव भी विट्ठल और देवपूजा भी विट्ठल।",
+        "en": "Vitthal is my pilgrimage and my holy place; Vitthal is God, and Vitthal is the worship too."
+      }
+    }
+  ]
+}

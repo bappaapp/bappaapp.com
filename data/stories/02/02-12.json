@@ -1,0 +1,63 @@
+{
+  "day": "02-12",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1824,
+      "title": {
+        "mr": "स्वामी दयानंद सरस्वती जयंती",
+        "hi": "स्वामी दयानंद सरस्वती जयंती",
+        "en": "Swami Dayanand Saraswati's birth anniversary"
+      },
+      "text": {
+        "mr": "आर्य समाजाचे संस्थापक स्वामी दयानंद सरस्वती यांचा जन्म १२ फेब्रुवारी १८२४ रोजी गुजरातमधील टंकारा येथे झाला. 'वेदांकडे परत चला' असा संदेश देत त्यांनी अंधश्रद्धा आणि भेदभावाला विरोध केला.",
+        "hi": "आर्य समाज के संस्थापक स्वामी दयानंद सरस्वती का जन्म 12 फ़रवरी 1824 को गुजरात के टंकारा में हुआ। 'वेदों की ओर लौटो' का संदेश देते हुए उन्होंने अंधविश्वास और भेदभाव का विरोध किया।",
+        "en": "Swami Dayanand Saraswati, founder of the Arya Samaj, was born at Tankara in Gujarat on 12 February 1824. With the call 'Back to the Vedas', he opposed superstition and discrimination."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "इंद्र आणि मुंग्यांची रांग",
+        "hi": "इंद्र और चींटियों की कतार",
+        "en": "Indra and the parade of ants"
+      },
+      "image": "https://bappaapp.com/art/indra-vajra.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "वृत्रासुराला हरवल्यानंतर इंद्राला आपल्या वैभवाचा गर्व झाला आणि त्याने विश्वकर्म्याला कधीही न संपणारा महाल बांधायला लावला. एके दिवशी एक बालक आला आणि महालातून जाणारी मुंग्यांची लांब रांग पाहून हसला. 'या प्रत्येक मुंगीने कधी काळी इंद्रपद भोगले होते,' तो म्हणाला. इंद्र स्तब्ध झाला. तो बालक विष्णू होते. पद आणि वैभव तात्पुरते असते; नम्रता कायमची.",
+        "hi": "वृत्रासुर को हराने के बाद इंद्र को अपने वैभव का घमंड हुआ और उसने विश्वकर्मा से कभी ख़त्म न होने वाला महल बनवाना शुरू किया। एक दिन एक बालक आया और महल से गुज़रती चींटियों की लंबी कतार देखकर हँसा। 'इनमें से हर चींटी कभी इंद्र पद भोग चुकी है,' वह बोला। इंद्र स्तब्ध रह गए। वह बालक विष्णु थे। पद और वैभव अस्थायी हैं; विनम्रता स्थायी।",
+        "en": "After defeating the demon Vritra, Indra grew proud and made the divine architect build him an endless palace. One day a boy arrived and laughed at a long line of ants marching through the hall. 'Each of these ants was once an Indra,' he said. Indra was stunned. The boy was Vishnu. Titles and splendour pass; humility lasts."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सत्याचा शोध घेणारा कधीच अंधश्रद्धेत अडकत नाही.",
+        "hi": "सत्य की खोज करने वाला कभी अंधविश्वास में नहीं फँसता।",
+        "en": "One who seeks the truth does not get caught in superstition."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज 'का?' हा प्रश्न एखाद्या सवयीला विचारा.",
+        "hi": "आज अपनी किसी आदत से 'क्यों?' पूछिए।",
+        "en": "Ask 'why?' of one of your habits today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "राजस सुकुमार मदनाचा पुतळा ।\nरविशशिकळा लोपलिया ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाचे रूप इतके राजस आणि सुकुमार आहे की त्यापुढे सूर्य-चंद्राचे तेजही फिके पडते.",
+        "hi": "विट्ठल का रूप इतना राजसी और सुकोमल है कि उसके आगे सूर्य-चंद्र की आभा भी फीकी पड़ जाती है।",
+        "en": "So regal and tender is Vitthal's form that even the light of sun and moon fades before it."
+      }
+    }
+  ]
+}
