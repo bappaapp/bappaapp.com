@@ -1,0 +1,62 @@
+{
+  "day": "11-14",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1889,
+      "title": {
+        "mr": "बालदिन",
+        "hi": "बाल दिवस",
+        "en": "Children's Day"
+      },
+      "text": {
+        "mr": "भारताचे पहिले पंतप्रधान पंडित जवाहरलाल नेहरू यांचा जन्म १४ नोव्हेंबर १८८९ रोजी अलाहाबाद येथे झाला. मुलांवरील त्यांच्या प्रेमामुळे मुले त्यांना 'चाचा नेहरू' म्हणत. त्यांच्या जन्मदिनी बालदिन साजरा होतो.",
+        "hi": "भारत के पहले प्रधानमंत्री पंडित जवाहरलाल नेहरू का जन्म 14 नवंबर 1889 को इलाहाबाद में हुआ। बच्चों से उनके प्रेम के कारण बच्चे उन्हें 'चाचा नेहरू' कहते थे। उनके जन्मदिन पर बाल दिवस मनाया जाता है।",
+        "en": "India's first Prime Minister, Pandit Jawaharlal Nehru, was born in Allahabad on 14 November 1889. Children called him 'Chacha Nehru' for his fondness for them, and Children's Day is celebrated on his birthday."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बाल अष्टावक्र",
+        "hi": "बालक अष्टावक्र",
+        "en": "Young Ashtavakra"
+      },
+      "image": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "अष्टावक्राचे शरीर आठ ठिकाणी वाकलेले होते. बारा वर्षांचा असताना तो राजा जनकाच्या विद्वत्सभेत गेला, जिथे पंडित बंदी याने त्याच्या वडिलांना वादात हरवले होते. त्याला पाहून सभा हसू लागली. अष्टावक्र म्हणाला, 'मला वाटले इथे ज्ञानी लोक आहेत; पण हे तर चामड्याचा व्यापार करणारे दिसतात, जे फक्त शरीर पाहतात.' सभा निःशब्द झाली. त्याने बंदीला वादात हरवले, आणि जनक स्वतः त्याचे शिष्य झाले. मुलाला त्याच्या वयावरून किंवा रूपावरून कमी लेखू नका.",
+        "hi": "अष्टावक्र का शरीर आठ जगह से टेढ़ा था। बारह वर्ष की आयु में वे राजा जनक की विद्वत्सभा में गए, जहाँ पंडित बंदी ने उनके पिता को शास्त्रार्थ में हराया था। उन्हें देखकर सभा हँसने लगी। अष्टावक्र बोले, 'मुझे लगा था यहाँ ज्ञानी लोग हैं; पर ये तो चमड़े के व्यापारी दिखते हैं, जो केवल शरीर देखते हैं।' सभा निःशब्द हो गई। उन्होंने बंदी को शास्त्रार्थ में हराया, और जनक स्वयं उनके शिष्य बने। बच्चे को उसकी उम्र या रूप से कम मत आँकिए।",
+        "en": "Ashtavakra's body was bent in eight places. At twelve he walked into King Janaka's assembly of scholars, where the pundit Bandi had once defeated his father in debate. The assembly burst out laughing at him. 'I thought this was a gathering of the wise,' said Ashtavakra, 'but you look like leather merchants who see only the skin.' The hall fell silent. He defeated Bandi in debate, and Janaka himself became his disciple. Never judge a child by age or appearance."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मुलांना काय विचार करायचा हे नाही, कसा विचार करायचा हे शिकवा.",
+        "hi": "बच्चों को क्या सोचना है यह नहीं, कैसे सोचना है यह सिखाइए।",
+        "en": "Teach children how to think, not what to think."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांसोबत एक तास फक्त त्यांच्या आवडीचे खेळ खेळा, फोन बाजूला ठेवून.",
+        "hi": "आज बच्चों के साथ एक घंटा सिर्फ़ उनकी पसंद के खेल खेलिए, फ़ोन अलग रखकर।",
+        "en": "Today, spend an hour playing only the games your children choose, with your phone put away."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "जें जें भेटे भूत । तें तें मानिजे भगवंत ॥\nहा भक्तियोगु निश्चित । जाण माझा ॥"
+      },
+      "meaning": {
+        "mr": "जो जो जीव भेटेल, त्याला भगवंत मानावे; हाच माझा खरा भक्तियोग आहे असे भगवान सांगतात.",
+        "hi": "जो भी जीव मिले, उसे भगवान मानो; यही मेरा सच्चा भक्तियोग है, ऐसा भगवान कहते हैं।",
+        "en": "See God in every being you meet; this, says the Lord, is surely my path of devotion."
+      }
+    }
+  ]
+}

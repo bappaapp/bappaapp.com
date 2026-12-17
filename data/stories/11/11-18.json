@@ -1,0 +1,63 @@
+{
+  "day": "11-18",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2018,
+      "title": {
+        "mr": "निसर्गोपचार दिन",
+        "hi": "प्राकृतिक चिकित्सा दिवस",
+        "en": "Naturopathy Day"
+      },
+      "text": {
+        "mr": "१८ नोव्हेंबर १९४५ रोजी गांधीजी पुण्याजवळील निसर्गोपचार आश्रमाशी जोडले गेले; त्याच्या स्मरणार्थ २०१८ पासून हा दिवस राष्ट्रीय निसर्गोपचार दिन म्हणून साजरा होतो. योग्य आहार, पाणी, सूर्यप्रकाश, मोकळी हवा आणि विश्रांती हीच शरीराची नैसर्गिक औषधे.",
+        "hi": "18 नवंबर 1945 को गांधीजी पुणे के पास प्राकृतिक चिकित्सा आश्रम से जुड़े; उसकी याद में 2018 से यह दिन राष्ट्रीय प्राकृतिक चिकित्सा दिवस के रूप में मनाया जाता है। सही आहार, पानी, धूप, खुली हवा और विश्राम ही शरीर की प्राकृतिक दवाएँ हैं।",
+        "en": "On 18 November 1945 Gandhiji became associated with the nature cure ashram near Pune, and since 2018 the date has been marked as National Naturopathy Day. Good food, water, sunlight, fresh air and rest are the body's natural medicines."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बला आणि अतिबला",
+        "hi": "बला और अतिबला",
+        "en": "Bala and Atibala"
+      },
+      "image": "https://bappaapp.com/art/rama-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "विश्वामित्र राम-लक्ष्मणाला यज्ञरक्षणासाठी घेऊन निघाले. शरयूच्या काठी त्यांनी दोघांना 'बला' आणि 'अतिबला' या दोन विद्या शिकवल्या. त्यांच्या प्रभावाने भूक, तहान आणि थकवा जाणवत नाही आणि झोपेतही शरीर सुरक्षित राहते, असे वाल्मीकी सांगतात. श्वास, मन आणि शरीर यांचा ताळमेळ साधला की माणूस आतून बळकट होतो. आजचा प्राणायाम आणि योग हीच जुनी शिकवण पुढे नेतात.",
+        "hi": "विश्वामित्र राम-लक्ष्मण को यज्ञ रक्षा के लिए लेकर चले। सरयू के तट पर उन्होंने दोनों को 'बला' और 'अतिबला' नाम की दो विद्याएँ सिखाईं। उनके प्रभाव से भूख, प्यास और थकान नहीं लगती और नींद में भी शरीर सुरक्षित रहता है, ऐसा वाल्मीकि बताते हैं। श्वास, मन और शरीर में तालमेल हो तो मनुष्य भीतर से मज़बूत होता है। आज का प्राणायाम और योग इसी पुरानी सीख को आगे बढ़ाते हैं।",
+        "en": "Vishwamitra set out with Rama and Lakshmana to guard his sacrifice. On the banks of the Sarayu he taught them two disciplines, Bala and Atibala, which, Valmiki says, free one from hunger, thirst and fatigue and keep the body safe even in sleep. When breath, mind and body work in harmony, a person grows strong within. Today's pranayama and yoga carry that old teaching forward."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "निसर्गाच्या जवळ गेलो की शरीर स्वतःच बरे होऊ लागते.",
+        "hi": "प्रकृति के क़रीब जाएँ तो शरीर ख़ुद ठीक होने लगता है।",
+        "en": "Move closer to nature and the body begins to heal itself."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज रात्री जेवण लवकर करा आणि झोपण्यापूर्वी एक तास स्क्रीनपासून दूर राहा.",
+        "hi": "आज रात भोजन जल्दी कीजिए और सोने से एक घंटा पहले स्क्रीन से दूर रहिए।",
+        "en": "Tonight, eat dinner early and stay away from screens for an hour before bed."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आलिया भोगासी असावें सादर ।\nदेवावरी भार ठेवूनियां ॥"
+      },
+      "meaning": {
+        "mr": "जे भोग वाट्याला येतील ते धैर्याने स्वीकारावेत आणि सगळा भार देवावर सोडावा.",
+        "hi": "जो भोग हिस्से में आए, उसे धैर्य से स्वीकार करो और सारा भार भगवान पर छोड़ दो।",
+        "en": "Meet whatever comes your way with readiness, leaving the burden on God."
+      }
+    }
+  ]
+}

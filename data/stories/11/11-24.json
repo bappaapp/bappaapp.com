@@ -1,0 +1,62 @@
+{
+  "day": "11-24",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1675,
+      "title": {
+        "mr": "गुरु तेग बहादूर बलिदान दिन",
+        "hi": "गुरु तेग बहादुर शहीदी दिवस",
+        "en": "Guru Tegh Bahadur's martyrdom"
+      },
+      "text": {
+        "mr": "शिखांचे नववे गुरु, गुरु तेग बहादूर यांनी २४ नोव्हेंबर १६७५ रोजी दिल्लीत बलिदान दिले. काश्मिरी पंडितांच्या धर्मस्वातंत्र्यासाठी त्यांनी औरंगजेबासमोर झुकण्यास नकार दिला. दुसऱ्यांच्या श्रद्धेच्या रक्षणासाठी प्राण देणारे म्हणून त्यांना 'हिंद की चादर' म्हणतात. दिल्लीतील गुरुद्वारा शीशगंज साहिब त्याच जागी आहे.",
+        "hi": "सिखों के नौवें गुरु, गुरु तेग बहादुर ने 24 नवंबर 1675 को दिल्ली में बलिदान दिया। कश्मीरी पंडितों की धार्मिक स्वतंत्रता के लिए उन्होंने औरंगज़ेब के आगे झुकने से इनकार किया। दूसरों की आस्था की रक्षा के लिए प्राण देने वाले के रूप में उन्हें 'हिंद की चादर' कहा जाता है। दिल्ली का गुरुद्वारा शीशगंज साहिब उसी स्थान पर है।",
+        "en": "Guru Tegh Bahadur, the ninth Sikh Guru, was martyred in Delhi on 24 November 1675 after refusing to bow to Aurangzeb, standing up for the religious freedom of Kashmiri Pandits. For giving his life to protect others' faith he is called 'Hind di Chadar', the shield of India. Gurdwara Sis Ganj Sahib stands at the spot."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "जीमूतवाहन",
+        "hi": "जीमूतवाहन",
+        "en": "Jimutavahana"
+      },
+      "image": "https://bappaapp.com/art/garuda-eagle-vahana.webp",
+      "text": {
+        "mr": "गरुड रोज एका नागाला खात असे; नागांनी त्याच्याशी करार केला होता की रोज एक नाग स्वतःहून शिळेवर येईल. एके दिवशी शंखचूड नावाच्या तरुण नागाची पाळी होती; त्याची आई आक्रोश करत होती. विद्याधर राजकुमार जीमूतवाहन तिथून जात होता. त्याचे मन कळवळले. तो लाल वस्त्र पांघरून शंखचूडाच्या जागी शिळेवर झोपला. गरुडाने त्याला उचलले, पण त्याच्या चेहऱ्यावरची शांती पाहून थांबला. सत्य कळताच गरुडाने नाग खाणे कायमचे सोडले. दुसऱ्याच्या प्राणांसाठी स्वतःचे प्राण देणे हा सर्वोच्च धर्म.",
+        "hi": "गरुड़ रोज़ एक नाग खाते थे; नागों ने उनसे समझौता किया था कि रोज़ एक नाग स्वयं शिला पर आएगा। एक दिन शंखचूड़ नाम के युवा नाग की बारी थी; उसकी माँ विलाप कर रही थी। विद्याधर राजकुमार जीमूतवाहन वहाँ से गुज़र रहे थे। उनका मन द्रवित हुआ। वे लाल वस्त्र ओढ़कर शंखचूड़ की जगह शिला पर लेट गए। गरुड़ ने उन्हें उठाया, पर उनके चेहरे की शांति देखकर रुक गए। सत्य जानकर गरुड़ ने नाग खाना सदा के लिए छोड़ दिया। दूसरे के प्राणों के लिए अपने प्राण देना सर्वोच्च धर्म है।",
+        "en": "Garuda used to eat one serpent each day, and the Nagas had agreed to send one to a rock daily. One day it was the turn of a young Naga, Shankhachuda, whose mother was wailing. Prince Jimutavahana, passing by, was moved; wrapping himself in a red cloth, he lay on the rock in Shankhachuda's place. Garuda seized him but paused at the calm on his face, and on learning the truth gave up eating serpents for ever. To give one's life for another is the highest duty."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "दुसऱ्याच्या श्रद्धेचे रक्षण करणारा, स्वतःच्या श्रद्धेचा खरा सन्मान करतो.",
+        "hi": "दूसरे की आस्था की रक्षा करने वाला, अपनी आस्था का सच्चा सम्मान करता है।",
+        "en": "One who protects another's faith truly honours their own."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज दुसऱ्या धर्माच्या एखाद्या प्रार्थनास्थळाबद्दल किंवा परंपरेबद्दल आदराने जाणून घ्या.",
+        "hi": "आज किसी दूसरे धर्म के प्रार्थना स्थल या परंपरा के बारे में आदर से जानिए।",
+        "en": "Today, learn respectfully about a place of worship or tradition of another faith."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "जे खळांची व्यंकटी सांडो । तयां सत्कर्मीं रती वाढो ॥\nभूतां परस्परें पडो । मैत्र जीवांचें ॥"
+      },
+      "meaning": {
+        "mr": "दुष्टांचा दुष्टपणा नाहीसा होवो, त्यांना सत्कर्माची आवड लागो, आणि सर्व जीवांमध्ये परस्पर मैत्री निर्माण होवो.",
+        "hi": "दुष्टों की कुटिलता मिट जाए, उनमें सत्कर्म की रुचि बढ़े, और सब जीवों में आपसी मैत्री हो।",
+        "en": "May the crookedness of the wicked fall away, may they come to love good deeds, and may all beings be bound in friendship."
+      }
+    }
+  ]
+}

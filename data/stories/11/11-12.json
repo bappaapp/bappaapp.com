@@ -1,0 +1,62 @@
+{
+  "day": "11-12",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1896,
+      "title": {
+        "mr": "राष्ट्रीय पक्षी दिन",
+        "hi": "राष्ट्रीय पक्षी दिवस",
+        "en": "National Bird Day"
+      },
+      "text": {
+        "mr": "'भारताचे पक्षीपुरुष' डॉ. सलीम अली यांचा जन्म १२ नोव्हेंबर १८९६ रोजी मुंबईत झाला. लहानपणी मारलेल्या एका चिमणीबद्दलच्या कुतूहलातून त्यांचा पक्षीनिरीक्षणाचा प्रवास सुरू झाला. 'द बुक ऑफ इंडियन बर्ड्स' हे त्यांचे पुस्तक आजही पक्षीप्रेमींचे मार्गदर्शक आहे.",
+        "hi": "'भारत के पक्षी पुरुष' डॉ. सालिम अली का जन्म 12 नवंबर 1896 को मुंबई में हुआ। बचपन में मारी गई एक गौरैया के बारे में जिज्ञासा से उनकी पक्षी-अवलोकन यात्रा शुरू हुई। 'द बुक ऑफ़ इंडियन बर्ड्स' उनकी पुस्तक आज भी पक्षी प्रेमियों की मार्गदर्शक है।",
+        "en": "Dr Salim Ali, the Birdman of India, was born in Mumbai on 12 November 1896. Curiosity about a sparrow he shot as a boy started his life of birdwatching, and his Book of Indian Birds is still the birdwatcher's guide."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "काकभुशुंडी आणि गरुड",
+        "hi": "काकभुशुंडि और गरुड़",
+        "en": "The crow who taught Garuda"
+      },
+      "image": "https://bappaapp.com/art/garuda-eagle-vahana.webp",
+      "text": {
+        "mr": "रामाला नागपाशात अडकलेले पाहून गरुडाच्या मनात शंका आली: 'हा खरंच देव असेल तर असा बांधला कसा गेला?' शंकेने अस्वस्थ गरुड अनेकांकडे गेला. शेवटी शिवाने त्याला निलगिरी पर्वतावरील एका वृद्ध कावळ्याकडे, काकभुशुंडीकडे पाठवले. पक्षिराज गरुडाने त्या साध्या कावळ्याकडून नम्रपणे संपूर्ण रामकथा ऐकली, आणि त्याच्या शंका दूर झाल्या. ज्ञान कोणाकडूनही मिळू शकते; पक्ष्यांचा राजा असूनही शिष्य होण्याची तयारी हवी.",
+        "hi": "राम को नागपाश में बँधा देखकर गरुड़ के मन में शंका आई: 'ये सचमुच भगवान हैं तो ऐसे कैसे बँध गए?' शंका से बेचैन गरुड़ कई लोगों के पास गए। अंत में शिव ने उन्हें नीलगिरि पर्वत के एक वृद्ध कौए, काकभुशुंडि के पास भेजा। पक्षिराज गरुड़ ने उस साधारण कौए से विनम्रता से पूरी रामकथा सुनी, और उनकी शंकाएँ दूर हुईं। ज्ञान किसी से भी मिल सकता है; पक्षियों का राजा होकर भी शिष्य बनने की तैयारी चाहिए।",
+        "en": "Seeing Rama bound by serpent-arrows, Garuda began to doubt: 'If he is truly God, how could he be bound?' Troubled, he went from one teacher to another until Shiva sent him to an old crow, Kakabhushundi, on the Nilgiri mountain. The king of birds humbly heard the whole Rama story from that ordinary crow, and his doubts melted away. Wisdom can come from anyone; even a king must be willing to be a student."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पक्ष्यांची किलबिल कमी झाली, तर निसर्ग आपल्याला इशारा देतोय.",
+        "hi": "पक्षियों की चहचहाहट कम हुई, तो प्रकृति हमें चेतावनी दे रही है।",
+        "en": "When birdsong fades, nature is sending us a warning."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज सकाळी दहा मिनिटे शांत बसून किती प्रकारचे पक्षी दिसतात किंवा ऐकू येतात ते मोजा.",
+        "hi": "आज सुबह दस मिनट शांत बैठकर गिनिए कि कितने प्रकार के पक्षी दिखते या सुनाई देते हैं।",
+        "en": "This morning, sit quietly for ten minutes and count how many kinds of birds you see or hear."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "जेथें जातों तेथें तूं माझा सांगाती ।\nचालविसी हातीं धरूनियां ॥"
+      },
+      "meaning": {
+        "mr": "मी जिथे जातो तिथे तू माझा सोबती असतोस; माझा हात धरून तूच मला चालवतोस.",
+        "hi": "मैं जहाँ जाता हूँ, वहाँ तुम मेरे साथी हो; मेरा हाथ पकड़कर तुम ही मुझे चलाते हो।",
+        "en": "Wherever I go, you are my companion; you hold my hand and lead me along."
+      }
+    }
+  ]
+}

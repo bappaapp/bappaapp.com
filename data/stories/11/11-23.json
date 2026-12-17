@@ -1,0 +1,61 @@
+{
+  "day": "11-23",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "मार्गशीर्ष गुरुवार",
+        "hi": "मार्गशीर्ष गुरुवार",
+        "en": "Margashirsha Thursdays"
+      },
+      "text": {
+        "mr": "मार्गशीर्ष महिन्यात, साधारण नोव्हेंबर-डिसेंबरमध्ये, महाराष्ट्रात दर गुरुवारी महालक्ष्मीचे व्रत केले जाते. घट मांडून पूजा करतात, व्रतकथा वाचतात आणि शेवटच्या गुरुवारी सुवासिनींना वाण देतात. गीतेत कृष्ण म्हणतो, 'महिन्यांमध्ये मी मार्गशीर्ष आहे.'",
+        "hi": "मार्गशीर्ष मास में, आमतौर पर नवंबर-दिसंबर में, महाराष्ट्र में हर गुरुवार महालक्ष्मी का व्रत किया जाता है। कलश स्थापित कर पूजा करते हैं, व्रत कथा पढ़ते हैं और अंतिम गुरुवार को सुहागिनों को वाण (भेंट) देते हैं। गीता में कृष्ण कहते हैं, 'महीनों में मैं मार्गशीर्ष हूँ।'",
+        "en": "In the month of Margashirsha, usually November-December, women in Maharashtra keep a vow to Mahalakshmi every Thursday, setting up a kalash, reading the vrat katha and giving gifts to married women on the last Thursday. In the Gita Krishna says, 'Among months, I am Margashirsha.'"
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "म्हातारीच्या वेशातील लक्ष्मी",
+        "hi": "बुढ़िया के वेश में लक्ष्मी",
+        "en": "Lakshmi in disguise"
+      },
+      "image": "https://bappaapp.com/art/mahalakshmi-kolhapur.webp",
+      "text": {
+        "mr": "व्रतकथेत सांगतात, एकदा लक्ष्मी म्हातारीच्या वेशात एका श्रीमंत घरी गेली आणि पाणी मागितले. सुनेने तिला हाकलून लावले. मग ती एका गरीब घरी गेली; तिथल्या स्त्रीने तिला बसायला पाट दिला, पाणी आणि भाकरी दिली. म्हातारीने तिला गुरुवारचे व्रत सांगितले. ते व्रत श्रद्धेने केल्यावर गरीब घराची भरभराट झाली, तर श्रीमंत घराची लक्ष्मी उतरू लागली. दारात आलेल्या पाहुण्याचे स्वागत हेच लक्ष्मीचे स्वागत.",
+        "hi": "व्रत कथा में कहते हैं, एक बार लक्ष्मी बुढ़िया के वेश में एक धनी घर गईं और पानी माँगा। बहू ने उन्हें भगा दिया। फिर वे एक गरीब घर गईं; वहाँ की स्त्री ने उन्हें बैठने को पीढ़ा दिया, पानी और रोटी दी। बुढ़िया ने उसे गुरुवार का व्रत बताया। वह व्रत श्रद्धा से करने पर गरीब घर में समृद्धि आई, जबकि धनी घर की लक्ष्मी उतरने लगी। द्वार पर आए अतिथि का स्वागत ही लक्ष्मी का स्वागत है।",
+        "en": "The vrat katha tells that Lakshmi once went to a rich house disguised as an old woman and asked for water, but the daughter-in-law drove her away. At a poor house the woman of the home offered her a seat, water and bread, and the old woman taught her the Thursday vow. Keeping it with faith, the poor home prospered while the rich one's fortune ebbed. Welcoming the guest at the door is welcoming Lakshmi herself."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पाहुणचार मोठ्या ताटाचा नाही, मोठ्या मनाचा असतो.",
+        "hi": "आतिथ्य बड़ी थाली का नहीं, बड़े मन का होता है।",
+        "en": "Hospitality is about a big heart, not a big spread."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरी आलेल्या कोणत्याही व्यक्तीला, कुरिअरवाला असो वा शेजारी, किमान पाणी विचारा.",
+        "hi": "आज घर आए किसी भी व्यक्ति को, कूरियर वाला हो या पड़ोसी, कम से कम पानी पूछिए।",
+        "en": "Today, offer at least a glass of water to anyone who comes to your door, courier or neighbour."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "अबीर गुलाल उधळीत रंग ।\nनाथाघरीं नाचे माझा सखा पांडुरंग ॥"
+      },
+      "meaning": {
+        "mr": "अबीर-गुलालाचे रंग उधळले जात आहेत; भक्ताच्या घरी माझा सखा पांडुरंग आनंदाने नाचतो आहे.",
+        "hi": "अबीर-गुलाल के रंग उड़ रहे हैं; भक्त के घर में मेरा सखा पांडुरंग आनंद से नाच रहा है।",
+        "en": "Colours of abir and gulal fly through the air; in the devotee's home my friend Pandurang dances with joy."
+      }
+    }
+  ]
+}

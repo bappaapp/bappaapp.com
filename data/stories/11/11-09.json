@@ -1,0 +1,63 @@
+{
+  "day": "11-09",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1995,
+      "title": {
+        "mr": "राष्ट्रीय विधी सेवा दिन",
+        "hi": "राष्ट्रीय विधिक सेवा दिवस",
+        "en": "National Legal Services Day"
+      },
+      "text": {
+        "mr": "९ नोव्हेंबर १९९५ रोजी विधी सेवा प्राधिकरण कायदा अंमलात आला. त्यानुसार गरीब, स्त्रिया, मुले आणि दुर्बल घटकांना मोफत कायदेशीर मदत मिळण्याचा हक्क आहे. न्याय फक्त श्रीमंतांसाठी नसावा, हा या दिवसाचा संदेश.",
+        "hi": "9 नवंबर 1995 को विधिक सेवा प्राधिकरण अधिनियम लागू हुआ। इसके अनुसार गरीब, स्त्रियाँ, बच्चे और कमज़ोर वर्गों को मुफ़्त क़ानूनी सहायता का अधिकार है। न्याय केवल अमीरों के लिए न हो, यही इस दिन का संदेश है।",
+        "en": "The Legal Services Authorities Act came into force on 9 November 1995, giving the poor, women, children and vulnerable groups the right to free legal aid. Justice must not be only for the rich; that is the message of the day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रामाच्या दरबारातील कुत्रा",
+        "hi": "राम के दरबार में कुत्ता",
+        "en": "The dog in Rama's court"
+      },
+      "image": "https://bappaapp.com/art/rama-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-ayodhya.webp",
+      "text": {
+        "mr": "उत्तरकांडातील कथा सांगते, एके दिवशी एक जखमी कुत्रा रामाच्या दरबाराच्या दारात आला. लक्ष्मणाने त्याला आत आणले. कुत्र्याने सांगितले, 'एका माणसाने मला विनाकारण मारले.' रामाने त्या माणसाला बोलावले, दोघांचे म्हणणे ऐकले आणि न्याय दिला. दरबारातील लोक चकित झाले: एका कुत्र्यासाठी राजदरबार? राम म्हणाला, 'राजाकडे न्याय मागायला येणारा कोणीही लहान नसतो.' खरे न्यायराज्य तेच, जिथे सर्वात दुर्बळाचा आवाजही ऐकला जातो.",
+        "hi": "उत्तरकांड की कथा कहती है, एक दिन एक घायल कुत्ता राम के दरबार के द्वार पर आया। लक्ष्मण उसे भीतर लाए। कुत्ते ने बताया, 'एक व्यक्ति ने मुझे बिना कारण मारा।' राम ने उस व्यक्ति को बुलाया, दोनों की बात सुनी और न्याय किया। दरबार के लोग चकित हुए: एक कुत्ते के लिए राजदरबार? राम बोले, 'राजा के पास न्याय माँगने आने वाला कोई छोटा नहीं होता।' सच्चा न्याय-राज्य वही है, जहाँ सबसे कमज़ोर की आवाज़ भी सुनी जाती है।",
+        "en": "A tale from the Uttara Kanda says a wounded dog once came to the door of Rama's court, and Lakshmana brought it in. 'A man beat me for no reason,' said the dog. Rama summoned the man, heard both sides and gave judgment. The courtiers were amazed: the royal court, for a dog? Rama said, 'No one who comes to the king for justice is small.' A true rule of law is one where even the weakest voice is heard."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "न्याय उशिरा मिळाला तर तो अर्धाच मिळतो.",
+        "hi": "न्याय देर से मिले तो आधा ही मिलता है।",
+        "en": "Justice delayed is justice half denied."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जवळच्या मोफत विधी सेवा केंद्राचा पत्ता किंवा हेल्पलाइन क्रमांक जतन करा आणि गरजूंना सांगा.",
+        "hi": "आज पास के मुफ़्त विधिक सेवा केंद्र का पता या हेल्पलाइन नंबर सहेजिए और ज़रूरतमंदों को बताइए।",
+        "en": "Today, save the address or helpline number of your nearest free legal aid centre and share it with those who need it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "ॐ नमोजी आद्या । वेदप्रतिपाद्या ॥\nजय जय स्वसंवेद्या । आत्मरूपा ॥"
+      },
+      "meaning": {
+        "mr": "ज्ञानेश्वरीची सुरुवात: आदिरूप, वेदांनी वर्णिलेल्या, स्वतःलाच जाणवणाऱ्या आत्मरूप परमेश्वराला नमस्कार.",
+        "hi": "ज्ञानेश्वरी का आरंभ: आदिरूप, वेदों में वर्णित, स्वयं को ही अनुभव होने वाले आत्मरूप परमेश्वर को नमन।",
+        "en": "The opening of the Dnyaneshwari: salutations to the Primal One, whom the Vedas describe, who is known only by experience, the very Self."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "11-11",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1888,
+      "title": {
+        "mr": "राष्ट्रीय शिक्षण दिन",
+        "hi": "राष्ट्रीय शिक्षा दिवस",
+        "en": "National Education Day"
+      },
+      "text": {
+        "mr": "स्वतंत्र भारताचे पहिले शिक्षणमंत्री मौलाना अबुल कलाम आझाद यांचा जन्म ११ नोव्हेंबर १८८८ रोजी मक्का येथे झाला. त्यांनी आयआयटी, युजीसी आणि साहित्य, संगीत, ललित कला अकादम्यांच्या स्थापनेत मोलाचे काम केले. त्यांच्या जन्मदिनी राष्ट्रीय शिक्षण दिन साजरा होतो.",
+        "hi": "स्वतंत्र भारत के पहले शिक्षा मंत्री मौलाना अबुल कलाम आज़ाद का जन्म 11 नवंबर 1888 को मक्का में हुआ। उन्होंने आईआईटी, यूजीसी और साहित्य, संगीत, ललित कला अकादमियों की स्थापना में अहम भूमिका निभाई। उनके जन्मदिन पर राष्ट्रीय शिक्षा दिवस मनाया जाता है।",
+        "en": "Maulana Abul Kalam Azad, independent India's first Education Minister, was born in Mecca on 11 November 1888. He played a key role in founding the IITs, the UGC and the national academies of literature, music and fine arts. National Education Day is celebrated on his birthday."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कच आणि संजीवनी विद्या",
+        "hi": "कच और संजीवनी विद्या",
+        "en": "Kacha learns the secret of revival"
+      },
+      "image": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "असुरांचे गुरु शुक्राचार्य मृतांना जिवंत करणारी संजीवनी विद्या जाणत. देवांनी बृहस्पतींचा पुत्र कच याला ती शिकायला पाठवले. असुरांनी कचला अनेकदा मारले, पण शुक्राचार्यांची कन्या देवयानीच्या विनंतीवरून गुरु त्याला पुन्हा जिवंत करत. एकदा असुरांनी त्याची राख शुक्राचार्यांच्या पेयात मिसळली. आता कचला जिवंत केले तर गुरूंचा मृत्यू! शेवटी गुरूंनी पोटातील कचला विद्या शिकवली; तो बाहेर आला आणि त्याने गुरूंना पुन्हा जिवंत केले. शत्रूच्या घरात जाऊनही चिकाटीने शिकणाऱ्याला विद्या मिळतेच.",
+        "hi": "असुरों के गुरु शुक्राचार्य मृतकों को जीवित करने वाली संजीवनी विद्या जानते थे। देवताओं ने बृहस्पति के पुत्र कच को उसे सीखने भेजा। असुरों ने कच को कई बार मारा, पर शुक्राचार्य की पुत्री देवयानी की विनती पर गुरु उसे फिर जीवित कर देते। एक बार असुरों ने उसकी राख शुक्राचार्य के पेय में मिला दी। अब कच को जीवित करें तो गुरु की मृत्यु! अंत में गुरु ने पेट में बैठे कच को विद्या सिखाई; वह बाहर आया और उसने गुरु को फिर जीवित किया। शत्रु के घर जाकर भी लगन से सीखने वाले को विद्या मिलती ही है।",
+        "en": "Shukracharya, guru of the asuras, knew the secret of reviving the dead, and the gods sent Kacha, son of Brihaspati, to learn it. The asuras killed Kacha again and again, but each time Shukracharya revived him at his daughter Devayani's plea. Then the asuras mixed his ashes into the guru's drink; reviving Kacha now would kill the guru! At last Shukracharya taught the secret to Kacha inside him; Kacha emerged and brought his teacher back to life. Whoever learns with persistence, even in a rival's house, will gain knowledge."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शिक्षण माणसाला नोकरीसाठी नाही, विचारासाठी तयार करते.",
+        "hi": "शिक्षा मनुष्य को नौकरी के लिए नहीं, विचार के लिए तैयार करती है।",
+        "en": "Education prepares us not just for jobs but for thinking."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांच्या शाळेतील शिक्षकांशी त्यांच्या प्रगतीबद्दल बोला.",
+        "hi": "आज बच्चों के स्कूल के शिक्षकों से उनकी प्रगति के बारे में बात कीजिए।",
+        "en": "Today, talk with your child's teachers about their progress."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "हेंचि दान देगा देवा । तुझा विसर न व्हावा ॥\nगुण गाईन आवडी । हेंचि माझी सर्व जोडी ॥"
+      },
+      "meaning": {
+        "mr": "देवा, मला एवढेच दान दे की तुझा कधी विसर पडू नये. आवडीने तुझे गुण गाणे हीच माझी खरी कमाई.",
+        "hi": "हे प्रभु, बस यही दान दो कि तुम्हें कभी न भूलूँ। प्रेम से तुम्हारे गुण गाना ही मेरी सच्ची कमाई है।",
+        "en": "Grant me only this, O Lord: that I never forget you. Singing your glories with love is all the wealth I want."
+      }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "day": "11-21",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "जागतिक मत्स्यव्यवसाय दिन",
+        "hi": "विश्व मत्स्य दिवस",
+        "en": "World Fisheries Day"
+      },
+      "text": {
+        "mr": "दरवर्षी २१ नोव्हेंबर हा मत्स्यव्यवसाय दिन म्हणून पाळला जातो. महाराष्ट्राच्या सातशे किलोमीटरहून अधिक लांब किनाऱ्यावर कोळी बांधवांचे जीवन समुद्रावर अवलंबून आहे. अतिमासेमारी आणि प्रदूषण थांबवले तरच समुद्र पुढच्या पिढ्यांनाही अन्न देत राहील.",
+        "hi": "हर वर्ष 21 नवंबर को विश्व मत्स्य दिवस मनाया जाता है। महाराष्ट्र के सात सौ किलोमीटर से लंबे तट पर कोली समुदाय का जीवन समुद्र पर निर्भर है। अत्यधिक मछली पकड़ना और प्रदूषण रुके तभी समुद्र अगली पीढ़ियों को भी भोजन देता रहेगा।",
+        "en": "21 November is World Fisheries Day. Along Maharashtra's coast of more than 700 km, Koli fishing communities live by the sea. Only if overfishing and pollution stop will the sea keep feeding future generations."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कोळ्याची मुलगी सत्यवती",
+        "hi": "मछुआरे की बेटी सत्यवती",
+        "en": "Satyavati, the fisherman's daughter"
+      },
+      "image": "https://bappaapp.com/art/vyasa-sage.webp",
+      "text": {
+        "mr": "यमुनेच्या काठी एक कोळी राजा राहत होता. त्याची मुलगी सत्यवती नाव चालवून लोकांना नदी पार करून द्यायची. एकदा पराशर ऋषी तिच्या नावेत बसले, आणि त्यांच्यापासून तिला एक पुत्र झाला: कृष्णद्वैपायन, ज्यांना आपण महर्षी व्यास म्हणून ओळखतो. वेद विभागणारे आणि महाभारत रचणारे व्यास एका कोळिणीचे पुत्र होते. पुढे तीच सत्यवती हस्तिनापुरची महाराणी झाली. माणसाचे मोठेपण त्याच्या जन्माच्या घरावर नाही, कर्मावर अवलंबून असते.",
+        "hi": "यमुना के तट पर एक मछुआरा राजा रहता था। उसकी बेटी सत्यवती नाव चलाकर लोगों को नदी पार कराती थी। एक बार पराशर ऋषि उसकी नाव में बैठे, और उनसे उसे एक पुत्र हुआ: कृष्णद्वैपायन, जिन्हें हम महर्षि व्यास के रूप में जानते हैं। वेदों का विभाजन करने वाले और महाभारत रचने वाले व्यास एक मछुआरिन के पुत्र थे। आगे वही सत्यवती हस्तिनापुर की महारानी बनीं। मनुष्य का बड़प्पन उसके जन्म के घर पर नहीं, कर्म पर निर्भर करता है।",
+        "en": "On the banks of the Yamuna lived a chief of fishermen whose daughter Satyavati ferried people across the river. Once sage Parashara rode in her boat, and she bore him a son, Krishna Dvaipayana, known to us as Vyasa. The sage who arranged the Vedas and composed the Mahabharata was a fisherwoman's son, and Satyavati herself later became queen of Hastinapura. Greatness depends on deeds, not on the house one is born in."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "समुद्र अमर्याद आहे, पण त्याची संपत्ती अमर्याद नाही.",
+        "hi": "समुद्र असीम है, पर उसकी संपदा असीम नहीं।",
+        "en": "The sea is boundless, but its riches are not."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मासे घेत असाल तर हंगामातील आणि योग्य आकाराचेच घ्या; लहान माशांना वाढू द्या.",
+        "hi": "आज मछली लें तो मौसम की और सही आकार की ही लीजिए; छोटी मछलियों को बढ़ने दीजिए।",
+        "en": "If you buy fish today, choose seasonal fish of proper size, and let the young ones grow."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मरे एक त्याचा दुजा शोक वाहे ।\nअकस्मात तोही पुढें जात आहे ॥"
+      },
+      "meaning": {
+        "mr": "एक माणूस जातो तेव्हा दुसरा त्याचा शोक करतो, पण अकस्मात तोही पुढे निघून जातो. जीवन क्षणभंगुर आहे, म्हणून चांगले कर्म आताच करावे.",
+        "hi": "एक व्यक्ति जाता है तो दूसरा उसका शोक करता है, पर अचानक वह भी आगे चला जाता है। जीवन क्षणभंगुर है, इसलिए अच्छा कर्म अभी करो।",
+        "en": "One dies and another mourns him, and suddenly the mourner too moves on. Life is fleeting, so do good now."
+      }
+    }
+  ]
+}

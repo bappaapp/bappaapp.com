@@ -1,0 +1,61 @@
+{
+  "day": "11-02",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "धनत्रयोदशी",
+        "hi": "धनतेरस",
+        "en": "Dhanteras"
+      },
+      "text": {
+        "mr": "अश्विन वद्य त्रयोदशीला धनत्रयोदशी साजरी होते. या दिवशी आयुर्वेदाचे देव धन्वंतरी यांची पूजा होते आणि घराबाहेर दक्षिण दिशेला यमदीप लावला जातो. 'धन' म्हणजे फक्त सोने नाही; आरोग्य हेच सर्वात मोठे धन.",
+        "hi": "आश्विन कृष्ण त्रयोदशी को धनतेरस मनाई जाती है। इस दिन आयुर्वेद के देवता धन्वंतरि की पूजा होती है और घर के बाहर दक्षिण दिशा में यमदीप जलाया जाता है। 'धन' का अर्थ केवल सोना नहीं; स्वास्थ्य ही सबसे बड़ा धन है।",
+        "en": "Dhanteras falls on the thirteenth day of the dark half of Ashvin. Dhanvantari, god of Ayurveda, is worshipped, and a lamp for Yama is lit outside facing south. Wealth is not just gold; health is the greatest wealth."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "यमदीपाची कथा",
+        "hi": "यमदीप की कथा",
+        "en": "The lamps that stopped Yama"
+      },
+      "image": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "राजा हिमाच्या मुलाच्या कुंडलीत लिहिले होते की लग्नानंतर चौथ्या दिवशी सर्पदंशाने त्याचा मृत्यू होईल. त्याच्या पत्नीने हार मानली नाही. त्या रात्री तिने पतीला जागे ठेवले, खोलीच्या दारात सगळे दागिने आणि सोन्याचा ढीग लावला आणि सगळीकडे दिवे लावले. रात्रभर ती गोष्टी सांगत आणि गाणी गात बसली. सापाच्या रूपात आलेला यम दिव्यांच्या आणि सोन्याच्या चकाकीने दिपून दारातच थांबला आणि गाणी ऐकत पहाट झाली. तो परत गेला. म्हणून धनत्रयोदशीला यमदीप लावतात. जागरूकता आणि प्रकाश संकटालाही थांबवतात.",
+        "hi": "राजा हिम के पुत्र की कुंडली में लिखा था कि विवाह के चौथे दिन सर्पदंश से उसकी मृत्यु होगी। उसकी पत्नी ने हार नहीं मानी। उस रात उसने पति को जगाए रखा, कमरे के द्वार पर सारे गहने और सोने का ढेर लगाया और हर ओर दीये जलाए। रात भर वह कहानियाँ सुनाती और गीत गाती रही। साँप के रूप में आए यम दीयों और सोने की चमक से चकाचौंध होकर द्वार पर ही रुक गए और गीत सुनते-सुनते भोर हो गई। वे लौट गए। इसलिए धनतेरस को यमदीप जलाते हैं। सजगता और प्रकाश संकट को भी रोक देते हैं।",
+        "en": "King Hima's son was fated to die of a snakebite on the fourth day after his wedding. His wife would not give up. That night she kept him awake, heaped all her jewellery and gold at the door, lit lamps everywhere and told stories and sang till dawn. Yama, arriving as a serpent, was dazzled by the lamps and gold and stayed at the threshold listening to her songs until morning, then went away. That is why a lamp for Yama is lit on Dhanteras. Alertness and light can hold even disaster at bay."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आरोग्याचा खजिना रोजच्या सवयींनी भरतो.",
+        "hi": "सेहत का ख़ज़ाना रोज़ की आदतों से भरता है।",
+        "en": "The treasury of health is filled by daily habits."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज सोन्याऐवजी आरोग्यात गुंतवणूक करा: तपासणी, व्यायामाची सुरुवात किंवा आरोग्य विमा.",
+        "hi": "आज सोने के बजाय सेहत में निवेश कीजिए: जाँच, व्यायाम की शुरुआत या स्वास्थ्य बीमा।",
+        "en": "Today, invest in health instead of gold: a check-up, an exercise routine or health insurance."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "पुण्य पर उपकार पाप ते परपीडा ।\nआणिक नाहीं जोडा दुजा यासी ॥"
+      },
+      "meaning": {
+        "mr": "दुसऱ्यावर उपकार करणे हेच पुण्य आणि दुसऱ्याला दुःख देणे हेच पाप. धर्माचे सार यापेक्षा वेगळे नाही.",
+        "hi": "दूसरों पर उपकार ही पुण्य है और दूसरों को पीड़ा देना ही पाप। धर्म का सार इससे अलग नहीं।",
+        "en": "Helping others is virtue; hurting others is sin. There is nothing else to set beside this."
+      }
+    }
+  ]
+}

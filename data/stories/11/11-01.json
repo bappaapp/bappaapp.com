@@ -1,0 +1,62 @@
+{
+  "day": "11-01",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "वसुबारस",
+        "hi": "वसु बारस (गोवत्स द्वादशी)",
+        "en": "Vasubaras"
+      },
+      "text": {
+        "mr": "अश्विन वद्य द्वादशीला वसुबारसने महाराष्ट्रात दिवाळीची सुरुवात होते. या दिवशी गाय आणि वासराची पूजा केली जाते आणि पहिली पणती लावली जाते. आई आणि बाळाच्या नात्याचा, आणि कृषिसंस्कृतीतील गाईच्या स्थानाचा हा सण आहे.",
+        "hi": "आश्विन कृष्ण द्वादशी को वसु बारस से महाराष्ट्र में दिवाली की शुरुआत होती है। इस दिन गाय और बछड़े की पूजा होती है और पहला दीया जलाया जाता है। माँ और बच्चे के रिश्ते का, और कृषि संस्कृति में गाय के स्थान का यह पर्व है।",
+        "en": "In Maharashtra Diwali begins with Vasubaras, on the twelfth day of the dark half of Ashvin. A cow and her calf are worshipped and the first lamp is lit. It celebrates the bond of mother and child and the cow's place in farming life."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "दिलीप आणि नंदिनी",
+        "hi": "दिलीप और नंदिनी",
+        "en": "King Dilip and the cow Nandini"
+      },
+      "image": "https://bappaapp.com/art/kamadhenu-cow.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "राजा दिलीपाला संतान होत नव्हती. वसिष्ठांनी त्याला कामधेनूची कन्या नंदिनी हिची सेवा करायला सांगितले. राजा रोज गाईच्या मागे वनात जायचा, ती बसली की बसायचा, ती पाणी प्याली की पाणी प्यायचा. एके दिवशी एका सिंहाने नंदिनीवर झडप घातली. दिलीपाने बाण काढला, पण हात जड झाला. तो म्हणाला, 'तिच्याऐवजी मला खा.' सिंह नाहीसा झाला; ती नंदिनीची परीक्षा होती. प्रसन्न नंदिनीच्या आशीर्वादाने त्याला पुत्र रघु झाला. निःस्वार्थ सेवा कधीच वाया जात नाही.",
+        "hi": "राजा दिलीप को संतान नहीं हो रही थी। वसिष्ठ ने उन्हें कामधेनु की पुत्री नंदिनी की सेवा करने को कहा। राजा रोज़ गाय के पीछे वन जाते, वह बैठती तो बैठते, वह पानी पीती तो पानी पीते। एक दिन एक सिंह ने नंदिनी पर झपट्टा मारा। दिलीप ने बाण निकाला, पर हाथ जड़ हो गया। वे बोले, 'उसकी जगह मुझे खा लो।' सिंह लुप्त हो गया; वह नंदिनी की परीक्षा थी। प्रसन्न नंदिनी के आशीर्वाद से उन्हें पुत्र रघु हुआ। निःस्वार्थ सेवा कभी व्यर्थ नहीं जाती।",
+        "en": "King Dilip had no child, so sage Vasishtha told him to serve Nandini, daughter of the wish-fulfilling cow. Each day the king followed her into the forest, sitting when she sat and drinking when she drank. One day a lion pounced on Nandini; Dilip reached for an arrow but his arm froze. 'Eat me instead of her,' he said. The lion vanished, for it had been Nandini's test, and by her blessing his son Raghu was born. Selfless service is never wasted."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आईचे प्रेम गाईसारखे: कमी मागणारे, भरभरून देणारे.",
+        "hi": "माँ का प्रेम गाय जैसा: कम माँगने वाला, भरपूर देने वाला।",
+        "en": "A mother's love is like a cow's: asking little, giving plenty."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज दिवाळीची पहिली पणती लावताना घरातील आईचे किंवा आजीचे विशेष आभार माना.",
+        "hi": "आज दिवाली का पहला दीया जलाते हुए घर की माँ या दादी का विशेष आभार मानिए।",
+        "en": "As you light the first Diwali lamp today, specially thank your mother or grandmother."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "देवाचिये द्वारीं उभा क्षणभरी । तेणें मुक्ति चारी साधियेल्या ॥\nहरि मुखें म्हणा हरि मुखें म्हणा । पुण्याची गणना कोण करी ॥"
+      },
+      "meaning": {
+        "mr": "देवाच्या दारी क्षणभर जरी मनापासून उभा राहिलास तरी चारी मुक्ती साधतात. मुखाने हरिनाम घ्या; त्याच्या पुण्याची गणना कोणी करू शकत नाही.",
+        "hi": "भगवान के द्वार पर पल भर भी मन से खड़े हो जाओ तो चारों मुक्तियाँ सध जाती हैं। मुख से हरि का नाम लो; उसके पुण्य की गिनती कोई नहीं कर सकता।",
+        "en": "Stand at God's door even for a moment, with your whole heart, and all four kinds of liberation are won. Say Hari's name; who can count its merit?"
+      }
+    }
+  ]
+}

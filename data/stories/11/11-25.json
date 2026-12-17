@@ -1,0 +1,62 @@
+{
+  "day": "11-25",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1999,
+      "title": {
+        "mr": "स्त्रियांवरील हिंसा निर्मूलन दिन",
+        "hi": "महिलाओं के विरुद्ध हिंसा उन्मूलन दिवस",
+        "en": "Day for the Elimination of Violence against Women"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी १९९९ मध्ये २५ नोव्हेंबर हा स्त्रियांवरील हिंसा निर्मूलनाचा दिवस घोषित केला. घरगुती हिंसा, छळ आणि भेदभाव याविरुद्ध गप्प न बसणे ही समाजाची जबाबदारी आहे. महिला हेल्पलाइन १८१ आणि आपत्कालीन क्रमांक ११२ लक्षात ठेवा.",
+        "hi": "संयुक्त राष्ट्र ने 1999 में 25 नवंबर को महिलाओं के विरुद्ध हिंसा उन्मूलन दिवस घोषित किया। घरेलू हिंसा, उत्पीड़न और भेदभाव के विरुद्ध चुप न रहना समाज की ज़िम्मेदारी है। महिला हेल्पलाइन 181 और आपातकालीन नंबर 112 याद रखिए।",
+        "en": "In 1999 the UN declared 25 November the International Day for the Elimination of Violence against Women. Speaking up against domestic violence, harassment and discrimination is society's responsibility. Remember the women's helpline 181 and the emergency number 112."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "देवीचा नकार",
+        "hi": "देवी का इनकार",
+        "en": "The Goddess says no"
+      },
+      "image": "https://bappaapp.com/art/durga-ten-arms.webp",
+      "text": {
+        "mr": "असुर शुंभ-निशुंभांनी देवीच्या सौंदर्याबद्दल ऐकले आणि दूत पाठवून तिला आपल्यापैकी एकाशी लग्न करण्याचा आदेश दिला. देवी शांतपणे म्हणाली, 'माझी एक प्रतिज्ञा आहे: जो मला युद्धात हरवेल, त्याच्याशीच मी लग्न करीन.' दूताने धमक्या दिल्या, सैन्य पाठवले गेले, मोठमोठे असुर आले; पण देवीने प्रत्येकाचा पराभव केला. तिचा 'नाही' हा अंतिम होता. स्त्रीच्या संमतीचा आदर करणे हीच खरी देवीपूजा.",
+        "hi": "असुर शुंभ-निशुंभ ने देवी की सुंदरता के बारे में सुना और दूत भेजकर उन्हें अपने में से किसी एक से विवाह करने का आदेश दिया। देवी शांति से बोलीं, 'मेरी एक प्रतिज्ञा है: जो मुझे युद्ध में हराएगा, उसी से मैं विवाह करूँगी।' दूत ने धमकियाँ दीं, सेनाएँ भेजी गईं, बड़े-बड़े असुर आए; पर देवी ने हर एक को पराजित किया। उनका 'नहीं' अंतिम था। स्त्री की सहमति का आदर करना ही सच्ची देवी पूजा है।",
+        "en": "The asuras Shumbha and Nishumbha heard of the Goddess's beauty and sent a messenger ordering her to marry one of them. Calmly she replied, 'I have a vow: I will marry only one who defeats me in battle.' Threats followed, armies were sent and mighty asuras came, but she defeated every one. Her 'no' was final. Respecting a woman's consent is the truest worship of the Goddess."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "गप्प बसणे म्हणजे हिंसेला साथ देणे.",
+        "hi": "चुप रहना हिंसा का साथ देना है।",
+        "en": "Silence in the face of violence is complicity."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील मुला-मुलींशी 'नाही म्हणजे नाही' याचा अर्थ स्पष्टपणे बोला.",
+        "hi": "आज घर के बेटे-बेटियों से 'ना का मतलब ना' के अर्थ पर स्पष्ट बात कीजिए।",
+        "en": "Today, talk clearly with the boys and girls in your family about what 'no means no' means."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "देह जावो अथवा राहो ।\nपांडुरंगीं दृढ भावो ॥"
+      },
+      "meaning": {
+        "mr": "हा देह राहो किंवा जावो, पांडुरंगावरची माझी श्रद्धा दृढ राहो.",
+        "hi": "यह देह रहे या जाए, पांडुरंग पर मेरी श्रद्धा अटल रहे।",
+        "en": "Whether this body stays or goes, may my faith in Pandurang stay firm."
+      }
+    }
+  ]
+}

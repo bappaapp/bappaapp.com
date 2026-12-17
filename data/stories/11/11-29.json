@@ -1,0 +1,61 @@
+{
+  "day": "11-29",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "चंपाषष्ठी",
+        "hi": "चंपा षष्ठी",
+        "en": "Champa Shashthi"
+      },
+      "text": {
+        "mr": "मार्गशीर्ष शुद्ध षष्ठीला, साधारण नोव्हेंबर-डिसेंबरमध्ये, महाराष्ट्राचे कुलदैवत खंडोबाचा चंपाषष्ठी उत्सव साजरा होतो. जेजुरीला 'येळकोट येळकोट जय मल्हार'च्या गजरात भंडारा उधळला जातो. सहा दिवसांच्या खंडोबाच्या नवरात्राची या दिवशी सांगता होते.",
+        "hi": "मार्गशीर्ष शुक्ल षष्ठी को, आमतौर पर नवंबर-दिसंबर में, महाराष्ट्र के कुलदेवता खंडोबा का चंपा षष्ठी उत्सव मनाया जाता है। जेजुरी में 'येळकोट येळकोट जय मल्हार' की गूँज में भंडारा (हल्दी) उड़ाया जाता है। छह दिनों के खंडोबा नवरात्र का इस दिन समापन होता है।",
+        "en": "Champa Shashthi, on the sixth day of Margashirsha (usually November-December), celebrates Khandoba, Maharashtra's family deity. At Jejuri turmeric bhandara fills the air amid cries of 'Yelkot yelkot jai Malhar!' as Khandoba's six-day festival ends."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "म्हाळसा",
+        "hi": "म्हालसा",
+        "en": "Mhalsa of Nevase"
+      },
+      "image": "https://bappaapp.com/art/khandoba-with-mhalsa.webp",
+      "text": {
+        "mr": "नेवासे येथील एका व्यापाऱ्याच्या घरी म्हाळसेचा जन्म झाला; परंपरेनुसार ती मोहिनीचा अवतार होती. तिच्या वडिलांना स्वप्नात दृष्टान्त झाला की तिचा विवाह खंडोबाशी होईल. पौष पौर्णिमेला पालीत खंडोबा-म्हाळसेचा विवाह झाला. म्हाळसा खंडोबाच्या पराक्रमात आणि राज्यकारभारात खंबीर साथ देणारी राणी ठरली. आजही खंडोबाची मूर्ती म्हाळसेसोबतच पूजली जाते. सहजीवन म्हणजे बरोबरीची साथ.",
+        "hi": "नेवासे के एक व्यापारी के घर म्हालसा का जन्म हुआ; परंपरा के अनुसार वे मोहिनी का अवतार थीं। उनके पिता को स्वप्न में संकेत मिला कि उनका विवाह खंडोबा से होगा। पौष पूर्णिमा को पाली में खंडोबा-म्हालसा का विवाह हुआ। म्हालसा खंडोबा के पराक्रम और राजकाज में दृढ़ साथ देने वाली रानी बनीं। आज भी खंडोबा की मूर्ति म्हालसा के साथ ही पूजी जाती है। सहजीवन का अर्थ बराबरी का साथ है।",
+        "en": "Mhalsa was born to a merchant family of Nevase and, tradition says, was an incarnation of Mohini. Her father dreamed that she would marry Khandoba, and their wedding took place at Pali on Paush Purnima. Mhalsa became a queen who stood firmly beside Khandoba in his valour and his rule, and his image is still worshipped with hers. Partnership means walking side by side as equals."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "भंडाऱ्याचा पिवळा रंग म्हणजे श्रमाचा, शेतीचा आणि आनंदाचा रंग.",
+        "hi": "भंडारे का पीला रंग श्रम, खेती और आनंद का रंग है।",
+        "en": "The yellow of the bhandara is the colour of toil, harvest and joy."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कुटुंबातील कुलदैवताची कथा आणि परंपरा वडीलधाऱ्यांकडून जाणून घ्या.",
+        "hi": "आज परिवार के कुलदेवता की कथा और परंपरा बुज़ुर्गों से जानिए।",
+        "en": "Today, ask your elders about your family deity and its traditions."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "वर्षत सकळमंगळीं । ईश्वरनिष्ठांची मांदियाळी ॥\nअनवरत भूमंडळीं । भेटतु भूतां ॥"
+      },
+      "meaning": {
+        "mr": "सर्व मंगलांचा वर्षाव करणारे ईश्वरभक्तांचे समूह पृथ्वीवर सतत सर्व जीवांना भेटत राहोत.",
+        "hi": "सब मंगल बरसाने वाले ईश्वरनिष्ठ भक्तों के समूह धरती पर निरंतर सब जीवों से मिलते रहें।",
+        "en": "May gatherings of the devout, showering every blessing, keep meeting all beings across the earth."
+      }
+    }
+  ]
+}

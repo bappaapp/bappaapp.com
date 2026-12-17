@@ -1,0 +1,61 @@
+{
+  "day": "11-03",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "नरक चतुर्दशी",
+        "hi": "नरक चतुर्दशी",
+        "en": "Narak Chaturdashi"
+      },
+      "text": {
+        "mr": "दिवाळीच्या या दिवशी पहाटे उठून उटणे लावून अभ्यंगस्नान केले जाते आणि पायाने कारीट फोडले जाते, जे नरकासुराच्या वधाचे प्रतीक आहे. मग फराळाचा आनंद. अंधारावर प्रकाशाचा आणि अन्यायावर न्यायाचा हा विजय आहे.",
+        "hi": "दिवाली के इस दिन भोर में उठकर उबटन लगाकर अभ्यंग स्नान किया जाता है और पैर से कड़वा फल (कारीट) फोड़ा जाता है, जो नरकासुर वध का प्रतीक है। फिर पकवानों का आनंद। यह अँधेरे पर प्रकाश और अन्याय पर न्याय की जीत है।",
+        "en": "On this Diwali morning people rise before dawn for an oil bath with fragrant ubtan and crush a bitter karit fruit underfoot, symbolising the slaying of Narakasura, before enjoying festive snacks. It is the victory of light over darkness and justice over injustice."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सत्यभामा आणि नरकासुर",
+        "hi": "सत्यभामा और नरकासुर",
+        "en": "Satyabhama and Narakasura"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "text": {
+        "mr": "प्राग्ज्योतिषपूरचा राजा नरकासुर याने सोळा हजार स्त्रियांना कैदेत ठेवले होते आणि देवांनाही त्रास दिला होता. कृष्ण त्याच्याशी लढायला गरुडावर बसून निघाला, आणि सत्यभामा स्वतः सोबत आली. लढाईत कृष्ण क्षणभर जखमी झाला, तेव्हा सत्यभामेने धनुष्य उचलले आणि नरकासुराशी लढली. नरकासुराचा अंत झाला आणि कैदेतील सर्व स्त्रिया मुक्त झाल्या. कृष्णाने त्यांना सन्मानाने आश्रय दिला. अन्यायाविरुद्धच्या लढाईत स्त्री आणि पुरुष दोघेही खांद्याला खांदा लावून उभे राहतात.",
+        "hi": "प्राग्ज्योतिषपुर के राजा नरकासुर ने सोलह हज़ार स्त्रियों को कैद कर रखा था और देवताओं को भी सताया था। कृष्ण उससे लड़ने गरुड़ पर बैठकर निकले, और सत्यभामा स्वयं साथ आईं। युद्ध में कृष्ण पल भर घायल हुए, तब सत्यभामा ने धनुष उठाया और नरकासुर से लड़ीं। नरकासुर का अंत हुआ और कैद की सारी स्त्रियाँ मुक्त हुईं। कृष्ण ने उन्हें सम्मान से आश्रय दिया। अन्याय के विरुद्ध लड़ाई में स्त्री और पुरुष दोनों कंधे से कंधा मिलाकर खड़े होते हैं।",
+        "en": "Narakasura, king of Pragjyotisha, held sixteen thousand women captive and tormented even the gods. Krishna rode out on Garuda to fight him, with Satyabhama at his side. When Krishna was wounded for a moment, Satyabhama took up the bow and fought Narakasura herself. Narakasura fell, the captives were freed, and Krishna gave them shelter with honour. In the fight against injustice, women and men stand shoulder to shoulder."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अंधार कितीही जुना असो, एका दिव्याने तो हटतो.",
+        "hi": "अँधेरा कितना भी पुराना हो, एक दीये से हटता है।",
+        "en": "However old the darkness, one lamp drives it away."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज फराळाचा एक डबा घरकाम करणाऱ्या, सफाई कर्मचारी किंवा वॉचमनच्या कुटुंबाला द्या.",
+        "hi": "आज पकवानों का एक डिब्बा घर में काम करने वाले, सफ़ाई कर्मचारी या चौकीदार के परिवार को दीजिए।",
+        "en": "Today, give a box of Diwali snacks to the family of your domestic worker, cleaner or watchman."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "नको रे मना क्रोध हा खेदकारी । नको रे मना काम नाना विकारी ॥\nनको रे मना लोभ हा अंगिकारूं । नको रे मना मत्सरू दंभ भारू ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, दुःख देणारा क्रोध नको, अनेक विकार जन्माला घालणारा काम नको; लोभ अंगीकारू नकोस आणि मत्सर-दंभाचे ओझे वाहू नकोस.",
+        "hi": "हे मन, दुख देने वाला क्रोध न करो, अनेक विकार जगाने वाली कामना न रखो; लोभ मत अपनाओ और ईर्ष्या-दंभ का बोझ मत ढोओ।",
+        "en": "O mind, no anger, which only brings grief; no lust, the root of many ills; do not take up greed, and do not carry the load of envy and pride."
+      }
+    }
+  ]
+}

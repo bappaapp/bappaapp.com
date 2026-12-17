@@ -1,0 +1,61 @@
+{
+  "day": "11-04",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "लक्ष्मीपूजन",
+        "hi": "लक्ष्मी पूजन",
+        "en": "Lakshmi Pujan"
+      },
+      "text": {
+        "mr": "अश्विन अमावस्येला, दिवाळीच्या मुख्य रात्री, घरोघरी आणि दुकानांत लक्ष्मीपूजन होते. व्यापारी नव्या वह्यांची पूजा करतात. घर स्वच्छ करून, रांगोळी काढून, पणत्या लावून लक्ष्मीचे स्वागत केले जाते. केरसुणीलाही लक्ष्मी मानून तिची पूजा होते, कारण स्वच्छता हीच समृद्धीची पहिली पायरी.",
+        "hi": "आश्विन अमावस्या को, दिवाली की मुख्य रात, घर-घर और दुकानों में लक्ष्मी पूजन होता है। व्यापारी नए बही-खातों की पूजा करते हैं। घर साफ़ करके, रंगोली बनाकर, दीये जलाकर लक्ष्मी का स्वागत किया जाता है। झाड़ू को भी लक्ष्मी मानकर पूजते हैं, क्योंकि स्वच्छता ही समृद्धि की पहली सीढ़ी है।",
+        "en": "On the new moon of Ashvin, the main night of Diwali, Lakshmi is worshipped in homes and shops, and traders consecrate new account books. Homes are cleaned, rangolis drawn and lamps lit to welcome her. Even the broom is worshipped as Lakshmi, for cleanliness is the first step to prosperity."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "लक्ष्मी आणि अलक्ष्मी",
+        "hi": "लक्ष्मी और अलक्ष्मी",
+        "en": "Lakshmi and her sister"
+      },
+      "image": "https://bappaapp.com/art/lakshmi-lotus-coins.webp",
+      "text": {
+        "mr": "एकदा लक्ष्मी आणि तिची बहीण अलक्ष्मी एका हुशार व्यापाऱ्याकडे आल्या आणि विचारले, 'आमच्यापैकी अधिक सुंदर कोण?' चुकीचे उत्तर दिले तर एकीचा रोष ओढवणार. व्यापारी हसून म्हणाला, 'लक्ष्मी घरात येताना सर्वात सुंदर दिसते, आणि अलक्ष्मी घरातून जाताना.' दोघी प्रसन्न झाल्या: लक्ष्मी आत आली आणि अलक्ष्मी बाहेर गेली. आळस, अस्वच्छता आणि कलह ही अलक्ष्मी; मेहनत, स्वच्छता आणि प्रेम ही लक्ष्मी.",
+        "hi": "एक बार लक्ष्मी और उनकी बहन अलक्ष्मी एक चतुर व्यापारी के पास आईं और पूछा, 'हममें अधिक सुंदर कौन?' ग़लत उत्तर दे तो एक का क्रोध झेलना पड़े। व्यापारी हँसकर बोला, 'लक्ष्मी घर में आते समय सबसे सुंदर दिखती हैं, और अलक्ष्मी घर से जाते समय।' दोनों प्रसन्न हुईं: लक्ष्मी भीतर आईं और अलक्ष्मी बाहर गईं। आलस्य, गंदगी और कलह अलक्ष्मी हैं; मेहनत, स्वच्छता और प्रेम लक्ष्मी।",
+        "en": "Lakshmi and her sister Alakshmi once visited a clever merchant and asked, 'Which of us is more beautiful?' A wrong answer would anger one of them. The merchant smiled: 'Lakshmi looks loveliest when she enters a house, and Alakshmi when she leaves it.' Both were pleased: Lakshmi came in and Alakshmi went out. Laziness, filth and strife are Alakshmi; hard work, cleanliness and love are Lakshmi."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "प्रामाणिकपणे कमावलेली लक्ष्मीच घरात टिकते.",
+        "hi": "ईमानदारी से कमाई लक्ष्मी ही घर में टिकती है।",
+        "en": "Only wealth honestly earned stays in the home."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील सगळ्यांसोबत वर्षाचा हिशोब आणि पुढच्या वर्षाची बचत योजना ठरवा.",
+        "hi": "आज घर के सबके साथ साल का हिसाब और अगले साल की बचत योजना तय कीजिए।",
+        "en": "Today, review the year's accounts with your family and plan next year's savings."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "लहानपण दे गा देवा । मुंगी साखरेचा रवा ॥\nऐरावत रत्न थोर । त्यासी अंकुशाचा मार ॥"
+      },
+      "meaning": {
+        "mr": "देवा, मला लहानपण दे. लहान मुंगीला साखरेचा कण मिळतो, पण मोठ्या ऐरावतालाही अंकुशाचा मार खावा लागतो. नम्रतेतच खरे सुख आहे.",
+        "hi": "हे प्रभु, मुझे छोटापन दो। नन्ही चींटी को शक्कर का दाना मिलता है, पर विशाल ऐरावत को भी अंकुश की मार सहनी पड़ती है। विनम्रता में ही सच्चा सुख है।",
+        "en": "Lord, give me smallness. The tiny ant gets a grain of sugar, while even mighty Airavata must bear the goad. True ease lies in humility."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "11-30",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1858,
+      "title": {
+        "mr": "जगदीशचंद्र बोस जयंती",
+        "hi": "जगदीश चंद्र बोस जयंती",
+        "en": "Jagadish Chandra Bose's birth anniversary"
+      },
+      "text": {
+        "mr": "शास्त्रज्ञ सर जगदीशचंद्र बोस यांचा जन्म ३० नोव्हेंबर १८५८ रोजी आजच्या बांगलादेशात झाला. वनस्पतींनाही संवेदना असतात आणि त्या उत्तेजनांना प्रतिसाद देतात, हे त्यांनी 'क्रेस्कोग्राफ' यंत्राद्वारे दाखवले. रेडिओ लहरींवरील त्यांचे संशोधनही पायाभूत मानले जाते.",
+        "hi": "वैज्ञानिक सर जगदीश चंद्र बोस का जन्म 30 नवंबर 1858 को आज के बांग्लादेश में हुआ। पौधों में भी संवेदना होती है और वे उत्तेजनाओं का उत्तर देते हैं, यह उन्होंने 'क्रेस्कोग्राफ़' यंत्र से दिखाया। रेडियो तरंगों पर उनका शोध भी आधारभूत माना जाता है।",
+        "en": "Scientist Sir Jagadish Chandra Bose was born in present-day Bangladesh on 30 November 1858. Using his crescograph he showed that plants respond to stimuli, and his pioneering work on radio waves is considered foundational."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शकुंतलेचा निरोप",
+        "hi": "शकुंतला की विदाई",
+        "en": "Shakuntala's farewell"
+      },
+      "image": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "कण्व ऋषींच्या आश्रमात वाढलेली शकुंतला पतीकडे जायला निघाली. कालिदास सांगतात, तिच्या निरोपाने संपूर्ण आश्रम व्याकुळ झाला. वेलींनी पाने गाळली जणू अश्रू, मोरांनी नाचणे थांबवले, हरणांनी तोंडातले गवत सोडले. तिने वाढवलेले हरणाचे पाडस तिचा पदर ओढून तिला जाऊ देत नव्हते. ज्या झाडांना ती रोज पाणी घालायची, त्यांचा तिने निरोप घेतला. ज्यांची आपण काळजी घेतो, ती झाडे-प्राणी आपल्यावरही प्रेम करतात.",
+        "hi": "कण्व ऋषि के आश्रम में पली शकुंतला पति के पास जाने निकलीं। कालिदास बताते हैं, उनकी विदाई से पूरा आश्रम व्याकुल हो गया। लताओं ने पत्ते गिराए मानो आँसू, मोरों ने नाचना छोड़ दिया, हिरणों ने मुँह की घास छोड़ दी। उनका पाला हिरण का बच्चा आँचल खींचकर उन्हें जाने नहीं दे रहा था। जिन पेड़ों को वे रोज़ पानी देती थीं, उनसे उन्होंने विदा ली। जिनकी हम देखभाल करते हैं, वे पेड़-पशु भी हमसे प्रेम करते हैं।",
+        "en": "Raised in sage Kanva's ashram, Shakuntala set out to join her husband. Kalidasa describes the whole ashram grieving: the creepers shed leaves like tears, the peacocks stopped dancing, the deer let the grass fall from their mouths, and the fawn she had raised tugged at her garment so she could not leave. She bade farewell to the trees she had watered every day. The plants and animals we care for love us too."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "झाडे बोलत नाहीत, पण ऐकतात आणि जाणतात.",
+        "hi": "पेड़ बोलते नहीं, पर सुनते और समझते हैं।",
+        "en": "Trees do not speak, but they sense and respond."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील झाडांना पाणी घालताना त्यांच्या पानांची, मातीची नीट काळजी घ्या.",
+        "hi": "आज घर के पौधों को पानी देते समय उनके पत्तों और मिट्टी की अच्छी देखभाल कीजिए।",
+        "en": "Today, as you water your plants, take proper care of their leaves and soil."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "राजस सुकुमार मदनाचा पुतळा ।\nरविशशिकळा लोपलिया ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाचे रूप इतके राजस आणि सुकुमार आहे की त्यापुढे सूर्य-चंद्राचे तेजही फिके पडते.",
+        "hi": "विट्ठल का रूप इतना राजसी और सुकोमल है कि उसके आगे सूर्य-चंद्र की आभा भी फीकी पड़ जाती है।",
+        "en": "So regal and tender is Vitthal's form that even the light of sun and moon fades before it."
+      }
+    }
+  ]
+}

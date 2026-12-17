@@ -1,0 +1,62 @@
+{
+  "day": "11-28",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1890,
+      "title": {
+        "mr": "महात्मा फुले स्मृतिदिन",
+        "hi": "महात्मा फुले पुण्यतिथि",
+        "en": "Mahatma Phule remembered"
+      },
+      "text": {
+        "mr": "महात्मा जोतिराव फुले यांचे २८ नोव्हेंबर १८९० रोजी पुण्यात निधन झाले. १८४८ मध्ये त्यांनी सावित्रीबाईंसोबत मुलींची पहिली शाळा सुरू केली, अस्पृश्यांसाठी आपल्या घरचा पाण्याचा हौद खुला केला आणि 'गुलामगिरी', 'शेतकऱ्याचा असूड' यांसारखे ग्रंथ लिहिले.",
+        "hi": "महात्मा ज्योतिराव फुले का 28 नवंबर 1890 को पुणे में निधन हुआ। 1848 में उन्होंने सावित्रीबाई के साथ लड़कियों का पहला स्कूल शुरू किया, अछूतों के लिए अपने घर का पानी का हौज़ खोल दिया और 'गुलामगिरी', 'शेतकऱ्याचा असूड' जैसे ग्रंथ लिखे।",
+        "en": "Mahatma Jotirao Phule died in Pune on 28 November 1890. With Savitribai he opened a school for girls in 1848, threw open his family's water tank to those treated as untouchable, and wrote works such as Gulamgiri and Shetkaryacha Asud, The Cultivator's Whipcord."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "एकनाथ महाराचे पाहुणे",
+        "hi": "एकनाथ महार के अतिथि",
+        "en": "Eknath dines with Ranya"
+      },
+      "image": "https://bappaapp.com/art/ganga-water-pot.webp",
+      "text": {
+        "mr": "पैठणला राण्या नावाचा एक महार आणि त्याची पत्नी संत एकनाथांचे भक्त होते. त्यांनी धाडस करून एकनाथांना जेवायला बोलावले. त्या काळात असे करणे म्हणजे समाजाचा रोष ओढवून घेणे होते. एकनाथांनी आनंदाने निमंत्रण स्वीकारले आणि त्यांच्या घरी जाऊन प्रेमाने जेवले. गावात गदारोळ झाला, पण एकनाथ ठाम राहिले: 'ज्या घरात प्रेम आहे, तिथे देव आहे.' जात पाहून नाही, माणूस पाहून नाते जोडा.",
+        "hi": "पैठण में राण्या नाम का एक महार और उसकी पत्नी संत एकनाथ के भक्त थे। उन्होंने साहस करके एकनाथ को भोजन पर बुलाया। उस समय ऐसा करना समाज का क्रोध मोल लेना था। एकनाथ ने प्रसन्नता से निमंत्रण स्वीकार किया और उनके घर जाकर प्रेम से भोजन किया। गाँव में हंगामा हुआ, पर एकनाथ अडिग रहे: 'जिस घर में प्रेम है, वहीं भगवान है।' जाति देखकर नहीं, मनुष्य देखकर रिश्ता जोड़िए।",
+        "en": "In Paithan a Mahar named Ranya and his wife, devotees of Sant Eknath, dared to invite him to a meal, an act that risked society's wrath in those days. Eknath gladly accepted, went to their home and ate with love. The town was in uproar, but Eknath stood firm: 'Where there is love, there is God.' Form bonds by seeing the person, not the caste."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "विद्येविना मती गेली, मतीविना नीती गेली, नीतीविना गती गेली, गतीविना वित्त गेले.",
+        "hi": "विद्या बिना मति गई, मति बिना नीति गई, नीति बिना गति गई, गति बिना धन गया।",
+        "en": "Without learning, wisdom was lost; without wisdom, morals; without morals, progress; without progress, wealth. (Mahatma Phule)"
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांना महात्मा फुले यांचे हे वचन अर्थासह समजावून सांगा.",
+        "hi": "आज बच्चों को महात्मा फुले का यह वचन अर्थ सहित समझाइए।",
+        "en": "Today, explain this saying of Mahatma Phule and its meaning to children."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "उजळावया आलों वाटा ।\nखरा खोटा निवाडा ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही वाट उजळून दाखवायला आलो आहोत, खरे आणि खोटे यांचा निवाडा करायला.",
+        "hi": "हम राह रोशन करने आए हैं, सच और झूठ का फ़ैसला करने।",
+        "en": "We have come to light up the path, and to sort the true from the false."
+      }
+    }
+  ]
+}

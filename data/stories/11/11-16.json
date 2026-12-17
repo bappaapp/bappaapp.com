@@ -1,0 +1,62 @@
+{
+  "day": "11-16",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1966,
+      "title": {
+        "mr": "राष्ट्रीय पत्रकार दिन",
+        "hi": "राष्ट्रीय प्रेस दिवस",
+        "en": "National Press Day"
+      },
+      "text": {
+        "mr": "१६ नोव्हेंबर १९६६ रोजी भारतीय प्रेस परिषदेने काम सुरू केले. पत्रकारितेचे स्वातंत्र्य आणि तिचा दर्जा जपणे हे तिचे काम. महाराष्ट्रात बाळशास्त्री जांभेकरांच्या 'दर्पण'पासून सुरू झालेली पत्रकारितेची परंपरा लोकजागृतीचे साधन ठरली.",
+        "hi": "16 नवंबर 1966 को भारतीय प्रेस परिषद ने काम शुरू किया। पत्रकारिता की स्वतंत्रता और उसका स्तर बनाए रखना इसका काम है। महाराष्ट्र में बालशास्त्री जांभेकर के 'दर्पण' से शुरू हुई पत्रकारिता की परंपरा जनजागरण का साधन बनी।",
+        "en": "The Press Council of India began work on 16 November 1966 to protect press freedom and standards. In Maharashtra the tradition of journalism that began with Balshastri Jambhekar's Darpan became a powerful tool of public awakening."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "दृष्टा सीता",
+        "hi": "देखी सीता",
+        "en": "'Seen: Sita!'"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "text": {
+        "mr": "लंकेतून परतलेल्या हनुमानाची सगळे आतुरतेने वाट पाहत होते. रामाचे मन धडधडत होते. हनुमान आला आणि नमस्कार करण्याआधीच म्हणाला, 'दृष्टा सीता!' म्हणजे 'सीता दिसली!' वाल्मीकी सांगतात, त्याने 'सीता' आधी नाही, 'दृष्टा' आधी म्हटले, जेणेकरून क्षणभरही रामाच्या मनात भीती येऊ नये. मग त्याने सविस्तर हकीकत सांगितली. चांगला संदेशवाहक सर्वात महत्त्वाची बातमी आधी, स्पष्ट आणि खरी सांगतो.",
+        "hi": "लंका से लौटे हनुमान की सब उत्सुकता से राह देख रहे थे। राम का मन धड़क रहा था। हनुमान आए और प्रणाम करने से पहले ही बोले, 'दृष्टा सीता!' यानी 'सीता दिख गईं!' वाल्मीकि बताते हैं, उन्होंने 'सीता' पहले नहीं, 'दृष्टा' पहले कहा, ताकि पल भर भी राम के मन में भय न आए। फिर उन्होंने विस्तार से सारा हाल सुनाया। अच्छा संदेशवाहक सबसे ज़रूरी ख़बर पहले, साफ़ और सच्ची बताता है।",
+        "en": "Everyone waited anxiously for Hanuman's return from Lanka, Rama's heart racing. Before even bowing, Hanuman said, 'Drishta Sita!', Sita is seen! Valmiki notes that he said 'seen' before 'Sita', so that not for a moment would fear enter Rama's mind. Only then did he tell the whole story. A good messenger gives the most important news first, clearly and truthfully."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "बातमी खरी असेल तरच तिचा उपयोग; अफवा फक्त गोंधळ वाढवते.",
+        "hi": "ख़बर सच्ची हो तभी उसका उपयोग है; अफ़वाह सिर्फ़ भ्रम बढ़ाती है।",
+        "en": "News is useful only when true; rumour only spreads confusion."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणतीही बातमी पुढे पाठवण्यापूर्वी ती दोन विश्वसनीय स्रोतांतून तपासा.",
+        "hi": "आज कोई भी ख़बर आगे भेजने से पहले उसे दो भरोसेमंद स्रोतों से जाँचिए।",
+        "en": "Today, check any news against two reliable sources before passing it on."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "साधुसंत येती घरा ।\nतोचि दिवाळी दसरा ॥"
+      },
+      "meaning": {
+        "mr": "ज्या दिवशी घरी साधुसंत येतात, तोच आमच्यासाठी दिवाळी-दसऱ्यासारखा सण.",
+        "hi": "जिस दिन घर में साधु-संत आते हैं, वही हमारे लिए दिवाली-दशहरा है।",
+        "en": "The day saints come to our home is our Diwali and Dasara."
+      }
+    }
+  ]
+}

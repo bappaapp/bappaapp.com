@@ -1,0 +1,62 @@
+{
+  "day": "11-17",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1928,
+      "title": {
+        "mr": "लाला लजपतराय स्मृतिदिन",
+        "hi": "लाला लाजपत राय पुण्यतिथि",
+        "en": "Lala Lajpat Rai remembered"
+      },
+      "text": {
+        "mr": "'पंजाब केसरी' लाला लजपतराय यांचे १७ नोव्हेंबर १९२८ रोजी निधन झाले. सायमन कमिशनविरुद्धच्या निदर्शनात पोलिसांच्या लाठीमारात ते गंभीर जखमी झाले होते. 'माझ्यावरील प्रत्येक काठी ब्रिटिश साम्राज्याच्या शवपेटीतील खिळा ठरेल,' असे ते म्हणाले होते. लाल-बाल-पाल त्रिमूर्तीतील ते 'लाल'.",
+        "hi": "'पंजाब केसरी' लाला लाजपत राय का 17 नवंबर 1928 को निधन हुआ। साइमन कमीशन के विरुद्ध प्रदर्शन में पुलिस के लाठीचार्ज में वे गंभीर रूप से घायल हुए थे। 'मुझ पर पड़ी हर लाठी ब्रिटिश साम्राज्य के ताबूत की कील साबित होगी,' उन्होंने कहा था। लाल-बाल-पाल त्रिमूर्ति के वे 'लाल' थे।",
+        "en": "Lala Lajpat Rai, the 'Lion of Punjab', died on 17 November 1928 from injuries suffered in a police lathi charge during a protest against the Simon Commission. 'Every blow aimed at me is a nail in the coffin of the British Empire,' he had said. He was the 'Lal' of the trio Lal-Bal-Pal."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "लाक्षागृहातून सुटका",
+        "hi": "लाक्षागृह से बचाव",
+        "en": "Escape from the house of lac"
+      },
+      "image": "https://bappaapp.com/art/bhima-gada.webp",
+      "text": {
+        "mr": "दुर्योधनाने पांडवांना जाळून मारण्यासाठी लाख, तूप आणि ज्वालाग्राही वस्तूंनी एक सुंदर महाल बांधला. विदुराने सांकेतिक भाषेत युधिष्ठिराला सावध केले आणि एका खाणकामगाराला पाठवले. त्याने महालाखाली गुप्त भुयार खणले. ठरल्या रात्री आग लागली आणि भीम आई आणि चारही भावांना पाठीवर, खांद्यावर घेऊन भुयारातून जंगलात पोहोचला. सावध राहणे, योग्य सल्ला ऐकणे आणि संकटात ताकद दाखवणे; या तिन्हींनी कुटुंब वाचले.",
+        "hi": "दुर्योधन ने पांडवों को जलाकर मारने के लिए लाख, घी और ज्वलनशील वस्तुओं से एक सुंदर महल बनवाया। विदुर ने सांकेतिक भाषा में युधिष्ठिर को सावधान किया और एक खनिक भेजा। उसने महल के नीचे गुप्त सुरंग खोदी। तय रात आग लगी और भीम माँ और चारों भाइयों को पीठ, कंधों पर उठाकर सुरंग से जंगल पहुँचे। सजग रहना, सही सलाह सुनना और संकट में ताकत दिखाना; इन तीनों ने परिवार बचाया।",
+        "en": "Duryodhana built a beautiful palace of lac, ghee and inflammable materials to burn the Pandavas alive. Vidura warned Yudhishthira in coded words and sent a miner, who dug a secret tunnel beneath the palace. On the fateful night the fire was set, and Bhima carried his mother and four brothers on his back and shoulders through the tunnel to the forest. Alertness, heeding good counsel and strength in crisis saved the family."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अन्यायाची काठी अंगावर पडते, पण मन वाकत नाही तोपर्यंत हार नाही.",
+        "hi": "अन्याय की लाठी शरीर पर पड़ती है, पर मन न झुके तब तक हार नहीं।",
+        "en": "Injustice may strike the body, but there is no defeat while the spirit stands."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरात आग किंवा आपत्तीच्या वेळी बाहेर पडण्याचा मार्ग आणि भेटण्याची जागा कुटुंबासोबत ठरवा.",
+        "hi": "आज घर में आग या आपदा के समय बाहर निकलने का रास्ता और मिलने की जगह परिवार के साथ तय कीजिए।",
+        "en": "Today, agree with your family on an escape route and meeting point in case of fire or disaster."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "सदा सर्वदा प्रीति रामीं धरावी । दुखाची स्वयें सांडि जीवीं करावी ॥\nदेहेदुःख तें सूख मानीत जावें । विवेकें सदा स्वस्वरूपीं भरावें ॥"
+      },
+      "meaning": {
+        "mr": "सदैव रामावर प्रेम ठेवावे आणि दुःखाचा त्याग करावा. देहाचे दुःखही सुख मानून सहन करावे आणि विवेकाने आत्मस्वरूपात रमावे.",
+        "hi": "सदा-सर्वदा राम में प्रीति रखो और दुख का त्याग करो। देह के दुख को भी सुख मानकर सहो और विवेक से आत्मस्वरूप में रमो।",
+        "en": "Always keep your love on Rama and put sorrow aside. Bear the body's pains as if they were pleasures, and with discernment rest in your true self."
+      }
+    }
+  ]
+}

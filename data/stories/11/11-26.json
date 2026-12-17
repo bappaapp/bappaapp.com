@@ -1,0 +1,62 @@
+{
+  "day": "11-26",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1949,
+      "title": {
+        "mr": "संविधान दिन",
+        "hi": "संविधान दिवस",
+        "en": "Constitution Day"
+      },
+      "text": {
+        "mr": "२६ नोव्हेंबर १९४९ रोजी संविधान सभेने भारताचे संविधान स्वीकारले. डॉ. बाबासाहेब आंबेडकर मसुदा समितीचे अध्यक्ष होते. २६ जानेवारी १९५० रोजी ते अंमलात आले. 'आम्ही भारताचे लोक' या शब्दांनी सुरू होणारे संविधान प्रत्येक नागरिकाला न्याय, स्वातंत्र्य, समता आणि बंधुता देते.",
+        "hi": "26 नवंबर 1949 को संविधान सभा ने भारत का संविधान स्वीकार किया। डॉ. बाबासाहेब आंबेडकर प्रारूप समिति के अध्यक्ष थे। 26 जनवरी 1950 को यह लागू हुआ। 'हम भारत के लोग' शब्दों से शुरू होने वाला संविधान हर नागरिक को न्याय, स्वतंत्रता, समता और बंधुता देता है।",
+        "en": "On 26 November 1949 the Constituent Assembly adopted the Constitution of India, drafted by a committee chaired by Dr Babasaheb Ambedkar; it came into force on 26 January 1950. Beginning 'We, the people of India', it promises every citizen justice, liberty, equality and fraternity."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "पसायदान",
+        "hi": "पसायदान",
+        "en": "Dnyaneshwar's prayer for all"
+      },
+      "image": "https://bappaapp.com/art/dnyaneshwar-sant.webp",
+      "text": {
+        "mr": "ज्ञानेश्वरी पूर्ण झाल्यावर ज्ञानेश्वरांनी स्वतःसाठी काहीच मागितले नाही. त्यांनी संपूर्ण विश्वासाठी 'पसायदान' मागितले: 'जे खळांची व्यंकटी सांडो, तया सत्कर्मी रती वाढो; भूतां परस्परे जडो मैत्र जीवांचे.' म्हणजे दुष्टांचा दुष्टपणा जावो, सगळ्यांमध्ये मैत्री वाढो, ज्याला जे हवे ते त्याला मिळो. सातशे वर्षांपूर्वी एका तरुण संताने पाहिलेले हे सगळ्यांच्या कल्याणाचे स्वप्न, आपल्या संविधानातील बंधुतेच्या मूल्याशी नाते सांगते.",
+        "hi": "ज्ञानेश्वरी पूरी होने पर ज्ञानेश्वर ने अपने लिए कुछ नहीं माँगा। उन्होंने पूरे विश्व के लिए 'पसायदान' माँगा: दुष्टों की दुष्टता मिटे, सत्कर्म में रुचि बढ़े, सब प्राणियों में परस्पर मैत्री हो, जिसे जो चाहिए वह उसे मिले। सात सौ वर्ष पहले एक युवा संत द्वारा देखा गया सबके कल्याण का यह सपना हमारे संविधान के बंधुता के मूल्य से रिश्ता जोड़ता है।",
+        "en": "When the Dnyaneshwari was complete, Dnyaneshwar asked nothing for himself. He prayed instead for the whole world, the Pasaydan: may the wicked lose their crookedness, may love of good deeds grow, may friendship bind all beings, may each receive what they need. This dream of welfare for all, seen by a young saint seven centuries ago, echoes the value of fraternity in our Constitution."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "संविधान पुस्तकात नाही, नागरिकांच्या वागण्यात जिवंत राहते.",
+        "hi": "संविधान किताब में नहीं, नागरिकों के आचरण में जीवित रहता है।",
+        "en": "A constitution lives not in a book but in the conduct of its citizens."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कुटुंबासोबत संविधानाची प्रस्तावना मोठ्याने वाचा.",
+        "hi": "आज परिवार के साथ संविधान की प्रस्तावना ज़ोर से पढ़िए।",
+        "en": "Today, read the Preamble to the Constitution aloud with your family."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "अणुरेणुया थोकडा ।\nतुका आकाशाएवढा ॥"
+      },
+      "meaning": {
+        "mr": "तुकाराम अणुरेणूपेक्षाही लहान झाला, आणि तरीही आकाशाएवढा विशाल झाला. अहंकार सोडला की माणूस खरा मोठा होतो.",
+        "hi": "तुका अणु-रेणु से भी छोटा हुआ, और फिर भी आकाश जितना विशाल। अहंकार छूटते ही मनुष्य सच में बड़ा होता है।",
+        "en": "Tuka became smaller than an atom, and yet as vast as the sky. Let go of ego and you truly grow."
+      }
+    }
+  ]
+}

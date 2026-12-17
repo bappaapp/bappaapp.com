@@ -1,0 +1,61 @@
+{
+  "day": "11-22",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "त्रिपुरारी पौर्णिमा",
+        "hi": "कार्तिक पूर्णिमा",
+        "en": "Tripurari Purnima"
+      },
+      "text": {
+        "mr": "कार्तिक पौर्णिमेला महाराष्ट्रात त्रिपुरारी पौर्णिमा साजरी होते. मंदिरांतील दीपमाळा उजळतात आणि नदीकाठी दीपदान होते. याच दिवशी गुरु नानक जयंती आणि वाराणसीत देवदिवाळी साजरी होते. या दिवशी कार्तिकेयाचे दर्शन विशेष मानले जाते.",
+        "hi": "कार्तिक पूर्णिमा को महाराष्ट्र में त्रिपुरारी पूर्णिमा मनाई जाती है। मंदिरों की दीपमालाएँ जगमगाती हैं और नदी तट पर दीपदान होता है। इसी दिन गुरु नानक जयंती और वाराणसी में देव दीपावली मनाई जाती है। इस दिन कार्तिकेय के दर्शन विशेष माने जाते हैं।",
+        "en": "Kartik Purnima is celebrated in Maharashtra as Tripurari Purnima: temple lamp towers are lit and lamps floated on rivers. The same day is Guru Nanak Jayanti and Dev Deepawali in Varanasi, and a darshan of Kartikeya is considered especially auspicious."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कार्तिकेयाचा रुसवा",
+        "hi": "कार्तिकेय का रूठना",
+        "en": "Kartikeya's displeasure"
+      },
+      "image": "https://bappaapp.com/art/kartikeya-vel-spear.webp",
+      "text": {
+        "mr": "आई-वडिलांना प्रदक्षिणा घालून गणपतीने स्पर्धा जिंकली, तेव्हा पृथ्वीप्रदक्षिणा करून परतलेला कार्तिकेय दुखावला आणि रुसून दक्षिणेकडे निघून गेला. महाराष्ट्रातील परंपरा सांगते, त्याने स्त्रियांचे दर्शन न घेण्याचा निश्चय केला, म्हणून वर्षभर स्त्रिया कार्तिकेयाचे दर्शन घेत नाहीत; फक्त कार्तिक पौर्णिमेला, जेव्हा पार्वतीच्या प्रेमाने त्याचा रुसवा उतरतो. आईचे प्रेम कोणताही रुसवा विरघळवते.",
+        "hi": "माता-पिता की परिक्रमा करके गणेश ने प्रतियोगिता जीती, तब पृथ्वी परिक्रमा करके लौटे कार्तिकेय आहत हुए और रूठकर दक्षिण की ओर चले गए। महाराष्ट्र की परंपरा कहती है, उन्होंने स्त्रियों को दर्शन न देने का निश्चय किया, इसलिए वर्ष भर स्त्रियाँ कार्तिकेय के दर्शन नहीं करतीं; केवल कार्तिक पूर्णिमा को, जब पार्वती के प्रेम से उनका रूठना उतरता है। माँ का प्रेम हर रूठना पिघला देता है।",
+        "en": "When Ganesha won the contest by circling his parents, Kartikeya, back from circling the whole earth, was hurt and went away south in a sulk. Maharashtrian tradition says he resolved not to be seen by women, so women do not visit Kartikeya all year except on Kartik Purnima, when Parvati's love melts his displeasure. A mother's love dissolves any grudge."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "एक दिवा दुसऱ्या दिव्याला पेटवताना स्वतः कमी होत नाही.",
+        "hi": "एक दीया दूसरे दीये को जलाते हुए ख़ुद कम नहीं होता।",
+        "en": "A lamp loses nothing by lighting another."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज रुसलेल्या एखाद्या नातेवाइकाशी पहिले पाऊल उचलून बोला.",
+        "hi": "आज किसी रूठे रिश्तेदार से पहला कदम उठाकर बात कीजिए।",
+        "en": "Today, take the first step and speak to a relative who is upset with you."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "शुद्ध बीजापोटीं ।\nफळें रसाळ गोमटीं ॥"
+      },
+      "meaning": {
+        "mr": "बी शुद्ध असेल तर फळेही रसाळ आणि गोड येतात; चांगल्या विचारातूनच चांगले कर्म जन्मते.",
+        "hi": "बीज शुद्ध हो तो फल भी रसीले और मीठे आते हैं; अच्छे विचार से ही अच्छा कर्म जन्म लेता है।",
+        "en": "From a pure seed come sweet, juicy fruits; good deeds grow from good thoughts."
+      }
+    }
+  ]
+}

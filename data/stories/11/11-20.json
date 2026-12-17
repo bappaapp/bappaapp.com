@@ -1,0 +1,61 @@
+{
+  "day": "11-20",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "हेमंत ऋतू",
+        "hi": "हेमंत ऋतु",
+        "en": "The season of Hemant"
+      },
+      "text": {
+        "mr": "नोव्हेंबरच्या उत्तरार्धात महाराष्ट्रात गुलाबी थंडी पडू लागते. हेमंत ऋतूत भूक वाढते आणि पचनशक्ती चांगली असते, असे आयुर्वेद सांगतो. तिळ, गूळ, बाजरी, मेथी, आवळा आणि उकडलेल्या भाज्या या दिवसांत शरीराला ऊब आणि बळ देतात.",
+        "hi": "नवंबर के उत्तरार्ध में महाराष्ट्र में गुलाबी ठंड पड़ने लगती है। आयुर्वेद कहता है, हेमंत ऋतु में भूख बढ़ती है और पाचन शक्ति अच्छी रहती है। तिल, गुड़, बाजरा, मेथी, आँवला और उबली सब्ज़ियाँ इन दिनों शरीर को गर्माहट और ताकत देती हैं।",
+        "en": "By late November a gentle winter chill sets in across Maharashtra. Ayurveda says appetite and digestion are strong in Hemant, the early winter season; sesame, jaggery, bajra, fenugreek, amla and cooked vegetables give the body warmth and strength."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सूर्य आणि शनी",
+        "hi": "सूर्य और शनि",
+        "en": "Surya and his son Shani"
+      },
+      "image": "https://bappaapp.com/art/surya-sun-god.webp",
+      "text": {
+        "mr": "सूर्याची पत्नी संज्ञा हिची छाया हिच्यापोटी शनीचा जन्म झाला. शनी सावळा आणि गंभीर होता, आणि सूर्याने त्याला आपला पुत्र मानायला कुरकुर केली. दुखावलेल्या शनीने कठोर तप केले आणि तो न्यायाचा देव बनला; कोणाचीही पर्वा न करता कर्मानुसार फळ देणारा. पुढे सूर्य आणि शनीत समेट झाला. उजेड आणि सावली दोन्ही एकाच घराचे; एकाशिवाय दुसऱ्याचे महत्त्व कळत नाही.",
+        "hi": "सूर्य की पत्नी संज्ञा की छाया के गर्भ से शनि का जन्म हुआ। शनि साँवले और गंभीर थे, और सूर्य ने उन्हें अपना पुत्र मानने में संकोच किया। आहत शनि ने कठोर तप किया और वे न्याय के देवता बने; किसी की परवाह किए बिना कर्मानुसार फल देने वाले। आगे सूर्य और शनि में मेल हुआ। उजाला और छाया दोनों एक ही घर के हैं; एक के बिना दूसरे का महत्व समझ नहीं आता।",
+        "en": "Shani was born to Chhaya, the shadow of Surya's wife Sanjna. Dark and serious, he was not readily accepted by Surya as his son. Hurt, Shani performed fierce penance and became the lord of justice, giving each the fruit of their deeds without fear or favour. In time father and son were reconciled. Light and shadow belong to the same house; one cannot be valued without the other."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "ऋतूप्रमाणे आहार, हेच खरे आरोग्यशास्त्र.",
+        "hi": "ऋतु के अनुसार आहार ही सच्चा स्वास्थ्य शास्त्र है।",
+        "en": "Eating with the seasons is the truest science of health."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज जेवणात एखादा हिवाळी पदार्थ करा: बाजरीची भाकरी, मेथी किंवा तिळगुळ.",
+        "hi": "आज भोजन में कोई सर्दियों का व्यंजन बनाइए: बाजरे की रोटी, मेथी या तिल-गुड़।",
+        "en": "Today, cook a winter dish: bajra bhakri, methi or sesame-jaggery."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "मन करा रे प्रसन्न । सर्व सिद्धीचें कारण ॥\nमोक्ष अथवा बंधन । सुख समाधान इच्छा ते ॥"
+      },
+      "meaning": {
+        "mr": "मन प्रसन्न ठेवा, कारण प्रसन्न मन हेच सर्व यशाचे मूळ आहे. बंधन, मोक्ष, सुख आणि समाधान हे सारे मनावरच अवलंबून आहे.",
+        "hi": "मन को प्रसन्न रखो, क्योंकि प्रसन्न मन ही हर सिद्धि की जड़ है। बंधन, मोक्ष, सुख और संतोष, सब मन पर ही निर्भर है।",
+        "en": "Keep the mind cheerful, for it is the root of every achievement. Bondage or freedom, joy or peace: all follow the mind."
+      }
+    }
+  ]
+}

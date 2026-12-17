@@ -1,0 +1,61 @@
+{
+  "day": "11-05",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "बलिप्रतिपदा (दिवाळी पाडवा)",
+        "hi": "बलि प्रतिपदा (दिवाली पड़वा)",
+        "en": "Bali Pratipada (Diwali Padwa)"
+      },
+      "text": {
+        "mr": "कार्तिक शुद्ध प्रतिपदेला दिवाळी पाडवा साजरा होतो. साडेतीन मुहूर्तांपैकी हा अर्धा मुहूर्त. व्यापारी नवे वर्ष सुरू करतात, पत्नी पतीला ओवाळते. महाराष्ट्रात 'इडा पिडा टळो, बळीचे राज्य येवो' असे म्हणत लोककल्याणकारी बळीराजाचे स्मरण केले जाते.",
+        "hi": "कार्तिक शुक्ल प्रतिपदा को दिवाली पड़वा मनाया जाता है। साढ़े तीन मुहूर्तों में यह आधा मुहूर्त है। व्यापारी नया वर्ष शुरू करते हैं, पत्नी पति की आरती उतारती है। महाराष्ट्र में 'इडा पिडा टले, बलि का राज्य आए' कहते हुए लोककल्याणकारी राजा बलि का स्मरण किया जाता है।",
+        "en": "Diwali Padwa falls on the first day of Kartik, the 'half' among the three and a half most auspicious days. Traders begin a new year and wives perform aarti for their husbands. In Maharashtra people remember the benevolent King Bali, saying 'May troubles pass and Bali's kingdom come.'"
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बळीराजाचे राज्य",
+        "hi": "बलिराजा का राज्य",
+        "en": "King Bali's kingdom"
+      },
+      "image": "https://bappaapp.com/art/vamana-brahmin-youth.webp",
+      "text": {
+        "mr": "असुर असूनही बळीराजा अत्यंत दानशूर आणि न्यायी होता. त्याच्या राज्यात शेतकरी सुखी होते, कोणी उपाशी नव्हते. वामनाने तीन पावलांत त्याचे सर्वस्व मागितले, तेव्हाही त्याने दिलेला शब्द मोडला नाही, आणि तिसऱ्या पावलासाठी आपले मस्तक पुढे केले. त्याच्या सत्यनिष्ठेवर प्रसन्न होऊन विष्णूने त्याला वर दिला: 'वर्षातून एकदा तू पृथ्वीवर तुझ्या प्रजेला भेटायला येशील.' म्हणून आजही शेतकरी 'बळीचे राज्य येवो' अशी प्रार्थना करतात. सत्ता गेली तरी न्यायाची आठवण लोक विसरत नाहीत.",
+        "hi": "असुर होकर भी बलिराजा अत्यंत दानवीर और न्यायप्रिय थे। उनके राज्य में किसान सुखी थे, कोई भूखा नहीं था। वामन ने तीन पग में उनका सर्वस्व माँगा, तब भी उन्होंने दिया वचन नहीं तोड़ा, और तीसरे पग के लिए अपना सिर आगे कर दिया। उनकी सत्यनिष्ठा पर प्रसन्न होकर विष्णु ने वर दिया: 'वर्ष में एक बार तुम पृथ्वी पर अपनी प्रजा से मिलने आओगे।' इसलिए आज भी किसान 'बलि का राज्य आए' की प्रार्थना करते हैं। सत्ता चली जाए तब भी न्याय की याद लोग नहीं भूलते।",
+        "en": "Though an asura, King Bali was generous and just; in his kingdom farmers prospered and no one went hungry. When Vamana asked for everything he had in three steps, he still did not break his word and offered his own head for the third. Pleased by his truthfulness, Vishnu granted that once a year Bali would return to earth to visit his people. That is why farmers still pray, 'May Bali's kingdom come.' Power may pass, but people never forget justice."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "राजा कसा होता हे प्रजा पिढ्यान्पिढ्या लक्षात ठेवते.",
+        "hi": "राजा कैसा था, यह प्रजा पीढ़ियों तक याद रखती है।",
+        "en": "The people remember for generations what kind of ruler they had."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज नव्या वर्षासाठी एखादा चांगला संकल्प लिहून ठेवा आणि घरातील सगळ्यांना सांगा.",
+        "hi": "आज नए वर्ष के लिए कोई अच्छा संकल्प लिखिए और घर में सबको बताइए।",
+        "en": "Today, write down a good resolution for the new year and share it with your family."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "माझा मराठाचि बोलु कवतिकें । परि अमृतातेंहि पैजा जिंके ॥\nऐसीं अक्षरें रसिकें । मेळवीन ॥"
+      },
+      "meaning": {
+        "mr": "माझी मराठी भाषा इतकी गोड आहे की ती अमृतालाही पैजेत जिंकेल; अशी रसाळ अक्षरे मी गुंफीन.",
+        "hi": "मेरी मराठी भाषा इतनी मधुर है कि अमृत को भी होड़ में जीत ले; ऐसे रसीले अक्षर मैं पिरोऊँगा।",
+        "en": "My Marathi is so sweet it could win a wager against nectar itself; such delightful words will I string together."
+      }
+    }
+  ]
+}

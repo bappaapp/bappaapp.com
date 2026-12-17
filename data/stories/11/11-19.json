@@ -1,0 +1,62 @@
+{
+  "day": "11-19",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1828,
+      "title": {
+        "mr": "राणी लक्ष्मीबाई जयंती",
+        "hi": "रानी लक्ष्मीबाई जयंती",
+        "en": "Rani Lakshmibai's birth anniversary"
+      },
+      "text": {
+        "mr": "झाशीची राणी लक्ष्मीबाई यांचा जन्म १९ नोव्हेंबर १८२८ रोजी वाराणसीत झाला. बालपणीचे नाव मणिकर्णिका, लाडाने 'मनू'. लहानपणीच त्या घोडेस्वारी, तलवारबाजी आणि नेमबाजी शिकल्या. १८५७ च्या लढ्यात पाठीवर मुलाला बांधून इंग्रजांशी लढणारी राणी भारताच्या शौर्याचे प्रतीक बनली.",
+        "hi": "झाँसी की रानी लक्ष्मीबाई का जन्म 19 नवंबर 1828 को वाराणसी में हुआ। बचपन का नाम मणिकर्णिका, प्यार से 'मनु'। बचपन में ही उन्होंने घुड़सवारी, तलवारबाज़ी और निशानेबाज़ी सीखी। 1857 के संग्राम में पीठ पर बेटे को बाँधकर अंग्रेज़ों से लड़ने वाली रानी भारत के शौर्य का प्रतीक बनीं।",
+        "en": "Rani Lakshmibai of Jhansi was born in Varanasi on 19 November 1828, named Manikarnika and called Manu. As a girl she learned riding, swordsmanship and shooting. Fighting the British in 1857 with her son tied to her back, she became a symbol of Indian valour."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "चित्रांगदा",
+        "hi": "चित्रांगदा",
+        "en": "Chitrangada, warrior princess"
+      },
+      "image": "https://bappaapp.com/art/arjuna-bow-arrow.webp",
+      "text": {
+        "mr": "मणिपूरची राजकन्या चित्रांगदा हिला वडिलांनी पुत्रासारखे वाढवले होते. ती शस्त्रविद्येत निपुण होती आणि राज्याचे रक्षण करत होती. तीर्थयात्रेत अर्जुन मणिपूरला आला आणि तिच्या शौर्यावर मोहित झाला. विवाहासाठी अट होती: तिचा मुलगा मणिपूरचाच वारस राहील. अर्जुनाने ती मान्य केली. पुढे त्यांचा पुत्र बभ्रुवाहन मणिपूरचा राजा झाला. स्त्रीचे सामर्थ्य आणि स्वाभिमान ओळखणारेच खरे सन्मान देतात.",
+        "hi": "मणिपुर की राजकुमारी चित्रांगदा को पिता ने पुत्र की तरह पाला था। वे शस्त्रविद्या में निपुण थीं और राज्य की रक्षा करती थीं। तीर्थयात्रा में अर्जुन मणिपुर आए और उनके शौर्य पर मोहित हुए। विवाह की शर्त थी: उनका पुत्र मणिपुर का ही उत्तराधिकारी रहेगा। अर्जुन ने उसे स्वीकार किया। आगे उनका पुत्र बभ्रुवाहन मणिपुर का राजा बना। स्त्री के सामर्थ्य और स्वाभिमान को पहचानने वाले ही सच्चा सम्मान देते हैं।",
+        "en": "Princess Chitrangada of Manipur was raised by her father as an heir, skilled in arms and a defender of her kingdom. On his pilgrimage Arjuna came to Manipur and was captivated by her valour. The condition for their marriage was that her son would remain heir to Manipur, and Arjuna agreed; their son Babhruvahana became its king. Only those who recognise a woman's strength and self-respect truly honour her."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "मुलीला घाबरायला नाही, लढायला शिकवा.",
+        "hi": "बेटी को डरना नहीं, लड़ना सिखाइए।",
+        "en": "Teach a girl to fight, not to fear."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील मुलीला एखादा खेळ, स्वसंरक्षण किंवा नवे कौशल्य शिकायला प्रोत्साहन द्या.",
+        "hi": "आज घर की बेटी को कोई खेल, आत्मरक्षा या नया हुनर सीखने के लिए प्रोत्साहित कीजिए।",
+        "en": "Today, encourage a girl in your family to learn a sport, self-defence or a new skill."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "आतां विश्वात्मकें देवें । येणें वाग्यज्ञें तोषावें ॥\nतोषोनि मज ज्ञावें । पसायदान हें ॥"
+      },
+      "meaning": {
+        "mr": "पसायदानाची सुरुवात: विश्वरूप देवाने या वाणीच्या यज्ञाने प्रसन्न व्हावे आणि प्रसन्न होऊन मला हे प्रसाद-दान द्यावे.",
+        "hi": "पसायदान का आरंभ: विश्वरूप भगवान इस वाणी-यज्ञ से प्रसन्न हों और प्रसन्न होकर मुझे यह प्रसाद-दान दें।",
+        "en": "The start of the Pasayadan: may the God who is the universe be pleased by this offering of words, and, pleased, grant me this gift of grace."
+      }
+    }
+  ]
+}

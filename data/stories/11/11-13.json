@@ -1,0 +1,62 @@
+{
+  "day": "11-13",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "तुळशीविवाह",
+        "hi": "तुलसी विवाह",
+        "en": "Tulsi Vivah"
+      },
+      "text": {
+        "mr": "कार्तिक शुद्ध द्वादशीपासून पौर्णिमेपर्यंत अंगणातील तुळशीचा कृष्णाशी, म्हणजे शाळिग्रामाशी, विवाह लावला जातो. ऊस, आवळा, चिंचा यांनी मंडप सजतो, मंगलाष्टके म्हटली जातात. यानंतरच घरोघरी लग्नसराई सुरू होते.",
+        "hi": "कार्तिक शुक्ल द्वादशी से पूर्णिमा तक आँगन की तुलसी का विवाह कृष्ण, यानी शालिग्राम, से कराया जाता है। गन्ने, आँवले, इमली से मंडप सजता है, मंगलाष्टक गाए जाते हैं। इसके बाद ही घर-घर विवाहों का मौसम शुरू होता है।",
+        "en": "From the twelfth day of Kartik until the full moon, the tulsi plant in the courtyard is ceremonially married to Krishna in the form of a shaligram stone. The canopy is decked with sugarcane, amla and tamarind and wedding verses are sung; only then does the wedding season begin."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शिवाची वरात",
+        "hi": "शिव की बारात",
+        "en": "Shiva's wedding procession"
+      },
+      "image": "https://bappaapp.com/art/shiva-standing-trishul.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "पार्वतीशी लग्न करायला शिव वरात घेऊन हिमालयाच्या दारात आले. वरातीत भूत, प्रेत, गण, नाग, स्मशानातील साधू; आणि नवरदेव राख फासलेला, गळ्यात साप, बैलावर बसलेला! पार्वतीची आई मेना घाबरून बेशुद्ध पडली. पार्वतीने शिवाला विनंती केली, आणि शिव सुंदर, तेजस्वी रूपात प्रकट झाले. पण पार्वती म्हणाली, 'मला दोन्ही रूपे मान्य आहेत.' लग्न म्हणजे फक्त सुंदर रूप स्वीकारणे नव्हे, तर संपूर्ण माणूस त्याच्या वेगळेपणासकट स्वीकारणे.",
+        "hi": "पार्वती से विवाह करने शिव बारात लेकर हिमालय के द्वार पर आए। बारात में भूत, प्रेत, गण, नाग, श्मशान के साधु; और दूल्हा भस्म लगाए, गले में साँप, बैल पर सवार! पार्वती की माँ मैना डरकर बेहोश हो गईं। पार्वती ने शिव से विनती की, और शिव सुंदर, तेजस्वी रूप में प्रकट हुए। पर पार्वती बोलीं, 'मुझे दोनों रूप स्वीकार हैं।' विवाह का अर्थ केवल सुंदर रूप स्वीकारना नहीं, बल्कि पूरे व्यक्ति को उसकी भिन्नता सहित स्वीकारना है।",
+        "en": "Shiva arrived at Himavan's door with his wedding party: ghosts, spirits, his ganas, serpents and ascetics from the cremation grounds, and the groom himself smeared in ash with a snake round his neck, riding a bull! Parvati's mother Mena fainted in fright. At Parvati's request Shiva took on a radiant, handsome form, yet Parvati said, 'I accept both.' Marriage is not accepting only the pleasing side but the whole person, differences and all."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "लग्न दोन माणसांचे नाही, दोन कुटुंबांचे आणि दोन मनांचे मिलन.",
+        "hi": "विवाह दो लोगों का नहीं, दो परिवारों और दो मनों का मिलन है।",
+        "en": "Marriage unites not just two people but two families and two minds."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील विवाहित जोडप्यांना, आई-वडील किंवा आजी-आजोबांना, त्यांच्या लग्नाची गोष्ट विचारा.",
+        "hi": "आज घर के विवाहित जोड़ों, माता-पिता या दादा-दादी से उनके विवाह की कहानी पूछिए।",
+        "en": "Today, ask the married couples in your family, parents or grandparents, to tell the story of their wedding."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना चंदनाचे परी त्वां झिजावें ।\nपरी अंतरीं सज्जना नीववावें ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, चंदनाप्रमाणे स्वतः झिजावे आणि सुगंधाप्रमाणे सज्जनांचे अंतःकरण शांत करावे.",
+        "hi": "हे मन, चंदन की तरह स्वयं घिसो और सुगंध की तरह सज्जनों के अंतर्मन को शीतल करो।",
+        "en": "O mind, wear yourself away like sandalwood, and like its fragrance bring coolness to the hearts of good people."
+      }
+    }
+  ]
+}

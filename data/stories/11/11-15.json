@@ -1,0 +1,63 @@
+{
+  "day": "11-15",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1875,
+      "title": {
+        "mr": "जनजातीय गौरव दिन",
+        "hi": "जनजातीय गौरव दिवस",
+        "en": "Janjatiya Gaurav Divas"
+      },
+      "text": {
+        "mr": "आदिवासी क्रांतिकारक बिरसा मुंडा यांचा जन्म १५ नोव्हेंबर १८७५ रोजी झारखंडमधील उलिहातू येथे झाला. त्यांच्या जन्मदिनी 'जनजातीय गौरव दिन' साजरा होतो. याच दिवशी २००० मध्ये झारखंड राज्याची स्थापना झाली.",
+        "hi": "आदिवासी क्रांतिकारी बिरसा मुंडा का जन्म 15 नवंबर 1875 को झारखंड के उलिहातु में हुआ। उनके जन्मदिन पर 'जनजातीय गौरव दिवस' मनाया जाता है। इसी दिन 2000 में झारखंड राज्य की स्थापना हुई।",
+        "en": "Tribal freedom fighter Birsa Munda was born at Ulihatu in Jharkhand on 15 November 1875. His birthday is celebrated as Janjatiya Gaurav Divas, Tribal Pride Day, and the state of Jharkhand was formed on this date in 2000."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कण्णप्पाची भक्ती",
+        "hi": "कण्णप्पा की भक्ति",
+        "en": "The hunter Kannappa"
+      },
+      "image": "https://bappaapp.com/art/shiva-standing-trishul.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "कण्णप्पा हा जंगलात राहणारा एक शिकारी होता. त्याला पूजेचे नियम माहीत नव्हते. तो तोंडात पाणी आणून शिवलिंगाला अभिषेक करायचा, केसांत रानफुले आणायचा आणि स्वतः शिकार करून आणलेले अन्न नैवेद्य म्हणून ठेवायचा. एके दिवशी त्याने पाहिले, लिंगाच्या एका डोळ्यातून रक्त वाहत आहे. क्षणाचाही विचार न करता त्याने आपला डोळा काढून तिथे लावला. दुसऱ्या डोळ्यातूनही रक्त येऊ लागले, तेव्हा खूण म्हणून आपला पाय तिथे ठेवून तो दुसरा डोळा काढू लागला. शिवाने प्रकट होऊन त्याचा हात धरला. नियमांपेक्षा मनातील प्रेम मोठे.",
+        "hi": "कण्णप्पा जंगल में रहने वाला एक शिकारी था। उसे पूजा के नियम नहीं पता थे। वह मुँह में पानी लाकर शिवलिंग का अभिषेक करता, बालों में जंगली फूल लाता और स्वयं शिकार करके लाया भोजन नैवेद्य के रूप में रखता। एक दिन उसने देखा, लिंग की एक आँख से रक्त बह रहा है। पल भर सोचे बिना उसने अपनी आँख निकालकर वहाँ लगा दी। दूसरी आँख से भी रक्त आने लगा, तब निशान के लिए अपना पैर वहाँ रखकर वह दूसरी आँख निकालने लगा। शिव ने प्रकट होकर उसका हाथ थाम लिया। नियमों से बड़ा मन का प्रेम है।",
+        "en": "Kannappa was a forest hunter who knew nothing of the rules of worship. He bathed the Shiva linga with water carried in his mouth, brought wildflowers in his hair and offered the meat he had hunted. One day he saw blood flowing from one eye of the linga, and without a thought he plucked out his own eye and placed it there. When the other eye began to bleed, he put his foot on it as a marker and began to remove his second eye. Shiva appeared and caught his hand. Love in the heart is greater than any rule."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जंगलाचे खरे रक्षक तिथेच राहणारे लोक आहेत.",
+        "hi": "जंगल के सच्चे रक्षक वहीं रहने वाले लोग हैं।",
+        "en": "The true guardians of the forest are the people who live in it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आदिवासी कला, वारली चित्रकला किंवा हस्तकलेची एखादी वस्तू घ्या किंवा तिच्याबद्दल जाणून घ्या.",
+        "hi": "आज आदिवासी कला, वारली चित्रकला या हस्तशिल्प की कोई वस्तु लीजिए या उसके बारे में जानिए।",
+        "en": "Today, buy or learn about a piece of tribal art, such as Warli painting or handicraft."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "येग येग विठाबाई ।\nमाझे पंढरीचे आई ॥"
+      },
+      "meaning": {
+        "mr": "ये गं विठाबाई, माझ्या पंढरीच्या आई; जनाबाई विठ्ठलाला आईच्या मायेने हाक मारते.",
+        "hi": "आओ विठाबाई, मेरी पंढरी की माँ; जनाबाई विट्ठल को माँ के प्यार से पुकारती हैं।",
+        "en": "Come, Vithabai, my mother of Pandharpur: Janabai calls Vitthal with a child's love for her mother."
+      }
+    }
+  ]
+}

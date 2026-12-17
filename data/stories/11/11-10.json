@@ -1,0 +1,62 @@
+{
+  "day": "11-10",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "कार्तिकी एकादशी",
+        "hi": "कार्तिकी एकादशी",
+        "en": "Kartiki Ekadashi"
+      },
+      "text": {
+        "mr": "कार्तिक शुद्ध एकादशीला, म्हणजे प्रबोधिनी एकादशीला, चातुर्मास संपतो आणि विष्णू योगनिद्रेतून जागे होतात असे मानले जाते. आषाढीप्रमाणेच या दिवशीही लाखो वारकरी पंढरपूरला जातात. याच दिवसापासून विवाहांचे मुहूर्त सुरू होतात.",
+        "hi": "कार्तिक शुक्ल एकादशी, यानी प्रबोधिनी एकादशी को चातुर्मास समाप्त होता है और माना जाता है कि विष्णु योगनिद्रा से जागते हैं। आषाढ़ी की तरह इस दिन भी लाखों वारकरी पंढरपुर जाते हैं। इसी दिन से विवाह के मुहूर्त शुरू होते हैं।",
+        "en": "Kartiki Ekadashi, or Prabodhini Ekadashi, ends the four holy months, when Vishnu is said to wake from his cosmic sleep. As at Ashadhi, lakhs of warkaris travel to Pandharpur, and the season of weddings begins."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कान्होपात्रा",
+        "hi": "कान्होपात्रा",
+        "en": "Kanhopatra"
+      },
+      "image": "https://bappaapp.com/art/vitthal-with-rukmini.webp",
+      "scene": "https://bappaapp.com/art/scene-pandharpur.webp",
+      "text": {
+        "mr": "मंगळवेढ्याची कान्होपात्रा एका नर्तकीची मुलगी होती. समाज तिला तुच्छ लेखत असे, पण तिचे मन विठ्ठलात रमले होते. तिच्या सौंदर्याबद्दल ऐकून बादशहाने तिला बोलावणे पाठवले. ती पंढरपुरात विठ्ठलासमोर गेली आणि अभंग गायला: 'नको देवराया अंत आता पाहू.' परंपरा सांगते, तिथेच तिने विठ्ठलाच्या चरणी देह ठेवला. मंदिराच्या आवारात तिच्या नावाचे झाड आजही आहे; ती एकमेव संत जिची समाधी विठ्ठल मंदिरात आहे. जन्माने नाही, भक्तीने माणसाचे स्थान ठरते.",
+        "hi": "मंगलवेढ़ा की कान्होपात्रा एक नर्तकी की बेटी थीं। समाज उन्हें तुच्छ मानता था, पर उनका मन विट्ठल में रमा था। उनकी सुंदरता के बारे में सुनकर बादशाह ने उन्हें बुलावा भेजा। वे पंढरपुर में विट्ठल के सामने गईं और अभंग गाया: 'हे देव, अब और परीक्षा मत लो।' परंपरा कहती है, वहीं उन्होंने विट्ठल के चरणों में देह त्याग दी। मंदिर परिसर में उनके नाम का पेड़ आज भी है; वे एकमात्र संत हैं जिनकी समाधि विट्ठल मंदिर में है। जन्म से नहीं, भक्ति से मनुष्य का स्थान तय होता है।",
+        "en": "Kanhopatra of Mangalvedha was a courtesan's daughter, looked down on by society, but her heart belonged to Vitthal. Hearing of her beauty, the king sent for her. She went instead to Vitthal at Pandharpur and sang, 'Lord, test me no more.' Tradition says she gave up her body there at his feet. A tree bearing her name still stands in the temple courtyard; she is the only saint whose samadhi lies within Vitthal's temple. Devotion, not birth, decides one's place."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जाग्या झालेल्या देवासोबत आपणही आपल्या आळसातून जागे होऊया.",
+        "hi": "जागे हुए देव के साथ हम भी अपने आलस्य से जागें।",
+        "en": "As the Lord awakens, let us too wake from our laziness."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज चार महिन्यांपासून रखडलेले एखादे काम पुन्हा सुरू करा.",
+        "hi": "आज चार महीनों से रुका कोई काम फिर से शुरू कीजिए।",
+        "en": "Today, restart a task that has been stalled for months."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "तीर्थ विठ्ठल क्षेत्र विठ्ठल ।\nदेव विठ्ठल देवपूजा विठ्ठल ॥"
+      },
+      "meaning": {
+        "mr": "माझे तीर्थ विठ्ठल, माझे क्षेत्र विठ्ठल; देवही विठ्ठल आणि देवपूजाही विठ्ठलच.",
+        "hi": "मेरा तीर्थ विट्ठल, मेरा क्षेत्र विट्ठल; देव भी विट्ठल और देवपूजा भी विट्ठल।",
+        "en": "Vitthal is my pilgrimage and my holy place; Vitthal is God, and Vitthal is the worship too."
+      }
+    }
+  ]
+}

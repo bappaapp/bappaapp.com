@@ -1,0 +1,61 @@
+{
+  "day": "11-06",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "भाऊबीज",
+        "hi": "भाई दूज",
+        "en": "Bhaubeej"
+      },
+      "text": {
+        "mr": "कार्तिक शुद्ध द्वितीयेला भाऊबीज साजरी होते. बहीण भावाला ओवाळते, त्याला गोड जेवण वाढते आणि भाऊ तिला भेट देतो. यमाने आपल्या बहिणीच्या, यमुनेच्या घरी या दिवशी जेवण केले, म्हणून याला यमद्वितीयाही म्हणतात.",
+        "hi": "कार्तिक शुक्ल द्वितीया को भाई दूज मनाई जाती है। बहन भाई की आरती उतारती है, उसे मीठा भोजन कराती है और भाई उसे उपहार देता है। यम ने अपनी बहन यमुना के घर इस दिन भोजन किया था, इसलिए इसे यम द्वितीया भी कहते हैं।",
+        "en": "Bhaubeej falls on the second day of Kartik. Sisters perform aarti for their brothers and serve them a festive meal, and brothers give gifts in return. Because Yama dined at his sister Yamuna's home on this day, it is also called Yama Dvitiya."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "यम आणि यमुना",
+        "hi": "यम और यमुना",
+        "en": "Yama and Yamuna"
+      },
+      "image": "https://bappaapp.com/art/yama-death-god.webp",
+      "text": {
+        "mr": "सूर्याची मुले यम आणि यमुना एकमेकांवर खूप प्रेम करत. यमुना अनेकदा भावाला घरी जेवायला बोलवायची, पण यम कामात व्यग्र असायचा. एकदा कार्तिक द्वितीयेला तो अचानक तिच्या घरी पोहोचला. यमुनेने आनंदाने त्याला ओवाळले, पंचपक्वान्नांचे जेवण वाढले. प्रसन्न यमाने वर मागायला सांगितले. ती म्हणाली, 'या दिवशी जो भाऊ बहिणीच्या घरी जाईल, त्याला तुझे भय राहू नये.' नात्यांसाठी वेळ काढणे हीच त्यांची सर्वात मोठी भेट.",
+        "hi": "सूर्य की संतानें यम और यमुना एक-दूसरे से बहुत प्रेम करते थे। यमुना अक्सर भाई को घर भोजन पर बुलातीं, पर यम काम में व्यस्त रहते। एक बार कार्तिक द्वितीया को वे अचानक उनके घर पहुँचे। यमुना ने प्रसन्नता से उनकी आरती उतारी, पकवानों का भोजन परोसा। प्रसन्न यम ने वर माँगने को कहा। वे बोलीं, 'इस दिन जो भाई बहन के घर जाए, उसे तुम्हारा भय न रहे।' रिश्तों के लिए समय निकालना ही उनका सबसे बड़ा उपहार है।",
+        "en": "Yama and Yamuna, children of the Sun, loved each other dearly. Yamuna often invited her brother to dinner, but Yama was always busy. One Kartik Dvitiya he turned up unexpectedly; overjoyed, she performed his aarti and served him a feast. Pleased, Yama offered her a boon, and she asked that any brother who visits his sister on this day should have no fear of him. Making time for family is the greatest gift we can give."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "भेटवस्तूपेक्षा भेट महत्त्वाची.",
+        "hi": "उपहार से ज़्यादा मुलाक़ात मायने रखती है।",
+        "en": "The visit matters more than the gift."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज बहिणीला किंवा भावाला भेटा; शक्य नसेल तर व्हिडिओ कॉल करून ओवाळणी करा.",
+        "hi": "आज बहन या भाई से मिलिए; संभव न हो तो वीडियो कॉल पर आरती कीजिए।",
+        "en": "Today, visit your sister or brother; if you can't, do the aarti over a video call."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "eknath",
+      "text": {
+        "mr": "काया ही पंढरी आत्मा हा विठ्ठल ।\nनांदतो केवळ पांडुरंग ॥"
+      },
+      "meaning": {
+        "mr": "हा देहच पंढरी आहे आणि आत्मा हाच विठ्ठल; आपल्या आतच पांडुरंग नांदतो.",
+        "hi": "यह देह ही पंढरी है और आत्मा ही विट्ठल; हमारे भीतर ही पांडुरंग बसते हैं।",
+        "en": "This body is Pandharpur and the soul is Vitthal; Pandurang lives right within us."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "11-27",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1907,
+      "title": {
+        "mr": "हरिवंशराय बच्चन जयंती",
+        "hi": "हरिवंश राय बच्चन जयंती",
+        "en": "Harivansh Rai Bachchan's birth anniversary"
+      },
+      "text": {
+        "mr": "हिंदी कवी हरिवंशराय बच्चन यांचा जन्म २७ नोव्हेंबर १९०७ रोजी अलाहाबाद येथे झाला. 'मधुशाला' या काव्याने ते घराघरांत पोहोचले, आणि 'अग्निपथ' कवितेने संघर्षाचा मंत्र दिला. 'क्या भूलूँ क्या याद करूँ' हे त्यांचे आत्मचरित्रही प्रसिद्ध आहे.",
+        "hi": "हिंदी कवि हरिवंश राय बच्चन का जन्म 27 नवंबर 1907 को इलाहाबाद में हुआ। 'मधुशाला' काव्य से वे घर-घर पहुँचे, और 'अग्निपथ' कविता ने संघर्ष का मंत्र दिया। 'क्या भूलूँ क्या याद करूँ' उनकी आत्मकथा भी प्रसिद्ध है।",
+        "en": "Hindi poet Harivansh Rai Bachchan was born in Allahabad on 27 November 1907. Madhushala made him a household name, his poem Agneepath became a mantra of struggle, and his autobiography Kya Bhooloon Kya Yaad Karoon is widely read."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कर्ण आणि कुंती",
+        "hi": "कर्ण और कुंती",
+        "en": "Karna and Kunti"
+      },
+      "image": "https://bappaapp.com/art/karna-bow.webp",
+      "text": {
+        "mr": "युद्धापूर्वी कुंती गंगेकाठी कर्णाला भेटायला गेली आणि सांगितले, 'तू माझा पहिला पुत्र आहेस; पांडवांच्या बाजूने ये.' आयुष्यभर 'सूतपुत्र' म्हणून अपमान सोसलेल्या कर्णाचे मन भरून आले, पण त्याने मित्र दुर्योधनाला सोडण्यास नकार दिला. तरीही आईला रिकाम्या हाती पाठवले नाही: 'अर्जुनाशिवाय इतर चार भावांना मी मारणार नाही. तुझे पाच पुत्र राहतीलच.' कठीण मार्ग स्वीकारूनही मनाची उदारता न सोडणे, हाच कर्णाचा अग्निपथ.",
+        "hi": "युद्ध से पहले कुंती गंगा तट पर कर्ण से मिलने गईं और बोलीं, 'तुम मेरे पहले पुत्र हो; पांडवों की ओर आ जाओ।' जीवन भर 'सूतपुत्र' कहलाने का अपमान सहने वाले कर्ण का मन भर आया, पर उन्होंने मित्र दुर्योधन को छोड़ने से इनकार किया। फिर भी माँ को ख़ाली हाथ नहीं लौटाया: 'अर्जुन के सिवा बाक़ी चार भाइयों को मैं नहीं मारूँगा। तुम्हारे पाँच पुत्र रहेंगे ही।' कठिन राह चुनकर भी मन की उदारता न छोड़ना ही कर्ण का अग्निपथ था।",
+        "en": "Before the war Kunti went to Karna on the banks of the Ganga and told him, 'You are my firstborn; come to the Pandavas' side.' Karna, who had borne a lifetime of insult as a charioteer's son, was deeply moved, yet he refused to abandon his friend Duryodhana. Still he did not send his mother away empty-handed: 'I will not kill any of your sons except Arjuna. You will always have five.' Choosing the hard road without losing a generous heart was Karna's path of fire."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "संघर्षाचा मार्ग कठीण असतो, पण त्यावर चालणारा घडतो.",
+        "hi": "संघर्ष की राह कठिन होती है, पर उस पर चलने वाला गढ़ा जाता है।",
+        "en": "The road of struggle is hard, but it shapes the one who walks it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज 'अग्निपथ' किंवा तुम्हाला प्रेरणा देणारी एखादी कविता मोठ्याने वाचा.",
+        "hi": "आज 'अग्निपथ' या आपको प्रेरणा देने वाली कोई कविता ज़ोर से पढ़िए।",
+        "en": "Today, read aloud 'Agneepath' or another poem that inspires you."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना श्रेष्ठ धारिष्ट जीवीं धरावें । मना बोलणें नीच सोशीत जावें ॥\nस्वयें सर्वदा नम्र वाचे वदावें । मना सर्व लोकांसि रे नीववावें ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, मनात श्रेष्ठ धैर्य ठेव, लोकांचे कटू बोलणे सहन करत जा. स्वतः सदा नम्र बोलावे आणि सर्व लोकांना शांती द्यावी.",
+        "hi": "हे मन, भीतर श्रेष्ठ धैर्य रखो, लोगों की कटु बातें सहते जाओ। स्वयं सदा नम्र वाणी बोलो और सबको शांति दो।",
+        "en": "O mind, hold noble courage within and bear harsh words patiently. Always speak gently yourself, and bring peace to everyone."
+      }
+    }
+  ]
+}

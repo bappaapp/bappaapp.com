@@ -1,0 +1,62 @@
+{
+  "day": "11-08",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1919,
+      "title": {
+        "mr": "पु. ल. देशपांडे जयंती",
+        "hi": "पु. ल. देशपांडे जयंती",
+        "en": "P. L. Deshpande's birth anniversary"
+      },
+      "text": {
+        "mr": "महाराष्ट्राचे लाडके व्यक्तिमत्त्व पु. ल. देशपांडे यांचा जन्म ८ नोव्हेंबर १९१९ रोजी मुंबईत झाला. 'व्यक्ती आणि वल्ली', 'बटाट्याची चाळ', 'असा मी असामी' यांसारख्या लेखनातून त्यांनी मराठी माणसाला हसवले आणि अंतर्मुखही केले. लेखक, नाटककार, संगीतकार आणि अभिनेते अशा अनेक भूमिका त्यांनी गाजवल्या.",
+        "hi": "महाराष्ट्र के प्रिय व्यक्तित्व पु. ल. देशपांडे का जन्म 8 नवंबर 1919 को मुंबई में हुआ। 'व्यक्ती आणि वल्ली', 'बटाट्याची चाळ', 'असा मी असामी' जैसी रचनाओं से उन्होंने मराठी लोगों को हँसाया और सोचने पर भी मजबूर किया। लेखक, नाटककार, संगीतकार और अभिनेता, कई भूमिकाओं में उन्होंने छाप छोड़ी।",
+        "en": "P. L. Deshpande, Maharashtra's beloved 'Pu La', was born in Mumbai on 8 November 1919. In works like Vyakti ani Valli, Batatyachi Chaal and Asa Mi Asami he made Marathi readers laugh and reflect. He shone as writer, playwright, composer and actor."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "एकनाथांचे भारूड",
+        "hi": "एकनाथ का भारूड",
+        "en": "Eknath's bharud"
+      },
+      "image": "https://bappaapp.com/art/ganga-water-pot.webp",
+      "text": {
+        "mr": "संत एकनाथांना कळले की गंभीर प्रवचनापेक्षा हसवत सांगितलेली गोष्ट लोकांच्या मनात जास्त रुजते. म्हणून त्यांनी 'भारूड' हा लोकनाट्याचा प्रकार वापरला. 'विंचू चावला' या भारुडात 'काम-क्रोधाचा विंचू चावला' अशी गंमतीदार गोष्ट सांगून त्यावर 'सत्त्वगुणाचा उतारा' सुचवला. लोक हसत हसत अध्यात्म शिकले. विनोद ही हलकी गोष्ट नाही; तो गंभीर गोष्ट सोपी करून सांगण्याची कला आहे.",
+        "hi": "संत एकनाथ ने समझा कि गंभीर प्रवचन से ज़्यादा हँसाकर कही बात लोगों के मन में बसती है। इसलिए उन्होंने 'भारूड' नामक लोकनाट्य शैली अपनाई। 'विंचू चावला' (बिच्छू ने काटा) भारूड में 'काम-क्रोध के बिच्छू ने काटा' जैसी मज़ेदार बात कहकर उसका उपाय 'सत्त्वगुण का उतारा' सुझाया। लोग हँसते-हँसते अध्यात्म सीख गए। हास्य हल्की चीज़ नहीं; वह गंभीर बात सरल करके कहने की कला है।",
+        "en": "Sant Eknath realised that a story told with laughter sinks deeper than a solemn sermon, so he used bharud, a form of folk theatre. In 'Vinchu chavla', the scorpion has stung, he joked that the scorpion of lust and anger had bitten, and prescribed the antidote of goodness. People learned spirituality while laughing. Humour is no trivial thing; it is the art of making serious things simple."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जो स्वतःवर हसू शकतो, तो कधीच दुःखी राहत नाही.",
+        "hi": "जो ख़ुद पर हँस सकता है, वह कभी दुखी नहीं रहता।",
+        "en": "One who can laugh at themselves is never unhappy for long."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरात पु. लं.चे एखादे कथाकथन ऐका किंवा वाचा आणि मनसोक्त हसा.",
+        "hi": "आज घर में पु. ल. का कोई कथाकथन सुनिए या पढ़िए और जी भरकर हँसिए।",
+        "en": "Today, listen to or read one of Pu La's stories at home and have a good laugh."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "जनीं सर्वसूखी असा कोण आहे । विचारें मना तूंचि शोधूनि पाहें ॥\nमना त्वांचि रे पूर्वसंचीत केलें । तयासारिखें भोगणें प्राप्त झालें ॥"
+      },
+      "meaning": {
+        "mr": "या जगात पूर्ण सुखी कोण आहे, हे मना, तूच विचार करून शोधून पाहा. जे कर्म तू पूर्वी केलेस, त्याप्रमाणेच भोग वाट्याला येतात.",
+        "hi": "इस जगत में पूरी तरह सुखी कौन है, हे मन, तुम ही विचार कर खोजकर देखो। जो कर्म तुमने पहले किए, उन्हीं के अनुसार भोग मिलते हैं।",
+        "en": "Who in this world is wholly happy? Think it over, O mind, and search for yourself. What you did before is what you now receive."
+      }
+    }
+  ]
+}
