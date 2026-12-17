@@ -3,7 +3,7 @@ data/art/gods (the original PNGs and their JSON sidecars stay there).
 
 For each figure it writes <name>.webp (at most 1000px) and <name>-face.webp
 (256px, the head, for story circles); each scene becomes <name>.webp at
-1280px wide. Face crops are found from the alpha channel and can be set by
+its full size. Face crops are found from the alpha channel and can be set by
 hand in data/art/faces.json as fractions of the picture:
 {"<name>": {"cx": 0.5, "top": 0.02, "side": 0.25}}.
 
@@ -55,8 +55,8 @@ def main():
         im = Image.open(f)
         if os.path.basename(os.path.dirname(f)).startswith("wave6"):
             im = im.convert("RGB")
-            im.thumbnail((1280, 1280))
-            im.save(os.path.join(OUT, name + ".webp"), "WEBP", quality=74, method=4)
+            # Kept at full size: a story fills a 1080x1920 frame with it.
+            im.save(os.path.join(OUT, name + ".webp"), "WEBP", quality=82, method=4)
             count += 1
             continue
         im = im.convert("RGBA")

@@ -37,6 +37,9 @@ class ArtImage extends StatelessWidget {
       width: width,
       height: height,
       gaplessPlayback: true,
+      // Scenes are stretched to fill a 9:16 story; bicubic keeps them
+      // smooth there and in the shared image.
+      filterQuality: FilterQuality.high,
       frameBuilder: (context, child, frame, sync) {
         if (sync) return child;
         return Stack(
