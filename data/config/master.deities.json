@@ -60,7 +60,9 @@
       "name_key": "deity.swami_samarth",
       "days": [
         "thu"
-      ]
+      ],
+      "image_url": "https://bappaapp.com/art/swami-samarth-seated.webp",
+      "scene_url": "https://bappaapp.com/art/scene-ashram.webp"
     }
   ]
 }

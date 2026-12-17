@@ -543,5 +543,44 @@
   ],
   "category": "gods/devas",
   "wave": "wave3-devas-maharashtra"
+ },
+ {
+  "file": "swami-samarth-seated.png",
+  "size": [
+   1013,
+   1480
+  ],
+  "description": "Shri Swami Samarth of Akkalkot seated cross-legged on a tiger skin on a low wooden chauki, white shawl, rudraksha mala, holding a chillum pipe, full figure cut-out, modern realistic style.",
+  "tags": [
+   "swami samarth",
+   "swami samarth seated",
+   "akkalkot",
+   "sant",
+   "guru",
+   "maharashtra",
+   "transparent",
+   "hindu"
+  ],
+  "subject": "swami samarth",
+  "pose": "seated",
+  "orientation": "portrait",
+  "facing": "front",
+  "transparent": true,
+  "visible_bbox": [
+   0,
+   0,
+   1013,
+   1480
+  ],
+  "base_anchor": [
+   506,
+   1480
+  ],
+  "center_anchor": [
+   506,
+   740
+  ],
+  "category": "gods/sages",
+  "wave": "wave3-devas-maharashtra"
  }
 ]

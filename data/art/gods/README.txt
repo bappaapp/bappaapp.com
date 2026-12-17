@@ -7,7 +7,7 @@ Every picture passed a 2x edge check on white and dark before it counted.
 FOLDERS
   wave1-core-gods/            14  Brahma, Vishnu, Shiva, Ganesha, Kartikeya, Hanuman, Durga, Lakshmi, Saraswati, Parvati, Kali, Ganga, Sita, Radha
   wave2-avatars/              11  Matsya, Kurma, Varaha, Narasimha, Vamana, Parashurama, Rama, Krishna (cowherd and charioteer), Balarama, Kalki
-  wave3-devas-maharashtra/    14  Indra, Surya, Chandra, Agni, Varuna, Vayu, Yama, Kubera, Dattatreya, Narada, Vitthal with Rukmini, Khandoba with Mhalsa, Tulja Bhavani, Mahalakshmi of Kolhapur
+  wave3-devas-maharashtra/    15  Indra, Surya, Chandra, Agni, Varuna, Vayu, Yama, Kubera, Dattatreya, Narada, Vitthal with Rukmini, Khandoba with Mhalsa, Tulja Bhavani, Mahalakshmi of Kolhapur, Swami Samarth (seated)
   wave4-story-cast/           24  Ramayana and Mahabharata cast, plus the sants Tukaram and Dnyaneshwar
   wave5-vahanas/              9  Garuda, Nandi, Mushaka, Mayura, Hamsa, Uluka, Shesha, Kamadhenu, Airavata
   wave6-scenes/               11  16:9 scene plates, opaque (no alpha), 1672x941
@@ -25,7 +25,7 @@ CATEGORIES USED FOR THE VIDEOGEN UPLOAD
   gods/devas     13
   gods/devi      10
   gods/epic      18
-  gods/sages     6
+  gods/sages     7
   gods/scenes    11
   gods/shiva     7
   gods/vishnu    16
