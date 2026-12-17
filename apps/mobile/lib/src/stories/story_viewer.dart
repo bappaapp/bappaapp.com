@@ -6,9 +6,9 @@ import '../app_state.dart';
 import '../darshan/darshan_art.dart';
 import '../env.dart';
 import '../ui/art.dart';
-import '../ui/dates.dart';
 import '../ui/share.dart';
 import '../ui/theme.dart';
+import '../ui/widgets.dart';
 import '../panchang/moon_phase.dart';
 import '../panchang/panchang_card.dart';
 import 'sant_portrait.dart';
@@ -138,6 +138,7 @@ class _StoryViewerState extends State<StoryViewer>
       await Future.wait([
         for (final url in artOf(story))
           precacheImage(NetworkImage(url), context, onError: (_, _) {}),
+        precacheImage(const AssetImage(BrandMark.asset), context),
       ]).timeout(const Duration(seconds: 8), onTimeout: () => []);
       if (!mounted) return;
       setState(() => _sharing = story);
@@ -803,49 +804,72 @@ class StoryShareCard extends StatelessWidget {
           child: _WithScene(
             story: story,
             child: Padding(
-              padding: const EdgeInsets.fromLTRB(0, 64, 0, 44),
+              padding: const EdgeInsets.fromLTRB(0, 56, 0, 40),
               child: Column(
                 children: [
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      StoryCircle(story: story, seen: true, size: 30),
-                      const SizedBox(width: 8),
-                      Flexible(
-                        child: Text(
-                          app.t(story.labelKey(app)),
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(
-                            color: Colors.white,
-                            fontWeight: FontWeight.w700,
-                            fontSize: 15,
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 2),
-                  Text(
-                    longDate(app.strings, now),
-                    style: const TextStyle(color: Colors.white70, fontSize: 12),
-                  ),
                   Expanded(
                     child: _Content(story: story, app: app, fit: true),
                   ),
-                  const Text(
-                    appName,
-                    style: TextStyle(
-                      fontFamily: displayFont,
-                      fontWeight: FontWeight.w700,
-                      fontSize: 22,
-                      color: Palette.marigold,
-                      height: 1.1,
+                  const SizedBox(height: 10),
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 20),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.end,
+                      children: [
+                        ClipRRect(
+                          borderRadius: BorderRadius.circular(9),
+                          child: Image.asset(
+                            BrandMark.asset,
+                            width: 36,
+                            height: 36,
+                          ),
+                        ),
+                        const SizedBox(width: 9),
+                        const Flexible(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Text(
+                                appName,
+                                style: TextStyle(
+                                  fontFamily: displayFont,
+                                  fontWeight: FontWeight.w700,
+                                  fontSize: 18,
+                                  color: Palette.marigold,
+                                  height: 1.1,
+                                ),
+                              ),
+                              Text(
+                                'www.bappaapp.com',
+                                style: TextStyle(
+                                  color: Colors.white70,
+                                  fontSize: 11,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Align(
+                            alignment: Alignment.bottomRight,
+                            child: FittedBox(
+                              fit: BoxFit.scaleDown,
+                              child: Text(
+                                shareDate(app.strings, now),
+                                key: const Key('share-date'),
+                                style: const TextStyle(
+                                  color: Colors.white70,
+                                  fontSize: 12,
+                                  fontWeight: FontWeight.w600,
+                                ),
+                              ),
+                            ),
+                          ),
+                        ),
+                      ],
                     ),
-                  ),
-                  const Text(
-                    'bappaapp.com',
-                    style: TextStyle(color: Colors.white70, fontSize: 11),
                   ),
                 ],
               ),
@@ -856,6 +880,12 @@ class StoryShareCard extends StatelessWidget {
     );
   }
 }
+
+/// "17 डिसेंबर 2026": the day a story was shared, in the user's language,
+/// or 17-12-2026 when the month names are missing.
+String shareDate(Strings s, DateTime d) => s.has('month.${d.month}')
+    ? '${d.day} ${s.t('month.${d.month}')} ${d.year}'
+    : FormFieldDef.formatDate(d);
 
 /// The story's scene plate, if it has one: the deity's, or the story's.
 String? sceneOf(DayStory s) => s.darshan?.deity.sceneUrl ?? s.story?.scene;

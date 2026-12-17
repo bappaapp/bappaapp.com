@@ -182,15 +182,31 @@ void main() {
     await _settle(tester);
 
     await tester.tap(find.byKey(const Key('story-share')));
-    await tester.pump();
-    expect(find.byType(StoryShareCard), findsOneWidget);
     // The capture needs both the test clock and real time to move.
+    var card = false;
     for (var i = 0; i < 40 && shared.isEmpty; i++) {
       await tester.pump(const Duration(milliseconds: 60));
+      final c = find.byType(StoryShareCard);
+      if (!card && c.evaluate().isNotEmpty) {
+        card = true;
+        // No label or date on top; the share date at the foot, by the
+        // logo and the link.
+        final inCard = find.descendant(of: c, matching: find.text('सुविचार'));
+        expect(inCard, findsNothing);
+        expect(
+          find.descendant(of: c, matching: find.text('www.bappaapp.com')),
+          findsOneWidget,
+        );
+        expect(
+          find.descendant(of: c, matching: find.byKey(const Key('share-date'))),
+          findsOneWidget,
+        );
+      }
       await tester.runAsync(
         () => Future<void>.delayed(const Duration(milliseconds: 20)),
       );
     }
+    expect(card, isTrue);
     expect(shared, hasLength(1));
     final (png, name, text) = shared.single;
     final image = await tester.runAsync(() async {
