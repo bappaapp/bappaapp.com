@@ -1,0 +1,63 @@
+{
+  "day": "03-01",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2014,
+      "title": {
+        "mr": "शून्य भेदभाव दिन",
+        "hi": "शून्य भेदभाव दिवस",
+        "en": "Zero Discrimination Day"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी २०१४ पासून १ मार्च हा शून्य भेदभाव दिन म्हणून साजरा करायला सुरुवात केली. रंग, जात, धर्म, लिंग किंवा आजार यावरून कोणालाही कमी लेखू नये, हा त्याचा संदेश.",
+        "hi": "संयुक्त राष्ट्र ने 2014 से 1 मार्च को शून्य भेदभाव दिवस के रूप में मनाना शुरू किया। रंग, जाति, धर्म, लिंग या बीमारी के आधार पर किसी को कम न आँका जाए, यही इसका संदेश है।",
+        "en": "Since 2014 the United Nations has marked 1 March as Zero Discrimination Day. Its message: no one should be looked down on for colour, caste, religion, gender or illness."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "भृगूंची लाथ",
+        "hi": "भृगु का प्रहार",
+        "en": "Bhrigu tests Vishnu"
+      },
+      "image": "https://bappaapp.com/art/vishnu-four-arms.webp",
+      "scene": "https://bappaapp.com/art/scene-vaikuntha.webp",
+      "text": {
+        "mr": "त्रिदेवांपैकी सर्वात सहनशील कोण, हे पाहायला भृगु ऋषी निघाले. वैकुंठात विष्णू विश्रांती घेत होते; भृगूंनी रागाचे नाटक करून त्यांच्या छातीवर लाथ मारली. विष्णू संतापले नाहीत; उठून त्यांनी ऋषींचे पाय हातात घेतले आणि विचारले, 'माझ्या कठोर छातीने तुमच्या कोमल पायाला लागले तर नाही ना?' भृगु नतमस्तक झाले. खरा मोठेपणा अपमानालाही प्रेमाने उत्तर देतो.",
+        "hi": "त्रिदेवों में सबसे सहनशील कौन है, यह देखने भृगु ऋषि निकले। वैकुंठ में विष्णु विश्राम कर रहे थे; भृगु ने क्रोध का अभिनय करते हुए उनकी छाती पर लात मारी। विष्णु क्रोधित नहीं हुए; उठकर उन्होंने ऋषि के पैर हाथ में लिए और पूछा, 'मेरी कठोर छाती से आपके कोमल पैर को चोट तो नहीं लगी?' भृगु नतमस्तक हो गए। सच्चा बड़प्पन अपमान का उत्तर भी प्रेम से देता है।",
+        "en": "Sage Bhrigu set out to discover which of the three great gods was the most patient. Finding Vishnu at rest in Vaikuntha, he pretended to be angry and kicked him on the chest. Vishnu did not get angry; he rose, took the sage's foot in his hands and asked, 'I hope my hard chest didn't hurt your tender foot?' Bhrigu bowed in shame. True greatness answers even insult with love."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "प्रत्येक माणूस आदरास पात्र आहे.",
+        "hi": "हर इंसान सम्मान का पात्र है।",
+        "en": "Every person deserves respect."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणाबद्दल पूर्वग्रह असेल, तर तो बाजूला ठेवून त्यांना भेटा.",
+        "hi": "आज किसी के प्रति पूर्वाग्रह हो, तो उसे अलग रखकर उनसे मिलिए।",
+        "en": "If you hold a prejudice about someone, set it aside and meet them today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "दुरितांचें तिमिर जावो ।\nविश्व स्वधर्मसूर्यें पाहो ।\nजो जें वांछील तो तें लाहो ।\nप्राणिजात ॥"
+      },
+      "meaning": {
+        "mr": "पापाचा अंधार दूर होवो, सारे जग स्वधर्माच्या सूर्यप्रकाशात पाहो, आणि प्रत्येक जीवाला जे हवे ते मिळो.",
+        "hi": "पाप का अंधकार मिटे, सारा जगत स्वधर्म के सूर्य के प्रकाश में देखे, और हर प्राणी को वह मिले जो वह चाहता है।",
+        "en": "May the darkness of wrongdoing pass, may the world see by the sun of its own dharma, and may every being receive what it longs for."
+      }
+    }
+  ]
+}

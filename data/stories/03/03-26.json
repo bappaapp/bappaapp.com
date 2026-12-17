@@ -1,0 +1,63 @@
+{
+  "day": "03-26",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1907,
+      "title": {
+        "mr": "महादेवी वर्मा जयंती",
+        "hi": "महादेवी वर्मा जयंती",
+        "en": "Mahadevi Varma's birth anniversary"
+      },
+      "text": {
+        "mr": "हिंदीतील छायावादी कवयित्री महादेवी वर्मा यांचा जन्म २६ मार्च १९०७ रोजी फरुखाबाद येथे झाला. 'आधुनिक मीरा' म्हणून ओळखल्या जाणाऱ्या महादेवी स्त्रीशिक्षणासाठीही झटल्या.",
+        "hi": "हिंदी की छायावादी कवयित्री महादेवी वर्मा का जन्म 26 मार्च 1907 को फ़र्रुख़ाबाद में हुआ। 'आधुनिक मीरा' कहलाने वाली महादेवी ने स्त्री शिक्षा के लिए भी काम किया।",
+        "en": "Mahadevi Varma, the Hindi poet of the Chhayavad movement, was born in Farrukhabad on 26 March 1907. Called the 'modern Meera', she also worked for women's education."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "वाल्मीकी आश्रमातील सीता",
+        "hi": "वाल्मीकि आश्रम में सीता",
+        "en": "Sita in Valmiki's hermitage"
+      },
+      "image": "https://bappaapp.com/art/sita-lotus.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "अयोध्येतून दूर पाठवलेली सीता वाल्मीकी ऋषींच्या आश्रमात राहिली. तिथेच लव आणि कुश यांचा जन्म झाला. एकटी असूनही सीतेने खचून न जाता मुलांना धनुर्विद्या, शास्त्र आणि संस्कार दिले. वाल्मीकींनी त्यांना रामायण गायला शिकवले. मोठे झाल्यावर लव-कुशांनी अयोध्येत रामासमोरच ते गायले. संकटात स्त्री एकटी नसते; तिचे धैर्य तिची सोबत करते.",
+        "hi": "अयोध्या से दूर भेजी गई सीता वाल्मीकि ऋषि के आश्रम में रहीं। वहीं लव और कुश का जन्म हुआ। अकेली होकर भी सीता ने हिम्मत न हारते हुए बच्चों को धनुर्विद्या, शास्त्र और संस्कार दिए। वाल्मीकि ने उन्हें रामायण गाना सिखाया। बड़े होकर लव-कुश ने अयोध्या में राम के सामने ही उसे गाया। संकट में स्त्री अकेली नहीं होती; उसका साहस उसका साथी होता है।",
+        "en": "Sent away from Ayodhya, Sita lived in Sage Valmiki's hermitage, where Lava and Kusha were born. Though alone, she did not lose heart; she taught her sons archery, learning and good values. Valmiki taught them to sing the Ramayana, which they later sang before Rama himself in Ayodhya. A woman in hardship is not alone; her courage keeps her company."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "दुःखालाही कवितेचे रूप देता येते.",
+        "hi": "दुख को भी कविता का रूप दिया जा सकता है।",
+        "en": "Even sorrow can be given the shape of a poem."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आईला एखादे गोड पत्र लिहा.",
+        "hi": "आज माँ को एक प्यारा-सा पत्र लिखिए।",
+        "en": "Write your mother a loving note today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "जोहार मायबाप जोहार ।\nतुमच्या महाराचा मी महार ॥"
+      },
+      "meaning": {
+        "mr": "मायबाप, तुम्हाला जोहार! चोखामेळा अत्यंत नम्रतेने स्वतःला देवाच्या दासांचाही दास म्हणवतो.",
+        "hi": "माई-बाप, आपको जोहार! चोखामेला अत्यंत विनम्रता से स्वयं को भगवान के दासों का भी दास कहते हैं।",
+        "en": "Salutations, mother and father! With deep humility Chokhamela calls himself the servant of the Lord's servants."
+      }
+    }
+  ]
+}

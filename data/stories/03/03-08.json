@@ -1,0 +1,63 @@
+{
+  "day": "03-08",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1975,
+      "title": {
+        "mr": "जागतिक महिला दिन",
+        "hi": "अंतरराष्ट्रीय महिला दिवस",
+        "en": "International Women's Day"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी १९७५ पासून ८ मार्च हा आंतरराष्ट्रीय महिला दिन म्हणून साजरा करायला सुरुवात केली. स्त्रियांचे हक्क, सन्मान आणि योगदान यांचा उत्सव हा दिवस करतो.",
+        "hi": "संयुक्त राष्ट्र ने 1975 से 8 मार्च को अंतरराष्ट्रीय महिला दिवस के रूप में मनाना शुरू किया। यह दिन महिलाओं के अधिकार, सम्मान और योगदान का उत्सव है।",
+        "en": "The United Nations began marking 8 March as International Women's Day in 1975. It celebrates the rights, dignity and contributions of women."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "द्रौपदीचा प्रश्न",
+        "hi": "द्रौपदी का प्रश्न",
+        "en": "Draupadi's question"
+      },
+      "image": "https://bappaapp.com/art/draupadi.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "द्यूतात सर्वस्व हरलेल्या युधिष्ठिराने शेवटी द्रौपदीलाही पणाला लावले. तिला भरसभेत ओढून आणले गेले. तिने सभेला निर्भयपणे प्रश्न केला, 'जो स्वतः आधी हरला, त्याला मला पणाला लावण्याचा अधिकार होता का?' मोठमोठे ज्ञानी गप्प बसले. दुःशासनाने वस्त्र ओढले तेव्हा तिने कृष्णाचा धावा केला, आणि तिचे वस्त्र अनंत झाले. अन्यायाविरुद्ध प्रश्न विचारणारी स्त्री ही खरी शक्ती आहे.",
+        "hi": "द्यूत में सब कुछ हार चुके युधिष्ठिर ने अंत में द्रौपदी को भी दाँव पर लगा दिया। उन्हें भरी सभा में घसीटकर लाया गया। उन्होंने निर्भय होकर सभा से प्रश्न किया, 'जो पहले स्वयं को हार गया, क्या उसे मुझे दाँव पर लगाने का अधिकार था?' बड़े-बड़े ज्ञानी चुप रहे। दुःशासन ने वस्त्र खींचा तो उन्होंने कृष्ण को पुकारा, और उनका वस्त्र अनंत हो गया। अन्याय के विरुद्ध प्रश्न पूछने वाली स्त्री ही सच्ची शक्ति है।",
+        "en": "Having lost everything at dice, Yudhishthira finally staked Draupadi too. She was dragged into the crowded court. Fearlessly she asked the assembly, 'Did a man who had already lost himself have any right to stake me?' The wisest elders stayed silent. When Dushasana pulled at her sari she called on Krishna, and the cloth became endless. A woman who questions injustice is true strength."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जिथे स्त्रीचा सन्मान होतो, तिथे देवता वास करतात.",
+        "hi": "जहाँ नारी का सम्मान होता है, वहाँ देवता निवास करते हैं।",
+        "en": "Where women are honoured, the gods dwell."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आपल्या आयुष्यातील एका स्त्रीला तिच्या कष्टाचे श्रेय द्या.",
+        "hi": "आज अपने जीवन की किसी महिला को उसकी मेहनत का श्रेय दीजिए।",
+        "en": "Give credit to a woman in your life for her work today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना सज्जना भक्तिपंथेंचि जावें ।\nतरी श्रीहरी पाविजे तो स्वभावें ॥\nजनीं निंद्य तें सर्व सोडूनि द्यावें ।\nजनीं वंद्य तें सर्व भावें करावें ॥"
+      },
+      "meaning": {
+        "mr": "हे सज्जन मना, भक्तीच्या मार्गाने चाल, म्हणजे श्रीहरी सहज भेटतो. लोकांत जे निंद्य ते सोडून दे आणि जे वंदनीय ते मनापासून कर.",
+        "hi": "हे सज्जन मन, भक्ति के मार्ग पर चलो, तब श्रीहरि सहज मिलते हैं। जो निंदनीय है उसे छोड़ दो, और जो वंदनीय है उसे मन से करो।",
+        "en": "O good mind, walk the path of devotion and Shri Hari is reached naturally. Give up all that people rightly condemn, and wholeheartedly do what deserves respect."
+      }
+    }
+  ]
+}

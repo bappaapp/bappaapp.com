@@ -1,0 +1,63 @@
+{
+  "day": "03-25",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1931,
+      "title": {
+        "mr": "गणेशशंकर विद्यार्थी बलिदान दिन",
+        "hi": "गणेश शंकर विद्यार्थी बलिदान दिवस",
+        "en": "Ganesh Shankar Vidyarthi's martyrdom"
+      },
+      "text": {
+        "mr": "निर्भीड पत्रकार गणेशशंकर विद्यार्थी २५ मार्च १९३१ रोजी कानपूरमध्ये धार्मिक दंगल शमवण्याचा प्रयत्न करताना मारले गेले. अनेकांचे प्राण वाचवताना त्यांनी स्वतःचे प्राण दिले.",
+        "hi": "निर्भीक पत्रकार गणेश शंकर विद्यार्थी 25 मार्च 1931 को कानपुर में सांप्रदायिक दंगा शांत कराने का प्रयास करते हुए मारे गए। अनेक लोगों की जान बचाते हुए उन्होंने अपनी जान दे दी।",
+        "en": "Fearless journalist Ganesh Shankar Vidyarthi was killed in Kanpur on 25 March 1931 while trying to stop communal riots. He gave his life saving many others."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नारदांनी सांगितली रामकथा",
+        "hi": "नारद ने सुनाई रामकथा",
+        "en": "Narada tells Valmiki of Rama"
+      },
+      "image": "https://bappaapp.com/art/narada-sage-vina.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "एके दिवशी वाल्मीकी ऋषींनी नारदांना विचारले, 'या जगात गुणवान, धर्मज्ञ, सत्यवचनी आणि दृढनिश्चयी असा कोणी आहे का?' नारद हसले आणि त्यांनी अयोध्येच्या रामाची कथा सांगितली. वाल्मीकी ती कथा मनात घेऊन गेले, आणि पुढे तीच रामायण झाली. चांगल्या माणसाची गोष्ट सांगणे हेही एक पुण्य आहे; ती अनेकांना घडवते.",
+        "hi": "एक दिन वाल्मीकि ऋषि ने नारद से पूछा, 'इस संसार में गुणवान, धर्मज्ञ, सत्यवादी और दृढ़निश्चयी कोई है?' नारद मुस्कुराए और उन्होंने अयोध्या के राम की कथा सुनाई। वाल्मीकि वह कथा मन में ले गए, और आगे वही रामायण बनी। अच्छे इंसान की कहानी सुनाना भी एक पुण्य है; वह अनेकों को गढ़ती है।",
+        "en": "One day Sage Valmiki asked Narada, 'Is there anyone in this world who is virtuous, righteous, truthful and steadfast?' Narada smiled and told him the story of Rama of Ayodhya. Valmiki carried that story in his heart, and it became the Ramayana. Telling the story of a good person is itself a good deed; it shapes many lives."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सत्य लिहिणाऱ्या लेखणीला धैर्याची शाई लागते.",
+        "hi": "सच लिखने वाली क़लम को साहस की स्याही चाहिए।",
+        "en": "A pen that writes the truth needs the ink of courage."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या चांगल्या माणसाची गोष्ट कोणाला तरी सांगा.",
+        "hi": "आज किसी अच्छे इंसान की कहानी किसी को सुनाइए।",
+        "en": "Tell someone the story of a good person today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "भले तरी देऊं कासेची लंगोटी ।\nनाठाळाचे माथीं हाणूं काठी ॥"
+      },
+      "meaning": {
+        "mr": "सज्जनासाठी अंगावरचे वस्त्रही देऊ, पण उद्दामपणा करणाऱ्याला धडा शिकवायलाही मागे हटणार नाही.",
+        "hi": "सज्जन के लिए तन का वस्त्र भी दे देंगे, पर दुष्ट को सबक सिखाने से भी पीछे नहीं हटेंगे।",
+        "en": "For the good we would give even the cloth we wear; for the wicked, we will not hesitate to raise the stick."
+      }
+    }
+  ]
+}

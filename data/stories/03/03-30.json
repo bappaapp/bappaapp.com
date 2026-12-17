@@ -1,0 +1,63 @@
+{
+  "day": "03-30",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1949,
+      "title": {
+        "mr": "राजस्थान स्थापना दिन",
+        "hi": "राजस्थान स्थापना दिवस",
+        "en": "Rajasthan Day"
+      },
+      "text": {
+        "mr": "अनेक संस्थाने एकत्र करून ३० मार्च १९४९ रोजी आजच्या राजस्थानचा मोठा भाग असलेले 'वृहत्तर राजस्थान' संघराज्य अस्तित्वात आले. किल्ले, वाळवंट आणि शौर्यगाथा ही त्याची ओळख.",
+        "hi": "अनेक रियासतों को मिलाकर 30 मार्च 1949 को आज के राजस्थान का बड़ा भाग 'वृहत्तर राजस्थान' संघ अस्तित्व में आया। क़िले, रेगिस्तान और शौर्य गाथाएँ उसकी पहचान हैं।",
+        "en": "On 30 March 1949 many princely states were joined to form Greater Rajasthan, the core of today's state. Forts, desert and tales of valour are its identity."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रामराज्याभिषेक",
+        "hi": "राम राज्याभिषेक",
+        "en": "Rama's coronation"
+      },
+      "image": "https://bappaapp.com/art/rama-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-ayodhya.webp",
+      "text": {
+        "mr": "चौदा वर्षांचा वनवास संपवून राम अयोध्येत परतले. भरताने जपून ठेवलेल्या पादुका परत केल्या आणि रामाचा राज्याभिषेक झाला. रामराज्यात कोणी उपाशी नव्हते, कोणी भयभीत नव्हते, सर्वांना न्याय होता. एका साध्या माणसाचे म्हणणेही राजा ऐकत असे. चांगले राज्य म्हणजे जिथे सर्वात दुर्बळ माणूसही सुरक्षित वाटतो.",
+        "hi": "चौदह वर्ष का वनवास पूरा कर राम अयोध्या लौटे। भरत ने सँभालकर रखी पादुकाएँ लौटाईं और राम का राज्याभिषेक हुआ। रामराज्य में कोई भूखा नहीं था, कोई भयभीत नहीं था, सबको न्याय था। एक साधारण व्यक्ति की बात भी राजा सुनते थे। अच्छा राज्य वह है जहाँ सबसे कमज़ोर व्यक्ति भी सुरक्षित महसूस करे।",
+        "en": "After fourteen years of exile Rama returned to Ayodhya. Bharata gave back the sandals he had kept, and Rama was crowned. In Rama's kingdom no one went hungry, no one lived in fear, and everyone received justice. The king listened even to the humblest citizen. A good kingdom is one where the weakest person feels safe."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "विविध रंगांची वस्त्रे मिळून एक सुंदर गोधडी बनते, तसाच आपला देश.",
+        "hi": "अलग-अलग रंगों के कपड़े मिलकर एक सुंदर रज़ाई बनती है, वैसा ही हमारा देश।",
+        "en": "Like a quilt of many colours, so is our country."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणत्या तरी दुसऱ्या राज्याचा एखादा पदार्थ करून पाहा.",
+        "hi": "आज किसी दूसरे राज्य का कोई व्यंजन बनाकर देखिए।",
+        "en": "Cook a dish from another state today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "लहानपण दे गा देवा । मुंगी साखरेचा रवा ॥\nऐरावत रत्न थोर । त्यासी अंकुशाचा मार ॥"
+      },
+      "meaning": {
+        "mr": "देवा, मला लहानपण दे. लहान मुंगीला साखरेचा कण मिळतो, पण मोठ्या ऐरावतालाही अंकुशाचा मार खावा लागतो. नम्रतेतच खरे सुख आहे.",
+        "hi": "हे प्रभु, मुझे छोटापन दो। नन्ही चींटी को शक्कर का दाना मिलता है, पर विशाल ऐरावत को भी अंकुश की मार सहनी पड़ती है। विनम्रता में ही सच्चा सुख है।",
+        "en": "Lord, give me smallness. The tiny ant gets a grain of sugar, while even mighty Airavata must bear the goad. True ease lies in humility."
+      }
+    }
+  ]
+}

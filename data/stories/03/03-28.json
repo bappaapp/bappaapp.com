@@ -1,0 +1,63 @@
+{
+  "day": "03-28",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1868,
+      "title": {
+        "mr": "मॅक्सिम गॉर्की जन्मदिन",
+        "hi": "मैक्सिम गोर्की जन्मदिवस",
+        "en": "Maxim Gorky's birthday"
+      },
+      "text": {
+        "mr": "'आई' (मदर) या कादंबरीचे लेखक मॅक्सिम गॉर्की यांचा जन्म २८ मार्च १८६८ रोजी रशियात झाला. गरिबीत वाढलेल्या गॉर्कींनी कष्टकरी लोकांचे जीवन साहित्यात आणले.",
+        "hi": "'माँ' (मदर) उपन्यास के लेखक मैक्सिम गोर्की का जन्म 28 मार्च 1868 को रूस में हुआ। ग़रीबी में पले गोर्की ने मेहनतकश लोगों का जीवन साहित्य में उतारा।",
+        "en": "Maxim Gorky, author of the novel 'Mother', was born in Russia on 28 March 1868. Raised in poverty, he brought the lives of working people into literature."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "पार्वतीने घडवला गणपती",
+        "hi": "पार्वती ने गढ़े गणेश",
+        "en": "Parvati shapes Ganesha"
+      },
+      "image": "https://bappaapp.com/art/parvati-lotus.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "स्नानाला जाताना पार्वतीने अंगाच्या उटण्यातून एक सुंदर बालक घडवले आणि त्यात प्राण फुंकले. 'मी स्नान करेपर्यंत कोणालाही आत सोडू नकोस,' तिने सांगितले. शिव आले, पण बालकाने त्यांनाही अडवले. रागाच्या भरात शिवाने त्याचे मस्तक उडवले. पार्वतीचा शोक पाहून शिवाने हत्तीचे मस्तक लावून बालकाला जिवंत केले आणि त्याला सर्व गणांचा अधिपती, गणपती केले. आईची आज्ञा पाळणारा मुलगा देवांचाही पहिला पूज्य झाला.",
+        "hi": "स्नान को जाते समय पार्वती ने उबटन से एक सुंदर बालक गढ़ा और उसमें प्राण फूँके। 'मेरे स्नान तक किसी को भीतर मत आने देना,' उन्होंने कहा। शिव आए, पर बालक ने उन्हें भी रोक दिया। क्रोध में शिव ने उसका मस्तक काट दिया। पार्वती का शोक देखकर शिव ने हाथी का मस्तक लगाकर बालक को जीवित किया और उसे सब गणों का अधिपति, गणपति बनाया। माँ की आज्ञा मानने वाला पुत्र देवताओं में भी प्रथम पूज्य बना।",
+        "en": "Before her bath, Parvati shaped a beautiful boy from the turmeric paste on her skin and breathed life into him. 'Let no one in until I have bathed,' she told him. Shiva came, and the boy stopped him too. In anger Shiva struck off his head. Seeing Parvati's grief, Shiva gave the boy an elephant's head, brought him back to life and made him lord of all his hosts: Ganapati. The son who obeyed his mother became the first to be worshipped, even among the gods."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आई हा पहिला गुरू आणि पहिले विद्यापीठ.",
+        "hi": "माँ पहली गुरु और पहला विश्वविद्यालय है।",
+        "en": "A mother is the first teacher and the first university."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आईला एखाद्या कामात मदत करा, न सांगता.",
+        "hi": "आज बिना कहे माँ की किसी काम में मदद कीजिए।",
+        "en": "Help your mother with something today, without being asked."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "पुण्य पर उपकार पाप ते परपीडा ।\nआणिक नाहीं जोडा दुजा यासी ॥"
+      },
+      "meaning": {
+        "mr": "दुसऱ्यावर उपकार करणे हेच पुण्य आणि दुसऱ्याला दुःख देणे हेच पाप. धर्माचे सार यापेक्षा वेगळे नाही.",
+        "hi": "दूसरों पर उपकार ही पुण्य है और दूसरों को पीड़ा देना ही पाप। धर्म का सार इससे अलग नहीं।",
+        "en": "Helping others is virtue; hurting others is sin. There is nothing else to set beside this."
+      }
+    }
+  ]
+}

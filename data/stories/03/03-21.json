@@ -1,0 +1,63 @@
+{
+  "day": "03-21",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1999,
+      "title": {
+        "mr": "जागतिक कविता दिन",
+        "hi": "विश्व कविता दिवस",
+        "en": "World Poetry Day"
+      },
+      "text": {
+        "mr": "युनेस्कोने १९९९ मध्ये २१ मार्च हा जागतिक कविता दिन म्हणून घोषित केला. आजच आंतरराष्ट्रीय वन दिनही आहे. कविता आणि झाडे, दोन्ही मनाला सावली देतात.",
+        "hi": "यूनेस्को ने 1999 में 21 मार्च को विश्व कविता दिवस घोषित किया। आज ही अंतरराष्ट्रीय वन दिवस भी है। कविता और पेड़, दोनों मन को छाया देते हैं।",
+        "en": "In 1999 UNESCO declared 21 March World Poetry Day. It is also the International Day of Forests. Poems and trees both give shade to the mind."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नेवाशाचा खांब",
+        "hi": "नेवासा का स्तंभ",
+        "en": "The pillar at Nevasa"
+      },
+      "image": "https://bappaapp.com/art/dnyaneshwar-sant.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "नेवासे गावातील एका मंदिरात एका खांबाला टेकून सोळा वर्षांचे ज्ञानेश्वर गीतेवर प्रवचन करत. त्यांचे बंधू निवृत्तिनाथ ऐकत, आणि सच्चिदानंद बाबा ते लिहून घेत. अशा रीतीने मराठीतील अमृतासारखी 'ज्ञानेश्वरी' जन्मली. आजही तो खांब 'पैस' म्हणून पूजला जातो. सामान्य माणसाला समजेल अशा भाषेत ज्ञान देणे हेच खरे काव्य.",
+        "hi": "नेवासा गाँव के एक मंदिर में एक स्तंभ से टिककर सोलह वर्ष के ज्ञानेश्वर गीता पर प्रवचन करते। उनके भाई निवृत्तिनाथ सुनते, और सच्चिदानंद बाबा उसे लिखते जाते। इस तरह मराठी की अमृत जैसी 'ज्ञानेश्वरी' जन्मी। आज भी वह स्तंभ 'पैस' के नाम से पूजा जाता है। आम आदमी की भाषा में ज्ञान देना ही सच्चा काव्य है।",
+        "en": "In a temple at Nevasa, sixteen-year-old Dnyaneshwar leaned against a pillar and explained the Gita aloud. His brother and guru Nivruttinath listened, and Sachchidanand Baba wrote it down. That is how the nectar-sweet Dnyaneshwari was born in Marathi. The pillar, called 'Pais', is still worshipped. Giving knowledge in the language of ordinary people is true poetry."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कविता म्हणजे शब्दांत बांधलेली भावना.",
+        "hi": "कविता शब्दों में बँधी भावना है।",
+        "en": "A poem is feeling bound in words."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज चार ओळी लिहा, कोणासाठी तरी.",
+        "hi": "आज चार पंक्तियाँ लिखिए, किसी के लिए।",
+        "en": "Write four lines today, for someone."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "अमृताहुनी गोड नाम तुझें देवा ।\nमन माझें केशवा कां बा नेघे ॥"
+      },
+      "meaning": {
+        "mr": "देवा, तुझे नाम अमृतापेक्षाही गोड आहे, तरीही माझे मन ते का घेत नाही, केशवा?",
+        "hi": "हे प्रभु, तुम्हारा नाम अमृत से भी मीठा है, फिर भी मेरा मन उसे क्यों नहीं लेता, केशव?",
+        "en": "Your name is sweeter than nectar, Lord; why then, Keshava, does my mind not take it up?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "03-12",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1930,
+      "title": {
+        "mr": "दांडी यात्रेला प्रारंभ",
+        "hi": "दांडी यात्रा का आरंभ",
+        "en": "The Dandi March begins"
+      },
+      "text": {
+        "mr": "मिठावरील कराविरोधात महात्मा गांधींनी १२ मार्च १९३० रोजी साबरमती आश्रमातून दांडी यात्रा सुरू केली. २४ दिवस, सुमारे ३९० किलोमीटर चालून त्यांनी चिमूटभर मीठ उचलले आणि साम्राज्य हादरले.",
+        "hi": "नमक कर के विरोध में महात्मा गांधी ने 12 मार्च 1930 को साबरमती आश्रम से दांडी यात्रा शुरू की। 24 दिन, लगभग 390 किलोमीटर चलकर उन्होंने चुटकी भर नमक उठाया और साम्राज्य हिल गया।",
+        "en": "On 12 March 1930 Mahatma Gandhi set out from Sabarmati Ashram on the Dandi March against the salt tax. After 24 days and about 390 km, he picked up a pinch of salt, and an empire shook."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बलरामाचा नांगर आणि यमुना",
+        "hi": "बलराम का हल और यमुना",
+        "en": "Balarama's plough and the Yamuna"
+      },
+      "image": "https://bappaapp.com/art/balarama-plough-mace.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "एकदा बलरामाने यमुनेला जवळ येण्याची हाक दिली, कारण गोपगोपींना स्नानासाठी दूर जावे लागत होते. यमुनेने ऐकले नाही. तेव्हा शेतकऱ्यांचे दैवत बलरामाने आपला नांगर पाण्यात रोवला आणि नदीचा प्रवाह गावाकडे वळवला. यमुनेने माफी मागितली आणि सर्वांना पाणी मिळाले. शेतकऱ्याचा नांगर आणि मेहनत नदीलाही दिशा देऊ शकते.",
+        "hi": "एक बार बलराम ने यमुना को पास आने के लिए पुकारा, क्योंकि ग्वाल-बालों को स्नान के लिए दूर जाना पड़ता था। यमुना ने नहीं सुना। तब किसानों के देवता बलराम ने अपना हल पानी में गाड़ा और नदी की धारा गाँव की ओर मोड़ दी। यमुना ने क्षमा माँगी और सबको पानी मिला। किसान का हल और मेहनत नदी को भी दिशा दे सकते हैं।",
+        "en": "Once Balarama called the Yamuna to come closer, for the cowherds had to walk far to bathe. The river did not listen. So Balarama, god of farmers, dug his plough into the water and turned the river's course towards the village. The Yamuna begged pardon and everyone had water. A farmer's plough and labour can turn even a river."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "एक लहान कृती मोठ्या बदलाची ठिणगी ठरते.",
+        "hi": "एक छोटा क़दम बड़े बदलाव की चिंगारी बनता है।",
+        "en": "A small act can spark a great change."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज चालत जाता येईल तिथे गाडी न घेता चाला.",
+        "hi": "आज जहाँ पैदल जा सकें, वहाँ गाड़ी के बिना चलिए।",
+        "en": "Walk today wherever you can, instead of taking a vehicle."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "प्रभातें मनीं राम चिंतीत जावा ।\nपुढें वैखरी राम आधीं वदावा ॥"
+      },
+      "meaning": {
+        "mr": "सकाळी उठताच मनात रामाचे चिंतन करावे आणि बोलायला सुरुवात करताना आधी रामनाम घ्यावे.",
+        "hi": "सुबह उठते ही मन में राम का स्मरण करें और बोलना शुरू करने से पहले राम का नाम लें।",
+        "en": "At dawn, let the mind dwell on Rama; before speaking a word, say Rama's name first."
+      }
+    }
+  ]
+}

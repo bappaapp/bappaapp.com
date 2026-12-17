@@ -1,0 +1,62 @@
+{
+  "day": "03-14",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1879,
+      "title": {
+        "mr": "आइन्स्टाइन जन्मदिन",
+        "hi": "आइंस्टाइन जन्मदिवस",
+        "en": "Einstein's birthday"
+      },
+      "text": {
+        "mr": "सापेक्षता सिद्धांत मांडणारे अल्बर्ट आइन्स्टाइन यांचा जन्म १४ मार्च १८७९ रोजी जर्मनीत झाला. योगायोगाने १४ मार्च हा 'पाय दिन' (३.१४) म्हणूनही साजरा होतो.",
+        "hi": "सापेक्षता का सिद्धांत देने वाले अल्बर्ट आइंस्टाइन का जन्म 14 मार्च 1879 को जर्मनी में हुआ। संयोग से 14 मार्च 'पाई दिवस' (3.14) के रूप में भी मनाया जाता है।",
+        "en": "Albert Einstein, who gave us the theory of relativity, was born in Germany on 14 March 1879. By coincidence, 14 March (3.14) is also celebrated as Pi Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कल्की: येणारा उद्या",
+        "hi": "कल्कि: आने वाला कल",
+        "en": "Kalki, the one to come"
+      },
+      "image": "https://bappaapp.com/art/kalki-white-horse-sword.webp",
+      "text": {
+        "mr": "पुराणे सांगतात की कलियुगाच्या शेवटी, जेव्हा सत्य आणि दया जवळजवळ नाहीशी होतील, तेव्हा विष्णू कल्की रूपात पांढऱ्या घोड्यावर बसून येतील. हातात तेजस्वी तलवार घेऊन ते अधर्माचा अंत करतील आणि पुन्हा सत्ययुग सुरू होईल. पण संत सांगतात, कल्कीची वाट पाहत बसू नका; आपल्या आत सत्य आणि दयेचा दिवा आजच लावा. प्रत्येक चांगले कर्म हे नव्या युगाची सुरुवात आहे.",
+        "hi": "पुराण कहते हैं कि कलियुग के अंत में, जब सत्य और दया लगभग लुप्त हो जाएँगे, तब विष्णु कल्कि रूप में सफ़ेद घोड़े पर सवार होकर आएँगे। हाथ में तेजस्वी तलवार लेकर वे अधर्म का अंत करेंगे और फिर सत्ययुग शुरू होगा। पर संत कहते हैं, कल्कि की प्रतीक्षा में मत बैठो; अपने भीतर सत्य और दया का दीप आज ही जलाओ। हर अच्छा कर्म नए युग की शुरुआत है।",
+        "en": "The Puranas say that at the end of the Kali age, when truth and kindness have almost vanished, Vishnu will come as Kalki on a white horse. With a blazing sword he will end unrighteousness, and a golden age will begin again. But the saints say: don't sit waiting for Kalki. Light the lamp of truth and kindness within you today. Every good deed begins a new age."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कल्पनाशक्ती ज्ञानापेक्षाही महत्त्वाची आहे.",
+        "hi": "कल्पना शक्ति ज्ञान से भी अधिक महत्वपूर्ण है।",
+        "en": "Imagination is more important than knowledge."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एक 'का?' असा प्रश्न विचारा आणि उत्तर शोधा.",
+        "hi": "आज एक 'क्यों?' वाला प्रश्न पूछिए और उत्तर खोजिए।",
+        "en": "Ask one 'why?' today, and go looking for the answer."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "नाहीं निर्मळ जीवन । काय करील साबण ॥\nतैसी चित्तशुद्धी नाहीं । तेथें बोध करील काई ॥"
+      },
+      "meaning": {
+        "mr": "मनच निर्मळ नसेल तर साबण काय करणार? तसेच चित्त शुद्ध नसेल तर उपदेशाचा काही उपयोग होत नाही.",
+        "hi": "जब मन ही निर्मल न हो तो साबुन क्या करेगा? वैसे ही चित्त शुद्ध न हो तो उपदेश का कोई असर नहीं होता।",
+        "en": "If the heart itself is not clean, what can soap do? In the same way, where the mind is not pure, no teaching can take root."
+      }
+    }
+  ]
+}

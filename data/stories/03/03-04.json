@@ -1,0 +1,63 @@
+{
+  "day": "03-04",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1966,
+      "title": {
+        "mr": "राष्ट्रीय सुरक्षा दिन",
+        "hi": "राष्ट्रीय सुरक्षा दिवस",
+        "en": "National Safety Day"
+      },
+      "text": {
+        "mr": "राष्ट्रीय सुरक्षा परिषदेची स्थापना ४ मार्च १९६६ रोजी झाली. घरी, रस्त्यावर आणि कामाच्या ठिकाणी सुरक्षिततेची जाणीव वाढवण्यासाठी हा दिवस साजरा होतो.",
+        "hi": "राष्ट्रीय सुरक्षा परिषद की स्थापना 4 मार्च 1966 को हुई। घर, सड़क और कार्यस्थल पर सुरक्षा के प्रति जागरूकता बढ़ाने के लिए यह दिवस मनाया जाता है।",
+        "en": "India's National Safety Council was founded on 4 March 1966. The day promotes safety at home, on the road and at work."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "लक्ष्मणरेषा",
+        "hi": "लक्ष्मण रेखा",
+        "en": "Lakshmana's line"
+      },
+      "image": "https://bappaapp.com/art/lakshmana-bow.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "सोनेरी हरणामागे गेलेल्या रामाचा खोटा आवाज ऐकून सीतेने लक्ष्मणाला मदतीला पाठवले. जाताना लक्ष्मणाने झोपडीभोवती एक रेषा ओढली आणि सांगितले, 'काहीही झाले तरी ही रेषा ओलांडू नका.' थोड्या वेळाने साधूच्या वेशात रावण भिक्षा मागायला आला. सीतेने दयेने रेषा ओलांडली, आणि रावणाने तिचे अपहरण केले. सुरक्षिततेची रेषा बंधन नसते; ती संरक्षण असते.",
+        "hi": "सोने के हिरण के पीछे गए राम की झूठी आवाज़ सुनकर सीता ने लक्ष्मण को सहायता के लिए भेजा। जाते समय लक्ष्मण ने कुटिया के चारों ओर एक रेखा खींची और कहा, 'कुछ भी हो, यह रेखा पार मत कीजिए।' थोड़ी देर बाद साधु के वेश में रावण भिक्षा माँगने आया। सीता ने दया में रेखा पार की, और रावण ने उनका हरण कर लिया। सुरक्षा की रेखा बंधन नहीं; वह रक्षा है।",
+        "en": "Hearing a false cry in Rama's voice from the forest where he had chased the golden deer, Sita sent Lakshmana to help. Before leaving, Lakshmana drew a line around the hut: 'Whatever happens, do not cross this line.' Soon Ravana came disguised as a holy man, begging for alms. Out of kindness Sita stepped across, and Ravana carried her off. A safety line is not a cage; it is protection."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सावधानता ही सुरक्षिततेची पहिली पायरी.",
+        "hi": "सावधानी ही सुरक्षा की पहली सीढ़ी है।",
+        "en": "Caution is the first step to safety."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज हेल्मेट आणि सीटबेल्ट विसरू नका.",
+        "hi": "आज हेलमेट और सीटबेल्ट मत भूलिए।",
+        "en": "Don't forget your helmet and seatbelt today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "दळितां कांडितां ।\nतुज गाईन अनंता ॥"
+      },
+      "meaning": {
+        "mr": "दळण-कांडण करताना, म्हणजे रोजची कामे करतानाही, हे अनंता, मी तुझेच गुण गाईन.",
+        "hi": "चक्की पीसते और धान कूटते हुए, यानी रोज़ के काम करते हुए भी, हे अनंत, मैं तेरे ही गुण गाऊँगी।",
+        "en": "Even as I grind and pound the grain, at my daily chores, O Infinite One, I will sing of you."
+      }
+    }
+  ]
+}

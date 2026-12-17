@@ -1,0 +1,62 @@
+{
+  "day": "03-02",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1949,
+      "title": {
+        "mr": "सरोजिनी नायडू पुण्यतिथी",
+        "hi": "सरोजिनी नायडू पुण्यतिथि",
+        "en": "Sarojini Naidu's death anniversary"
+      },
+      "text": {
+        "mr": "उत्तर प्रदेशाच्या राज्यपाल असताना सरोजिनी नायडू यांचे २ मार्च १९४९ रोजी लखनौ येथे निधन झाले. कवयित्री, वक्त्या आणि स्वातंत्र्यसैनिक म्हणून त्या कायम स्मरणात राहतील.",
+        "hi": "उत्तर प्रदेश की राज्यपाल रहते हुए सरोजिनी नायडू का 2 मार्च 1949 को लखनऊ में निधन हुआ। कवयित्री, वक्ता और स्वतंत्रता सेनानी के रूप में वे सदा याद रहेंगी।",
+        "en": "Sarojini Naidu died in Lucknow on 2 March 1949 while serving as Governor of Uttar Pradesh. She is remembered as a poet, orator and freedom fighter."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बाल हनुमान आणि सूर्य",
+        "hi": "बाल हनुमान और सूर्य",
+        "en": "Baby Hanuman and the sun"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "text": {
+        "mr": "एका सकाळी भुकेलेल्या बाल हनुमानाने उगवता लाल सूर्य पाहिला आणि त्याला वाटले, हे तर पिकलेले फळ! तो झेप घेऊन आकाशात उडाला. घाबरलेल्या इंद्राने वज्र मारले आणि हनुमान बेशुद्ध पडला. संतापलेल्या वायुदेवाने वाहणेच थांबवले, आणि सृष्टीचा श्वास कोंडला. सर्व देवांनी हनुमानाला अनेक वर दिले. बालपणीचे धाडस योग्य मार्गदर्शनाने महान शक्ती बनते.",
+        "hi": "एक सुबह भूखे बाल हनुमान ने उगता लाल सूर्य देखा और सोचा, यह तो पका हुआ फल है! वे छलांग लगाकर आकाश में उड़ गए। घबराए इंद्र ने वज्र मारा और हनुमान अचेत हो गए। क्रोधित वायुदेव ने बहना ही बंद कर दिया, और सृष्टि की साँस रुक गई। सब देवताओं ने हनुमान को अनेक वर दिए। बचपन का साहस सही मार्गदर्शन से महान शक्ति बनता है।",
+        "en": "One morning, hungry baby Hanuman saw the red rising sun and thought it was a ripe fruit! He leapt into the sky. Alarmed, Indra struck him with his thunderbolt and Hanuman fell senseless. His father Vayu, the wind, stopped blowing in anger, and all creation gasped for breath. The gods then gave Hanuman many boons. A child's daring, rightly guided, becomes great strength."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शब्दांनाही सूर असतो, तो जपा.",
+        "hi": "शब्दों में भी सुर होता है, उसे सँभालिए।",
+        "en": "Words have music too; take care of it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "मुलांचे धाडस दाबू नका, त्याला दिशा द्या.",
+        "hi": "बच्चों के साहस को दबाइए मत, उसे दिशा दीजिए।",
+        "en": "Don't crush a child's daring; give it direction."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "वृक्षवल्ली आम्हां सोयरीं वनचरें ।\nपक्षीही सुस्वरें आळविती ॥"
+      },
+      "meaning": {
+        "mr": "झाडे, वेली आणि वनातले प्राणी हेच आमचे सगेसोयरे आहेत; पक्षीही गोड स्वरात आम्हाला साद घालतात.",
+        "hi": "पेड़, बेलें और वन के जीव ही हमारे सगे-संबंधी हैं; पक्षी भी मधुर स्वर में हमें पुकारते हैं।",
+        "en": "Trees, creepers and the creatures of the forest are our kin; even the birds call to us in sweet voices."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "03-03",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1839,
+      "title": {
+        "mr": "जमशेदजी टाटा जयंती",
+        "hi": "जमशेदजी टाटा जयंती",
+        "en": "Jamsetji Tata's birth anniversary"
+      },
+      "text": {
+        "mr": "भारतीय उद्योगाचे जनक जमशेदजी टाटा यांचा जन्म ३ मार्च १८३९ रोजी नवसारी येथे झाला. पोलाद कारखाना, विज्ञान संस्था आणि जलविद्युत अशी स्वप्ने त्यांनी देशासाठी पाहिली. आज जागतिक वन्यजीव दिनही आहे.",
+        "hi": "भारतीय उद्योग के जनक जमशेदजी टाटा का जन्म 3 मार्च 1839 को नवसारी में हुआ। इस्पात कारख़ाना, विज्ञान संस्थान और जलविद्युत जैसे सपने उन्होंने देश के लिए देखे। आज विश्व वन्यजीव दिवस भी है।",
+        "en": "Jamsetji Tata, father of Indian industry, was born at Navsari on 3 March 1839. He dreamed of a steel plant, a science institute and hydroelectric power for the nation. Today is also World Wildlife Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गरुड आणि हनुमानाचा गर्व",
+        "hi": "गरुड़ और हनुमान",
+        "en": "Garuda learns humility"
+      },
+      "image": "https://bappaapp.com/art/garuda-eagle-vahana.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "द्वारकेत गरुडाला आपल्या वेगाचा, सत्यभामेला सौंदर्याचा आणि सुदर्शनाला शक्तीचा गर्व झाला. कृष्णाने गरुडाला हनुमानाला बोलवायला पाठवले. हनुमान म्हणाले, 'तू पुढे हो, मी येतो.' गरुड परतला, तर हनुमान आधीच पोहोचलेले! दारावरच्या सुदर्शनाला त्यांनी तोंडात ठेवले होते, आणि राम-सीतेच्या रूपात बसलेल्या कृष्णासोबत रुक्मिणीलाच सीता मानले. तिघांचेही गर्व गळाले. गर्व कोणाचाही टिकत नाही.",
+        "hi": "द्वारका में गरुड़ को अपनी गति का, सत्यभामा को सौंदर्य का और सुदर्शन को शक्ति का घमंड हो गया। कृष्ण ने गरुड़ को हनुमान को बुलाने भेजा। हनुमान बोले, 'तुम चलो, मैं आता हूँ।' गरुड़ लौटे, तो हनुमान पहले ही पहुँचे हुए! द्वार पर रोकने वाले सुदर्शन को उन्होंने मुँह में रख लिया था, और राम रूप में बैठे कृष्ण के साथ रुक्मिणी को ही सीता माना। तीनों का घमंड उतर गया। घमंड किसी का नहीं टिकता।",
+        "en": "In Dwarka, Garuda grew proud of his speed, Satyabhama of her beauty and the Sudarshan discus of its power. Krishna sent Garuda to fetch Hanuman. 'Go ahead,' said Hanuman, 'I'll come.' When Garuda got back, Hanuman was already there! He had popped the discus that tried to stop him into his mouth, and beside Krishna, seated as Rama, he honoured Rukmini as Sita. All three lost their pride. No one's pride lasts."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "उद्योग म्हणजे फक्त नफा नव्हे, तर समाजाची उभारणी.",
+        "hi": "उद्योग केवल मुनाफ़ा नहीं, समाज का निर्माण है।",
+        "en": "Enterprise is not only profit; it is building society."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "मोठे स्वप्न पाहा आणि त्याची पहिली वीट आज ठेवा.",
+        "hi": "बड़ा सपना देखिए और उसकी पहली ईंट आज रखिए।",
+        "en": "Dream big, and lay its first brick today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "दिनाचा दयाळू मनाचा मवाळू ।\nस्नेहाळू कृपाळू जगीं दासपाळू ॥"
+      },
+      "meaning": {
+        "mr": "राम दीनांवर दया करणारा, मनाने कोमल, प्रेमळ आणि कृपाळू आहे; तो जगात आपल्या दासांचे पालन करतो.",
+        "hi": "राम दीनों पर दया करने वाले, मन से कोमल, स्नेही और कृपालु हैं; वे जगत में अपने दासों का पालन करते हैं।",
+        "en": "Rama is kind to the humble, gentle at heart, loving and gracious; in this world he looks after those who serve him."
+      }
+    }
+  ]
+}

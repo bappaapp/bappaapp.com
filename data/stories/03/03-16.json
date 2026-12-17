@@ -1,0 +1,63 @@
+{
+  "day": "03-16",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1995,
+      "title": {
+        "mr": "राष्ट्रीय लसीकरण दिन",
+        "hi": "राष्ट्रीय टीकाकरण दिवस",
+        "en": "National Vaccination Day"
+      },
+      "text": {
+        "mr": "भारतात पल्स पोलिओ मोहिमेचा पहिला डोस १६ मार्च १९९५ रोजी दिला गेला. २०१४ मध्ये भारत पोलिओमुक्त घोषित झाला. म्हणून आज राष्ट्रीय लसीकरण दिन.",
+        "hi": "भारत में पल्स पोलियो अभियान की पहली ख़ुराक 16 मार्च 1995 को दी गई। 2014 में भारत पोलियो-मुक्त घोषित हुआ। इसलिए आज राष्ट्रीय टीकाकरण दिवस है।",
+        "en": "The first dose of India's Pulse Polio campaign was given on 16 March 1995, and India was declared polio-free in 2014. The day is National Vaccination Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "धन्वंतरी आणि अमृत",
+        "hi": "धन्वंतरि और अमृत",
+        "en": "Dhanvantari and the nectar"
+      },
+      "image": "https://bappaapp.com/art/kurma-tortoise-avatar.webp",
+      "scene": "https://bappaapp.com/art/scene-samudra-manthan.webp",
+      "text": {
+        "mr": "समुद्रमंथनात कूर्म अवताराने मंदार पर्वत पाठीवर तोलून धरला होता. विष, रत्ने, कामधेनू, लक्ष्मी एकेक करत बाहेर आले. शेवटी हातात अमृतकलश घेऊन धन्वंतरी प्रकट झाले, देवांचे वैद्य आणि आयुर्वेदाचे जनक. म्हणूनच धनत्रयोदशीला त्यांची पूजा होते. आरोग्य हेच खरे अमृत, आणि ते मिळवायला धीराचे मंथन करावे लागते.",
+        "hi": "समुद्र मंथन में कूर्म अवतार ने मंदार पर्वत को पीठ पर थाम रखा था। विष, रत्न, कामधेनु, लक्ष्मी एक-एक कर निकले। अंत में हाथ में अमृत कलश लिए धन्वंतरि प्रकट हुए, देवताओं के वैद्य और आयुर्वेद के जनक। इसीलिए धनतेरस पर उनकी पूजा होती है। स्वास्थ्य ही सच्चा अमृत है, और उसे पाने के लिए धैर्य का मंथन करना पड़ता है।",
+        "en": "During the churning of the ocean, Vishnu as the tortoise Kurma held Mount Mandara on his back. Poison, jewels, the wish-granting cow and Lakshmi rose one by one. Last of all came Dhanvantari, holding the pot of nectar: physician of the gods and father of Ayurveda, worshipped on Dhanteras. Health is the true nectar, and winning it takes patient churning."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आरोग्य हीच खरी संपत्ती.",
+        "hi": "स्वास्थ्य ही सच्चा धन है।",
+        "en": "Health is the real wealth."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "मुलांचे लसीकरण कार्ड आज एकदा तपासा.",
+        "hi": "आज बच्चों का टीकाकरण कार्ड एक बार जाँच लीजिए।",
+        "en": "Check the children's vaccination card today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "मोगरा फुलला मोगरा फुलला ।\nफुलें वेचितां बहरु कळियांसी आला ॥"
+      },
+      "meaning": {
+        "mr": "मनात भक्तीचा मोगरा फुलला आहे; फुले वेचावी तितक्या नव्या कळ्या उमलतात. भक्तीचा आनंद वाटला की वाढतच जातो.",
+        "hi": "मन में भक्ति का मोगरा खिला है; फूल चुनते-चुनते कलियों में और बहार आ जाती है। भक्ति का आनंद बाँटने से बढ़ता ही है।",
+        "en": "The jasmine has bloomed; the more flowers you pick, the more buds burst open. The joy of devotion only grows as you share it."
+      }
+    }
+  ]
+}

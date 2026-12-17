@@ -1,0 +1,63 @@
+{
+  "day": "03-19",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1998,
+      "title": {
+        "mr": "ई. एम. एस. नंबूदिरीपाद स्मृतिदिन",
+        "hi": "ई. एम. एस. नंबूदिरीपाद स्मृति दिवस",
+        "en": "E. M. S. Namboodiripad's death anniversary"
+      },
+      "text": {
+        "mr": "केरळचे पहिले मुख्यमंत्री ई. एम. एस. नंबूदिरीपाद यांचे १९ मार्च १९९८ रोजी निधन झाले. जमीन सुधारणा आणि शिक्षणप्रसारासाठी ते ओळखले जातात.",
+        "hi": "केरल के पहले मुख्यमंत्री ई. एम. एस. नंबूदिरीपाद का 19 मार्च 1998 को निधन हुआ। भूमि सुधार और शिक्षा प्रसार के लिए वे जाने जाते हैं।",
+        "en": "E. M. S. Namboodiripad, the first Chief Minister of Kerala, died on 19 March 1998. He is remembered for land reform and spreading education."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सुग्रीवाला आठवण",
+        "hi": "सुग्रीव को याद दिलाना",
+        "en": "Sugriva is reminded of his promise"
+      },
+      "image": "https://bappaapp.com/art/sugriva-vanara-king.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "रामाच्या मदतीने सुग्रीव पुन्हा राजा झाला. पावसाळा सरला, पण राज्याच्या सुखात तो सीतेच्या शोधाचे वचन विसरला. संतप्त लक्ष्मण त्याच्या दारी आला. तारेने शहाणपणाने लक्ष्मणाला शांत केले आणि सुग्रीवाला त्याची चूक दाखवली. लाजलेल्या सुग्रीवाने तत्काळ चारही दिशांना वानर पाठवले. सुखात वचने विसरू नयेत; ज्यांनी संकटात साथ दिली, त्यांना कधी विसरू नये.",
+        "hi": "राम की सहायता से सुग्रीव फिर राजा बने। बरसात बीत गई, पर राज्य के सुख में वे सीता की खोज का वचन भूल गए। क्रोधित लक्ष्मण उनके द्वार आए। तारा ने समझदारी से लक्ष्मण को शांत किया और सुग्रीव को उनकी भूल दिखाई। लज्जित सुग्रीव ने तुरंत चारों दिशाओं में वानर भेजे। सुख में वचन नहीं भूलने चाहिए; जिन्होंने संकट में साथ दिया, उन्हें कभी नहीं भूलना चाहिए।",
+        "en": "With Rama's help Sugriva became king again. The rains passed, but in the comforts of the throne he forgot his promise to search for Sita. An angry Lakshmana arrived at his gate. Queen Tara wisely calmed Lakshmana and showed Sugriva his mistake. Ashamed, Sugriva at once sent monkeys in every direction. Don't forget promises in good times, and never forget those who stood by you in bad ones."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जमीन कसणाऱ्याच्या हाती हक्क असावा.",
+        "hi": "ज़मीन जोतने वाले के हाथ में अधिकार होना चाहिए।",
+        "en": "The land should belong to those who till it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "दिलेले वचन आज एकदा आठवून पाहा.",
+        "hi": "दिए हुए वचन आज एक बार याद कर लीजिए।",
+        "en": "Take a moment today to remember the promises you have made."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना वासना दुष्ट कामा न ये रे । मना सर्वथा पापबुद्धी नको रे ॥\nमना धर्मता नीति सोडूं नको हो । मना अंतरीं सार वीचार राहो ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, दुष्ट वासना काही कामाच्या नाहीत, पापबुद्धी नकोच. धर्म आणि नीती सोडू नकोस, अंतरात सारासार विचार जागा ठेव.",
+        "hi": "हे मन, दुष्ट वासनाएँ किसी काम की नहीं, पापबुद्धि बिल्कुल न रखो। धर्म और नीति मत छोड़ो, भीतर सही-गलत का विवेक जगाए रखो।",
+        "en": "O mind, wicked desires are of no use; have nothing to do with sinful thoughts. Never give up righteousness and right conduct, and keep clear judgement alive within."
+      }
+    }
+  ]
+}

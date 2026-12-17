@@ -1,0 +1,62 @@
+{
+  "day": "03-29",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1857,
+      "title": {
+        "mr": "मंगल पांडे यांचे बंड",
+        "hi": "मंगल पांडे का विद्रोह",
+        "en": "Mangal Pandey's revolt"
+      },
+      "text": {
+        "mr": "२९ मार्च १८५७ रोजी बराकपूर छावणीत शिपाई मंगल पांडे यांनी ब्रिटिश अधिकाऱ्यांविरुद्ध शस्त्र उचलले. त्यांचे हे बंड १८५७ च्या स्वातंत्र्यसमराची ठिणगी मानले जाते.",
+        "hi": "29 मार्च 1857 को बैरकपुर छावनी में सिपाही मंगल पांडे ने ब्रिटिश अफ़सरों के विरुद्ध हथियार उठाया। उनका यह विद्रोह 1857 के स्वतंत्रता संग्राम की चिंगारी माना जाता है।",
+        "en": "On 29 March 1857 at Barrackpore, sepoy Mangal Pandey took up arms against British officers. His revolt is seen as the spark of the uprising of 1857."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "दधीचींचे दान",
+        "hi": "दधीचि का दान",
+        "en": "Dadhichi's gift"
+      },
+      "image": "https://bappaapp.com/art/indra-vajra.webp",
+      "text": {
+        "mr": "वृत्रासुराने देवांना हैराण केले होते, आणि कोणतेही शस्त्र त्याच्यावर चालत नव्हते. ब्रह्मदेव म्हणाले, 'महर्षी दधीचींच्या अस्थींपासून बनलेले वज्रच त्याला हरवू शकेल.' इंद्र संकोचाने दधीचींकडे गेला. दधीची हसले, 'लोककल्याणासाठी या देहाचा उपयोग होत असेल, तर यापेक्षा मोठे भाग्य कोणते?' त्यांनी योगबलाने देहत्याग केला. त्यांच्या अस्थींपासून वज्र बनले आणि वृत्र हरला. परहितासाठी केलेला त्याग अमर होतो.",
+        "hi": "वृत्रासुर ने देवताओं को त्रस्त कर रखा था, और कोई शस्त्र उस पर नहीं चलता था। ब्रह्मा बोले, 'महर्षि दधीचि की अस्थियों से बना वज्र ही उसे हरा सकेगा।' इंद्र संकोच से दधीचि के पास गए। दधीचि मुस्कुराए, 'लोक कल्याण के लिए यह देह काम आए, इससे बड़ा भाग्य क्या?' उन्होंने योग बल से देह त्याग दी। उनकी अस्थियों से वज्र बना और वृत्र हारा। परहित के लिए किया त्याग अमर होता है।",
+        "en": "The demon Vritra was tormenting the gods, and no weapon could harm him. Brahma said, 'Only a thunderbolt made from the bones of Sage Dadhichi can defeat him.' Hesitantly, Indra went to Dadhichi. The sage smiled: 'If this body can serve the good of the world, what greater fortune is there?' Through yoga he gave up his body. From his bones the vajra was made, and Vritra fell. Sacrifice for the good of others is immortal."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "एक ठिणगी अख्खे जंगल पेटवू शकते.",
+        "hi": "एक चिंगारी पूरा जंगल जला सकती है।",
+        "en": "A single spark can set a whole forest alight."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज रक्तदान, देहदान किंवा अवयवदानाबद्दल माहिती घ्या.",
+        "hi": "आज रक्तदान, देहदान या अंगदान के बारे में जानकारी लीजिए।",
+        "en": "Find out about blood, body or organ donation today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "नको रे मना क्रोध हा खेदकारी । नको रे मना काम नाना विकारी ॥\nनको रे मना लोभ हा अंगिकारूं । नको रे मना मत्सरू दंभ भारू ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, दुःख देणारा क्रोध नको, अनेक विकार जन्माला घालणारा काम नको; लोभ अंगीकारू नकोस आणि मत्सर-दंभाचे ओझे वाहू नकोस.",
+        "hi": "हे मन, दुख देने वाला क्रोध न करो, अनेक विकार जगाने वाली कामना न रखो; लोभ मत अपनाओ और ईर्ष्या-दंभ का बोझ मत ढोओ।",
+        "en": "O mind, no anger, which only brings grief; no lust, the root of many ills; do not take up greed, and do not carry the load of envy and pride."
+      }
+    }
+  ]
+}

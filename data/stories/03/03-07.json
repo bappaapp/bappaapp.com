@@ -1,0 +1,63 @@
+{
+  "day": "03-07",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1876,
+      "title": {
+        "mr": "टेलिफोनचे पेटंट",
+        "hi": "टेलीफ़ोन का पेटेंट",
+        "en": "The telephone is patented"
+      },
+      "text": {
+        "mr": "अलेक्झांडर ग्रॅहम बेल यांना ७ मार्च १८७६ रोजी टेलिफोनचे पेटंट मिळाले. काही दिवसांनी त्यांनी पहिला फोन केला: 'वॉटसन, इकडे ये, मला तुझी गरज आहे.'",
+        "hi": "अलेक्ज़ेंडर ग्राहम बेल को 7 मार्च 1876 को टेलीफ़ोन का पेटेंट मिला। कुछ दिनों बाद उन्होंने पहला फ़ोन किया: 'वॉटसन, यहाँ आओ, मुझे तुम्हारी ज़रूरत है।'",
+        "en": "Alexander Graham Bell was granted the patent for the telephone on 7 March 1876. Days later he made the first call: 'Mr Watson, come here, I want to see you.'"
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "विदुराघरची केळी",
+        "hi": "विदुर के घर के केले",
+        "en": "Bananas at Vidura's home"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "हस्तिनापुरात दुर्योधनाने कृष्णासाठी राजेशाही मेजवानी ठेवली होती, पण कृष्ण साध्या विदुराच्या घरी गेला. विदुर घरी नव्हते; त्यांची पत्नी विदुराणी कृष्णाला पाहून इतकी हरखली की केळी सोलून साल कृष्णाला देऊ लागली आणि गर फेकू लागली. कृष्णही प्रेमाने साल खात राहिला. विदुर आल्यावर गोष्ट लक्षात आली. कृष्ण हसला, 'इतक्या प्रेमाने दिलेली साल पक्वान्नांपेक्षा गोड होती.'",
+        "hi": "हस्तिनापुर में दुर्योधन ने कृष्ण के लिए राजसी भोज रखा था, पर कृष्ण सादे विदुर के घर गए। विदुर घर पर नहीं थे; उनकी पत्नी कृष्ण को देखकर इतनी भाव-विभोर हुईं कि केले छीलकर छिलका कृष्ण को देने लगीं और गूदा फेंकने लगीं। कृष्ण भी प्रेम से छिलके खाते रहे। विदुर लौटे तो बात समझ आई। कृष्ण मुस्कुराए, 'इतने प्रेम से दिया छिलका पकवानों से भी मीठा था।'",
+        "en": "In Hastinapur, Duryodhana had laid on a royal feast for Krishna, but Krishna went instead to humble Vidura's house. Vidura was out; his wife was so overjoyed to see Krishna that she peeled bananas and handed him the skins, throwing away the fruit. Krishna happily ate the skins. When Vidura returned, he saw what was happening. Krishna smiled: 'Peels given with so much love were sweeter than any feast.'"
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "संवाद तुटला की नाती तुटतात.",
+        "hi": "संवाद टूटे तो रिश्ते टूटते हैं।",
+        "en": "When conversation breaks, relationships break."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मेसेजऐवजी एखाद्याला प्रत्यक्ष फोन करा.",
+        "hi": "आज मैसेज की जगह किसी को सीधे फ़ोन कीजिए।",
+        "en": "Call someone today instead of sending a message."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "नाचूं कीर्तनाचे रंगीं ।\nज्ञानदीप लावूं जगीं ॥"
+      },
+      "meaning": {
+        "mr": "कीर्तनाच्या आनंदात नाचूया आणि जगात ज्ञानाचा दिवा लावूया.",
+        "hi": "कीर्तन के रंग में नाचें और संसार में ज्ञान का दीप जलाएँ।",
+        "en": "Let us dance in the joy of kirtan and light the lamp of knowledge in the world."
+      }
+    }
+  ]
+}

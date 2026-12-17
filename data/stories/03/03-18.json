@@ -1,0 +1,63 @@
+{
+  "day": "03-18",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1922,
+      "title": {
+        "mr": "गांधीजींवरील 'ग्रेट ट्रायल'",
+        "hi": "गांधीजी का 'ग्रेट ट्रायल'",
+        "en": "Gandhi's 'Great Trial'"
+      },
+      "text": {
+        "mr": "१८ मार्च १९२२ रोजी अहमदाबाद येथे महात्मा गांधींना राजद्रोहाच्या आरोपावरून सहा वर्षांची शिक्षा सुनावली गेली. न्यायालयात त्यांनी शांतपणे आपला गुन्हा मान्य केला आणि कायद्यालाच प्रश्न विचारला.",
+        "hi": "18 मार्च 1922 को अहमदाबाद में महात्मा गांधी को राजद्रोह के आरोप में छह वर्ष की सज़ा सुनाई गई। अदालत में उन्होंने शांति से अपना 'अपराध' स्वीकार किया और क़ानून पर ही प्रश्न उठाया।",
+        "en": "On 18 March 1922 in Ahmedabad, Mahatma Gandhi was sentenced to six years for sedition. In court he calmly admitted the charge and questioned the law itself."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "युधिष्ठिराचे अर्धसत्य",
+        "hi": "युधिष्ठिर का अर्धसत्य",
+        "en": "Yudhishthira's half-truth"
+      },
+      "image": "https://bappaapp.com/art/yudhishthira.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "द्रोणाचार्यांना थांबवणे अशक्य झाले, तेव्हा कृष्णाने युक्ती सुचवली. भीमाने अश्वत्थामा नावाचा हत्ती मारला आणि ओरडला, 'अश्वत्थामा मेला!' द्रोणांनी फक्त सत्यवादी युधिष्ठिराला विचारले. युधिष्ठिर म्हणाला, 'अश्वत्थामा मेला,' आणि हळूच 'नर की हत्ती' म्हणाला, पण शंखनादात ते ऐकू आले नाही. त्याच क्षणी जमिनीपासून चार बोटे वर चालणारा त्याचा रथ जमिनीवर टेकला. अर्धसत्यही असत्याइतकेच जड असते.",
+        "hi": "द्रोणाचार्य को रोकना असंभव हो गया, तब कृष्ण ने युक्ति सुझाई। भीम ने अश्वत्थामा नाम का हाथी मारा और चिल्लाए, 'अश्वत्थामा मारा गया!' द्रोण ने केवल सत्यवादी युधिष्ठिर से पूछा। युधिष्ठिर बोले, 'अश्वत्थामा मारा गया,' और धीरे से 'नर या हाथी' कहा, पर शंखनाद में वह सुनाई नहीं दिया। उसी क्षण धरती से चार अंगुल ऊपर चलने वाला उनका रथ धरती पर आ टिका। अर्धसत्य भी असत्य जितना ही भारी होता है।",
+        "en": "When Drona could not be stopped, Krishna proposed a trick. Bhima killed an elephant named Ashwatthama and shouted, 'Ashwatthama is dead!' Drona would believe only the truthful Yudhishthira. Yudhishthira said, 'Ashwatthama is dead,' and quietly added 'man or elephant', but conch shells drowned the words. At that moment his chariot, which had always ridden a few inches above the ground, sank to the earth. A half-truth weighs as much as a lie."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सत्य बोलणाऱ्याला शिक्षेची भीती नसते.",
+        "hi": "सच बोलने वाले को सज़ा का डर नहीं होता।",
+        "en": "One who speaks the truth does not fear punishment."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज पूर्ण सत्य बोला, अर्धवट नव्हे.",
+        "hi": "आज पूरा सच बोलिए, आधा नहीं।",
+        "en": "Speak the whole truth today, not half of it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्हां घरीं धन शब्दांचीं रत्नें । शब्दांचींच शस्त्रें यत्न करूं ॥\nशब्दचि आमुच्या जीवांचें जीवन । शब्दें वांटूं धन जनलोकां ॥"
+      },
+      "meaning": {
+        "mr": "आमच्या घरी शब्दांचीच रत्ने हेच धन आहे आणि शब्द हीच आमची शस्त्रे. शब्दच आमचे जीवन आहे, आणि हेच धन आम्ही लोकांत वाटतो.",
+        "hi": "हमारे घर में शब्दों के रत्न ही धन हैं और शब्द ही हमारे शस्त्र। शब्द ही हमारा जीवन है और यही धन हम लोगों में बाँटते हैं।",
+        "en": "In our house the only wealth is jewels of words, and words are our weapons too. Words are the life of our life, and this wealth we share with everyone."
+      }
+    }
+  ]
+}

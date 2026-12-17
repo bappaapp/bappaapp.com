@@ -1,0 +1,63 @@
+{
+  "day": "03-10",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1897,
+      "title": {
+        "mr": "सावित्रीबाई फुले स्मृतिदिन",
+        "hi": "सावित्रीबाई फुले स्मृति दिवस",
+        "en": "Savitribai Phule's death anniversary"
+      },
+      "text": {
+        "mr": "प्लेगच्या साथीत रुग्णांची सेवा करताना स्वतः आजारी पडलेल्या सावित्रीबाई फुले यांचे १० मार्च १८९७ रोजी निधन झाले. शेवटच्या श्वासापर्यंत त्यांनी सेवेचे व्रत सोडले नाही.",
+        "hi": "प्लेग की महामारी में रोगियों की सेवा करते हुए स्वयं बीमार पड़ीं सावित्रीबाई फुले का 10 मार्च 1897 को निधन हुआ। अंतिम साँस तक उन्होंने सेवा का व्रत नहीं छोड़ा।",
+        "en": "Savitribai Phule fell ill while nursing plague patients and died on 10 March 1897. She kept her vow of service to her last breath."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "जनीसोबत दळणारा विठ्ठल",
+        "hi": "जनाबाई के साथ चक्की पीसते विट्ठल",
+        "en": "Vitthal grinds grain with Janabai"
+      },
+      "image": "https://bappaapp.com/art/vitthal-with-rukmini.webp",
+      "scene": "https://bappaapp.com/art/scene-pandharpur.webp",
+      "text": {
+        "mr": "संत जनाबाई नामदेवांच्या घरी दासी म्हणून काम करायची: दळण, कांडण, पाणी भरणे. काम करताना ती विठ्ठलाची गाणी गायची. कथा सांगते की तिचे प्रेम पाहून स्वतः विठ्ठल तिच्यासोबत जात्यावर दळायला बसायचा, तिचे केस विंचरायचा. म्हणूनच ती म्हणते, 'दळितां कांडितां तुज गाईन अनंता.' कोणतेही काम लहान नसते, ते प्रेमाने केले तर पूजा होते.",
+        "hi": "संत जनाबाई नामदेव के घर दासी का काम करती थीं: पीसना, कूटना, पानी भरना। काम करते हुए वे विट्ठल के गीत गाती थीं। कथा कहती है कि उनका प्रेम देखकर स्वयं विट्ठल उनके साथ चक्की पीसने बैठ जाते, उनके बाल सँवारते। इसीलिए वे कहती हैं, 'पीसते-कूटते तुम्हें गाऊँगी, अनंत।' कोई काम छोटा नहीं, प्रेम से किया जाए तो पूजा बन जाता है।",
+        "en": "Sant Janabai worked as a servant in Namdev's household, grinding grain, pounding rice, fetching water, and singing to Vitthal as she worked. The story goes that Vitthal, moved by her love, would sit at the grindstone beside her and even comb her hair. That is why she sings, 'As I grind and pound, I sing of you, Infinite One.' No work is small; done with love, it becomes worship."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सेवेत स्वतःला विसरणे हीच मोठी साधना.",
+        "hi": "सेवा में स्वयं को भूल जाना ही बड़ी साधना है।",
+        "en": "Forgetting yourself in service is the highest practice."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "घरातील रोजचे काम आज गाणे म्हणत करा.",
+        "hi": "घर का रोज़ का काम आज गाते हुए कीजिए।",
+        "en": "Do today's housework while singing."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "असाध्य तें साध्य करितां सायास ।\nकारण अभ्यास तुका म्हणे ॥"
+      },
+      "meaning": {
+        "mr": "प्रयत्न केले तर असाध्य गोष्टही साध्य होते; त्याचे कारण सतत अभ्यास, असे तुकाराम म्हणतात.",
+        "hi": "प्रयास करने से असाध्य भी साध्य हो जाता है; इसका कारण निरंतर अभ्यास है, ऐसा तुकाराम कहते हैं।",
+        "en": "With effort even the impossible is achieved; the reason is steady practice, says Tuka."
+      }
+    }
+  ]
+}

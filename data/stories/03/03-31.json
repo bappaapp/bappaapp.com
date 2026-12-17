@@ -1,0 +1,63 @@
+{
+  "day": "03-31",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1865,
+      "title": {
+        "mr": "आनंदीबाई जोशी जयंती",
+        "hi": "आनंदीबाई जोशी जयंती",
+        "en": "Anandibai Joshi's birth anniversary"
+      },
+      "text": {
+        "mr": "पाश्चात्त्य वैद्यकशास्त्राची पदवी घेणाऱ्या पहिल्या भारतीय स्त्रियांपैकी एक, डॉ. आनंदीबाई जोशी यांचा जन्म ३१ मार्च १८६५ रोजी कल्याण येथे झाला. आपल्या बाळाला गमावल्यानंतर त्यांनी डॉक्टर व्हायचे ठरवले.",
+        "hi": "पश्चिमी चिकित्सा की उपाधि लेने वाली पहली भारतीय महिलाओं में से एक, डॉ. आनंदीबाई जोशी का जन्म 31 मार्च 1865 को कल्याण में हुआ। अपने शिशु को खोने के बाद उन्होंने डॉक्टर बनने का निश्चय किया।",
+        "en": "Dr Anandibai Joshi, one of the first Indian women to earn a degree in Western medicine, was born in Kalyan on 31 March 1865. After losing her baby, she resolved to become a doctor."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गार्गीचे प्रश्न",
+        "hi": "गार्गी के प्रश्न",
+        "en": "Gargi's questions"
+      },
+      "image": "https://bappaapp.com/art/saraswati-veena.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "राजा जनकाच्या दरबारात सर्वात ज्ञानी कोण, हे ठरवण्यासाठी मोठी सभा भरली. याज्ञवल्क्य ऋषींनी सर्वांना निरुत्तर केले. तेव्हा गार्गी नावाची विदुषी उभी राहिली आणि तिने एकामागोमाग एक खोल प्रश्न विचारले: 'हे सर्व कशात गुंफलेले आहे?' सभा थक्क झाली. याज्ञवल्क्यांनी आदराने उत्तरे दिली. ज्ञानाच्या सभेत स्त्री-पुरुष भेद नसतो; असतो तो फक्त प्रश्नांचा प्रकाश.",
+        "hi": "राजा जनक के दरबार में सबसे ज्ञानी कौन है, यह तय करने के लिए बड़ी सभा हुई। याज्ञवल्क्य ऋषि ने सबको निरुत्तर कर दिया। तब गार्गी नाम की विदुषी उठीं और एक के बाद एक गहरे प्रश्न पूछे: 'यह सब किसमें पिरोया हुआ है?' सभा चकित रह गई। याज्ञवल्क्य ने आदर से उत्तर दिए। ज्ञान की सभा में स्त्री-पुरुष का भेद नहीं होता; होता है केवल प्रश्नों का प्रकाश।",
+        "en": "King Janaka held a great assembly to find the wisest scholar. Sage Yajnavalkya silenced everyone, until a woman scholar named Gargi rose and asked him question after profound question: 'In what is all this woven?' The assembly was astonished, and Yajnavalkya answered her with respect. In a gathering of knowledge there is no man or woman, only the light of questions."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "दुःखाला ध्येयात बदलणारी माणसे इतिहास घडवतात.",
+        "hi": "दुख को लक्ष्य में बदलने वाले लोग इतिहास रचते हैं।",
+        "en": "People who turn grief into purpose make history."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आर्थिक वर्षाचा शेवट: खर्चाचा हिशोब पाहा आणि बचतीचे ध्येय ठरवा.",
+        "hi": "वित्त वर्ष का अंत: ख़र्च का हिसाब देखिए और बचत का लक्ष्य तय कीजिए।",
+        "en": "Financial year's end: review your spending and set a savings goal."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "माझा मराठाचि बोलु कवतिकें । परि अमृतातेंहि पैजा जिंके ॥\nऐसीं अक्षरें रसिकें । मेळवीन ॥"
+      },
+      "meaning": {
+        "mr": "माझी मराठी भाषा इतकी गोड आहे की ती अमृतालाही पैजेत जिंकेल; अशी रसाळ अक्षरे मी गुंफीन.",
+        "hi": "मेरी मराठी भाषा इतनी मधुर है कि अमृत को भी होड़ में जीत ले; ऐसे रसीले अक्षर मैं पिरोऊँगा।",
+        "en": "My Marathi is so sweet it could win a wager against nectar itself; such delightful words will I string together."
+      }
+    }
+  ]
+}

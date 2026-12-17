@@ -1,0 +1,63 @@
+{
+  "day": "03-22",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1993,
+      "title": {
+        "mr": "जागतिक जल दिन",
+        "hi": "विश्व जल दिवस",
+        "en": "World Water Day"
+      },
+      "text": {
+        "mr": "संयुक्त राष्ट्रांनी १९९३ पासून २२ मार्च हा जागतिक जल दिन म्हणून साजरा करायला सुरुवात केली. प्रत्येक थेंब जपणे, हीच पुढच्या पिढीला दिलेली खरी देणगी.",
+        "hi": "संयुक्त राष्ट्र ने 1993 से 22 मार्च को विश्व जल दिवस के रूप में मनाना शुरू किया। हर बूँद सहेजना ही अगली पीढ़ी को सच्चा उपहार है।",
+        "en": "The United Nations has marked 22 March as World Water Day since 1993. Saving every drop is the real gift to the next generation."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शरशय्येवरील भीष्मांना पाणी",
+        "hi": "शरशय्या पर भीष्म को जल",
+        "en": "Water for Bhishma on the bed of arrows"
+      },
+      "image": "https://bappaapp.com/art/arjuna-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "कुरुक्षेत्रावर बाणांच्या शय्येवर पडलेले भीष्म तहानेने व्याकूळ झाले. कौरवांनी सोन्याच्या पात्रांत सुगंधी पाणी आणले, पण भीष्मांनी नकार दिला. ते अर्जुनाकडे पाहू लागले. अर्जुनाने धनुष्य उचलले आणि जमिनीत बाण मारला. पृथ्वीतून शुद्ध जलाची धार उसळली आणि थेट भीष्मांच्या मुखात पडली; जणू माता गंगाच पुत्राला पाणी पाजत होती. खरी गरज ओळखून दिलेली सेवा सर्वात मौल्यवान.",
+        "hi": "कुरुक्षेत्र में बाणों की शय्या पर पड़े भीष्म प्यास से व्याकुल हुए। कौरव सोने के पात्रों में सुगंधित जल लाए, पर भीष्म ने मना कर दिया। वे अर्जुन की ओर देखने लगे। अर्जुन ने धनुष उठाया और धरती में बाण मारा। धरती से शुद्ध जल की धार उछली और सीधे भीष्म के मुख में गिरी; मानो माँ गंगा ही पुत्र को जल पिला रही हों। सच्ची ज़रूरत पहचानकर की गई सेवा सबसे अनमोल है।",
+        "en": "Lying on his bed of arrows at Kurukshetra, Bhishma was tormented by thirst. The Kauravas brought perfumed water in golden vessels, but he refused. He looked to Arjuna. Arjuna raised his bow and shot an arrow into the ground. A stream of pure water leapt from the earth straight into Bhishma's mouth, as if Mother Ganga herself were giving her son a drink. Service that understands the real need is the most precious."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पाणी वाचवा, जीवन वाचवा.",
+        "hi": "जल बचाओ, जीवन बचाओ।",
+        "en": "Save water, save life."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज गळणारा नळ दुरुस्त करा.",
+        "hi": "आज टपकता नल ठीक कराइए।",
+        "en": "Fix that dripping tap today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "डोईचा पदर आला खांद्यावरी ।\nभरल्या बाजारीं जाईन मी ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाच्या प्रेमात लोकलाजेची पर्वा उरली नाही; डोक्यावरचा पदर खांद्यावर आला तरी भरल्या बाजारात मी जाईन.",
+        "hi": "विट्ठल के प्रेम में लोकलाज की परवाह नहीं रही; सिर का पल्लू कंधे पर आ गया, फिर भी भरे बाज़ार में जाऊँगी।",
+        "en": "In love with Vitthal I no longer care what people say; my veil has slipped to my shoulder, and still I will walk through the crowded market."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "03-06",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1899,
+      "title": {
+        "mr": "ॲस्पिरिनची नोंदणी",
+        "hi": "एस्पिरिन का पंजीकरण",
+        "en": "Aspirin is registered"
+      },
+      "text": {
+        "mr": "जर्मन कंपनी बायरने ६ मार्च १८९९ रोजी 'ॲस्पिरिन' हे नाव ट्रेडमार्क म्हणून नोंदवले. विलो झाडाच्या सालीतील गुणधर्मांवर आधारलेले हे औषध जगातील सर्वाधिक वापरल्या जाणाऱ्या औषधांपैकी एक ठरले.",
+        "hi": "जर्मन कंपनी बायर ने 6 मार्च 1899 को 'एस्पिरिन' नाम ट्रेडमार्क के रूप में दर्ज कराया। विलो पेड़ की छाल के गुणों पर आधारित यह दवा दुनिया में सबसे ज़्यादा इस्तेमाल होने वाली दवाओं में से एक बनी।",
+        "en": "On 6 March 1899 the German company Bayer registered 'Aspirin' as a trademark. Rooted in the properties of willow bark, it became one of the most widely used medicines in the world."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सहदेवाचे मौन",
+        "hi": "सहदेव का मौन",
+        "en": "Sahadeva's silence"
+      },
+      "image": "https://bappaapp.com/art/sahadeva.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "पांडवांमधील धाकटा सहदेव ज्योतिष आणि भविष्य जाणणारा होता, पण तो कधीही स्वतःहून भविष्य सांगत नसे. युद्धापूर्वी दुर्योधन स्वतः त्याच्याकडे विजयासाठी शुभ मुहूर्त विचारायला आला. शत्रू असूनही सहदेवाने प्रामाणिकपणे खरा मुहूर्त सांगितला. ज्ञानाशी प्रामाणिक राहणे म्हणजे ते कोणाच्या बाजूचे आहे हे न पाहणे.",
+        "hi": "पांडवों में सबसे छोटे सहदेव ज्योतिष और भविष्य के ज्ञाता थे, पर वे कभी स्वयं भविष्य नहीं बताते थे। युद्ध से पहले दुर्योधन स्वयं उनके पास विजय के लिए शुभ मुहूर्त पूछने आया। शत्रु होने पर भी सहदेव ने ईमानदारी से सही मुहूर्त बता दिया। ज्ञान के प्रति ईमानदार रहना यानी यह न देखना कि वह किसके पक्ष में है।",
+        "en": "Sahadeva, youngest of the Pandavas, could read the stars and the future, yet never revealed it unasked. Before the war, Duryodhana himself came to ask him for the most auspicious time to begin. Though he was the enemy, Sahadeva honestly told him the true hour. To be faithful to knowledge is to share it truthfully, whoever is asking."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "निसर्गात प्रत्येक आजारावर काही ना काही उपाय दडलेला असतो.",
+        "hi": "प्रकृति में हर रोग का कोई न कोई उपाय छिपा है।",
+        "en": "Nature hides a remedy for almost every ill."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "शरीराचे ऐका; विश्रांती हीसुद्धा औषध आहे.",
+        "hi": "शरीर की सुनिए; आराम भी दवा है।",
+        "en": "Listen to your body; rest is medicine too."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "अवघाचि संसार सुखाचा करीन ।\nआनंदें भरीन तिन्ही लोक ॥"
+      },
+      "meaning": {
+        "mr": "मी सगळा संसार सुखाचा करीन आणि तिन्ही लोक आनंदाने भरून टाकीन.",
+        "hi": "मैं सारे संसार को सुखमय कर दूँगा और तीनों लोकों को आनंद से भर दूँगा।",
+        "en": "I will make all of life a joy, and fill the three worlds with bliss."
+      }
+    }
+  ]
+}

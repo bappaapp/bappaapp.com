@@ -1,0 +1,63 @@
+{
+  "day": "03-11",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1689,
+      "title": {
+        "mr": "छत्रपती संभाजी महाराज बलिदान दिन",
+        "hi": "छत्रपति संभाजी महाराज बलिदान दिवस",
+        "en": "Chhatrapati Sambhaji Maharaj's martyrdom"
+      },
+      "text": {
+        "mr": "छत्रपती संभाजी महाराजांनी अनन्वित छळ सहन केला, पण धर्म आणि स्वाभिमान सोडला नाही. ११ मार्च १६८९ रोजी तुळापूर येथे त्यांना वीरमरण आले.",
+        "hi": "छत्रपति संभाजी महाराज ने असहनीय यातनाएँ सहीं, पर धर्म और स्वाभिमान नहीं छोड़ा। 11 मार्च 1689 को तुलापुर में उन्हें वीरगति प्राप्त हुई।",
+        "en": "Chhatrapati Sambhaji Maharaj endured unspeakable torture but did not give up his faith or self-respect. He was put to death at Tulapur on 11 March 1689."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "लंकादहन",
+        "hi": "लंका दहन",
+        "en": "Hanuman sets Lanka ablaze"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "सीतेला भेटून परतताना हनुमानाला रावणाच्या सैन्याने पकडले. रावणाने अपमान करायला त्याच्या शेपटीला चिंध्या बांधून आग लावायला सांगितली. शेपूट वाढतच गेली, चिंध्या संपल्या. मग हनुमानाने उड्या मारत सोन्याची लंका पेटवली, पण अशोकवन आणि सीतेला धक्काही लागू दिला नाही. शेवटी समुद्रात शेपूट विझवून तो रामाकडे परतला. शत्रूने दिलेला अपमानच त्याच्या पराभवाचे कारण ठरू शकतो.",
+        "hi": "सीता से मिलकर लौटते समय हनुमान को रावण की सेना ने पकड़ लिया। रावण ने अपमान करने के लिए उनकी पूँछ पर चिथड़े बाँधकर आग लगाने का आदेश दिया। पूँछ बढ़ती गई, चिथड़े ख़त्म हो गए। फिर हनुमान ने छलाँगें लगाते हुए सोने की लंका जला दी, पर अशोक वाटिका और सीता को आँच तक न आने दी। अंत में समुद्र में पूँछ बुझाकर वे राम के पास लौटे। शत्रु का किया अपमान ही उसकी हार का कारण बन सकता है।",
+        "en": "After meeting Sita, Hanuman let Ravana's soldiers capture him. To humiliate him, Ravana ordered rags tied to his tail and set alight. The tail grew and grew until there were no rags left. Then Hanuman leapt from roof to roof and set golden Lanka ablaze, never letting the flames touch the Ashoka grove or Sita. Quenching his tail in the sea, he returned to Rama. An enemy's insult can become the cause of his own defeat."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वाभिमान विकत मिळत नाही आणि विकताही येत नाही.",
+        "hi": "स्वाभिमान न ख़रीदा जा सकता है, न बेचा जा सकता है।",
+        "en": "Self-respect can be neither bought nor sold."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "अपमानाने खचू नका; त्याला ऊर्जा बनवा.",
+        "hi": "अपमान से टूटिए मत; उसे ऊर्जा बनाइए।",
+        "en": "Don't let an insult break you; turn it into energy."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "रूप पाहतां लोचनीं ।\nसुख जालें वो साजणी ॥"
+      },
+      "meaning": {
+        "mr": "सखे, विठ्ठलाचे रूप डोळ्यांनी पाहिले आणि मन सुखाने भरून गेले.",
+        "hi": "सखी, विट्ठल का रूप आँखों से देखा और मन सुख से भर गया।",
+        "en": "Friend, when my eyes beheld his form, my heart filled with joy."
+      }
+    }
+  ]
+}

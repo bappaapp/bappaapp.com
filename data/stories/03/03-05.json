@@ -1,0 +1,63 @@
+{
+  "day": "03-05",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1913,
+      "title": {
+        "mr": "गंगूबाई हनगल जयंती",
+        "hi": "गंगूबाई हंगल जयंती",
+        "en": "Gangubai Hangal's birth anniversary"
+      },
+      "text": {
+        "mr": "किराणा घराण्याच्या ज्येष्ठ गायिका गंगूबाई हनगल यांचा जन्म ५ मार्च १९१३ रोजी धारवाड येथे झाला. अनेक अडचणींवर मात करून त्यांनी शास्त्रीय संगीतात अढळ स्थान मिळवले.",
+        "hi": "किराना घराने की वरिष्ठ गायिका गंगूबाई हंगल का जन्म 5 मार्च 1913 को धारवाड़ में हुआ। अनेक कठिनाइयों को पार कर उन्होंने शास्त्रीय संगीत में अटल स्थान पाया।",
+        "en": "Gangubai Hangal, the great singer of the Kirana gharana, was born in Dharwad on 5 March 1913. Overcoming many hardships, she earned a lasting place in classical music."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "बासरीच्या सुरावर परतल्या गाई",
+        "hi": "बाँसुरी की धुन पर लौटीं गायें",
+        "en": "The cows come home to the flute"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "गोकुळात संध्याकाळ झाली की गाई रानातून परतायला तयार नसत. गोप थकून जात. मग कृष्ण यमुनेकाठी उभा राहून बासरी वाजवायचा. सूर हवेत पसरताच सगळ्या गाई कान टवकारून धावत येत, वासरे उड्या मारत. कोणालाही काठी उगारावी लागत नसे. प्रेमाने दिलेली हाक सक्तीपेक्षा लवकर पोहोचते.",
+        "hi": "गोकुल में शाम होती तो गायें जंगल से लौटने को तैयार नहीं होती थीं। ग्वाले थक जाते। तब कृष्ण यमुना किनारे खड़े होकर बाँसुरी बजाते। सुर हवा में फैलते ही सारी गायें कान खड़े करके दौड़ी आतीं, बछड़े उछलते-कूदते। किसी को लाठी नहीं उठानी पड़ती। प्रेम से दी गई पुकार ज़बरदस्ती से जल्दी पहुँचती है।",
+        "en": "In Gokul, when evening came, the cows would not leave the pastures and the cowherds grew tired. Then Krishna would stand on the Yamuna bank and play his flute. As the notes spread, every cow pricked up her ears and came running, calves leaping beside them. No one needed a stick. A call made with love arrives faster than force."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "साधनेने सूर, आणि सूराने मन घडते.",
+        "hi": "साधना से सुर, और सुर से मन बनता है।",
+        "en": "Practice shapes the note, and the note shapes the mind."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "अडचणी आल्या तरी आपला सूर सोडू नका.",
+        "hi": "मुश्किलें आएँ तब भी अपना सुर मत छोड़िए।",
+        "en": "Don't let difficulties make you lose your tune."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "जे का रंजले गांजले ।\nत्यासि म्हणे जो आपुले ॥\nतो चि साधु ओळखावा ।\nदेव तेथें चि जाणावा ॥"
+      },
+      "meaning": {
+        "mr": "जो दुःखी, पीडित लोकांना आपले म्हणतो तोच खरा साधू ओळखावा; देव तिथेच आहे असे जाणावे.",
+        "hi": "जो दुखी, पीड़ित लोगों को अपना कहता है वही सच्चा साधु है; भगवान वहीं हैं, यह जानो।",
+        "en": "Whoever calls the suffering and oppressed his own, know him as a true saint; know that God is right there."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "03-20",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1927,
+      "title": {
+        "mr": "महाडचा चवदार तळे सत्याग्रह",
+        "hi": "महाड का चवदार तालाब सत्याग्रह",
+        "en": "The Mahad Satyagraha"
+      },
+      "text": {
+        "mr": "डॉ. बाबासाहेब आंबेडकर यांनी २० मार्च १९२७ रोजी महाडच्या चवदार तळ्याचे पाणी पिऊन अस्पृश्यांच्या समान हक्काचा लढा सुरू केला. पाणी सर्वांचे आहे, हा संदेश देशभर पोहोचला. आज जागतिक चिमणी दिनही आहे.",
+        "hi": "डॉ. बाबासाहेब आंबेडकर ने 20 मार्च 1927 को महाड के चवदार तालाब का पानी पीकर अछूतों के समान अधिकार का संघर्ष शुरू किया। पानी सबका है, यह संदेश देश भर पहुँचा। आज विश्व गौरैया दिवस भी है।",
+        "en": "On 20 March 1927 Dr B. R. Ambedkar drank water from the Chavdar tank at Mahad, launching the struggle for equal rights for the untouchables. Water belongs to all: the message spread across the country. Today is also World Sparrow Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "चोखामेळ्याची भक्ती",
+        "hi": "चोखामेला की भक्ति",
+        "en": "Chokhamela's devotion"
+      },
+      "image": "https://bappaapp.com/art/vitthal-with-rukmini.webp",
+      "scene": "https://bappaapp.com/art/scene-pandharpur.webp",
+      "text": {
+        "mr": "संत चोखामेळा यांना जातीमुळे विठ्ठलाच्या मंदिरात प्रवेश नव्हता. ते महाद्वाराबाहेर उभे राहून अभंग गात. कथा सांगते, एका रात्री विठ्ठल स्वतः त्यांना मंदिरात घेऊन गेला आणि आपल्या गळ्यातील हार त्यांना घातला. सकाळी लोकांनी चोखोबांवर चोरीचा आरोप केला, पण देवानेच सत्य दाखवले. आजही पंढरपुरात महाद्वाराजवळ चोखोबांची समाधी आहे, आणि वारकरी आधी तिचे दर्शन घेतात.",
+        "hi": "संत चोखामेला को जाति के कारण विट्ठल मंदिर में प्रवेश नहीं था। वे महाद्वार के बाहर खड़े होकर अभंग गाते। कथा कहती है, एक रात विट्ठल स्वयं उन्हें मंदिर में ले गए और अपने गले का हार उन्हें पहना दिया। सुबह लोगों ने चोखोबा पर चोरी का आरोप लगाया, पर भगवान ने ही सत्य दिखाया। आज भी पंढरपुर में महाद्वार के पास चोखोबा की समाधि है, और वारकरी पहले उसके दर्शन करते हैं।",
+        "en": "Because of his caste, Sant Chokhamela was not allowed into Vitthal's temple; he stood outside the great gate singing abhangs. The story goes that one night Vitthal himself led him inside and placed his own garland around his neck. In the morning people accused Chokhoba of theft, but the Lord revealed the truth. His samadhi still stands by the great gate at Pandharpur, and pilgrims pay their respects there first."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पाणी, हवा आणि सन्मान यांवर सर्वांचा समान हक्क आहे.",
+        "hi": "पानी, हवा और सम्मान पर सबका समान अधिकार है।",
+        "en": "Water, air and dignity belong equally to all."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज खिडकीत चिमण्यांसाठी थोडे पाणी आणि दाणे ठेवा.",
+        "hi": "आज खिड़की पर गौरैयों के लिए थोड़ा पानी और दाना रखिए।",
+        "en": "Put out some water and grain for the sparrows today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "पैल तो गे काऊ कोकताहे ।\nशकुन गे माये सांगताहे ॥"
+      },
+      "meaning": {
+        "mr": "तो पाहा कावळा ओरडतो आहे; जणू शुभशकुन सांगतो आहे की प्रिय विठ्ठल लवकरच भेटणार.",
+        "hi": "देखो, वह कौआ बोल रहा है; मानो शुभ शकुन दे रहा है कि प्रिय विट्ठल जल्द मिलेंगे।",
+        "en": "Look, the crow is calling over there; it brings the good omen that the beloved Lord is coming."
+      }
+    }
+  ]
+}

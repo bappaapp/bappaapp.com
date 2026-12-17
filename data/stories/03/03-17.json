@@ -1,0 +1,62 @@
+{
+  "day": "03-17",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1962,
+      "title": {
+        "mr": "कल्पना चावला जन्मदिन",
+        "hi": "कल्पना चावला जन्मदिवस",
+        "en": "Kalpana Chawla's birthday"
+      },
+      "text": {
+        "mr": "अंतराळात जाणारी पहिली भारतीय वंशाची स्त्री कल्पना चावला यांचा जन्म १७ मार्च १९६२ रोजी हरियाणातील करनाल येथे झाला. 'स्वप्नापासून यशापर्यंतचा मार्ग असतोच' हा त्यांचा संदेश.",
+        "hi": "अंतरिक्ष में जाने वाली भारतीय मूल की पहली महिला कल्पना चावला का जन्म 17 मार्च 1962 को हरियाणा के करनाल में हुआ। 'सपनों से सफलता तक का रास्ता होता ही है', यह उनका संदेश था।",
+        "en": "Kalpana Chawla, the first woman of Indian origin in space, was born in Karnal, Haryana, on 17 March 1962. Her message: there is always a path from dreams to success."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "जटायू आणि संपाती",
+        "hi": "जटायु और संपाति",
+        "en": "Jatayu and Sampati"
+      },
+      "image": "https://bappaapp.com/art/jatayu-vulture.webp",
+      "text": {
+        "mr": "जटायू आणि संपाती ही गिधाड भावंडे लहानपणी स्पर्धा करत सूर्याच्या दिशेने उंच उडाली. सूर्याच्या तापाने जटायूचे पंख होरपळू लागले, तेव्हा संपातीने आपले पंख पसरून धाकट्या भावाला सावली दिली. जटायू वाचला, पण संपातीचे पंख जळून गेले आणि तो जमिनीवर पडला. वर्षांनी त्यानेच वानरांना सीता लंकेत असल्याचे सांगितले. स्वप्नांची उंची गाठा, पण सोबतच्यांचा हात सोडू नका.",
+        "hi": "जटायु और संपाति गिद्ध भाई बचपन में होड़ लगाकर सूर्य की ओर ऊँचे उड़े। सूर्य के ताप से जटायु के पंख झुलसने लगे, तब संपाति ने अपने पंख फैलाकर छोटे भाई को छाया दी। जटायु बच गए, पर संपाति के पंख जल गए और वे धरती पर गिर पड़े। बरसों बाद उन्होंने ही वानरों को बताया कि सीता लंका में हैं। सपनों की ऊँचाई छुओ, पर साथ वालों का हाथ मत छोड़ो।",
+        "en": "As young vultures, the brothers Jatayu and Sampati raced each other high towards the sun. When the heat began to scorch Jatayu's wings, Sampati spread his own wings to shade his younger brother. Jatayu was saved, but Sampati's wings burned and he fell to earth. Years later it was he who told the monkeys that Sita was in Lanka. Reach for the heights, but don't let go of those beside you."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वप्ने पाहण्याचे धैर्य ठेवा, ती पूर्ण करण्याची चिकाटीही.",
+        "hi": "सपने देखने का साहस रखिए, और उन्हें पूरा करने की लगन भी।",
+        "en": "Have the courage to dream, and the grit to fulfil it."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "मुलींना विज्ञानाचे एखादे पुस्तक भेट द्या.",
+        "hi": "बेटियों को विज्ञान की कोई किताब भेंट कीजिए।",
+        "en": "Give a girl a science book."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आनंदाचे डोहीं आनंद तरंग ।\nआनंदचि अंग आनंदाचें ॥"
+      },
+      "meaning": {
+        "mr": "आनंदाच्या डोहात आनंदाच्याच लहरी उठतात; भक्तीत रंगलेल्याचे सारे अंगच आनंदमय होते.",
+        "hi": "आनंद के सरोवर में आनंद की ही लहरें उठती हैं; भक्ति में रंगे व्यक्ति का पूरा अस्तित्व आनंदमय हो जाता है।",
+        "en": "In a pool of joy rise only waves of joy; the one steeped in devotion becomes joy through and through."
+      }
+    }
+  ]
+}

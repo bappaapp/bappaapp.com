@@ -1,0 +1,63 @@
+{
+  "day": "03-23",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1931,
+      "title": {
+        "mr": "शहीद दिन: भगतसिंग, राजगुरू, सुखदेव",
+        "hi": "शहीद दिवस: भगत सिंह, राजगुरु, सुखदेव",
+        "en": "Martyrs' Day: Bhagat Singh, Rajguru, Sukhdev"
+      },
+      "text": {
+        "mr": "२३ मार्च १९३१ रोजी लाहोर तुरुंगात भगतसिंग, शिवराम राजगुरू आणि सुखदेव थापर यांना फाशी देण्यात आली. 'इन्कलाब जिंदाबाद' म्हणत तिघेही हसत फासावर गेले. राजगुरू पुण्याजवळील खेडचे होते.",
+        "hi": "23 मार्च 1931 को लाहौर जेल में भगत सिंह, शिवराम राजगुरु और सुखदेव थापर को फाँसी दी गई। 'इंक़लाब ज़िंदाबाद' कहते हुए तीनों हँसते-हँसते फाँसी पर चढ़े। राजगुरु पुणे के पास खेड़ के थे।",
+        "en": "On 23 March 1931 Bhagat Singh, Shivaram Rajguru and Sukhdev Thapar were hanged in Lahore jail. All three went to the gallows smiling, crying 'Inquilab Zindabad'. Rajguru came from Khed near Pune."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कर्णाची मैत्री",
+        "hi": "कर्ण की मित्रता",
+        "en": "Karna's loyalty"
+      },
+      "image": "https://bappaapp.com/art/karna-bow.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "सूतपुत्र म्हणून सर्वांनी हिणवलेल्या कर्णाला दुर्योधनाने भरसभेत अंगदेशाचा राजा केले. युद्धापूर्वी कृष्ण आणि कुंतीने त्याला सांगितले, 'तू पांडवांचा थोरला भाऊ आहेस; इकडे ये, तुला राज्य मिळेल.' कर्ण म्हणाला, 'ज्याने अपमानाच्या क्षणी हात दिला, त्याला संकटाच्या क्षणी सोडणार नाही.' त्याने फक्त कुंतीला वचन दिले की अर्जुनाशिवाय कोणत्याही पांडवाला मारणार नाही. निष्ठा कधी कधी सर्वात कठीण निवड असते.",
+        "hi": "सूतपुत्र कहकर सबके ताने सुनने वाले कर्ण को दुर्योधन ने भरी सभा में अंगदेश का राजा बनाया। युद्ध से पहले कृष्ण और कुंती ने उससे कहा, 'तुम पांडवों के बड़े भाई हो; इधर आओ, तुम्हें राज्य मिलेगा।' कर्ण बोले, 'जिसने अपमान के क्षण में हाथ थामा, उसे संकट के क्षण में नहीं छोड़ूँगा।' उन्होंने केवल कुंती को वचन दिया कि अर्जुन के सिवा किसी पांडव को नहीं मारेंगे। निष्ठा कभी-कभी सबसे कठिन चुनाव होती है।",
+        "en": "Mocked by all as a charioteer's son, Karna was made king of Anga by Duryodhana before the whole court. Before the war, Krishna and Kunti told him, 'You are the eldest Pandava; come over to us and the kingdom is yours.' Karna replied, 'He held my hand in my moment of shame; I will not leave him in his moment of danger.' He promised Kunti only that he would kill no Pandava but Arjuna. Loyalty is sometimes the hardest choice."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "विचार मारता येत नाहीत.",
+        "hi": "विचारों को मारा नहीं जा सकता।",
+        "en": "Ideas cannot be killed."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "देशासाठी आयुष्य देणाऱ्यांचे स्मरण करा आणि देशासाठी जगायचे ठरवा.",
+        "hi": "देश के लिए प्राण देने वालों को याद कीजिए और देश के लिए जीने का संकल्प लीजिए।",
+        "en": "Remember those who died for the country, and resolve to live for it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "मऊ मेणाहूनि आम्ही विष्णुदास ।\nकठिण वज्रास भेदूं ऐसे ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाचे दास मेणापेक्षा मऊ असतात, पण वेळ आली तर वज्रालाही भेदण्याइतके कठोर होतात.",
+        "hi": "विष्णु के दास मोम से भी कोमल होते हैं, पर समय आने पर वज्र को भी भेद दें, इतने कठोर भी।",
+        "en": "We servants of Vishnu are softer than wax, yet hard enough, when needed, to pierce a thunderbolt."
+      }
+    }
+  ]
+}

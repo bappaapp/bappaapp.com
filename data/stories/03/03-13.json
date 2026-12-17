@@ -1,0 +1,63 @@
+{
+  "day": "03-13",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1940,
+      "title": {
+        "mr": "उधमसिंह यांचा प्रतिशोध",
+        "hi": "ऊधम सिंह का प्रतिशोध",
+        "en": "Udham Singh's act in London"
+      },
+      "text": {
+        "mr": "जालियनवाला बाग हत्याकांडाच्या वेळचे पंजाबचे गव्हर्नर मायकेल ओ'डवायर यांना उधमसिंह यांनी १३ मार्च १९४० रोजी लंडनमध्ये गोळी घातली. एकवीस वर्षे त्यांनी तो क्षण मनात जपला होता.",
+        "hi": "जलियाँवाला बाग़ हत्याकांड के समय के पंजाब के गवर्नर माइकल ओ'डायर को ऊधम सिंह ने 13 मार्च 1940 को लंदन में गोली मार दी। इक्कीस वर्ष उन्होंने वह क्षण मन में सँजोए रखा।",
+        "en": "On 13 March 1940 in London, Udham Singh shot Michael O'Dwyer, who had been Governor of Punjab at the time of the Jallianwala Bagh massacre. He had carried that moment in his heart for twenty-one years."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अर्जुन आणि किरात",
+        "hi": "अर्जुन और किरात",
+        "en": "Arjuna and the hunter"
+      },
+      "image": "https://bappaapp.com/art/arjuna-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "दिव्य अस्त्रासाठी अर्जुन हिमालयात शिवाची तपश्चर्या करत होता. एका रानडुकराने त्याच्यावर हल्ला केला; अर्जुनाने बाण मारला, आणि त्याच क्षणी एका किरात शिकाऱ्यानेही. 'शिकार माझी,' दोघेही म्हणाले, आणि युद्ध सुरू झाले. अर्जुनाचे सर्व बाण संपले, गांडीवही हिसकावले गेले. हरलेल्या अर्जुनाने मातीचे शिवलिंग करून फुले वाहिली, ती किराताच्या डोक्यावर दिसली. किरात म्हणजे स्वतः शिव! प्रसन्न शिवाने त्याला पाशुपतास्त्र दिले.",
+        "hi": "दिव्य अस्त्र के लिए अर्जुन हिमालय में शिव का तप कर रहे थे। एक जंगली सूअर ने उन पर हमला किया; अर्जुन ने बाण चलाया, और उसी क्षण एक किरात शिकारी ने भी। 'शिकार मेरा है,' दोनों बोले, और युद्ध छिड़ गया। अर्जुन के सारे बाण ख़त्म हो गए, गांडीव भी छीन लिया गया। हारे हुए अर्जुन ने मिट्टी का शिवलिंग बनाकर फूल चढ़ाए, वे किरात के सिर पर दिखे। किरात स्वयं शिव थे! प्रसन्न शिव ने उन्हें पाशुपतास्त्र दिया।",
+        "en": "Arjuna was doing penance to Shiva in the Himalaya to win a divine weapon. A wild boar charged him; he shot it, and at the same instant so did a tribal hunter. 'It's mine,' both said, and they fought. Arjuna ran out of arrows; even his bow was wrenched away. Beaten, he made a clay linga and offered flowers to it, and the flowers appeared on the hunter's head. The hunter was Shiva himself! Pleased, Shiva gave him the Pashupata weapon."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अन्याय विसरता येत नाही, पण न्यायाचा मार्ग निवडता येतो.",
+        "hi": "अन्याय भुलाया नहीं जा सकता, पर न्याय का मार्ग चुना जा सकता है।",
+        "en": "Injustice can't be forgotten, but the path of justice can be chosen."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "हरलात तरी नम्र राहा; कधी कधी तीच जिंकण्याची वाट असते.",
+        "hi": "हारें तब भी विनम्र रहिए; कभी-कभी वही जीत की राह होती है।",
+        "en": "Stay humble even in defeat; sometimes that is the road to victory."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्ही जातो आपुल्या गावा ।\nआमुचा राम राम घ्यावा ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही आता आपल्या गावाला जात आहोत; आमचा राम राम — निरोपाचा नमस्कार — स्वीकारावा.",
+        "hi": "हम अब अपने गाँव जा रहे हैं; हमारा राम-राम — विदाई का नमस्कार — स्वीकार करें।",
+        "en": "We are going now to our own village; please accept our Ram Ram, our farewell."
+      }
+    }
+  ]
+}

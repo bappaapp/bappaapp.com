@@ -1,0 +1,63 @@
+{
+  "day": "03-27",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1962,
+      "title": {
+        "mr": "जागतिक रंगभूमी दिन",
+        "hi": "विश्व रंगमंच दिवस",
+        "en": "World Theatre Day"
+      },
+      "text": {
+        "mr": "आंतरराष्ट्रीय रंगभूमी संस्थेने १९६२ पासून २७ मार्च हा जागतिक रंगभूमी दिन म्हणून साजरा करायला सुरुवात केली. मराठी रंगभूमीची परंपरा विष्णुदास भावे यांच्या 'सीता स्वयंवर' (१८४३) पासून मानली जाते.",
+        "hi": "अंतरराष्ट्रीय रंगमंच संस्थान ने 1962 से 27 मार्च को विश्व रंगमंच दिवस के रूप में मनाना शुरू किया। मराठी रंगमंच की परंपरा विष्णुदास भावे के 'सीता स्वयंवर' (1843) से मानी जाती है।",
+        "en": "Since 1962 the International Theatre Institute has marked 27 March as World Theatre Day. Marathi theatre traces its tradition to Vishnudas Bhave's 'Sita Swayamvar' of 1843."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रासलीला",
+        "hi": "रासलीला",
+        "en": "The dance of the full moon"
+      },
+      "image": "https://bappaapp.com/art/radha-garland.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "शरद पौर्णिमेच्या रात्री कृष्णाच्या बासरीने वृंदावनातील गोपी घर-संसार विसरून यमुनाकाठी आल्या. कृष्णाने रास मांडला. प्रत्येक गोपीला वाटले, कृष्ण माझ्याच सोबत नाचतो आहे, कारण कृष्णाने जितक्या गोपी तितकी रूपे घेतली होती. पण गोपींना गर्व होताच कृष्ण अदृश्य झाला. गर्व सोडून त्या आर्ततेने गाऊ लागल्या, तेव्हा तो परत आला. देव प्रत्येकासाठी पूर्ण असतो, पण अहंकारात तो दिसत नाही.",
+        "hi": "शरद पूर्णिमा की रात कृष्ण की बाँसुरी सुनकर वृंदावन की गोपियाँ घर-संसार भूलकर यमुना किनारे आ गईं। कृष्ण ने रास रचाया। हर गोपी को लगा कि कृष्ण उसी के साथ नाच रहे हैं, क्योंकि कृष्ण ने जितनी गोपियाँ उतने रूप धर लिए थे। पर गोपियों को गर्व होते ही कृष्ण अदृश्य हो गए। गर्व छोड़कर वे व्याकुल होकर गाने लगीं, तब वे लौट आए। भगवान हर किसी के लिए पूरे हैं, पर अहंकार में दिखते नहीं।",
+        "en": "On the full-moon night of autumn, Krishna's flute drew the gopis of Vrindavan from their homes to the Yamuna. He began the circle dance, and each gopi felt Krishna was dancing with her alone, for he had taken as many forms as there were gopis. But as soon as they grew proud, he vanished. When they gave up their pride and sang for him in longing, he returned. God is wholly present for everyone, but cannot be seen through ego."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "रंगमंच म्हणजे समाजाला दाखवलेला आरसा.",
+        "hi": "रंगमंच समाज को दिखाया गया दर्पण है।",
+        "en": "The stage is a mirror held up to society."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कुटुंबासोबत एखादे नाटक किंवा लोककला पाहा.",
+        "hi": "आज परिवार के साथ कोई नाटक या लोककला देखिए।",
+        "en": "Watch a play or a folk performance with your family."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "देवाचिये द्वारीं उभा क्षणभरी । तेणें मुक्ति चारी साधियेल्या ॥\nहरि मुखें म्हणा हरि मुखें म्हणा । पुण्याची गणना कोण करी ॥"
+      },
+      "meaning": {
+        "mr": "देवाच्या दारी क्षणभर जरी मनापासून उभा राहिलास तरी चारी मुक्ती साधतात. मुखाने हरिनाम घ्या; त्याच्या पुण्याची गणना कोणी करू शकत नाही.",
+        "hi": "भगवान के द्वार पर पल भर भी मन से खड़े हो जाओ तो चारों मुक्तियाँ सध जाती हैं। मुख से हरि का नाम लो; उसके पुण्य की गिनती कोई नहीं कर सकता।",
+        "en": "Stand at God's door even for a moment, with your whole heart, and all four kinds of liberation are won. Say Hari's name; who can count its merit?"
+      }
+    }
+  ]
+}

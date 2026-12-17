@@ -1,0 +1,62 @@
+{
+  "day": "03-15",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1962,
+      "title": {
+        "mr": "जागतिक ग्राहक हक्क दिन",
+        "hi": "विश्व उपभोक्ता अधिकार दिवस",
+        "en": "World Consumer Rights Day"
+      },
+      "text": {
+        "mr": "अमेरिकेचे राष्ट्राध्यक्ष जॉन एफ. केनेडी यांनी १५ मार्च १९६२ रोजी ग्राहकांच्या हक्कांबद्दल ऐतिहासिक भाषण केले. त्याच्या स्मरणार्थ हा दिवस जागतिक ग्राहक हक्क दिन म्हणून साजरा होतो.",
+        "hi": "अमेरिकी राष्ट्रपति जॉन एफ़. केनेडी ने 15 मार्च 1962 को उपभोक्ता अधिकारों पर ऐतिहासिक भाषण दिया। उसकी स्मृति में यह दिन विश्व उपभोक्ता अधिकार दिवस के रूप में मनाया जाता है।",
+        "en": "On 15 March 1962 US President John F. Kennedy gave a landmark speech on consumer rights. The day is marked as World Consumer Rights Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "प्रामाणिक लाकूडतोड्या",
+        "hi": "ईमानदार लकड़हारा",
+        "en": "The honest woodcutter"
+      },
+      "image": "https://bappaapp.com/art/varuna-water-god.webp",
+      "text": {
+        "mr": "नदीकाठी लाकूड तोडताना एका गरीब लाकूडतोड्याची कुऱ्हाड पाण्यात पडली. तो रडू लागला. जलदेवता प्रकट झाली आणि सोन्याची कुऱ्हाड वर काढली, 'ही तुझी का?' 'नाही,' तो म्हणाला. मग चांदीची, 'नाही.' शेवटी लोखंडी कुऱ्हाड काढली, 'हो, हीच माझी!' त्याच्या प्रामाणिकपणावर प्रसन्न होऊन देवतेने त्याला तिन्ही कुऱ्हाडी दिल्या. प्रामाणिकपणा हीच सर्वात मोठी संपत्ती.",
+        "hi": "नदी किनारे लकड़ी काटते समय एक ग़रीब लकड़हारे की कुल्हाड़ी पानी में गिर गई। वह रोने लगा। जल देवता प्रकट हुए और सोने की कुल्हाड़ी निकाली, 'क्या यह तुम्हारी है?' 'नहीं,' वह बोला। फिर चाँदी की, 'नहीं।' अंत में लोहे की निकाली, 'हाँ, यही मेरी है!' उसकी ईमानदारी से प्रसन्न होकर देवता ने उसे तीनों कुल्हाड़ियाँ दे दीं। ईमानदारी ही सबसे बड़ी संपत्ति है।",
+        "en": "A poor woodcutter was chopping wood by a river when his axe fell into the water. He began to weep. The water god appeared and brought up a golden axe: 'Is this yours?' 'No,' he said. Then a silver one: 'No.' At last an iron axe: 'Yes, that's mine!' Pleased with his honesty, the god gave him all three. Honesty is the greatest wealth."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जागरूक ग्राहक हाच सुरक्षित ग्राहक.",
+        "hi": "जागरूक ग्राहक ही सुरक्षित ग्राहक है।",
+        "en": "An alert customer is a safe customer."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज खरेदी करताना पावती घ्या आणि लेबल वाचा.",
+        "hi": "आज ख़रीदारी करते समय रसीद लीजिए और लेबल पढ़िए।",
+        "en": "Take the bill and read the label when you shop today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "गणाधीश जो ईश सर्वां गुणांचा । मुळारंभ आरंभ तो निर्गुणाचा ॥\nनमूं शारदा मूळ चत्वार वाचा । गमूं पंथ आनंत या राघवाचा ॥"
+      },
+      "meaning": {
+        "mr": "मनाच्या श्लोकांचा पहिला श्लोक: सर्व गुणांचा स्वामी, निर्गुणाचाही आरंभ असलेल्या गणेशाला आणि वाणीची मूळ शारदेला नमन करून रामाचा अनंत मार्ग चालू.",
+        "hi": "मनाचे श्लोक का पहला श्लोक: सब गुणों के स्वामी, निर्गुण के भी आरंभ गणेश को और वाणी की मूल शारदा को नमन कर, राम के अनंत पथ पर चलें।",
+        "en": "The first of the Manache Shlok: bowing to Ganesha, lord of all virtues and beginning of the formless, and to Sharada, source of speech, let us walk Rama's endless path."
+      }
+    }
+  ]
+}

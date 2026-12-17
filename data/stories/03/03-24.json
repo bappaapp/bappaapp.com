@@ -1,0 +1,63 @@
+{
+  "day": "03-24",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1882,
+      "title": {
+        "mr": "जागतिक क्षयरोग दिन",
+        "hi": "विश्व क्षयरोग दिवस",
+        "en": "World TB Day"
+      },
+      "text": {
+        "mr": "रॉबर्ट कोख यांनी २४ मार्च १८८२ रोजी क्षयरोगाचे जंतू शोधल्याचे जाहीर केले. म्हणून हा दिवस जागतिक क्षयरोग दिन. क्षयरोग पूर्ण बरा होतो; फक्त उपचार पूर्ण करणे गरजेचे.",
+        "hi": "रॉबर्ट कोख ने 24 मार्च 1882 को टीबी के जीवाणु की खोज की घोषणा की। इसलिए यह दिन विश्व क्षयरोग दिवस है। टीबी पूरी तरह ठीक होती है; बस इलाज पूरा करना ज़रूरी है।",
+        "en": "On 24 March 1882 Robert Koch announced the discovery of the bacterium that causes tuberculosis. The day is World TB Day. TB can be fully cured; the treatment just has to be completed."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "मार्कंडेयाला अभय",
+        "hi": "मार्कंडेय को अभय",
+        "en": "Markandeya and the lord of death"
+      },
+      "image": "https://bappaapp.com/art/shiva-standing-trishul.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "मृकंडू ऋषींच्या पुत्राला, मार्कंडेयाला, फक्त सोळा वर्षांचे आयुष्य होते. सोळावे वर्ष संपताना तो शिवलिंगाला मिठी मारून प्रार्थना करत बसला. यमाने पाश फेकला, आणि तो लिंगालाही वेढला गेला. तेव्हा शिव प्रकट झाले आणि यमाला थांबवले. मार्कंडेय चिरंजीव झाला, आणि त्याने महामृत्युंजय मंत्राचा महिमा जगाला सांगितला. श्रद्धा आणि प्रयत्न भीतीवर मात करतात.",
+        "hi": "ऋषि मृकंडु के पुत्र मार्कंडेय की आयु केवल सोलह वर्ष थी। सोलहवाँ वर्ष पूरा होते समय वह शिवलिंग से लिपटकर प्रार्थना करने बैठा। यम ने पाश फेंका, और वह लिंग को भी लपेट गया। तब शिव प्रकट हुए और यम को रोक दिया। मार्कंडेय चिरंजीवी हुए, और उन्होंने महामृत्युंजय मंत्र की महिमा संसार को बताई। श्रद्धा और प्रयत्न भय पर विजय पाते हैं।",
+        "en": "Markandeya, son of Sage Mrikandu, was destined to live only sixteen years. As the sixteenth year ended, he sat praying with his arms around a Shiva linga. Yama threw his noose, and it looped around the linga too. Shiva appeared and stopped Yama. Markandeya became immortal and taught the world the glory of the Mahamrityunjaya mantra. Faith and effort overcome fear."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "उपचार अर्धवट सोडणे म्हणजे आजाराला परत बोलावणे.",
+        "hi": "इलाज अधूरा छोड़ना यानी बीमारी को वापस बुलाना।",
+        "en": "Leaving treatment half-done invites the illness back."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "दोन आठवड्यांपेक्षा जास्त खोकला असेल तर तपासणी करून घ्या.",
+        "hi": "दो हफ़्ते से ज़्यादा खाँसी हो तो जाँच करवाइए।",
+        "en": "If a cough lasts more than two weeks, get it checked."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना पापसंकल्प सोडूनि द्यावा ।\nमना सत्यसंकल्प जीवीं धरावा ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, पापाचे संकल्प सोडून दे आणि सत्याचा संकल्प मनात घट्ट धर.",
+        "hi": "हे मन, पाप के संकल्प छोड़ दो और सत्य का संकल्प मन में दृढ़ता से धरो।",
+        "en": "O mind, let go of every sinful intention, and hold fast to the resolve of truth."
+      }
+    }
+  ]
+}
