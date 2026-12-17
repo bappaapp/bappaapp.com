@@ -1,0 +1,63 @@
+{
+  "day": "12-29",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1904,
+      "title": {
+        "mr": "राष्ट्रकवी कुवेंपू जयंती",
+        "hi": "राष्ट्रकवि कुवेम्पु जयंती",
+        "en": "Kuvempu's birth anniversary"
+      },
+      "text": {
+        "mr": "२९ डिसेंबर १९०४ रोजी कन्नड महाकवी कुप्पळ्ळी वेंकटप्प पुट्टप्प — कुवेंपू — यांचा जन्म झाला. कन्नड साहित्यासाठी पहिला ज्ञानपीठ पुरस्कार त्यांना मिळाला. कर्नाटकचे राज्यगीत 'जय भारत जननीय तनुजाते' त्यांनी लिहिले. 'विश्वमानव' — माणूस म्हणून सर्वांना जोडणारा विचार — हा त्यांचा संदेश.",
+        "hi": "29 दिसंबर 1904 को कन्नड़ महाकवि कुप्पळ्ळि वेंकटप्प पुट्टप्प — कुवेम्पु — का जन्म हुआ। कन्नड़ साहित्य के लिए पहला ज्ञानपीठ पुरस्कार उन्हें मिला। कर्नाटक का राज्यगीत 'जय भारत जननीय तनुजाते' उन्होंने लिखा। 'विश्वमानव' — इंसान होने के नाते सबको जोड़ने वाला विचार — उनका संदेश था।",
+        "en": "Kuppali Venkatappa Puttappa, the great Kannada poet Kuvempu, was born on 29 December 1904. He won the first Jnanpith Award for Kannada literature and wrote Karnataka's state song, 'Jaya Bharata Jananiya Tanujate'. His message was 'Vishwa Manava', the universal human who unites all."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "भीष्म प्रतिज्ञा",
+        "hi": "भीष्म प्रतिज्ञा",
+        "en": "Bhishma's vow"
+      },
+      "image": "https://bappaapp.com/art/bhishma-vow.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "राजा शंतनूचे मन सत्यवतीवर जडले, पण तिच्या वडिलांची अट होती — राज्य तिच्याच मुलांना मिळावे. वडिलांच्या सुखासाठी युवराज देवव्रताने भर सभेत प्रतिज्ञा केली: \"मी राज्य घेणार नाही आणि आयुष्यभर विवाहही करणार नाही.\" या भीषण प्रतिज्ञेमुळे तो 'भीष्म' झाला आणि ती त्याने शेवटपर्यंत पाळली. दिलेला शब्द हीच खरी ओळख.",
+        "hi": "राजा शांतनु का मन सत्यवती पर आ गया, पर उसके पिता की शर्त थी — राज्य उसी के पुत्रों को मिले। पिता के सुख के लिए युवराज देवव्रत ने भरी सभा में प्रतिज्ञा की: \"मैं राज्य नहीं लूँगा और जीवन भर विवाह भी नहीं करूँगा।\" इस भीषण प्रतिज्ञा से वे 'भीष्म' कहलाए और उसे अंत तक निभाया। दिया हुआ वचन ही सच्ची पहचान है।",
+        "en": "King Shantanu wished to marry Satyavati, but her father demanded that the throne go to her sons. For his father's happiness, Prince Devavrata vowed before the whole court: \"I will not take the throne, and I will never marry.\" That terrible vow made him Bhishma, and he kept it to the end. Your word is who you are."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "भाषा वेगळ्या असल्या तरी मने एक असू शकतात.",
+        "hi": "भाषाएँ अलग हों, तब भी मन एक हो सकते हैं।",
+        "en": "Languages may differ, yet hearts can be one."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "शिस्त हा यशाचा पाया आहे.",
+        "hi": "अनुशासन सफलता की नींव है।",
+        "en": "Discipline is the foundation of success."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "रूप पाहतां लोचनीं ।\nसुख जालें वो साजणी ॥"
+      },
+      "meaning": {
+        "mr": "सखे, विठ्ठलाचे रूप डोळ्यांनी पाहिले आणि मन सुखाने भरून गेले.",
+        "hi": "सखी, विट्ठल का रूप आँखों से देखा और मन सुख से भर गया।",
+        "en": "Friend, when my eyes beheld his form, my heart filled with joy."
+      }
+    }
+  ]
+}

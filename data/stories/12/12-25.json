@@ -1,0 +1,63 @@
+{
+  "day": "12-25",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1924,
+      "title": {
+        "mr": "सुशासन दिवस",
+        "hi": "सुशासन दिवस",
+        "en": "Good Governance Day"
+      },
+      "text": {
+        "mr": "२५ डिसेंबर १९२४ रोजी ग्वाल्हेर येथे अटलबिहारी वाजपेयी यांचा जन्म झाला. ते तीन वेळा भारताचे पंतप्रधान झाले आणि संवेदनशील कवी म्हणूनही ओळखले जातात. त्यांच्या जन्मदिनी २०१४ पासून सुशासन दिवस साजरा होतो. आजच जगभर नाताळही साजरा होतो — प्रेम आणि क्षमेचा सण.",
+        "hi": "25 दिसंबर 1924 को ग्वालियर में अटल बिहारी वाजपेयी का जन्म हुआ। वे तीन बार भारत के प्रधानमंत्री बने और एक संवेदनशील कवि के रूप में भी जाने जाते हैं। उनके जन्मदिन पर 2014 से सुशासन दिवस मनाया जाता है। आज ही दुनिया भर में क्रिसमस भी मनाया जाता है — प्रेम और क्षमा का पर्व।",
+        "en": "Atal Bihari Vajpayee was born at Gwalior on 25 December 1924. He was India's Prime Minister three times and is also remembered as a tender poet. Since 2014 his birthday has been kept as Good Governance Day. Today the world also celebrates Christmas, a festival of love and forgiveness."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गोवर्धन पर्वत",
+        "hi": "गोवर्धन पर्वत",
+        "en": "Krishna lifts Govardhan"
+      },
+      "image": "https://bappaapp.com/art/krishna-cowherd-flute.webp",
+      "scene": "https://bappaapp.com/art/scene-vrindavan.webp",
+      "text": {
+        "mr": "इंद्राची पूजा सोडून गोकुळवासी गोवर्धन पर्वताची पूजा करू लागले, तेव्हा रागावलेल्या इंद्राने मुसळधार पाऊस पाडला. सारे गोकुळ बुडू लागले. तेव्हा बाळकृष्णाने करंगळीवर गोवर्धन पर्वत उचलून धरला आणि सात दिवस सर्व गोप, गायी आणि वासरे त्याखाली सुरक्षित राहिली. सर्वांनी आपापली काठी लावून मदत केली. एकत्र आलेल्यांना कोणतेही संकट मोठे नसते.",
+        "hi": "इंद्र की पूजा छोड़कर गोकुलवासी गोवर्धन पर्वत की पूजा करने लगे, तो क्रोधित इंद्र ने मूसलाधार वर्षा की। सारा गोकुल डूबने लगा। तब बालकृष्ण ने छोटी उँगली पर गोवर्धन पर्वत उठा लिया और सात दिन सब गोप, गायें और बछड़े उसके नीचे सुरक्षित रहे। सबने अपनी-अपनी लाठी लगाकर साथ दिया। जो साथ खड़े हों, उनके लिए कोई संकट बड़ा नहीं।",
+        "en": "When the people of Gokul turned from worshipping Indra to worshipping Mount Govardhan, the angry Indra sent a deluge. All of Gokul began to drown. Little Krishna lifted Govardhan on his smallest finger, and for seven days every cowherd, cow and calf sheltered beneath it, everyone propping it with their staffs. No storm is too big for those who stand together."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "क्षमा करणारे मन सर्वात मोठे असते.",
+        "hi": "क्षमा करने वाला मन सबसे बड़ा होता है।",
+        "en": "The heart that forgives is the greatest."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "हार मानू नका; उद्याचा सूर्य नवी संधी घेऊन येतो.",
+        "hi": "हार मत मानो; कल का सूरज नया अवसर लेकर आता है।",
+        "en": "Don't give up; tomorrow's sun brings a new chance."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "जे का रंजले गांजले ।\nत्यासि म्हणे जो आपुले ॥\nतो चि साधु ओळखावा ।\nदेव तेथें चि जाणावा ॥"
+      },
+      "meaning": {
+        "mr": "जो दुःखी, पीडित लोकांना आपले म्हणतो तोच खरा साधू ओळखावा; देव तिथेच आहे असे जाणावे.",
+        "hi": "जो दुखी, पीड़ित लोगों को अपना कहता है वही सच्चा साधु है; भगवान वहीं हैं, यह जानो।",
+        "en": "Whoever calls the suffering and oppressed his own, know him as a true saint; know that God is right there."
+      }
+    }
+  ]
+}

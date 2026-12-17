@@ -1,0 +1,63 @@
+{
+  "day": "12-30",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1943,
+      "title": {
+        "mr": "पोर्ट ब्लेअरमध्ये तिरंगा",
+        "hi": "पोर्ट ब्लेयर में तिरंगा",
+        "en": "The tricolour at Port Blair"
+      },
+      "text": {
+        "mr": "३० डिसेंबर १९४३ रोजी नेताजी सुभाषचंद्र बोस यांनी अंदमानातील पोर्ट ब्लेअर येथे तिरंगा फडकवला. स्वातंत्र्यापूर्वी भारतीय भूमीवर स्वतंत्र भारताचा ध्वज फडकवण्याचा हा ऐतिहासिक क्षण होता. 'तुम मुझे खून दो, मैं तुम्हें आज़ादी दूँगा' म्हणणाऱ्या नेताजींचे धैर्य आजही प्रेरणा देते.",
+        "hi": "30 दिसंबर 1943 को नेताजी सुभाष चंद्र बोस ने अंडमान के पोर्ट ब्लेयर में तिरंगा फहराया। आज़ादी से पहले भारतीय भूमि पर स्वतंत्र भारत का झंडा फहराने का यह ऐतिहासिक क्षण था। 'तुम मुझे खून दो, मैं तुम्हें आज़ादी दूँगा' कहने वाले नेताजी का साहस आज भी प्रेरणा देता है।",
+        "en": "On 30 December 1943, Netaji Subhas Chandra Bose raised the tricolour at Port Blair in the Andamans, a historic moment when the flag of a free India flew on Indian soil before independence. The courage of the man who said \"Give me blood, and I will give you freedom\" still inspires."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "वाल्मीकींचे परिवर्तन",
+        "hi": "वाल्मीकि का परिवर्तन",
+        "en": "How Valmiki was changed"
+      },
+      "image": "https://bappaapp.com/art/valmiki-sage.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "परंपरा सांगते की वाल्मीकी आधी रत्नाकर नावाचा वाटमाऱ्या होते. एकदा त्यांनी नारद मुनींना अडवले. नारद म्हणाले, \"हे पाप तू कुटुंबासाठी करतोस; ते तुझ्या पापात वाटेकरी होतील का, विचारून ये.\" घरच्यांनी नकार दिला आणि रत्नाकर हादरले. त्यांनी तपश्चर्या केली, रामनामात रमले आणि पुढे रामायण रचणारे आदिकवी वाल्मीकी झाले. बदलायला कधीच उशीर होत नाही.",
+        "hi": "परंपरा कहती है कि वाल्मीकि पहले रत्नाकर नाम के डाकू थे। एक बार उन्होंने नारद मुनि को रोका। नारद बोले, \"यह पाप तुम परिवार के लिए करते हो; क्या वे तुम्हारे पाप में भागीदार होंगे, पूछकर आओ।\" घरवालों ने मना कर दिया और रत्नाकर हिल गए। उन्होंने तपस्या की, राम नाम में रम गए और आगे रामायण के रचयिता आदिकवि वाल्मीकि बने। बदलने में कभी देर नहीं होती।",
+        "en": "Tradition says Valmiki was once a highway robber named Ratnakar. One day he stopped the sage Narada, who said, \"You sin for your family; go and ask whether they will share your sin.\" His family refused, and Ratnakar was shaken. He turned to penance, lost himself in Rama's name, and became Valmiki, the first poet, who wrote the Ramayana. It is never too late to change."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "चुका मान्य करणे हे मोठेपणाचे लक्षण आहे.",
+        "hi": "गलती मान लेना बड़प्पन की निशानी है।",
+        "en": "Owning your mistakes is a sign of greatness."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "ध्येयासाठी लढणारेच इतिहास घडवतात.",
+        "hi": "जो लक्ष्य के लिए लड़ते हैं, वही इतिहास रचते हैं।",
+        "en": "Those who fight for their goal make history."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "असाध्य तें साध्य करितां सायास ।\nकारण अभ्यास तुका म्हणे ॥"
+      },
+      "meaning": {
+        "mr": "प्रयत्न केले तर असाध्य गोष्टही साध्य होते; त्याचे कारण सतत अभ्यास, असे तुकाराम म्हणतात.",
+        "hi": "प्रयास करने से असाध्य भी साध्य हो जाता है; इसका कारण निरंतर अभ्यास है, ऐसा तुकाराम कहते हैं।",
+        "en": "With effort even the impossible is achieved; the reason is steady practice, says Tuka."
+      }
+    }
+  ]
+}

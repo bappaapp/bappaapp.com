@@ -1,0 +1,62 @@
+{
+  "day": "12-26",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "वीर बाल दिवस",
+        "hi": "वीर बाल दिवस",
+        "en": "Veer Baal Diwas"
+      },
+      "text": {
+        "mr": "गुरु गोविंदसिंहांचे धाकटे साहिबजादे जोरावरसिंह आणि फतेहसिंह अगदी लहान वयात सरहिंद येथे आपल्या धर्मावर ठाम राहिले. धर्म सोडण्यास नकार दिल्याने त्यांना भिंतीत जिवंत चिणण्याची शिक्षा देण्यात आली, तरी ते डगमगले नाहीत. त्यांच्या बलिदानाच्या स्मरणार्थ २०२२ पासून आजचा दिवस वीर बाल दिवस म्हणून पाळला जातो.",
+        "hi": "गुरु गोविंद सिंह के छोटे साहिबज़ादे ज़ोरावर सिंह और फ़तेह सिंह बहुत छोटी उम्र में सरहिंद में अपने धर्म पर अडिग रहे। धर्म छोड़ने से इनकार करने पर उन्हें दीवार में ज़िंदा चिनवाने की सज़ा दी गई, फिर भी वे नहीं डगमगाए। उनके बलिदान की याद में 2022 से आज का दिन वीर बाल दिवस के रूप में मनाया जाता है।",
+        "en": "Zorawar Singh and Fateh Singh, the younger sons of Guru Gobind Singh, stood firm in their faith at Sirhind while still small children. For refusing to give it up they were sentenced to be bricked into a wall alive, yet they did not waver. Since 2022 this day has been kept as Veer Baal Diwas in memory of their sacrifice."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "हनुमानाची लंकेकडे झेप",
+        "hi": "हनुमान की लंका की ओर छलाँग",
+        "en": "Hanuman's leap to Lanka"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "सीतेच्या शोधात वानरसेना समुद्रकिनारी येऊन थांबली. शंभर योजनांचा समुद्र कोण ओलांडणार? हनुमान गप्प बसले होते. तेव्हा जांबवंतांनी त्यांना त्यांच्या सामर्थ्याची आठवण करून दिली. स्वतःची शक्ती ओळखताच हनुमानांनी 'जय श्रीराम' म्हणत समुद्र ओलांडला आणि लंकेत सीतेचा शोध लावला. आपल्या आतली शक्ती ओळखा.",
+        "hi": "सीता की खोज में वानर सेना समुद्र तट पर आकर रुक गई। सौ योजन का समुद्र कौन लाँघेगा? हनुमान चुप बैठे थे। तब जाम्बवंत ने उन्हें उनकी शक्ति की याद दिलाई। अपनी शक्ति पहचानते ही हनुमान 'जय श्रीराम' कहकर समुद्र लाँघ गए और लंका में सीता को खोज निकाला। अपने भीतर की शक्ति को पहचानो।",
+        "en": "Searching for Sita, the vanara army halted at the shore. Who could cross a hundred yojanas of ocean? Hanuman sat silent, until Jambavan reminded him of his strength. Knowing his own power at last, Hanuman leapt the sea with \"Jai Shri Ram\" and found Sita in Lanka. Know the strength within you."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "धैर्य वयावर नाही, मनावर अवलंबून असते.",
+        "hi": "साहस उम्र पर नहीं, मन पर निर्भर करता है।",
+        "en": "Courage depends not on age but on the heart."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "तुम्ही स्वतःला ओळखता त्याहून तुम्ही खूप मोठे आहात.",
+        "hi": "आप जितना खुद को जानते हैं, उससे कहीं बड़े हैं।",
+        "en": "You are far greater than you know."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "प्रभातें मनीं राम चिंतीत जावा ।\nपुढें वैखरी राम आधीं वदावा ॥"
+      },
+      "meaning": {
+        "mr": "सकाळी उठताच मनात रामाचे चिंतन करावे आणि बोलायला सुरुवात करताना आधी रामनाम घ्यावे.",
+        "hi": "सुबह उठते ही मन में राम का स्मरण करें और बोलना शुरू करने से पहले राम का नाम लें।",
+        "en": "At dawn, let the mind dwell on Rama; before speaking a word, say Rama's name first."
+      }
+    }
+  ]
+}

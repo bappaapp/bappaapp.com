@@ -1,0 +1,63 @@
+{
+  "day": "12-24",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1899,
+      "title": {
+        "mr": "साने गुरुजी जयंती",
+        "hi": "साने गुरुजी जयंती",
+        "en": "Sane Guruji's birth anniversary"
+      },
+      "text": {
+        "mr": "२४ डिसेंबर १८९९ रोजी कोकणातील पालगड येथे पांडुरंग सदाशिव साने — साने गुरुजी — यांचा जन्म झाला. 'श्यामची आई' या पुस्तकातून त्यांनी आईच्या संस्कारांचे मोल पिढ्यान् पिढ्यांना सांगितले. 'खरा तो एकचि धर्म, जगाला प्रेम अर्पावे' हा त्यांचा संदेश. पंढरपूरचे विठ्ठल मंदिर सर्वांसाठी खुले व्हावे म्हणून त्यांनी उपोषणही केले.",
+        "hi": "24 दिसंबर 1899 को कोंकण के पालगड में पांडुरंग सदाशिव साने — साने गुरुजी — का जन्म हुआ। 'श्यामची आई' पुस्तक से उन्होंने माँ के संस्कारों का मोल पीढ़ियों तक पहुँचाया। 'सच्चा धर्म एक ही है, जगत को प्रेम अर्पित करना' — यही उनका संदेश था। पंढरपुर का विट्ठल मंदिर सबके लिए खुले, इसके लिए उन्होंने अनशन भी किया।",
+        "en": "Pandurang Sadashiv Sane, Sane Guruji, was born on 24 December 1899 at Palgad in the Konkan. His book Shyamchi Aai taught generations the worth of a mother's values. His message was \"the one true religion is to offer love to the world\". He even fasted so that the Vitthal temple at Pandharpur would open to all."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "प्रल्हादाची अढळ भक्ती",
+        "hi": "प्रह्लाद की अटल भक्ति",
+        "en": "Prahlad's steadfast faith"
+      },
+      "image": "https://bappaapp.com/art/narasimha-lion-avatar.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "असुरराज हिरण्यकशिपूला वाटे की जगात आपल्याहून मोठे कोणी नाही. पण त्याचा लहान मुलगा प्रल्हाद सतत 'नारायण' नाम घेई. पित्याने त्याला डोंगरावरून ढकलले, अग्नीत बसवले, तरी त्याची श्रद्धा ढळली नाही. \"तुझा देव या खांबातही आहे का?\" असे म्हणून हिरण्यकशिपूने खांबावर प्रहार केला, आणि त्यातून नरसिंह प्रकटले. खरी श्रद्धा भीतीपुढे झुकत नाही.",
+        "hi": "असुरराज हिरण्यकशिपु मानता था कि संसार में उससे बड़ा कोई नहीं। पर उसका छोटा बेटा प्रह्लाद हर समय 'नारायण' नाम जपता। पिता ने उसे पहाड़ से धकेला, आग में बिठाया, फिर भी उसकी श्रद्धा नहीं डिगी। \"क्या तेरा भगवान इस खंभे में भी है?\" कहकर हिरण्यकशिपु ने खंभे पर प्रहार किया, और उसमें से नरसिंह प्रकट हुए। सच्ची श्रद्धा डर के आगे नहीं झुकती।",
+        "en": "The asura king Hiranyakashipu believed no one in the world was greater than him. But his young son Prahlad always chanted Narayana's name. His father had him thrown from a cliff and set in fire, yet his faith never wavered. \"Is your God in this pillar too?\" roared Hiranyakashipu, striking it, and Narasimha burst forth. True faith does not bow to fear."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आईचे संस्कार ही आयुष्यभराची शिदोरी असते.",
+        "hi": "माँ के संस्कार जीवन भर का संबल होते हैं।",
+        "en": "A mother's values are provisions for a lifetime."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "चांगुलपणा कधीच वाया जात नाही.",
+        "hi": "अच्छाई कभी व्यर्थ नहीं जाती।",
+        "en": "Goodness is never wasted."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "अवघाचि संसार सुखाचा करीन ।\nआनंदें भरीन तिन्ही लोक ॥"
+      },
+      "meaning": {
+        "mr": "मी सगळा संसार सुखाचा करीन आणि तिन्ही लोक आनंदाने भरून टाकीन.",
+        "hi": "मैं सारे संसार को सुखमय कर दूँगा और तीनों लोकों को आनंद से भर दूँगा।",
+        "en": "I will make all of life a joy, and fill the three worlds with bliss."
+      }
+    }
+  ]
+}

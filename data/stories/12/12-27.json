@@ -1,0 +1,63 @@
+{
+  "day": "12-27",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1911,
+      "title": {
+        "mr": "'जन गण मन' प्रथम गायले",
+        "hi": "'जन गण मन' पहली बार गाया गया",
+        "en": "'Jana Gana Mana' first sung"
+      },
+      "text": {
+        "mr": "२७ डिसेंबर १९११ रोजी कोलकात्यातील काँग्रेस अधिवेशनात रवींद्रनाथ टागोरांनी रचलेले 'जन गण मन' पहिल्यांदा गायले गेले. २४ जानेवारी १९५० रोजी ते भारताचे राष्ट्रगीत म्हणून स्वीकारले गेले. आज कुठेही राष्ट्रगीत वाजले की आपण अभिमानाने उभे राहतो.",
+        "hi": "27 दिसंबर 1911 को कोलकाता के कांग्रेस अधिवेशन में रवींद्रनाथ टैगोर रचित 'जन गण मन' पहली बार गाया गया। 24 जनवरी 1950 को इसे भारत के राष्ट्रगान के रूप में अपनाया गया। आज कहीं भी राष्ट्रगान बजे, हम गर्व से खड़े हो जाते हैं।",
+        "en": "On 27 December 1911, at the Congress session in Calcutta, Rabindranath Tagore's 'Jana Gana Mana' was sung for the first time. On 24 January 1950 it was adopted as India's national anthem. Wherever it plays today, we stand with pride."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "गणेशाची प्रदक्षिणा",
+        "hi": "गणेश की परिक्रमा",
+        "en": "Ganesha's journey round the world"
+      },
+      "image": "https://bappaapp.com/art/ganesha-standing.webp",
+      "scene": "https://bappaapp.com/art/scene-kailash.webp",
+      "text": {
+        "mr": "शिव-पार्वतींनी गणेश आणि कार्तिकेयाला सांगितले, \"जो आधी पृथ्वीप्रदक्षिणा करून येईल, त्याला हे फळ मिळेल.\" कार्तिकेय मोरावर बसून लगेच निघाले. गणेशाने शांतपणे आई-वडिलांना तीन प्रदक्षिणा घातल्या आणि म्हणाले, \"माझे आई-वडील हेच माझे विश्व.\" प्रसन्न होऊन त्यांनी फळ गणेशाला दिले. वेगापेक्षा विवेक मोठा.",
+        "hi": "शिव-पार्वती ने गणेश और कार्तिकेय से कहा, \"जो पहले पृथ्वी की परिक्रमा करके आएगा, उसे यह फल मिलेगा।\" कार्तिकेय मोर पर बैठकर तुरंत निकल पड़े। गणेश ने शांति से माता-पिता की तीन परिक्रमा की और बोले, \"मेरे माता-पिता ही मेरा संसार हैं।\" प्रसन्न होकर उन्होंने फल गणेश को दिया। गति से बड़ा विवेक है।",
+        "en": "Shiva and Parvati told Ganesha and Kartikeya, \"Whoever goes round the world first wins this fruit.\" Kartikeya sped off on his peacock. Ganesha calmly walked three times round his parents and said, \"My mother and father are my world.\" Delighted, they gave him the fruit. Wisdom is greater than speed."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "आई-वडिलांचा आशीर्वाद हेच खरे धन.",
+        "hi": "माता-पिता का आशीर्वाद ही सच्चा धन है।",
+        "en": "Your parents' blessing is the truest wealth."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "मोठे काम करण्यासाठी आधी मोठा विचार करा.",
+        "hi": "बड़ा काम करने के लिए पहले बड़ा सोचो।",
+        "en": "To do great things, first think big."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "दळितां कांडितां ।\nतुज गाईन अनंता ॥"
+      },
+      "meaning": {
+        "mr": "दळण-कांडण करताना, म्हणजे रोजची कामे करतानाही, हे अनंता, मी तुझेच गुण गाईन.",
+        "hi": "चक्की पीसते और धान कूटते हुए, यानी रोज़ के काम करते हुए भी, हे अनंत, मैं तेरे ही गुण गाऊँगी।",
+        "en": "Even as I grind and pound the grain, at my daily chores, O Infinite One, I will sing of you."
+      }
+    }
+  ]
+}

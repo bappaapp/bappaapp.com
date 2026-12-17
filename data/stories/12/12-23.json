@@ -1,0 +1,63 @@
+{
+  "day": "12-23",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1902,
+      "title": {
+        "mr": "किसान दिवस",
+        "hi": "किसान दिवस",
+        "en": "Farmers' Day"
+      },
+      "text": {
+        "mr": "२३ डिसेंबर १९०२ रोजी शेतकऱ्यांचे नेते चौधरी चरणसिंह यांचा जन्म झाला. ते भारताचे पाचवे पंतप्रधान होते आणि आयुष्यभर शेतकऱ्यांच्या हक्कांसाठी लढले. म्हणून आजचा दिवस राष्ट्रीय किसान दिवस म्हणून साजरा होतो. आपल्या ताटातील प्रत्येक घासामागे शेतकऱ्याचे कष्ट आहेत.",
+        "hi": "23 दिसंबर 1902 को किसानों के नेता चौधरी चरण सिंह का जन्म हुआ। वे भारत के पाँचवें प्रधानमंत्री थे और जीवन भर किसानों के हक़ के लिए लड़े। इसलिए आज का दिन राष्ट्रीय किसान दिवस के रूप में मनाया जाता है। हमारी थाली के हर कौर के पीछे किसान की मेहनत है।",
+        "en": "Chaudhary Charan Singh, a leader of farmers, was born on 23 December 1902. He was India's fifth Prime Minister and fought all his life for farmers' rights, so this day is kept as National Farmers' Day. Behind every bite on our plate is a farmer's hard work."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "दत्तात्रेयांचे चोवीस गुरू",
+        "hi": "दत्तात्रेय के चौबीस गुरु",
+        "en": "Dattatreya's twenty-four gurus"
+      },
+      "image": "https://bappaapp.com/art/dattatreya-three-heads.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "राजा यदूने अवधूत दत्तात्रेयांना विचारले, \"तुम्ही इतके आनंदी कसे?\" ते म्हणाले, \"मी निसर्गाकडून शिकलो.\" पृथ्वीकडून सहनशीलता, पाण्याकडून निर्मळपणा, सूर्याकडून सर्वांना समान प्रकाश देणे, मधमाशीकडून प्रत्येक फुलातून फक्त सार घेणे. असे चोवीस गुरू त्यांनी मानले. ज्याची शिकण्याची तयारी असते, त्याला सारे जगच गुरू होते.",
+        "hi": "राजा यदु ने अवधूत दत्तात्रेय से पूछा, \"आप इतने आनंदित कैसे हैं?\" वे बोले, \"मैंने प्रकृति से सीखा है।\" पृथ्वी से सहनशीलता, जल से निर्मलता, सूर्य से सबको समान प्रकाश देना, मधुमक्खी से हर फूल से केवल सार लेना। ऐसे चौबीस गुरु उन्होंने माने। जो सीखने को तैयार है, उसके लिए सारा संसार ही गुरु है।",
+        "en": "King Yadu asked the avadhuta Dattatreya, \"How are you so joyful?\" He said, \"I learned from nature.\" Patience from the earth, purity from water, giving light to all alike from the sun, taking only the essence of each flower from the bee. He took twenty-four such gurus. To one who is ready to learn, the whole world is a guru."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "निसर्ग हाच सर्वात मोठा शिक्षक आहे.",
+        "hi": "प्रकृति ही सबसे बड़ी शिक्षक है।",
+        "en": "Nature is the greatest teacher."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "मातीत घाम गाळणाराच सोनं पिकवतो.",
+        "hi": "जो मिट्टी में पसीना बहाता है, वही सोना उगाता है।",
+        "en": "Only those who sweat in the soil grow gold."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "वृक्षवल्ली आम्हां सोयरीं वनचरें ।\nपक्षीही सुस्वरें आळविती ॥"
+      },
+      "meaning": {
+        "mr": "झाडे, वेली आणि वनातले प्राणी हेच आमचे सगेसोयरे आहेत; पक्षीही गोड स्वरात आम्हाला साद घालतात.",
+        "hi": "पेड़, बेलें और वन के जीव ही हमारे सगे-संबंधी हैं; पक्षी भी मधुर स्वर में हमें पुकारते हैं।",
+        "en": "Trees, creepers and the creatures of the forest are our kin; even the birds call to us in sweet voices."
+      }
+    }
+  ]
+}

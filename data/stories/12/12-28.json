@@ -1,0 +1,63 @@
+{
+  "day": "12-28",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1937,
+      "title": {
+        "mr": "रतन टाटा जयंती",
+        "hi": "रतन टाटा जयंती",
+        "en": "Ratan Tata's birth anniversary"
+      },
+      "text": {
+        "mr": "२८ डिसेंबर १९३७ रोजी मुंबईत रतन टाटा यांचा जन्म झाला. १९९१ ते २०१२ या काळात त्यांनी टाटा समूहाला जागतिक पातळीवर नेले. यशाबरोबरच साधेपणा, प्रामाणिकपणा आणि समाजासाठी दान यांमुळे ते कोट्यवधी भारतीयांचे आदर्श ठरले. मोठेपणा पदात नाही, माणुसकीत असतो.",
+        "hi": "28 दिसंबर 1937 को मुंबई में रतन टाटा का जन्म हुआ। 1991 से 2012 तक उन्होंने टाटा समूह को विश्व स्तर पर पहुँचाया। सफलता के साथ सादगी, ईमानदारी और समाज के लिए दान के कारण वे करोड़ों भारतीयों के आदर्श बने। बड़प्पन पद में नहीं, इंसानियत में है।",
+        "en": "Ratan Tata was born in Mumbai on 28 December 1937. From 1991 to 2012 he took the Tata group to the world stage. With success came simplicity, honesty and giving to society, which made him a model for millions of Indians. Greatness lies not in position but in humanity."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "व्यास आणि गणेश",
+        "hi": "व्यास और गणेश",
+        "en": "Vyasa and Ganesha write the Mahabharata"
+      },
+      "image": "https://bappaapp.com/art/vyasa-sage.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "महर्षी व्यासांना महाभारत लिहून घेण्यासाठी लेखनिक हवा होता. गणेश तयार झाले, पण अट घातली — \"मी लिहिताना थांबणार नाही.\" व्यास म्हणाले, \"मग प्रत्येक श्लोकाचा अर्थ समजूनच लिहा.\" कठीण श्लोक आला की गणेश विचारात पडत आणि तेवढ्यात व्यास पुढचे श्लोक रचत. कथा सांगते की लेखणी मोडली तेव्हा गणेशाने आपला दात तोडून लिखाण चालू ठेवले. हाती घेतलेले काम पूर्ण करा.",
+        "hi": "महर्षि व्यास को महाभारत लिखवाने के लिए लेखक चाहिए था। गणेश तैयार हुए, पर शर्त रखी — \"मैं लिखते समय रुकूँगा नहीं।\" व्यास बोले, \"तो हर श्लोक का अर्थ समझकर ही लिखिए।\" कठिन श्लोक आता तो गणेश सोच में पड़ जाते और तब तक व्यास अगले श्लोक रच लेते। कथा कहती है कि कलम टूटी तो गणेश ने अपना दाँत तोड़कर लिखना जारी रखा। हाथ में लिया काम पूरा करो।",
+        "en": "Maharishi Vyasa needed a scribe for the Mahabharata. Ganesha agreed, on one condition: \"I will not stop while I write.\" Vyasa replied, \"Then write each verse only once you understand it.\" Whenever a hard verse made Ganesha pause, Vyasa composed the next ones. The story goes that when his pen broke, Ganesha snapped off his own tusk and kept writing. Finish what you begin."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "साधेपणा हेच खरे सौंदर्य आहे.",
+        "hi": "सादगी ही सच्चा सौंदर्य है।",
+        "en": "Simplicity is true beauty."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "स्वप्ने मोठी पाहा, पाय जमिनीवर ठेवा.",
+        "hi": "सपने बड़े देखो, पैर ज़मीन पर रखो।",
+        "en": "Dream big; keep your feet on the ground."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "बोले तैसा चाले ।\nत्याचीं वंदीन पाउलें ॥"
+      },
+      "meaning": {
+        "mr": "जो जसे बोलतो तसेच वागतो, त्याच्या पावलांना मी वंदन करीन.",
+        "hi": "जो जैसा बोलता है वैसा ही चलता है, उसके चरणों को मैं वंदन करूँगा।",
+        "en": "Whoever walks as he talks, I bow to his feet."
+      }
+    }
+  ]
+}

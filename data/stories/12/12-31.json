@@ -1,0 +1,62 @@
+{
+  "day": "12-31",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "title": {
+        "mr": "सरत्या वर्षाला निरोप",
+        "hi": "बीते साल को विदाई",
+        "en": "Farewell to the year"
+      },
+      "text": {
+        "mr": "आज वर्षाचा शेवटचा दिवस. सरत्या वर्षाने दिलेले आनंदाचे क्षण, शिकवलेले धडे आणि भेटलेली माणसे आठवा. ज्यांनी साथ दिली त्यांचे आभार माना, कटुता इथेच सोडा आणि नव्या वर्षात नव्या संकल्पांसह, बाप्पाच्या आशीर्वादाने पाऊल टाका.",
+        "hi": "आज साल का आख़िरी दिन है। बीते साल के ख़ुशी के पल, सिखाए सबक़ और मिले लोग याद कीजिए। जिन्होंने साथ दिया उनका धन्यवाद कीजिए, कड़वाहट यहीं छोड़िए और नए साल में नए संकल्पों के साथ, बप्पा के आशीर्वाद से क़दम रखिए।",
+        "en": "Today is the last day of the year. Remember the happy moments it gave, the lessons it taught and the people you met. Thank those who stood by you, leave bitterness behind, and step into the new year with new resolutions and Bappa's blessings."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "दानशूर कर्ण",
+        "hi": "दानवीर कर्ण",
+        "en": "Karna the giver"
+      },
+      "image": "https://bappaapp.com/art/karna-bow.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "कर्ण रोज सूर्याची उपासना करून झाल्यावर, जो जे मागेल ते देत असे. युद्धापूर्वी इंद्र ब्राह्मणाच्या वेशात आला आणि त्याने कर्णाचे जन्मजात कवच-कुंडले मागितली. ती गेली तर आपले रक्षण जाईल, हे कर्णाला ठाऊक होते. तरीही त्याने हसत ती कापून दान दिली. म्हणून तो 'दानशूर कर्ण' म्हणून अमर झाला. देताना हात आखडता घेऊ नका.",
+        "hi": "कर्ण रोज़ सूर्य की उपासना के बाद जो जो माँगता, उसे वही देता था। युद्ध से पहले इंद्र ब्राह्मण के वेश में आए और कर्ण के जन्मजात कवच-कुंडल माँग लिए। कर्ण जानता था कि उनके जाने से उसकी रक्षा चली जाएगी। फिर भी उसने मुस्कुराकर उन्हें काटकर दान कर दिया। इसीलिए वह 'दानवीर कर्ण' के नाम से अमर हुआ। देते समय हाथ मत रोको।",
+        "en": "Every day, after worshipping the Sun, Karna gave whatever anyone asked of him. Before the war, Indra came disguised as a brahmin and asked for the armour and earrings Karna was born with. Karna knew that without them he would lose his protection, yet he smiled, cut them away and gave them. So he lives on as Karna the giver. Never hold back your hand when giving."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कृतज्ञ मन नेहमी समाधानी असते.",
+        "hi": "कृतज्ञ मन हमेशा संतुष्ट रहता है।",
+        "en": "A grateful heart is always content."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "नवीन वर्ष, नवी उमेद, नवा प्रयत्न.",
+        "hi": "नया साल, नई उम्मीद, नया प्रयास।",
+        "en": "New year, new hope, new effort."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आम्ही जातो आपुल्या गावा ।\nआमुचा राम राम घ्यावा ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही आता आपल्या गावाला जात आहोत; आमचा राम राम — निरोपाचा नमस्कार — स्वीकारावा.",
+        "hi": "हम अब अपने गाँव जा रहे हैं; हमारा राम-राम — विदाई का नमस्कार — स्वीकार करें।",
+        "en": "We are going now to our own village; please accept our Ram Ram, our farewell."
+      }
+    }
+  ]
+}
