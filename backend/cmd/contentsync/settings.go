@@ -21,12 +21,13 @@ import (
 )
 
 // pulledConfigs are written by pull even before a file exists for them.
-var pulledConfigs = []string{"master.library", "master.sants"}
+var pulledConfigs = []string{"home_layout", "master.library", "master.sants"}
 
 // pulledStrings maps a strings file to the key prefixes pull fills it with.
 var pulledStrings = map[string][]string{
-	"library": {"library.", "remedy.cat.", "deity."},
-	"stories": {"stories.", "sant."},
+	"library":  {"library.", "remedy.cat.", "deity."},
+	"stories":  {"stories.", "sant."},
+	"panchang": {"panchang.", "tithi.", "paksha.", "nakshatra.", "yoga.", "karana.", "masa.", "ritu.", "samvatsara."},
 }
 
 const configVariant = "default"

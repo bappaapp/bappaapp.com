@@ -95,6 +95,43 @@ class AppState extends ChangeNotifier {
 
   DateTime? _darshanTriedAt;
 
+  /// Today's panchang, for the phone's own date. Cached like the darshan,
+  /// so the home card shows at once and offline.
+  Panchang? panchang;
+  bool _panchangLoading = false;
+  DateTime? _panchangTriedAt;
+
+  void _loadCachedPanchang() {
+    final raw = prefs.getString('panchang');
+    if (raw == null) return;
+    try {
+      final p = Panchang.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+      if (p.date == _today) panchang = p;
+    } catch (_) {}
+  }
+
+  /// Loads today's panchang unless it is already here; retries at most once
+  /// a minute, so an offline home screen stays quiet.
+  Future<void> ensurePanchangFresh() async {
+    if (panchang?.date == _today || _panchangLoading) return;
+    final now = DateTime.now();
+    final last = _panchangTriedAt;
+    if (last != null && now.difference(last) < const Duration(minutes: 1)) {
+      return;
+    }
+    _panchangTriedAt = now;
+    _panchangLoading = true;
+    try {
+      final p = await api.panchang(date: _today, region: region);
+      panchang = p;
+      await prefs.setString('panchang', jsonEncode(p.toJson()));
+      notifyListeners();
+    } catch (_) {
+    } finally {
+      _panchangLoading = false;
+    }
+  }
+
   /// Today's stories (suvichar, motivation, abhang), held for the day. Not
   /// cached on the device yet; they load with the home screen.
   List<Story>? stories;
@@ -161,6 +198,7 @@ class AppState extends ChangeNotifier {
     }
 
     _loadCachedDarshan();
+    _loadCachedPanchang();
     lang = prefs.getString('lang');
     if (lang != null) {
       _loadCached(lang!);

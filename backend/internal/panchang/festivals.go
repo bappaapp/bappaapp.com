@@ -35,6 +35,7 @@ func NewHandler(db *pgxpool.Pool) *Handler { return &Handler{db: db} }
 
 func (h *Handler) Register(mux *http.ServeMux) {
 	mux.Handle("GET /v1/festivals", httpx.HandlerFunc(h.list))
+	mux.Handle("GET /v1/panchang", httpx.HandlerFunc(h.panchang))
 	mux.Handle("PUT /admin/v1/festivals/{key}/{date}", auth.RequireRole(h.put, auth.RoleEditor))
 	mux.Handle("DELETE /admin/v1/festivals/{key}/{date}", auth.RequireRole(h.delete, auth.RoleEditor))
 }

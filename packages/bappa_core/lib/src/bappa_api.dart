@@ -5,6 +5,7 @@ import 'biodata.dart';
 import 'darshan.dart';
 import 'library.dart';
 import 'models.dart';
+import 'panchang.dart';
 import 'stories.dart';
 import 'strings.dart';
 
@@ -62,6 +63,16 @@ class BappaApi {
         await client.get(
           '/v1/darshan',
           query: {'date': date, 'region': region, 'lang': lang},
+        ),
+      );
+
+  /// The panchang for [date] (YYYY-MM-DD, the phone's own day) at the
+  /// [region]'s reference place.
+  Future<Panchang> panchang({String? date, String? region}) async =>
+      Panchang.fromJson(
+        await client.get(
+          '/v1/panchang',
+          query: {'date': date, 'region': region},
         ),
       );
 

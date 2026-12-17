@@ -1,0 +1,42 @@
+{
+  "sections": [
+    {
+      "id": "panchang",
+      "type": "panchang"
+    },
+    {
+      "id": "aotd",
+      "type": "aarti_of_day",
+      "props": {
+        "content_slug": "sukhkarta-dukhharta"
+      }
+    },
+    {
+      "id": "create",
+      "type": "create_shortcuts",
+      "props": {
+        "items": [
+          "biodata",
+          "invite",
+          "greeting"
+        ]
+      }
+    },
+    {
+      "id": "jap",
+      "type": "jap_card",
+      "props": {
+        "mantra": "ॐ गं गणपतये नमः",
+        "target": 108
+      }
+    },
+    {
+      "id": "mandals",
+      "flag": "mandal",
+      "type": "mandal_feed",
+      "props": {
+        "limit": 5
+      }
+    }
+  ]
+}

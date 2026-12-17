@@ -1,6 +1,9 @@
 package panchang
 
 import (
+	"encoding/json"
+	"net/http"
+	"net/http/httptest"
 	"testing"
 	"time"
 )
@@ -104,5 +107,22 @@ func TestEndsAfterSunrise(t *testing.T) {
 		if err != nil || !e.After(time.Date(2026, 12, 17, 6, 0, 0, 0, IST)) || e.After(time.Date(2026, 12, 19, 0, 0, 0, 0, IST)) {
 			t.Errorf("%s ends at %q", p.Key, p.EndsAt)
 		}
+	}
+}
+
+func TestHandler(t *testing.T) {
+	h := &Handler{}
+	mux := http.NewServeMux()
+	h.Register(mux)
+	rec := httptest.NewRecorder()
+	mux.ServeHTTP(rec, httptest.NewRequest("GET", "/v1/panchang?date=2025-08-27&region=mh", nil))
+	var d Day
+	if rec.Code != 200 || json.Unmarshal(rec.Body.Bytes(), &d) != nil || d.Tithi.Key != "tithi.4" || d.Masa.Key != "masa.6" {
+		t.Fatalf("%d %s", rec.Code, rec.Body)
+	}
+	rec = httptest.NewRecorder()
+	mux.ServeHTTP(rec, httptest.NewRequest("GET", "/v1/panchang?date=27-08-2025", nil))
+	if rec.Code != 400 {
+		t.Errorf("bad date: %d", rec.Code)
 	}
 }
