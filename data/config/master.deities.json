@@ -1,0 +1,66 @@
+{
+  "items": [
+    {
+      "key": "ganesh",
+      "name_key": "deity.ganesh",
+      "days": [
+        "tue",
+        "wed"
+      ],
+      "image_url": "https://bappaapp.com/art/ganesha-standing.webp",
+      "scene_url": "https://bappaapp.com/art/scene-kailash.webp"
+    },
+    {
+      "key": "shiv",
+      "name_key": "deity.shiv",
+      "days": [
+        "mon"
+      ],
+      "image_url": "https://bappaapp.com/art/shiva-standing-trishul.webp",
+      "scene_url": "https://bappaapp.com/art/scene-kailash.webp"
+    },
+    {
+      "key": "vitthal",
+      "name_key": "deity.vitthal",
+      "days": [
+        "thu"
+      ],
+      "image_url": "https://bappaapp.com/art/vitthal-with-rukmini.webp",
+      "scene_url": "https://bappaapp.com/art/scene-pandharpur.webp"
+    },
+    {
+      "key": "hanuman",
+      "name_key": "deity.hanuman",
+      "days": [
+        "tue",
+        "sat"
+      ],
+      "image_url": "https://bappaapp.com/art/hanuman-gada.webp",
+      "scene_url": "https://bappaapp.com/art/scene-ayodhya.webp"
+    },
+    {
+      "key": "devi",
+      "name_key": "deity.devi",
+      "days": [
+        "fri"
+      ],
+      "image_url": "https://bappaapp.com/art/durga-ten-arms.webp"
+    },
+    {
+      "key": "datta",
+      "name_key": "deity.datta",
+      "days": [
+        "thu"
+      ],
+      "image_url": "https://bappaapp.com/art/dattatreya-three-heads.webp",
+      "scene_url": "https://bappaapp.com/art/scene-ashram.webp"
+    },
+    {
+      "key": "swami_samarth",
+      "name_key": "deity.swami_samarth",
+      "days": [
+        "thu"
+      ]
+    }
+  ]
+}

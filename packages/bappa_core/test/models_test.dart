@@ -35,6 +35,8 @@ void main() {
               'key': 'ganesh',
               'name_key': 'deity.ganesh',
               'days': ['tue'],
+              'image_url': 'https://bappaapp.com/art/ganesha-standing.webp',
+              'scene_url': '',
             },
           ],
         },
@@ -47,6 +49,12 @@ void main() {
     expect(b.sections.map((s) => s.type), ['banner', 'jap_card']);
     expect(b.sections[1].integer('target'), 108);
     expect(b.deities.single.key, 'ganesh');
+    expect(
+      b.deity('ganesh')?.imageUrl,
+      'https://bappaapp.com/art/ganesha-standing.webp',
+    );
+    expect(b.deity('ganesh')?.sceneUrl, isNull);
+    expect(b.deity('shiv'), isNull);
   });
 
   test('user roles', () {

@@ -67,16 +67,32 @@ class SectionConfig {
 }
 
 class Deity {
-  const Deity({required this.key, required this.nameKey, this.days = const []});
+  const Deity({
+    required this.key,
+    required this.nameKey,
+    this.days = const [],
+    this.imageUrl,
+    this.sceneUrl,
+  });
 
   factory Deity.fromJson(Map<String, dynamic> j) => Deity(
     key: j['key'] as String,
     nameKey: j['name_key'] as String,
     days: (j['days'] as List? ?? const []).cast<String>(),
+    imageUrl: _url(j['image_url']),
+    sceneUrl: _url(j['scene_url']),
   );
+
+  static String? _url(Object? v) => v is String && v.isNotEmpty ? v : null;
 
   final String key, nameKey;
   final List<String> days;
+
+  /// An https cut-out of the deity, shown on their aartis and stotras.
+  final String? imageUrl;
+
+  /// An https backdrop to stand the deity in.
+  final String? sceneUrl;
 }
 
 /// Everything the app needs to draw itself, from `GET /v1/bootstrap`.
@@ -119,6 +135,14 @@ class Bootstrap {
     (master['deities'] as Map<String, dynamic>?)?['items'],
     Deity.fromJson,
   );
+
+  /// The deity with [key], if the server knows it.
+  Deity? deity(String key) {
+    for (final d in deities) {
+      if (d.key == key) return d;
+    }
+    return null;
+  }
 }
 
 class ContentSummary {

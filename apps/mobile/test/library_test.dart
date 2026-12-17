@@ -5,6 +5,7 @@ import 'package:bappa_mobile/src/app.dart';
 import 'package:bappa_mobile/src/app_state.dart';
 import 'package:bappa_mobile/src/library/library_screen.dart';
 import 'package:bappa_mobile/src/screens/content_detail_screen.dart';
+import 'package:bappa_mobile/src/ui/art.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
@@ -98,7 +99,19 @@ MockClient _backend(List<Uri> calls) => MockClient((req) async {
       'languages': const [],
       'flags': const {},
       'home': {'sections': const []},
-      'master': const {},
+      'master': {
+        'deities': {
+          'items': [
+            {
+              'key': 'shiv',
+              'name_key': 'deity.shiv',
+              'image_url':
+                  'https://bappaapp.com/art/shiva-standing-trishul.webp',
+              'scene_url': 'https://bappaapp.com/art/scene-kailash.webp',
+            },
+          ],
+        },
+      },
       'versions': const {},
     },
     '/v1/library' => {'shelves': _shelves},
@@ -116,6 +129,7 @@ MockClient _backend(List<Uri> calls) => MockClient((req) async {
       'lang': 'mr',
       'original_lang': 'mr',
       'title': 'शीर्षक',
+      'deity': path.endsWith('lavthavati') ? 'shiv' : '',
       'original': 'मजकूर ${path.split('/').last}',
     },
     _ => null,
@@ -188,6 +202,12 @@ void main() {
     expect(find.byType(ContentDetailScreen), findsOneWidget);
     expect(find.text('मजकूर lavthavati'), findsOneWidget);
     expect(find.byKey(const Key('content-note')), findsNothing);
+    expect(
+      find.byKey(const Key('content-deity')),
+      findsOneWidget,
+      reason: 'the deity stands in the header',
+    );
+    expect(find.byType(SceneBackdrop), findsOneWidget);
   });
 
   testWidgets('a flat shelf opens straight on every item', (tester) async {
