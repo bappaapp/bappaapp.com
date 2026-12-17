@@ -1,0 +1,62 @@
+{
+  "day": "04-28",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1740,
+      "title": {
+        "mr": "थोरले बाजीराव पेशवे पुण्यतिथी",
+        "hi": "बाजीराव पेशवा प्रथम पुण्यतिथि",
+        "en": "Peshwa Bajirao I's death anniversary"
+      },
+      "text": {
+        "mr": "आयुष्यात एकही लढाई न हरलेले थोरले बाजीराव पेशवे यांचे २८ एप्रिल १७४० रोजी नर्मदेकाठी रावेरखेडी येथे निधन झाले. विजेच्या वेगाने हालचाल करणारे सेनापती म्हणून ते ओळखले जातात.",
+        "hi": "जीवन में एक भी लड़ाई न हारने वाले बाजीराव पेशवा प्रथम का 28 अप्रैल 1740 को नर्मदा किनारे रावेरखेड़ी में निधन हुआ। बिजली की गति से चलने वाले सेनापति के रूप में वे जाने जाते हैं।",
+        "en": "Peshwa Bajirao I, said never to have lost a battle, died at Raverkhedi on the Narmada on 28 April 1740. He is remembered as a general who moved with lightning speed."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "परशुराम आणि राम",
+        "hi": "परशुराम और राम",
+        "en": "Parashurama meets Rama"
+      },
+      "image": "https://bappaapp.com/art/parashurama-axe-bow.webp",
+      "text": {
+        "mr": "शिवधनुष्य मोडल्याचा आवाज ऐकून संतप्त परशुराम जनकाच्या सभेत आले. 'माझ्या गुरूंचे धनुष्य कोणी मोडले?' लक्ष्मण उत्तर द्यायला पुढे झाला, पण राम शांतपणे नम्र राहिले. परशुरामांनी आपले विष्णुधनुष्य रामाला दिले: 'याला प्रत्यंचा चढवून दाखव.' रामाने ती सहज चढवली. परशुरामांनी ओळखले की हा विष्णूचाच अवतार आहे, आणि आशीर्वाद देऊन ते तपाला निघून गेले. शांत शक्ती रागापेक्षा मोठी असते.",
+        "hi": "शिव धनुष टूटने की आवाज़ सुनकर क्रोधित परशुराम जनक की सभा में आए। 'मेरे गुरु का धनुष किसने तोड़ा?' लक्ष्मण उत्तर देने आगे बढ़े, पर राम शांत और विनम्र रहे। परशुराम ने अपना विष्णु धनुष राम को दिया: 'इस पर प्रत्यंचा चढ़ाकर दिखाओ।' राम ने सहज ही चढ़ा दी। परशुराम ने पहचाना कि ये विष्णु के ही अवतार हैं, और आशीर्वाद देकर तप को चले गए। शांत शक्ति क्रोध से बड़ी होती है।",
+        "en": "Hearing Shiva's bow snap, Parashurama stormed into Janaka's court: 'Who broke my master's bow?' Lakshmana stepped forward to answer, but Rama remained calm and humble. Parashurama handed him Vishnu's bow: 'String this, then.' Rama did so with ease. Parashurama recognised him as Vishnu's own avatar, blessed him and left for his penance. Calm strength is greater than anger."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "वेग, धैर्य आणि निर्णयक्षमता हीच सेनापतीची शस्त्रे.",
+        "hi": "गति, साहस और निर्णय क्षमता ही सेनापति के शस्त्र हैं।",
+        "en": "Speed, courage and decisiveness are a commander's true weapons."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "जो निर्णय टाळत आलात, तो आज घ्या.",
+        "hi": "जो निर्णय टालते आ रहे हैं, उसे आज लीजिए।",
+        "en": "Make the decision you've been putting off, today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "खेळ मांडियेला वाळवंटीं घाई ।\nनाचती वैष्णव भाई रे ॥"
+      },
+      "meaning": {
+        "mr": "चंद्रभागेच्या वाळवंटात भक्तीचा खेळ रंगला आहे; सारे वैष्णव बंधू आनंदाने नाचत आहेत.",
+        "hi": "चंद्रभागा की रेती पर भक्ति का खेल जमा है; सारे वैष्णव भाई आनंद से नाच रहे हैं।",
+        "en": "On the sands of the Chandrabhaga the game of devotion is on, and all the Vaishnav brothers dance."
+      }
+    }
+  ]
+}

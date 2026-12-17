@@ -1,0 +1,62 @@
+{
+  "day": "04-07",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1948,
+      "title": {
+        "mr": "जागतिक आरोग्य दिन",
+        "hi": "विश्व स्वास्थ्य दिवस",
+        "en": "World Health Day"
+      },
+      "text": {
+        "mr": "जागतिक आरोग्य संघटनेची (WHO) स्थापना ७ एप्रिल १९४८ रोजी झाली. म्हणून हा दिवस जागतिक आरोग्य दिन. 'आरोग्य हेच धन' ही आपली जुनी शिकवण.",
+        "hi": "विश्व स्वास्थ्य संगठन (WHO) की स्थापना 7 अप्रैल 1948 को हुई। इसलिए यह दिन विश्व स्वास्थ्य दिवस है। 'पहला सुख निरोगी काया' हमारी पुरानी सीख है।",
+        "en": "The World Health Organization was founded on 7 April 1948, and the day is World Health Day. 'Health is wealth', as we have always said."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शेषाचे पतंजली रूप",
+        "hi": "शेषनाग और पतंजलि",
+        "en": "Shesha comes as Patanjali"
+      },
+      "image": "https://bappaapp.com/art/shesha-serpent.webp",
+      "text": {
+        "mr": "विष्णू ज्या शेषनागावर विश्रांती घेतात, तो सहस्र फण्यांचा शेष एकदा विष्णूंना विचारू लागला, 'आज तुम्ही इतके जड का वाटता?' विष्णू म्हणाले, 'शिवाचे तांडव पाहून मी आनंदाने भरून गेलो आहे.' तो आनंद लोकांना मिळावा म्हणून शेषाने पृथ्वीवर पतंजली ऋषींच्या रूपात जन्म घेतला आणि योगसूत्रे दिली, असे परंपरा सांगते. योग म्हणजे शरीर, श्वास आणि मन यांचा मेळ.",
+        "hi": "विष्णु जिस शेषनाग पर विश्राम करते हैं, वह सहस्र फणों वाले शेष एक बार विष्णु से पूछने लगे, 'आज आप इतने भारी क्यों लग रहे हैं?' विष्णु बोले, 'शिव का तांडव देखकर मैं आनंद से भर गया हूँ।' वह आनंद लोगों को मिले, इसलिए शेष ने धरती पर पतंजलि ऋषि के रूप में जन्म लिया और योगसूत्र दिए, ऐसी परंपरा है। योग यानी शरीर, श्वास और मन का मेल।",
+        "en": "Shesha, the thousand-headed serpent on whom Vishnu rests, once asked him, 'Why do you feel so heavy today?' Vishnu said, 'Watching Shiva's dance has filled me with bliss.' So that people too might know that bliss, tradition says, Shesha was born on earth as the sage Patanjali and gave the world the Yoga Sutras. Yoga is the union of body, breath and mind."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "निरोगी शरीरातच प्रसन्न मन राहते.",
+        "hi": "स्वस्थ शरीर में ही प्रसन्न मन रहता है।",
+        "en": "A cheerful mind lives in a healthy body."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज वीस मिनिटे चाला आणि आठ ग्लास पाणी प्या.",
+        "hi": "आज बीस मिनट टहलिए और आठ गिलास पानी पीजिए।",
+        "en": "Walk for twenty minutes and drink eight glasses of water today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "जेथें जातों तेथें तूं माझा सांगाती ।\nचालविसी हातीं धरूनियां ॥"
+      },
+      "meaning": {
+        "mr": "मी जिथे जातो तिथे तू माझा सोबती असतोस; माझा हात धरून तूच मला चालवतोस.",
+        "hi": "मैं जहाँ जाता हूँ, वहाँ तुम मेरे साथी हो; मेरा हाथ पकड़कर तुम ही मुझे चलाते हो।",
+        "en": "Wherever I go, you are my companion; you hold my hand and lead me along."
+      }
+    }
+  ]
+}

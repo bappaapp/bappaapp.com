@@ -1,0 +1,62 @@
+{
+  "day": "04-01",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1935,
+      "title": {
+        "mr": "रिझर्व्ह बँकेची स्थापना",
+        "hi": "रिज़र्व बैंक की स्थापना",
+        "en": "The Reserve Bank of India is founded"
+      },
+      "text": {
+        "mr": "भारतीय रिझर्व्ह बँकेची स्थापना १ एप्रिल १९३५ रोजी झाली. देशाच्या चलनाचे आणि बँकांचे नियमन ही संस्था करते. आजपासून नवे आर्थिक वर्षही सुरू होते.",
+        "hi": "भारतीय रिज़र्व बैंक की स्थापना 1 अप्रैल 1935 को हुई। यह संस्था देश की मुद्रा और बैंकों का नियमन करती है। आज से नया वित्त वर्ष भी शुरू होता है।",
+        "en": "The Reserve Bank of India was established on 1 April 1935. It regulates the country's currency and banks. The new financial year also begins today."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कुबेराचे कर्ज",
+        "hi": "कुबेर का ऋण",
+        "en": "Kubera's loan"
+      },
+      "image": "https://bappaapp.com/art/kubera-treasure-god.webp",
+      "text": {
+        "mr": "तिरुपतीची कथा सांगते की भगवान व्यंकटेशाला पद्मावतीशी विवाह करायचा होता, पण लग्नाचा खर्च करायला धन नव्हते. त्यांनी धनाचा देव कुबेराकडून मोठे कर्ज घेतले आणि वचन दिले की कलियुगाच्या अंतापर्यंत व्याजासह ते फेडतील. म्हणूनच भक्त तिरुपतीला दान देतात, देवाचे कर्ज फेडायला हातभार म्हणून. घेतलेले कर्ज, मग ते देवाचे असो, जबाबदारीने फेडावे.",
+        "hi": "तिरुपति की कथा कहती है कि भगवान वेंकटेश पद्मावती से विवाह करना चाहते थे, पर विवाह का ख़र्च उठाने को धन नहीं था। उन्होंने धन के देवता कुबेर से बड़ा ऋण लिया और वचन दिया कि कलियुग के अंत तक ब्याज सहित चुकाएँगे। इसीलिए भक्त तिरुपति में दान करते हैं, भगवान का ऋण चुकाने में हाथ बँटाने के लिए। लिया हुआ ऋण, भले भगवान का हो, ज़िम्मेदारी से चुकाना चाहिए।",
+        "en": "The legend of Tirupati says that Lord Venkateshwara wished to marry Padmavati but had no money for the wedding. He took a large loan from Kubera, god of wealth, promising to repay it with interest by the end of the Kali age. That is why devotees give offerings at Tirupati, to help the Lord repay his debt. A debt, even God's, must be repaid responsibly."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पैसा कमावणे कला आहे, तो जपणे शहाणपण आहे.",
+        "hi": "पैसा कमाना कला है, उसे सँभालना समझदारी।",
+        "en": "Earning money is a skill; keeping it is wisdom."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "नव्या आर्थिक वर्षासाठी एक बचतीचे ध्येय आजच ठरवा.",
+        "hi": "नए वित्त वर्ष के लिए आज ही एक बचत लक्ष्य तय कीजिए।",
+        "en": "Set one savings goal for the new financial year today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "eknath",
+      "text": {
+        "mr": "काया ही पंढरी आत्मा हा विठ्ठल ।\nनांदतो केवळ पांडुरंग ॥"
+      },
+      "meaning": {
+        "mr": "हा देहच पंढरी आहे आणि आत्मा हाच विठ्ठल; आपल्या आतच पांडुरंग नांदतो.",
+        "hi": "यह देह ही पंढरी है और आत्मा ही विट्ठल; हमारे भीतर ही पांडुरंग बसते हैं।",
+        "en": "This body is Pandharpur and the soul is Vitthal; Pandurang lives right within us."
+      }
+    }
+  ]
+}

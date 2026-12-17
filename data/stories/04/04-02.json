@@ -1,0 +1,63 @@
+{
+  "day": "04-02",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 2011,
+      "title": {
+        "mr": "भारत क्रिकेट विश्वविजेता",
+        "hi": "भारत क्रिकेट विश्व चैंपियन",
+        "en": "India wins the Cricket World Cup"
+      },
+      "text": {
+        "mr": "२ एप्रिल २०११ रोजी मुंबईच्या वानखेडे स्टेडियमवर भारताने श्रीलंकेला हरवून २८ वर्षांनी एकदिवसीय क्रिकेट विश्वचषक जिंकला. धोनीच्या षटकाराने देश आनंदात न्हाऊन निघाला.",
+        "hi": "2 अप्रैल 2011 को मुंबई के वानखेड़े स्टेडियम में भारत ने श्रीलंका को हराकर 28 वर्ष बाद एकदिवसीय क्रिकेट विश्व कप जीता। धोनी के छक्के से देश आनंद में डूब गया।",
+        "en": "On 2 April 2011 at Mumbai's Wankhede Stadium, India beat Sri Lanka to win the ODI Cricket World Cup after 28 years. Dhoni's winning six sent the whole country into celebration."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "अंधारात जेवणारा अर्जुन",
+        "hi": "अँधेरे में भोजन करते अर्जुन",
+        "en": "Arjuna eats in the dark"
+      },
+      "image": "https://bappaapp.com/art/arjuna-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "एका रात्री जेवताना वाऱ्याने दिवा विझला, तरी अर्जुनाचा हात अचूक तोंडापर्यंत जात राहिला. त्याला विचार आला: 'सवयीने हात अंधारातही मार्ग शोधतो, मग बाण का नाही?' त्या रात्रीपासून तो अंधारात धनुर्विद्येचा सराव करू लागला. द्रोणाचार्यांनी हे पाहिले आणि म्हणाले, 'तुझ्यासारखा धनुर्धर कोणी होणार नाही.' सराव सवयीत बदलला की कौशल्य दुसरा स्वभाव बनते.",
+        "hi": "एक रात भोजन करते समय हवा से दीया बुझ गया, फिर भी अर्जुन का हाथ ठीक मुँह तक जाता रहा। उन्हें विचार आया: 'आदत से हाथ अँधेरे में भी राह खोज लेता है, तो बाण क्यों नहीं?' उस रात से वे अँधेरे में धनुर्विद्या का अभ्यास करने लगे। द्रोणाचार्य ने यह देखा और कहा, 'तुम्हारे जैसा धनुर्धर कोई नहीं होगा।' अभ्यास आदत बन जाए तो कौशल दूसरा स्वभाव बन जाता है।",
+        "en": "One night the wind blew out the lamp while Arjuna was eating, yet his hand kept finding his mouth. A thought struck him: 'If habit guides my hand in the dark, why not my arrows?' From that night he practised archery in darkness. Seeing it, Drona said, 'There will be no archer like you.' When practice becomes habit, skill becomes second nature."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "संघ जिंकतो, तेव्हा प्रत्येक खेळाडू जिंकतो.",
+        "hi": "टीम जीतती है, तो हर खिलाड़ी जीतता है।",
+        "en": "When the team wins, every player wins."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "रोजचा सराव हा सर्वात मोठा प्रशिक्षक आहे.",
+        "hi": "रोज़ का अभ्यास सबसे बड़ा प्रशिक्षक है।",
+        "en": "Daily practice is the best coach."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "ठेविलें अनंतें तैसेंचि राहावें ।\nचित्तीं असों द्यावें समाधान ॥"
+      },
+      "meaning": {
+        "mr": "ईश्वराने ज्या स्थितीत ठेवले आहे त्यात आनंदाने राहावे आणि मनात समाधान ठेवावे.",
+        "hi": "ईश्वर ने जिस हाल में रखा है, उसी में प्रसन्न रहो और मन में संतोष रखो।",
+        "en": "Live as the Infinite has placed you, and keep contentment in your heart."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "04-30",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1870,
+      "title": {
+        "mr": "दादासाहेब फाळके जयंती",
+        "hi": "दादासाहेब फाल्के जयंती",
+        "en": "Dadasaheb Phalke's birth anniversary"
+      },
+      "text": {
+        "mr": "भारतीय चित्रपटसृष्टीचे जनक दादासाहेब फाळके यांचा जन्म ३० एप्रिल १८७० रोजी त्र्यंबकेश्वर येथे झाला. त्यांच्या नावाने देशातील सर्वोच्च चित्रपट पुरस्कार दिला जातो.",
+        "hi": "भारतीय सिनेमा के जनक दादासाहेब फाल्के का जन्म 30 अप्रैल 1870 को त्र्यंबकेश्वर में हुआ। उनके नाम पर देश का सर्वोच्च फ़िल्म पुरस्कार दिया जाता है।",
+        "en": "Dadasaheb Phalke, father of Indian cinema, was born at Trimbakeshwar on 30 April 1870. India's highest film award is named after him."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नारदांचे वानरमुख",
+        "hi": "नारद का वानर मुख",
+        "en": "Narada's monkey face"
+      },
+      "image": "https://bappaapp.com/art/narada-sage-vina.webp",
+      "scene": "https://bappaapp.com/art/scene-vaikuntha.webp",
+      "text": {
+        "mr": "तपश्चर्येनंतर नारदांना वाटले, कामदेवही आपल्याला जिंकू शकला नाही. पुढे एका स्वयंवरात राजकन्येशी विवाह करायची इच्छा झाल्यावर त्यांनी विष्णूंकडे 'हरीचे रूप' मागितले. 'हरी' म्हणजे वानरही! विष्णूंनी त्यांना वानरमुख दिले. सभेत सगळे हसले आणि राजकन्येने विष्णूंनाच वरले. रागावलेल्या नारदांनी आरशात पाहिले आणि हसूच आले; त्यांचा गर्व उतरला होता. स्वतःवर हसता येणे हीच शहाणपणाची सुरुवात.",
+        "hi": "तपस्या के बाद नारद को लगा कि कामदेव भी उन्हें जीत नहीं सका। आगे एक स्वयंवर में राजकुमारी से विवाह की इच्छा हुई तो उन्होंने विष्णु से 'हरि का रूप' माँगा। 'हरि' यानी वानर भी! विष्णु ने उन्हें वानर मुख दे दिया। सभा में सब हँस पड़े और राजकुमारी ने विष्णु को ही वरा। क्रोधित नारद ने दर्पण में देखा तो हँसी आ गई; उनका घमंड उतर चुका था। ख़ुद पर हँस पाना ही समझदारी की शुरुआत है।",
+        "en": "After a long penance, Narada believed even the god of love couldn't tempt him. Later, wanting to win a princess at her swayamvara, he asked Vishnu for 'the form of Hari'. But 'hari' also means monkey! Vishnu gave him a monkey's face. The court burst out laughing, and the princess chose Vishnu himself. Furious, Narada looked in a mirror and couldn't help laughing; his pride was gone. Being able to laugh at yourself is the beginning of wisdom."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वप्नांना चित्र दिले की ती खरी होऊ लागतात.",
+        "hi": "सपनों को चित्र दें तो वे सच होने लगते हैं।",
+        "en": "Give your dreams a picture and they begin to come true."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कुटुंबासोबत एखादा चांगला चित्रपट पाहा आणि त्यावर बोला.",
+        "hi": "आज परिवार के साथ कोई अच्छी फ़िल्म देखिए और उस पर बात कीजिए।",
+        "en": "Watch a good film with the family today and talk about it."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना सांग पां रावणा काय जालें ।\nअकस्मात तें राज्य सर्वै बुडालें ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, सांग पाहू रावणाचे काय झाले? अहंकारामुळे त्याचे सारे वैभवशाली राज्य अचानक बुडाले.",
+        "hi": "हे मन, बताओ तो रावण का क्या हुआ? अहंकार के कारण उसका सारा वैभवशाली राज्य अचानक डूब गया।",
+        "en": "Tell me, O mind, what became of Ravana? His whole glorious kingdom sank, all of a sudden, because of his pride."
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "day": "04-22",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1970,
+      "title": {
+        "mr": "वसुंधरा दिन",
+        "hi": "पृथ्वी दिवस",
+        "en": "Earth Day"
+      },
+      "text": {
+        "mr": "२२ एप्रिल १९७० रोजी अमेरिकेत पहिला वसुंधरा दिन (अर्थ डे) साजरा झाला आणि पर्यावरण चळवळीला मोठी चालना मिळाली. आज जगभर पृथ्वीच्या रक्षणाचा संकल्प केला जातो.",
+        "hi": "22 अप्रैल 1970 को अमेरिका में पहला पृथ्वी दिवस मनाया गया और पर्यावरण आंदोलन को बड़ा बल मिला। आज दुनिया भर में धरती की रक्षा का संकल्प लिया जाता है।",
+        "en": "The first Earth Day was held in the United States on 22 April 1970, giving a big push to the environmental movement. Today the world pledges to protect the planet."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "पृथूने दोहली पृथ्वी",
+        "hi": "पृथु ने दुही पृथ्वी",
+        "en": "King Prithu and the earth-cow"
+      },
+      "image": "https://bappaapp.com/art/kamadhenu-cow.webp",
+      "text": {
+        "mr": "एके काळी पृथ्वीने आपली सर्व धान्ये आणि औषधी आपल्यात लपवून ठेवल्या, कारण माणसे लोभाने तिला ओरबाडत होती. राजा पृथू धनुष्य घेऊन तिच्यामागे गेला, तेव्हा पृथ्वी गाईचे रूप घेऊन म्हणाली, 'मला मारून काय मिळेल? मला प्रेमाने जपा, माझी भूमी सपाट करा, मग मी सर्वांना पोसीन.' पृथूने तसेच केले, आणि पृथ्वीने पुन्हा भरभरून दिले. म्हणून तिला 'पृथ्वी' म्हणतात. निसर्गाला ओरबाडू नका; जपा.",
+        "hi": "एक समय पृथ्वी ने अपने सारे अनाज और औषधियाँ अपने भीतर छिपा लीं, क्योंकि मनुष्य लोभ से उसे नोच रहे थे। राजा पृथु धनुष लेकर उसके पीछे गए, तब पृथ्वी ने गाय का रूप लेकर कहा, 'मुझे मारकर क्या मिलेगा? मुझे प्रेम से सँभालो, मेरी भूमि समतल करो, तब मैं सबको पालूँगी।' पृथु ने वैसा ही किया, और पृथ्वी ने फिर भरपूर दिया। इसीलिए वह 'पृथ्वी' कहलाती है। प्रकृति को नोचो मत; सहेजो।",
+        "en": "Once the earth hid all her grains and herbs within herself, because people were plundering her greedily. When King Prithu pursued her with his bow, she took the form of a cow and said, 'What will you gain by killing me? Care for me, level my fields, and I will feed everyone.' Prithu did so, and the earth gave abundantly again. That is why she is called Prithvi. Don't plunder nature; cherish it."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पृथ्वी आपल्याला पूर्वजांकडून मिळाली नाही, ती आपण मुलांकडून उसनी घेतली आहे.",
+        "hi": "धरती हमें पूर्वजों से विरासत में नहीं मिली, हमने बच्चों से उधार ली है।",
+        "en": "We do not inherit the earth from our ancestors; we borrow it from our children."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एक झाड लावा किंवा एखाद्या झाडाला पाणी घाला.",
+        "hi": "आज एक पेड़ लगाइए या किसी पेड़ को पानी दीजिए।",
+        "en": "Plant a tree today, or water one."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मना श्रेष्ठ धारिष्ट जीवीं धरावें । मना बोलणें नीच सोशीत जावें ॥\nस्वयें सर्वदा नम्र वाचे वदावें । मना सर्व लोकांसि रे नीववावें ॥"
+      },
+      "meaning": {
+        "mr": "हे मना, मनात श्रेष्ठ धैर्य ठेव, लोकांचे कटू बोलणे सहन करत जा. स्वतः सदा नम्र बोलावे आणि सर्व लोकांना शांती द्यावी.",
+        "hi": "हे मन, भीतर श्रेष्ठ धैर्य रखो, लोगों की कटु बातें सहते जाओ। स्वयं सदा नम्र वाणी बोलो और सबको शांति दो।",
+        "en": "O mind, hold noble courage within and bear harsh words patiently. Always speak gently yourself, and bring peace to everyone."
+      }
+    }
+  ]
+}

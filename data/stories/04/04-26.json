@@ -1,0 +1,62 @@
+{
+  "day": "04-26",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1920,
+      "title": {
+        "mr": "श्रीनिवास रामानुजन पुण्यतिथी",
+        "hi": "श्रीनिवास रामानुजन पुण्यतिथि",
+        "en": "Srinivasa Ramanujan's death anniversary"
+      },
+      "text": {
+        "mr": "गणिती प्रतिभेचा चमत्कार श्रीनिवास रामानुजन यांचे २६ एप्रिल १९२० रोजी अवघ्या बत्तिसाव्या वर्षी कुंभकोणम येथे निधन झाले. औपचारिक शिक्षण कमी असूनही त्यांनी हजारो सूत्रे दिली.",
+        "hi": "गणितीय प्रतिभा के चमत्कार श्रीनिवास रामानुजन का 26 अप्रैल 1920 को केवल बत्तीस वर्ष की आयु में कुंभकोणम में निधन हुआ। औपचारिक शिक्षा कम होने पर भी उन्होंने हज़ारों सूत्र दिए।",
+        "en": "Srinivasa Ramanujan, a mathematical genius, died at Kumbakonam on 26 April 1920, aged only 32. With little formal training, he gave the world thousands of formulae."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "कालिदासाला मिळालेली विद्या",
+        "hi": "कालिदास को मिली विद्या",
+        "en": "How Kalidasa found learning"
+      },
+      "image": "https://bappaapp.com/art/saraswati-veena.webp",
+      "text": {
+        "mr": "लोककथा सांगते, कालिदास एके काळी इतका भोळा होता की ज्या फांदीवर बसला होता तीच तोडत होता. कपटाने त्याचा विवाह विदुषी राजकन्या विद्योत्तमेशी लावला गेला. सत्य कळताच तिने त्याचा धिक्कार केला. दुखावलेल्या कालिदासाने देवीची, विद्येच्या शक्तीची, अखंड आराधना केली. देवीच्या कृपेने तो महाकवी झाला आणि 'शाकुंतल', 'मेघदूत' लिहिले. अपमान हा शेवट नसतो; तो नव्या सुरुवातीची ठिणगी असू शकतो.",
+        "hi": "लोककथा कहती है, कालिदास एक समय इतने भोले थे कि जिस डाल पर बैठे थे, उसी को काट रहे थे। छल से उनका विवाह विदुषी राजकुमारी विद्योत्तमा से करा दिया गया। सच जानते ही उसने उनका तिरस्कार किया। आहत कालिदास ने विद्या की देवी की अखंड आराधना की। देवी की कृपा से वे महाकवि बने और 'शाकुंतल', 'मेघदूत' लिखे। अपमान अंत नहीं; वह नई शुरुआत की चिंगारी हो सकता है।",
+        "en": "Folklore says Kalidasa was once so simple that he was found sawing off the very branch he sat on. Through a trick he was married to the learned princess Vidyottama, who scorned him when she learned the truth. Stung, Kalidasa worshipped the goddess of learning without pause, and by her grace became the great poet of 'Shakuntala' and 'Meghaduta'. Humiliation is not the end; it can spark a new beginning."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "प्रतिभेला पदवीची गरज नसते, संधीची असते.",
+        "hi": "प्रतिभा को डिग्री की नहीं, अवसर की ज़रूरत होती है।",
+        "en": "Talent needs opportunity, not certificates."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज मुलांसोबत एखादे गणिती कोडे सोडवा.",
+        "hi": "आज बच्चों के साथ कोई गणित पहेली हल कीजिए।",
+        "en": "Solve a maths puzzle with the children today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "देहे त्यागितां कीर्ति मागें उरावी ।\nमना सज्जना हेचि क्रीया धरावी ॥"
+      },
+      "meaning": {
+        "mr": "देह गेल्यानंतरही मागे चांगली कीर्ती उरावी, हे सज्जन मना, असेच कर्म कर.",
+        "hi": "देह छूटने के बाद भी पीछे अच्छी कीर्ति बचे, हे सज्जन मन, ऐसा ही कर्म करो।",
+        "en": "Live so that good fame remains when the body is gone; O good mind, let this be your way."
+      }
+    }
+  ]
+}

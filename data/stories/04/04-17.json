@@ -1,0 +1,63 @@
+{
+  "day": "04-17",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1975,
+      "title": {
+        "mr": "डॉ. सर्वपल्ली राधाकृष्णन पुण्यतिथी",
+        "hi": "डॉ. सर्वपल्ली राधाकृष्णन पुण्यतिथि",
+        "en": "Dr Sarvepalli Radhakrishnan's death anniversary"
+      },
+      "text": {
+        "mr": "तत्त्वज्ञ आणि भारताचे दुसरे राष्ट्रपती डॉ. सर्वपल्ली राधाकृष्णन यांचे १७ एप्रिल १९७५ रोजी निधन झाले. त्यांच्या जन्मदिनी, ५ सप्टेंबरला, शिक्षक दिन साजरा होतो.",
+        "hi": "दार्शनिक और भारत के दूसरे राष्ट्रपति डॉ. सर्वपल्ली राधाकृष्णन का 17 अप्रैल 1975 को निधन हुआ। उनके जन्मदिन, 5 सितंबर, को शिक्षक दिवस मनाया जाता है।",
+        "en": "Philosopher and India's second President Dr Sarvepalli Radhakrishnan died on 17 April 1975. His birthday, 5 September, is celebrated as Teachers' Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सांदीपनींची गुरुदक्षिणा",
+        "hi": "सांदीपनि की गुरुदक्षिणा",
+        "en": "The fee for Sandipani"
+      },
+      "image": "https://bappaapp.com/art/balarama-plough-mace.webp",
+      "scene": "https://bappaapp.com/art/scene-ashram.webp",
+      "text": {
+        "mr": "कृष्ण आणि बलराम उज्जयिनीत सांदीपनी ऋषींच्या आश्रमात शिकले. शिक्षण संपल्यावर त्यांनी गुरुदक्षिणा विचारली. गुरुपत्नी रडत म्हणाली, 'आमचा मुलगा समुद्रात बुडाला; तो परत आणा.' दोघे भाऊ समुद्रात, मग यमलोकात गेले आणि गुरुपुत्राला परत आणले. गुरूंचे ऋण कोणत्याही धनाने फिटत नाही; ते सेवेनेच फेडता येते.",
+        "hi": "कृष्ण और बलराम उज्जैन में सांदीपनि ऋषि के आश्रम में पढ़े। शिक्षा पूरी होने पर उन्होंने गुरुदक्षिणा पूछी। गुरुपत्नी रोते हुए बोलीं, 'हमारा पुत्र समुद्र में डूब गया; उसे लौटा लाओ।' दोनों भाई समुद्र में, फिर यमलोक गए और गुरुपुत्र को लौटा लाए। गुरु का ऋण किसी धन से नहीं चुकता; वह सेवा से ही चुकाया जा सकता है।",
+        "en": "Krishna and Balarama studied in Sage Sandipani's hermitage at Ujjain. When their studies ended, they asked what fee they should pay. Their teacher's wife wept: 'Our son drowned in the sea; bring him back.' The brothers went into the sea and on to the realm of Yama, and brought the boy home. No money can repay a teacher; only service can."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "उत्तम शिक्षक विचार करायला शिकवतो, काय विचार करायचा ते नव्हे.",
+        "hi": "उत्तम शिक्षक सोचना सिखाता है, क्या सोचना है यह नहीं।",
+        "en": "A good teacher teaches how to think, not what to think."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आपल्या आवडत्या शिक्षकाला फोन करून धन्यवाद द्या.",
+        "hi": "आज अपने पसंदीदा शिक्षक को फ़ोन करके धन्यवाद दीजिए।",
+        "en": "Call your favourite teacher today and say thank you."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "शुद्ध बीजापोटीं ।\nफळें रसाळ गोमटीं ॥"
+      },
+      "meaning": {
+        "mr": "बी शुद्ध असेल तर फळेही रसाळ आणि गोड येतात; चांगल्या विचारातूनच चांगले कर्म जन्मते.",
+        "hi": "बीज शुद्ध हो तो फल भी रसीले और मीठे आते हैं; अच्छे विचार से ही अच्छा कर्म जन्म लेता है।",
+        "en": "From a pure seed come sweet, juicy fruits; good deeds grow from good thoughts."
+      }
+    }
+  ]
+}

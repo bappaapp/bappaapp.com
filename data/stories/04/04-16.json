@@ -1,0 +1,62 @@
+{
+  "day": "04-16",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1853,
+      "title": {
+        "mr": "भारतातील पहिली रेल्वे",
+        "hi": "भारत की पहली रेलगाड़ी",
+        "en": "India's first passenger train"
+      },
+      "text": {
+        "mr": "१६ एप्रिल १८५३ रोजी मुंबईच्या बोरीबंदरहून ठाण्यापर्यंत भारतातील पहिली प्रवासी रेल्वे धावली. सुमारे ३४ किलोमीटरच्या या प्रवासाने देशाच्या दळणवळणाला नवी दिशा दिली.",
+        "hi": "16 अप्रैल 1853 को मुंबई के बोरीबंदर से ठाणे तक भारत की पहली यात्री रेलगाड़ी चली। लगभग 34 किलोमीटर की इस यात्रा ने देश के यातायात को नई दिशा दी।",
+        "en": "On 16 April 1853 India's first passenger train ran from Bori Bunder in Bombay to Thane. That 34-km journey set the country's transport on a new course."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "वायू आणि शेषाची स्पर्धा",
+        "hi": "वायु और शेष की होड़",
+        "en": "Vayu and Shesha's contest"
+      },
+      "image": "https://bappaapp.com/art/vayu-wind-god.webp",
+      "text": {
+        "mr": "वायुदेव आणि शेषनाग यांच्यात कोण बलवान, यावर वाद झाला. शेषाने मेरू पर्वताला आपल्या वेटोळ्यांत घट्ट धरले आणि वायूला तो हलवून दाखवायला सांगितले. वायूने वादळ उठवले, सृष्टी थरथरली, पण पर्वत हलला नाही. शेवटी देवांनी मध्यस्थी केली. शेषाने क्षणभर पकड सैल करताच वायूने शिखराचा एक भाग उडवला, जो समुद्रात पडून लंका बनली, असे कथा सांगते. स्पर्धेपेक्षा सहकार्याने जग अधिक सुंदर घडते.",
+        "hi": "वायुदेव और शेषनाग में विवाद हुआ कि कौन बलवान है। शेष ने मेरु पर्वत को अपनी कुंडली में कसकर पकड़ लिया और वायु से उसे हिलाकर दिखाने को कहा। वायु ने तूफ़ान उठाया, सृष्टि काँप उठी, पर पर्वत नहीं हिला। अंत में देवताओं ने बीच-बचाव किया। शेष ने पल भर पकड़ ढीली की तो वायु ने शिखर का एक भाग उड़ा दिया, जो समुद्र में गिरकर लंका बना, ऐसी कथा है। होड़ से अधिक सहयोग से संसार सुंदर बनता है।",
+        "en": "Vayu, god of the wind, and the serpent Shesha argued over who was stronger. Shesha coiled tightly around Mount Meru and dared Vayu to move it. Vayu raised a storm that shook creation, but the mountain did not budge. The gods stepped in; the moment Shesha loosened his grip, Vayu blew off a piece of the peak, which fell into the sea and became Lanka, the story goes. The world is built better by cooperation than by contests."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "जोडणारे रस्तेच देशाला एक करतात.",
+        "hi": "जोड़ने वाले रास्ते ही देश को एक करते हैं।",
+        "en": "The roads that connect us make us one nation."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज प्रवासात खिडकीबाहेरचे जग नीट पाहा, फोन बाजूला ठेवा.",
+        "hi": "आज यात्रा में खिड़की के बाहर की दुनिया देखिए, फ़ोन अलग रखिए।",
+        "en": "On your journey today, put the phone away and watch the world outside."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "मरे एक त्याचा दुजा शोक वाहे ।\nअकस्मात तोही पुढें जात आहे ॥"
+      },
+      "meaning": {
+        "mr": "एक माणूस जातो तेव्हा दुसरा त्याचा शोक करतो, पण अकस्मात तोही पुढे निघून जातो. जीवन क्षणभंगुर आहे, म्हणून चांगले कर्म आताच करावे.",
+        "hi": "एक व्यक्ति जाता है तो दूसरा उसका शोक करता है, पर अचानक वह भी आगे चला जाता है। जीवन क्षणभंगुर है, इसलिए अच्छा कर्म अभी करो।",
+        "en": "One dies and another mourns him, and suddenly the mourner too moves on. Life is fleeting, so do good now."
+      }
+    }
+  ]
+}

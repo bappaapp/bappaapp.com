@@ -1,0 +1,63 @@
+{
+  "day": "04-12",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1961,
+      "title": {
+        "mr": "मानवाचे पहिले अंतराळ उड्डाण",
+        "hi": "मनुष्य की पहली अंतरिक्ष उड़ान",
+        "en": "The first human spaceflight"
+      },
+      "text": {
+        "mr": "१२ एप्रिल १९६१ रोजी युरी गागारिन 'व्होस्तोक-१' यानातून पृथ्वीभोवती फिरणारे पहिले मानव ठरले. १०८ मिनिटांच्या या उड्डाणाने अवकाशयुग सुरू झाले.",
+        "hi": "12 अप्रैल 1961 को यूरी गागरिन 'वोस्तोक-1' यान से पृथ्वी की परिक्रमा करने वाले पहले मनुष्य बने। 108 मिनट की इस उड़ान से अंतरिक्ष युग शुरू हुआ।",
+        "en": "On 12 April 1961 Yuri Gagarin, aboard Vostok 1, became the first human to orbit the earth. His 108-minute flight opened the space age."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "विश्वरूपदर्शन",
+        "hi": "विश्वरूप दर्शन",
+        "en": "The cosmic form"
+      },
+      "image": "https://bappaapp.com/art/krishna-charioteer-reins.webp",
+      "scene": "https://bappaapp.com/art/scene-kurukshetra.webp",
+      "text": {
+        "mr": "कुरुक्षेत्रावर गीता सांगताना अर्जुनाने विनंती केली, 'तुमचे खरे रूप मला पाहायचे आहे.' कृष्णाने त्याला दिव्य दृष्टी दिली. अर्जुनाने पाहिले: एकाच देहात असंख्य सूर्य, तारे, पर्वत, समुद्र, सर्व जीव, जन्म आणि मृत्यू. तो थरथरला आणि म्हणाला, 'पुरे, पुन्हा माझा सखा कृष्ण हो.' विश्व किती अफाट आहे हे कळले की आपले लहान अहंकार आपोआप गळून पडतात.",
+        "hi": "कुरुक्षेत्र में गीता सुनाते समय अर्जुन ने विनती की, 'आपका सच्चा रूप मैं देखना चाहता हूँ।' कृष्ण ने उन्हें दिव्य दृष्टि दी। अर्जुन ने देखा: एक ही देह में असंख्य सूर्य, तारे, पर्वत, समुद्र, सब जीव, जन्म और मृत्यु। वे काँप उठे और बोले, 'बस, फिर से मेरे सखा कृष्ण बन जाइए।' संसार कितना विराट है, यह समझ आए तो हमारे छोटे अहंकार अपने आप गिर जाते हैं।",
+        "en": "At Kurukshetra, as Krishna taught the Gita, Arjuna asked, 'Let me see your true form.' Krishna gave him divine sight. Arjuna saw countless suns, stars, mountains, oceans, every creature, birth and death, all in one body. Trembling, he said, 'Enough; be my friend Krishna again.' Once we see how vast the universe is, our small egos fall away by themselves."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पहिले पाऊल नेहमी सर्वात धाडसी असते.",
+        "hi": "पहला क़दम हमेशा सबसे साहसी होता है।",
+        "en": "The first step is always the bravest."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज रात्री आकाशाकडे पाहा आणि तारे मोजायचा प्रयत्न करा.",
+        "hi": "आज रात आकाश की ओर देखिए और तारे गिनने की कोशिश कीजिए।",
+        "en": "Look up at the night sky today and try counting the stars."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "सदा सर्वदा प्रीति रामीं धरावी । दुखाची स्वयें सांडि जीवीं करावी ॥\nदेहेदुःख तें सूख मानीत जावें । विवेकें सदा स्वस्वरूपीं भरावें ॥"
+      },
+      "meaning": {
+        "mr": "सदैव रामावर प्रेम ठेवावे आणि दुःखाचा त्याग करावा. देहाचे दुःखही सुख मानून सहन करावे आणि विवेकाने आत्मस्वरूपात रमावे.",
+        "hi": "सदा-सर्वदा राम में प्रीति रखो और दुख का त्याग करो। देह के दुख को भी सुख मानकर सहो और विवेक से आत्मस्वरूप में रमो।",
+        "en": "Always keep your love on Rama and put sorrow aside. Bear the body's pains as if they were pleasures, and with discernment rest in your true self."
+      }
+    }
+  ]
+}

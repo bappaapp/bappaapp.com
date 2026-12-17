@@ -1,0 +1,63 @@
+{
+  "day": "04-13",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1919,
+      "title": {
+        "mr": "जालियनवाला बाग हत्याकांड",
+        "hi": "जलियाँवाला बाग़ हत्याकांड",
+        "en": "The Jallianwala Bagh massacre"
+      },
+      "text": {
+        "mr": "१३ एप्रिल १९१९, बैसाखीच्या दिवशी अमृतसरच्या जालियनवाला बागेत शांततेने जमलेल्या निःशस्त्र लोकांवर जनरल डायरच्या आदेशाने गोळीबार झाला. शेकडो निष्पाप मारले गेले, आणि स्वातंत्र्यलढ्याला नवी धार आली.",
+        "hi": "13 अप्रैल 1919, बैसाखी के दिन अमृतसर के जलियाँवाला बाग़ में शांति से जमा निहत्थे लोगों पर जनरल डायर के आदेश से गोलियाँ चलाई गईं। सैकड़ों निर्दोष मारे गए, और स्वतंत्रता संग्राम को नई धार मिली।",
+        "en": "On 13 April 1919, the day of Baisakhi, troops under General Dyer opened fire on an unarmed, peaceful crowd at Jallianwala Bagh in Amritsar. Hundreds of innocent people were killed, and the freedom struggle gained a new edge."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नृसिंहाचे प्रकट होणे",
+        "hi": "नृसिंह का प्रकट होना",
+        "en": "Narasimha appears"
+      },
+      "image": "https://bappaapp.com/art/narasimha-lion-avatar.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "हिरण्यकशिपूला वर होता: तो ना माणसाकडून मरेल ना पशूकडून, ना दिवसा ना रात्री, ना घरात ना बाहेर, ना शस्त्राने ना अस्त्राने. उन्मत्त होऊन तो स्वतःला देव म्हणवू लागला. 'तुझा देव या खांबात आहे का?' म्हणत त्याने खांबावर प्रहार केला. खांब फुटला आणि अर्धा मनुष्य, अर्धा सिंह असे नृसिंह प्रकटले. संध्याकाळी, उंबरठ्यावर, नखांनी त्यांनी त्याचा अंत केला. अत्याचार कितीही पळवाटा शोधो, न्याय मार्ग काढतोच.",
+        "hi": "हिरण्यकशिपु को वर था: वह न मनुष्य से मरेगा न पशु से, न दिन में न रात में, न घर में न बाहर, न शस्त्र से न अस्त्र से। उन्मत्त होकर वह स्वयं को भगवान कहने लगा। 'क्या तेरा भगवान इस खंभे में है?' कहकर उसने खंभे पर प्रहार किया। खंभा फटा और आधे मनुष्य, आधे सिंह नृसिंह प्रकट हुए। संध्या के समय, देहली पर, नखों से उन्होंने उसका अंत किया। अत्याचार कितनी भी चालाकी करे, न्याय रास्ता निकाल ही लेता है।",
+        "en": "Hiranyakashipu had a boon: no man or beast could kill him, not by day or night, not inside or outside, not by any weapon. Drunk with power, he declared himself God. 'Is your God in this pillar?' he roared, and struck it. The pillar split open and Narasimha, half man and half lion, emerged. At dusk, on the threshold, with his claws, he ended the tyrant. However many loopholes cruelty finds, justice finds a way."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "निष्पापांचे रक्त कधीच वाया जात नाही.",
+        "hi": "निर्दोषों का रक्त कभी व्यर्थ नहीं जाता।",
+        "en": "The blood of the innocent is never shed in vain."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज स्वातंत्र्यासाठी बलिदान दिलेल्यांसाठी एक मिनिट मौन पाळा.",
+        "hi": "आज आज़ादी के लिए बलिदान देने वालों के लिए एक मिनट का मौन रखिए।",
+        "en": "Keep a minute's silence today for those who died for freedom."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "आलिया भोगासी असावें सादर ।\nदेवावरी भार ठेवूनियां ॥"
+      },
+      "meaning": {
+        "mr": "जे भोग वाट्याला येतील ते धैर्याने स्वीकारावेत आणि सगळा भार देवावर सोडावा.",
+        "hi": "जो भोग हिस्से में आए, उसे धैर्य से स्वीकार करो और सारा भार भगवान पर छोड़ दो।",
+        "en": "Meet whatever comes your way with readiness, leaving the burden on God."
+      }
+    }
+  ]
+}

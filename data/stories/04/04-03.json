@@ -1,0 +1,63 @@
+{
+  "day": "04-03",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1680,
+      "title": {
+        "mr": "छत्रपती शिवाजी महाराज पुण्यतिथी",
+        "hi": "छत्रपति शिवाजी महाराज पुण्यतिथि",
+        "en": "Chhatrapati Shivaji Maharaj's death anniversary"
+      },
+      "text": {
+        "mr": "स्वराज्याचे संस्थापक छत्रपती शिवाजी महाराज यांचे ३ एप्रिल १६८० रोजी रायगडावर निधन झाले. रायगडावर त्यांची समाधी आहे.",
+        "hi": "स्वराज्य के संस्थापक छत्रपति शिवाजी महाराज का 3 अप्रैल 1680 को रायगढ़ पर निधन हुआ। रायगढ़ पर उनकी समाधि है।",
+        "en": "Chhatrapati Shivaji Maharaj, founder of Swarajya, died at Raigad on 3 April 1680. His samadhi is at Raigad."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "तुकोबांनी नाकारलेला नजराणा",
+        "hi": "तुकाराम ने लौटाया नज़राना",
+        "en": "Tukaram returns the king's gifts"
+      },
+      "image": "https://bappaapp.com/art/tukaram-sant.webp",
+      "scene": "https://bappaapp.com/art/scene-pandharpur.webp",
+      "text": {
+        "mr": "तुकोबांच्या कीर्तनाची कीर्ती ऐकून शिवरायांनी त्यांना घोडे, दागिने आणि नजराणा पाठवला. तुकोबांनी नम्रपणे सर्व परत पाठवले आणि अभंगात लिहिले, 'आम्हाला याची गरज नाही; विठ्ठल हेच आमचे धन.' कथा सांगते, शिवराय स्वतः त्यांच्या कीर्तनाला आले आणि त्यांच्यापुढे नतमस्तक झाले. राजाचे मोठेपण संताचा आदर करण्यात, आणि संताचे मोठेपण वैभव नाकारण्यात.",
+        "hi": "तुकाराम के कीर्तन की ख्याति सुनकर शिवाजी ने उन्हें घोड़े, गहने और नज़राना भेजा। तुकाराम ने विनम्रता से सब लौटा दिया और अभंग में लिखा, 'हमें इसकी ज़रूरत नहीं; विट्ठल ही हमारा धन है।' कथा कहती है, शिवाजी स्वयं उनके कीर्तन में आए और उनके आगे नतमस्तक हुए। राजा का बड़प्पन संत के आदर में है, और संत का बड़प्पन वैभव ठुकराने में।",
+        "en": "Hearing of Tukaram's kirtans, Shivaji sent him horses, jewels and gifts. Tukaram humbly sent everything back, writing in an abhang that he had no need of them; Vitthal was his wealth. The story goes that Shivaji then came to his kirtan himself and bowed before him. A king's greatness lies in honouring a saint, a saint's in turning down riches."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "स्वराज्य म्हणजे स्वतःवरचे राज्य, आधी मनावर.",
+        "hi": "स्वराज्य यानी स्वयं पर राज, पहले मन पर।",
+        "en": "Self-rule begins with ruling oneself, first the mind."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज गडावर फिरायला जाण्याचा बेत आखा.",
+        "hi": "आज किसी क़िले की सैर का कार्यक्रम बनाइए।",
+        "en": "Plan a trip to a fort."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "ramdas",
+      "text": {
+        "mr": "जनीं सर्वसूखी असा कोण आहे । विचारें मना तूंचि शोधूनि पाहें ॥\nमना त्वांचि रे पूर्वसंचीत केलें । तयासारिखें भोगणें प्राप्त झालें ॥"
+      },
+      "meaning": {
+        "mr": "या जगात पूर्ण सुखी कोण आहे, हे मना, तूच विचार करून शोधून पाहा. जे कर्म तू पूर्वी केलेस, त्याप्रमाणेच भोग वाट्याला येतात.",
+        "hi": "इस जगत में पूरी तरह सुखी कौन है, हे मन, तुम ही विचार कर खोजकर देखो। जो कर्म तुमने पहले किए, उन्हीं के अनुसार भोग मिलते हैं।",
+        "en": "Who in this world is wholly happy? Think it over, O mind, and search for yourself. What you did before is what you now receive."
+      }
+    }
+  ]
+}

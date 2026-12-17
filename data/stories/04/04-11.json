@@ -1,0 +1,63 @@
+{
+  "day": "04-11",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1827,
+      "title": {
+        "mr": "महात्मा जोतिबा फुले जयंती",
+        "hi": "महात्मा ज्योतिबा फुले जयंती",
+        "en": "Mahatma Jyotiba Phule's birth anniversary"
+      },
+      "text": {
+        "mr": "सत्यशोधक समाजाचे संस्थापक महात्मा जोतिराव फुले यांचा जन्म ११ एप्रिल १८२७ रोजी झाला. 'विद्येविना मती गेली' म्हणत त्यांनी शिक्षण आणि समतेचा लढा उभारला.",
+        "hi": "सत्यशोधक समाज के संस्थापक महात्मा ज्योतिराव फुले का जन्म 11 अप्रैल 1827 को हुआ। 'विद्या बिना मति गई' कहते हुए उन्होंने शिक्षा और समता का संघर्ष खड़ा किया।",
+        "en": "Mahatma Jyotirao Phule, founder of the Satyashodhak Samaj, was born on 11 April 1827. 'Without learning, wisdom is lost,' he said, and fought for education and equality."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "निषादराज गुहाची मिठी",
+        "hi": "निषादराज गुह का आलिंगन",
+        "en": "Rama embraces Guha"
+      },
+      "image": "https://bappaapp.com/art/rama-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "वनवासाला निघालेले राम शृंगवेरपूरला पोहोचले. तिथला निषादराज गुह, नावाड्यांचा आणि शिकाऱ्यांचा नेता, संकोचाने दूर उभा राहिला. राजकुमारासमोर आपण कोण, असे त्याला वाटले. पण रामाने पुढे होऊन त्याला मिठी मारली आणि 'मित्र' म्हणून हाक मारली. गुहाने आयुष्यभर ती मैत्री जपली. माणसाची किंमत जन्माने नव्हे, मनाने ठरते.",
+        "hi": "वनवास को निकले राम शृंगवेरपुर पहुँचे। वहाँ के निषादराज गुह, नाविकों और शिकारियों के मुखिया, संकोच से दूर खड़े रहे। राजकुमार के आगे हम कौन, ऐसा उन्हें लगा। पर राम ने आगे बढ़कर उन्हें गले लगाया और 'मित्र' कहकर पुकारा। गुह ने जीवन भर वह मित्रता निभाई। इंसान का मूल्य जन्म से नहीं, मन से तय होता है।",
+        "en": "Going into exile, Rama reached Shringaverapura. Guha, chief of the Nishad boatmen and hunters, stood back shyly, feeling unworthy before a prince. But Rama stepped forward, embraced him and called him friend. Guha cherished that friendship all his life. A person's worth is measured by the heart, not by birth."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शिक्षण हेच परिवर्तनाचे सर्वात मोठे शस्त्र.",
+        "hi": "शिक्षा ही परिवर्तन का सबसे बड़ा हथियार है।",
+        "en": "Education is the greatest tool of change."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्या गरजू मुलाला वही-पेन भेट द्या.",
+        "hi": "आज किसी ज़रूरतमंद बच्चे को कॉपी-पेन भेंट कीजिए।",
+        "en": "Give a notebook and pen to a child in need today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "साधुसंत येती घरा ।\nतोचि दिवाळी दसरा ॥"
+      },
+      "meaning": {
+        "mr": "ज्या दिवशी घरी साधुसंत येतात, तोच आमच्यासाठी दिवाळी-दसऱ्यासारखा सण.",
+        "hi": "जिस दिन घर में साधु-संत आते हैं, वही हमारे लिए दिवाली-दशहरा है।",
+        "en": "The day saints come to our home is our Diwali and Dasara."
+      }
+    }
+  ]
+}

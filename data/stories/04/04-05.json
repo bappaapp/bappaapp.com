@@ -1,0 +1,63 @@
+{
+  "day": "04-05",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1919,
+      "title": {
+        "mr": "राष्ट्रीय सागरी दिन",
+        "hi": "राष्ट्रीय समुद्री दिवस",
+        "en": "National Maritime Day"
+      },
+      "text": {
+        "mr": "५ एप्रिल १९१९ रोजी सिंधिया स्टीम नेव्हिगेशन कंपनीचे 'एसएस लॉयल्टी' हे पहिले भारतीय मालकीचे जहाज मुंबईहून लंडनला निघाले. भारतीय सागरी व्यापाराच्या या टप्प्याचे स्मरण आज होते.",
+        "hi": "5 अप्रैल 1919 को सिंधिया स्टीम नेविगेशन कंपनी का 'एसएस लॉयल्टी', पहला भारतीय स्वामित्व वाला जहाज़, मुंबई से लंदन रवाना हुआ। भारतीय समुद्री व्यापार के इस पड़ाव को आज याद किया जाता है।",
+        "en": "On 5 April 1919 the SS Loyalty of the Scindia Steam Navigation Company, the first Indian-owned ship, sailed from Bombay to London. National Maritime Day marks that milestone."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "हनुमान आणि सुरसा",
+        "hi": "हनुमान और सुरसा",
+        "en": "Hanuman and Surasa"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "लंकेकडे उडताना समुद्रात सुरसा नावाची नागमाता आडवी आली: 'मला वर आहे, जो येईल त्याला मी खाईन.' हनुमानाने आपले शरीर मोठे केले, तसे सुरसेने तोंड मोठे केले. हनुमान आणखी मोठा, ती आणखी. मग हनुमान अचानक अंगठ्याएवढा झाला, तिच्या तोंडात शिरून क्षणात बाहेर आला. सुरसा हसली, 'तुझी बुद्धी पाहायची होती. जा, यशस्वी हो!' बळ हरते तिथे युक्ती जिंकते.",
+        "hi": "लंका की ओर उड़ते समय समुद्र में सुरसा नाम की नागमाता रास्ते में आई: 'मुझे वर है, जो आएगा उसे मैं खाऊँगी।' हनुमान ने अपना शरीर बड़ा किया, तो सुरसा ने मुँह बड़ा किया। हनुमान और बड़े, वह और। फिर हनुमान अचानक अँगूठे जितने छोटे हुए, उसके मुँह में जाकर पल भर में बाहर आ गए। सुरसा मुस्कुराई, 'तुम्हारी बुद्धि परखनी थी। जाओ, सफल हो!' जहाँ बल हारता है, वहाँ युक्ति जीतती है।",
+        "en": "As Hanuman flew over the sea to Lanka, the serpent-mother Surasa blocked his way: 'I have a boon; whoever passes, I eat.' Hanuman made himself bigger, and she opened her mouth wider. He grew larger, and so did she. Then suddenly he shrank to the size of a thumb, darted into her mouth and out again in a flash. Surasa laughed: 'I only wanted to test your wits. Go, and succeed!' Where strength fails, cleverness wins."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "समुद्र भीतीचा नव्हे, संधीचा मार्ग आहे.",
+        "hi": "समुद्र डर का नहीं, अवसर का मार्ग है।",
+        "en": "The sea is a road of opportunity, not of fear."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "अडथळा मोठा असेल तर कधी कधी लहान होऊन वाट काढा.",
+        "hi": "बाधा बड़ी हो तो कभी-कभी छोटा बनकर राह निकालिए।",
+        "en": "When the obstacle is big, sometimes make yourself small to get past."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "तीर्थ विठ्ठल क्षेत्र विठ्ठल ।\nदेव विठ्ठल देवपूजा विठ्ठल ॥"
+      },
+      "meaning": {
+        "mr": "माझे तीर्थ विठ्ठल, माझे क्षेत्र विठ्ठल; देवही विठ्ठल आणि देवपूजाही विठ्ठलच.",
+        "hi": "मेरा तीर्थ विट्ठल, मेरा क्षेत्र विट्ठल; देव भी विट्ठल और देवपूजा भी विट्ठल।",
+        "en": "Vitthal is my pilgrimage and my holy place; Vitthal is God, and Vitthal is the worship too."
+      }
+    }
+  ]
+}

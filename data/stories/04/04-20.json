@@ -1,0 +1,62 @@
+{
+  "day": "04-20",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1902,
+      "title": {
+        "mr": "क्युरी दांपत्याने रेडियम वेगळे केले",
+        "hi": "क्यूरी दंपति ने रेडियम अलग किया",
+        "en": "The Curies isolate radium"
+      },
+      "text": {
+        "mr": "मेरी आणि पिअर क्युरी यांनी २० एप्रिल १९०२ रोजी रेडियम हे मूलद्रव्य वेगळे केल्याचे सांगितले जाते. मेरी क्युरी दोन वेगवेगळ्या विज्ञानशाखांत नोबेल मिळवणाऱ्या पहिल्या व्यक्ती ठरल्या.",
+        "hi": "मैरी और पियरे क्यूरी ने 20 अप्रैल 1902 को रेडियम तत्व अलग किया, ऐसा बताया जाता है। मैरी क्यूरी दो अलग विज्ञान शाखाओं में नोबेल पाने वाली पहली व्यक्ति बनीं।",
+        "en": "Marie and Pierre Curie are recorded as having isolated radium on 20 April 1902. Marie Curie became the first person to win Nobel Prizes in two different sciences."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सूर्य आणि संज्ञा",
+        "hi": "सूर्य और संज्ञा",
+        "en": "Surya and Sanjna"
+      },
+      "image": "https://bappaapp.com/art/surya-sun-god.webp",
+      "text": {
+        "mr": "सूर्यदेवाची पत्नी संज्ञा हिला सूर्याचे प्रखर तेज सहन होत नसे. ती आपली छाया मागे ठेवून तपश्चर्येला निघून गेली. सत्य कळल्यावर सूर्य रागावला नाही; त्याने विश्वकर्म्याला सांगून आपले तेज थोडे कमी करून घेतले, जेणेकरून प्रिय व्यक्तीला ते सहन होईल. मग संज्ञा परत आली. आपली शक्ती इतरांना दुखावत असेल, तर ती सौम्य करणे हीच खरी शक्ती.",
+        "hi": "सूर्यदेव की पत्नी संज्ञा सूर्य का प्रखर तेज सहन नहीं कर पाती थीं। वे अपनी छाया पीछे छोड़कर तपस्या को चली गईं। सच जानकर सूर्य क्रोधित नहीं हुए; उन्होंने विश्वकर्मा से कहकर अपना तेज कुछ कम करवाया, ताकि प्रियजन उसे सह सकें। तब संज्ञा लौट आईं। अपनी शक्ति दूसरों को चोट पहुँचाए, तो उसे सौम्य करना ही सच्ची शक्ति है।",
+        "en": "Sanjna, wife of the sun god, could not bear his blazing radiance. Leaving her shadow in her place, she went away to do penance. When Surya learned the truth he did not rage; he asked Vishwakarma to trim some of his brilliance so that the one he loved could bear it. Then Sanjna returned. If your strength hurts others, softening it is real strength."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "संशोधनात अपयश नसते; असतात फक्त नवे प्रश्न.",
+        "hi": "शोध में असफलता नहीं होती; होते हैं केवल नए प्रश्न।",
+        "en": "In research there is no failure, only new questions."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणत्याही कामात पूर्ण लक्ष देऊन एक तास काम करा.",
+        "hi": "आज किसी भी काम में पूरा ध्यान लगाकर एक घंटा काम कीजिए।",
+        "en": "Give one hour of complete focus to a task today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "namdev",
+      "text": {
+        "mr": "देह जावो अथवा राहो ।\nपांडुरंगीं दृढ भावो ॥"
+      },
+      "meaning": {
+        "mr": "हा देह राहो किंवा जावो, पांडुरंगावरची माझी श्रद्धा दृढ राहो.",
+        "hi": "यह देह रहे या जाए, पांडुरंग पर मेरी श्रद्धा अटल रहे।",
+        "en": "Whether this body stays or goes, may my faith in Pandurang stay firm."
+      }
+    }
+  ]
+}

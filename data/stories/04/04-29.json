@@ -1,0 +1,63 @@
+{
+  "day": "04-29",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1848,
+      "title": {
+        "mr": "राजा रविवर्मा जयंती",
+        "hi": "राजा रवि वर्मा जयंती",
+        "en": "Raja Ravi Varma's birth anniversary"
+      },
+      "text": {
+        "mr": "देवदेवतांना घराघरांत पोहोचवणारे चित्रकार राजा रविवर्मा यांचा जन्म २९ एप्रिल १८४८ रोजी केरळमध्ये झाला. लोणावळ्याजवळील त्यांच्या छापखान्यातून त्यांची चित्रे सामान्यांपर्यंत पोहोचली. आज आंतरराष्ट्रीय नृत्य दिनही आहे.",
+        "hi": "देवी-देवताओं को घर-घर पहुँचाने वाले चित्रकार राजा रवि वर्मा का जन्म 29 अप्रैल 1848 को केरल में हुआ। लोनावला के पास उनके छापेख़ाने से उनके चित्र आम लोगों तक पहुँचे। आज अंतरराष्ट्रीय नृत्य दिवस भी है।",
+        "en": "Raja Ravi Varma, the painter who brought images of the gods into every home, was born in Kerala on 29 April 1848. His printing press near Lonavala carried his pictures to ordinary people. Today is also International Dance Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शेषशायी विष्णू",
+        "hi": "शेषशायी विष्णु",
+        "en": "Vishnu resting on the cosmic serpent"
+      },
+      "image": "https://bappaapp.com/art/vishnu-four-arms.webp",
+      "scene": "https://bappaapp.com/art/scene-vaikuntha.webp",
+      "text": {
+        "mr": "क्षीरसागरात शेषनागाच्या शय्येवर विष्णू योगनिद्रेत असतात आणि लक्ष्मी त्यांचे पाय चुरत असते. त्यांच्या नाभीतून उमललेल्या कमळावर ब्रह्मदेव बसून सृष्टी निर्माण करतात. ही प्रतिमा सांगते: सगळ्या जगाचा पालनकर्ता शांत आणि विश्रांत आहे, आणि तरीही सजग. गोंधळाच्या मध्यभागीही मनाची शांती ठेवणे हीच खरी शक्ती.",
+        "hi": "क्षीरसागर में शेषनाग की शय्या पर विष्णु योगनिद्रा में होते हैं और लक्ष्मी उनके चरण दबाती हैं। उनकी नाभि से खिले कमल पर ब्रह्मा बैठकर सृष्टि रचते हैं। यह छवि कहती है: पूरे संसार का पालनहार शांत और विश्रांत है, और फिर भी सजग। उथल-पुथल के बीच भी मन की शांति रखना ही सच्ची शक्ति है।",
+        "en": "In the ocean of milk, Vishnu lies in yogic sleep on the coils of Shesha while Lakshmi tends his feet. From his navel blooms a lotus on which Brahma sits and creates the world. The image tells us: the sustainer of the universe is calm and at rest, yet fully aware. Keeping the mind peaceful in the middle of turmoil is true power."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कला देवाला माणसाच्या जवळ आणते.",
+        "hi": "कला ईश्वर को मनुष्य के पास लाती है।",
+        "en": "Art brings God closer to people."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज घरातील एखादी भिंत किंवा कोपरा सुंदर सजवा.",
+        "hi": "आज घर की कोई दीवार या कोना सुंदर सजाइए।",
+        "en": "Make a wall or corner of your home beautiful today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "चलां कल्पतरूंचे आरव । चेतनाचिंतामणींचें गाव ॥\nबोलते जे अर्णव । पीयूषाचे ॥"
+      },
+      "meaning": {
+        "mr": "संत म्हणजे चालती-फिरती कल्पवृक्षांची बने, जिवंत चिंतामणींची गावे आणि बोलणारे अमृताचे सागर.",
+        "hi": "संत चलते-फिरते कल्पवृक्षों के वन हैं, जीवित चिंतामणियों के गाँव और बोलते हुए अमृत के सागर।",
+        "en": "The saints are walking groves of wish-granting trees, villages of living wish-jewels, oceans of nectar that speak."
+      }
+    }
+  ]
+}

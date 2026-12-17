@@ -1,0 +1,63 @@
+{
+  "day": "04-27",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1791,
+      "title": {
+        "mr": "सॅम्युएल मोर्स जन्मदिन",
+        "hi": "सैमुअल मोर्स जन्मदिवस",
+        "en": "Samuel Morse's birthday"
+      },
+      "text": {
+        "mr": "तारायंत्र आणि 'मोर्स कोड' विकसित करणारे सॅम्युएल मोर्स यांचा जन्म २७ एप्रिल १७९१ रोजी अमेरिकेत झाला. ठिपके आणि रेघांच्या भाषेने जग जवळ आले.",
+        "hi": "टेलीग्राफ़ और 'मोर्स कोड' विकसित करने वाले सैमुअल मोर्स का जन्म 27 अप्रैल 1791 को अमेरिका में हुआ। बिंदु और रेखाओं की भाषा ने दुनिया को पास ला दिया।",
+        "en": "Samuel Morse, who developed the telegraph and Morse code, was born in the United States on 27 April 1791. A language of dots and dashes brought the world closer."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "सीतेने टाकलेले दागिने",
+        "hi": "सीता के गिराए गहने",
+        "en": "Sita's trail of jewels"
+      },
+      "image": "https://bappaapp.com/art/sita-lotus.webp",
+      "scene": "https://bappaapp.com/art/scene-danda-forest.webp",
+      "text": {
+        "mr": "रावण सीतेला आकाशमार्गे नेत असताना तिने खाली पर्वतावर काही वानर पाहिले. धैर्य न सोडता तिने आपल्या उत्तरीयात दागिने बांधून खाली टाकले; राम या मार्गाने आले तर त्यांना खूण मिळावी म्हणून. पुढे सुग्रीवाने ते दागिने रामाला दाखवले आणि सीता कोणत्या दिशेला गेली हे कळले. संकटातही शांत डोक्याने दिलेला एक संकेत मोठा मार्ग दाखवतो.",
+        "hi": "रावण सीता को आकाश मार्ग से ले जा रहा था, तब उन्होंने नीचे पर्वत पर कुछ वानर देखे। धैर्य न खोते हुए उन्होंने अपने उत्तरीय में गहने बाँधकर नीचे गिरा दिए; राम इस रास्ते आएँ तो उन्हें निशान मिले। आगे सुग्रीव ने वे गहने राम को दिखाए और पता चला कि सीता किस दिशा में गईं। संकट में भी शांत मन से दिया एक संकेत बड़ी राह दिखाता है।",
+        "en": "As Ravana carried Sita through the sky, she spotted some monkeys on a mountain below. Keeping her head, she tied her jewels in her shawl and dropped them, so that Rama, if he came that way, would have a sign. Later Sugriva showed the jewels to Rama, and he knew which way she had gone. One signal sent with a calm mind, even in danger, can light the whole way."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "संवाद कितका लहान असो, तो वेळेवर पोहोचणे महत्त्वाचे.",
+        "hi": "संदेश कितना भी छोटा हो, समय पर पहुँचना ज़रूरी है।",
+        "en": "However short the message, what matters is that it arrives in time."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "घरातील सर्वांचे आपत्कालीन फोन नंबर लिहून ठेवा.",
+        "hi": "घर के सभी लोगों के आपातकालीन फ़ोन नंबर लिखकर रखिए।",
+        "en": "Write down emergency phone numbers for everyone at home."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "विठू माझा लेकुरवाळा ।\nसंगें गोपाळांचा मेळा ॥"
+      },
+      "meaning": {
+        "mr": "माझा विठ्ठल लेकरांनी वेढलेला आहे; त्याच्यासोबत नेहमी भक्तांचा मेळा असतो.",
+        "hi": "मेरे विट्ठल बच्चों से घिरे रहते हैं; उनके साथ सदा भक्तों का मेला रहता है।",
+        "en": "My Vitthal is surrounded by children; a gathering of devotees is always with him."
+      }
+    }
+  ]
+}

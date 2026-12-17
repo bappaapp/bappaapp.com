@@ -1,0 +1,63 @@
+{
+  "day": "04-24",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1973,
+      "title": {
+        "mr": "सचिन तेंडुलकर जन्मदिन",
+        "hi": "सचिन तेंदुलकर जन्मदिवस",
+        "en": "Sachin Tendulkar's birthday"
+      },
+      "text": {
+        "mr": "'क्रिकेटचा देव' म्हणवला जाणारा भारतरत्न सचिन तेंडुलकर याचा जन्म २४ एप्रिल १९७३ रोजी मुंबईत झाला. शंभर आंतरराष्ट्रीय शतके करणारा तो पहिला फलंदाज. आज राष्ट्रीय पंचायत राज दिनही आहे.",
+        "hi": "'क्रिकेट के भगवान' कहे जाने वाले भारत रत्न सचिन तेंदुलकर का जन्म 24 अप्रैल 1973 को मुंबई में हुआ। सौ अंतरराष्ट्रीय शतक बनाने वाले वे पहले बल्लेबाज़ हैं। आज राष्ट्रीय पंचायती राज दिवस भी है।",
+        "en": "Sachin Tendulkar, the Bharat Ratna often called the 'god of cricket', was born in Mumbai on 24 April 1973. He was the first batsman to score a hundred international centuries. Today is also National Panchayati Raj Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "शिवधनुष्य भंग",
+        "hi": "शिव धनुष भंग",
+        "en": "Rama breaks Shiva's bow"
+      },
+      "image": "https://bappaapp.com/art/rama-bow-arrow.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "सीतेच्या स्वयंवरात राजा जनकाची अट होती: शिवाचे प्रचंड धनुष्य उचलून त्याला प्रत्यंचा चढवणारा सीतेशी विवाह करेल. अनेक बलाढ्य राजे आले, पण धनुष्य हललेही नाही. मग गुरू विश्वामित्रांच्या आज्ञेने तरुण राम उठला, नम्रपणे नमस्कार केला आणि सहजपणे धनुष्य उचलले. प्रत्यंचा ओढताच ते कडाडून मोडले. नम्रता आणि आत्मविश्वास एकत्र आले की अशक्य कामही सहज होते.",
+        "hi": "सीता के स्वयंवर में राजा जनक की शर्त थी: शिव का विशाल धनुष उठाकर उस पर प्रत्यंचा चढ़ाने वाला सीता से विवाह करेगा। अनेक बलवान राजा आए, पर धनुष हिला तक नहीं। फिर गुरु विश्वामित्र की आज्ञा से युवा राम उठे, विनम्रता से प्रणाम किया और सहज ही धनुष उठा लिया। प्रत्यंचा खींचते ही वह कड़ककर टूट गया। विनम्रता और आत्मविश्वास साथ आएँ तो असंभव काम भी सहज हो जाता है।",
+        "en": "At Sita's swayamvara, King Janaka set a condition: whoever could lift Shiva's mighty bow and string it would marry her. Many powerful kings tried; the bow did not even stir. Then, at his teacher Vishwamitra's word, young Rama rose, bowed humbly and lifted it with ease. As he drew the string, the bow snapped with a crack like thunder. When humility meets self-belief, the impossible becomes easy."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "विक्रम मोडण्यासाठी आधी रोज मेहनत करावी लागते.",
+        "hi": "रिकॉर्ड तोड़ने के लिए पहले रोज़ मेहनत करनी पड़ती है।",
+        "en": "Records are broken by daily hard work first."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज आपल्या गावाच्या किंवा वॉर्डच्या एखाद्या प्रश्नात सहभागी व्हा.",
+        "hi": "आज अपने गाँव या वार्ड के किसी मुद्दे में भाग लीजिए।",
+        "en": "Take part in a local issue in your village or ward today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "वर्षत सकळमंगळीं । ईश्वरनिष्ठांची मांदियाळी ॥\nअनवरत भूमंडळीं । भेटतु भूतां ॥"
+      },
+      "meaning": {
+        "mr": "सर्व मंगलांचा वर्षाव करणारे ईश्वरभक्तांचे समूह पृथ्वीवर सतत सर्व जीवांना भेटत राहोत.",
+        "hi": "सब मंगल बरसाने वाले ईश्वरनिष्ठ भक्तों के समूह धरती पर निरंतर सब जीवों से मिलते रहें।",
+        "en": "May gatherings of the devout, showering every blessing, keep meeting all beings across the earth."
+      }
+    }
+  ]
+}

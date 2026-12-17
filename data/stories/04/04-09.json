@@ -1,0 +1,62 @@
+{
+  "day": "04-09",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1893,
+      "title": {
+        "mr": "राहुल सांकृत्यायन जयंती",
+        "hi": "राहुल सांकृत्यायन जयंती",
+        "en": "Rahul Sankrityayan's birth anniversary"
+      },
+      "text": {
+        "mr": "'महापंडित' राहुल सांकृत्यायन यांचा जन्म ९ एप्रिल १८९३ रोजी झाला. तिबेटपासून रशियापर्यंत प्रवास करून त्यांनी दुर्मीळ ग्रंथ भारतात आणले. ते हिंदी प्रवासवर्णनाचे जनक मानले जातात.",
+        "hi": "'महापंडित' राहुल सांकृत्यायन का जन्म 9 अप्रैल 1893 को हुआ। तिब्बत से रूस तक यात्रा कर उन्होंने दुर्लभ ग्रंथ भारत लाए। वे हिंदी यात्रा साहित्य के जनक माने जाते हैं।",
+        "en": "Rahul Sankrityayan, the 'Mahapandit', was born on 9 April 1893. Travelling from Tibet to Russia, he brought rare manuscripts back to India, and is regarded as the father of Hindi travel writing."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "मोर कार्तिकेयाचे वाहन कसा झाला",
+        "hi": "मोर कार्तिकेय का वाहन कैसे बना",
+        "en": "How the peacock came to carry Kartikeya"
+      },
+      "image": "https://bappaapp.com/art/mayura-peacock-vahana.webp",
+      "text": {
+        "mr": "कार्तिकेयाने सूरपद्म असुराशी युद्ध केले, तेव्हा पराभव दिसताच असुराने आंब्याच्या झाडाचे रूप घेतले. कार्तिकेयाने आपल्या शक्तीने झाड दुभंगले; एका भागाचा मोर झाला आणि दुसऱ्याचा कोंबडा. कार्तिकेयाने कृपा करून मोराला आपले वाहन केले आणि कोंबड्याला ध्वजावर स्थान दिले. पराभूत शत्रूलाही सेवेची संधी देणे हे खऱ्या विजेत्याचे लक्षण.",
+        "hi": "कार्तिकेय ने सूरपद्म असुर से युद्ध किया, तो हार दिखते ही असुर ने आम के पेड़ का रूप ले लिया। कार्तिकेय ने अपनी शक्ति से पेड़ को चीर दिया; एक भाग मोर बना और दूसरा मुर्गा। कार्तिकेय ने कृपा कर मोर को अपना वाहन बनाया और मुर्गे को ध्वज पर स्थान दिया। हारे हुए शत्रु को भी सेवा का अवसर देना सच्चे विजेता का लक्षण है।",
+        "en": "When Kartikeya fought the demon Surapadma, the demon, facing defeat, turned into a mango tree. Kartikeya split the tree with his spear; one half became a peacock and the other a rooster. In his grace Kartikeya made the peacock his mount and set the rooster on his banner. Giving even a defeated enemy a chance to serve is the mark of a true victor."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "प्रवास हे सर्वात मोठे विद्यापीठ.",
+        "hi": "यात्रा सबसे बड़ा विश्वविद्यालय है।",
+        "en": "Travel is the greatest university."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "या सुटीत एक नवे ठिकाण पाहण्याचा बेत करा.",
+        "hi": "इन छुट्टियों में किसी नई जगह जाने की योजना बनाइए।",
+        "en": "Plan to see somewhere new this holiday."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "जें जें भेटे भूत । तें तें मानिजे भगवंत ॥\nहा भक्तियोगु निश्चित । जाण माझा ॥"
+      },
+      "meaning": {
+        "mr": "जो जो जीव भेटेल, त्याला भगवंत मानावे; हाच माझा खरा भक्तियोग आहे असे भगवान सांगतात.",
+        "hi": "जो भी जीव मिले, उसे भगवान मानो; यही मेरा सच्चा भक्तियोग है, ऐसा भगवान कहते हैं।",
+        "en": "See God in every being you meet; this, says the Lord, is surely my path of devotion."
+      }
+    }
+  ]
+}

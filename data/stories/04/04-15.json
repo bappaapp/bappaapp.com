@@ -1,0 +1,63 @@
+{
+  "day": "04-15",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1452,
+      "title": {
+        "mr": "लिओनार्डो दा विंची जन्मदिन",
+        "hi": "लियोनार्डो दा विंची जन्मदिवस",
+        "en": "Leonardo da Vinci's birthday"
+      },
+      "text": {
+        "mr": "'मोनालिसा' चे चित्रकार, वैज्ञानिक आणि संशोधक लिओनार्डो दा विंची यांचा जन्म १५ एप्रिल १४५२ रोजी इटलीत झाला. कला आणि विज्ञान दोन्हींत त्यांची प्रतिभा अद्वितीय होती.",
+        "hi": "'मोनालिसा' के चित्रकार, वैज्ञानिक और आविष्कारक लियोनार्डो दा विंची का जन्म 15 अप्रैल 1452 को इटली में हुआ। कला और विज्ञान दोनों में उनकी प्रतिभा अद्वितीय थी।",
+        "en": "Leonardo da Vinci, painter of the Mona Lisa, scientist and inventor, was born in Italy on 15 April 1452. His genius in both art and science was unmatched."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "मयसभेतील दुर्योधन",
+        "hi": "मय सभा में दुर्योधन",
+        "en": "Duryodhana in the Hall of Illusions"
+      },
+      "image": "https://bappaapp.com/art/duryodhana-gada.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "मय नावाच्या अद्भुत शिल्पकाराने पांडवांसाठी इंद्रप्रस्थात मयसभा बांधली. तिथे जमीन पाण्यासारखी आणि पाणी जमिनीसारखे भासायचे. दुर्योधन ती पाहायला आला; कोरड्या जमिनीवर त्याने वस्त्रे सावरली आणि पाण्यात मात्र धाडकन पडला. कोणी तरी हसले, आणि त्या हसण्याने त्याच्या मनात सूडाचे बीज रुजले. एखाद्याच्या चुकीवर हसणे कधी कधी मोठ्या संघर्षाचे कारण ठरते.",
+        "hi": "मय नाम के अद्भुत शिल्पी ने पांडवों के लिए इंद्रप्रस्थ में मय सभा बनाई। वहाँ ज़मीन पानी जैसी और पानी ज़मीन जैसा दिखता था। दुर्योधन उसे देखने आया; सूखी ज़मीन पर उसने वस्त्र समेटे और पानी में धड़ाम से गिर पड़ा। कोई हँस पड़ा, और उस हँसी ने उसके मन में बदले का बीज बो दिया। किसी की भूल पर हँसना कभी-कभी बड़े संघर्ष का कारण बनता है।",
+        "en": "Maya, a marvellous architect, built a palace hall for the Pandavas at Indraprastha where floors looked like water and water looked like floor. When Duryodhana visited, he lifted his robes over dry ground and then fell headlong into a pool. Someone laughed, and that laughter planted a seed of revenge in his heart. Laughing at someone's mistake can start a great conflict."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "कुतूहल आणि कल्पना एकत्र आले की चमत्कार घडतात.",
+        "hi": "जिज्ञासा और कल्पना मिलें तो चमत्कार होते हैं।",
+        "en": "When curiosity meets imagination, wonders happen."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखादे चित्र काढा, जरी ते रेघोट्याच असले तरी.",
+        "hi": "आज कोई चित्र बनाइए, भले वह आड़ी-तिरछी रेखाएँ ही हों।",
+        "en": "Draw something today, even if it's only scribbles."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "मन करा रे प्रसन्न । सर्व सिद्धीचें कारण ॥\nमोक्ष अथवा बंधन । सुख समाधान इच्छा ते ॥"
+      },
+      "meaning": {
+        "mr": "मन प्रसन्न ठेवा, कारण प्रसन्न मन हेच सर्व यशाचे मूळ आहे. बंधन, मोक्ष, सुख आणि समाधान हे सारे मनावरच अवलंबून आहे.",
+        "hi": "मन को प्रसन्न रखो, क्योंकि प्रसन्न मन ही हर सिद्धि की जड़ है। बंधन, मोक्ष, सुख और संतोष, सब मन पर ही निर्भर है।",
+        "en": "Keep the mind cheerful, for it is the root of every achievement. Bondage or freedom, joy or peace: all follow the mind."
+      }
+    }
+  ]
+}

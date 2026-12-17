@@ -1,0 +1,62 @@
+{
+  "day": "04-23",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1995,
+      "title": {
+        "mr": "जागतिक पुस्तक दिन",
+        "hi": "विश्व पुस्तक दिवस",
+        "en": "World Book Day"
+      },
+      "text": {
+        "mr": "युनेस्कोने १९९५ मध्ये २३ एप्रिल हा जागतिक पुस्तक आणि प्रताधिकार दिन म्हणून घोषित केला. विल्यम शेक्सपिअर यांचे निधनही २३ एप्रिल १६१६ रोजी झाले होते.",
+        "hi": "यूनेस्को ने 1995 में 23 अप्रैल को विश्व पुस्तक एवं कॉपीराइट दिवस घोषित किया। विलियम शेक्सपियर का निधन भी 23 अप्रैल 1616 को हुआ था।",
+        "en": "In 1995 UNESCO declared 23 April World Book and Copyright Day. William Shakespeare also died on 23 April 1616."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "हनुमानाने समुद्रात टाकलेले रामायण",
+        "hi": "हनुमान ने समुद्र में डाली रामायण",
+        "en": "Hanuman's Ramayana thrown into the sea"
+      },
+      "image": "https://bappaapp.com/art/hanuman-gada.webp",
+      "text": {
+        "mr": "कथा सांगते, युद्धानंतर हनुमानाने हिमालयातील शिळांवर नखांनी आपले रामायण कोरले. वाल्मीकी ते पाहायला आले आणि त्याचे सौंदर्य पाहून उदास झाले; हे पाहिल्यावर माझे रामायण कोण वाचणार, असे त्यांना वाटले. हनुमानाने क्षणाचाही विचार न करता त्या शिळा समुद्रात फेकून दिल्या: 'मला कीर्ती नको, फक्त रामाचे स्मरण हवे.' निःस्वार्थ लेखन हेच खरे साहित्य.",
+        "hi": "कथा कहती है, युद्ध के बाद हनुमान ने हिमालय की शिलाओं पर नाख़ूनों से अपनी रामायण उकेरी। वाल्मीकि उसे देखने आए और उसकी सुंदरता देखकर उदास हो गए; इसे देखने के बाद मेरी रामायण कौन पढ़ेगा, उन्हें लगा। हनुमान ने पल भर भी सोचे बिना वे शिलाएँ समुद्र में फेंक दीं: 'मुझे कीर्ति नहीं, केवल राम का स्मरण चाहिए।' निःस्वार्थ लेखन ही सच्चा साहित्य है।",
+        "en": "The story goes that after the war Hanuman carved his own Ramayana into Himalayan rocks with his nails. Valmiki came to see it and grew sad at its beauty, wondering who would read his version now. Without a moment's thought, Hanuman flung the rocks into the sea: 'I want no fame, only to remember Rama.' Writing without ego is true literature."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "पुस्तक हा असा मित्र आहे जो कधीच साथ सोडत नाही.",
+        "hi": "किताब ऐसा मित्र है जो कभी साथ नहीं छोड़ता।",
+        "en": "A book is a friend who never leaves."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज वीस पाने वाचा; उद्यापासून ही सवय करा.",
+        "hi": "आज बीस पन्ने पढ़िए; कल से इसे आदत बनाइए।",
+        "en": "Read twenty pages today, and make it a habit from tomorrow."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "उजळावया आलों वाटा ।\nखरा खोटा निवाडा ॥"
+      },
+      "meaning": {
+        "mr": "आम्ही वाट उजळून दाखवायला आलो आहोत, खरे आणि खोटे यांचा निवाडा करायला.",
+        "hi": "हम राह रोशन करने आए हैं, सच और झूठ का फ़ैसला करने।",
+        "en": "We have come to light up the path, and to sort the true from the false."
+      }
+    }
+  ]
+}

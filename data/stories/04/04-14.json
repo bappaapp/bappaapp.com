@@ -1,0 +1,62 @@
+{
+  "day": "04-14",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1891,
+      "title": {
+        "mr": "डॉ. बाबासाहेब आंबेडकर जयंती",
+        "hi": "डॉ. बाबासाहेब आंबेडकर जयंती",
+        "en": "Dr Babasaheb Ambedkar's birth anniversary"
+      },
+      "text": {
+        "mr": "भारतीय संविधानाचे शिल्पकार डॉ. भीमराव रामजी आंबेडकर यांचा जन्म १४ एप्रिल १८९१ रोजी महू येथे झाला. 'शिका, संघटित व्हा, संघर्ष करा' हा त्यांचा मंत्र आजही प्रेरणा देतो.",
+        "hi": "भारतीय संविधान के शिल्पकार डॉ. भीमराव रामजी आंबेडकर का जन्म 14 अप्रैल 1891 को महू में हुआ। 'शिक्षित बनो, संगठित रहो, संघर्ष करो' उनका मंत्र आज भी प्रेरणा देता है।",
+        "en": "Dr Bhimrao Ramji Ambedkar, architect of the Indian Constitution, was born at Mhow on 14 April 1891. His call, 'Educate, organise, agitate', still inspires."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "रविदासांची गंगा",
+        "hi": "रविदास और गंगा",
+        "en": "Ravidas and the Ganga"
+      },
+      "image": "https://bappaapp.com/art/ganga-water-pot.webp",
+      "text": {
+        "mr": "संत रविदास चर्मकाराचे काम करत आणि भक्ती करत. एक ब्राह्मण गंगास्नानाला निघाला तेव्हा रविदासांनी त्याला एक पैसा दिला: 'हा गंगामाईला दे, पण ती हात पुढे करेल तरच.' ब्राह्मण हसला, पण गंगेत पैसा धरताच पाण्यातून एक हात आला आणि तो घेतला, आणि बदल्यात सोन्याचे कंकण दिले. 'मन चंगा तो कठौती में गंगा' ही म्हण तेव्हापासून. पवित्रता जन्मात नव्हे, मनात असते.",
+        "hi": "संत रविदास चमड़े का काम करते और भक्ति करते थे। एक ब्राह्मण गंगा स्नान को चला तो रविदास ने उसे एक पैसा दिया: 'यह गंगा मैया को देना, पर तभी जब वे हाथ बढ़ाएँ।' ब्राह्मण हँसा, पर गंगा में पैसा थामते ही पानी से एक हाथ निकला और उसे ले लिया, और बदले में सोने का कंगन दिया। 'मन चंगा तो कठौती में गंगा' कहावत तभी से है। पवित्रता जन्म में नहीं, मन में होती है।",
+        "en": "Sant Ravidas worked with leather and spent his days in devotion. When a brahmin set off to bathe in the Ganga, Ravidas gave him a coin: 'Give this to Mother Ganga, but only if she holds out her hand.' The brahmin laughed, but when he held out the coin in the river, a hand rose from the water and took it, giving a golden bangle in return. Hence the saying: 'If the heart is pure, the Ganga is in your own washbasin.' Purity lies in the heart, not in birth."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "माणूस जन्माने नव्हे, कर्माने मोठा होतो.",
+        "hi": "मनुष्य जन्म से नहीं, कर्म से बड़ा होता है।",
+        "en": "A person becomes great by deeds, not by birth."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज संविधानाची प्रस्तावना मोठ्याने वाचा.",
+        "hi": "आज संविधान की प्रस्तावना ज़ोर से पढ़िए।",
+        "en": "Read the Preamble of the Constitution aloud today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "आतां विश्वात्मकें देवें । येणें वाग्यज्ञें तोषावें ॥\nतोषोनि मज ज्ञावें । पसायदान हें ॥"
+      },
+      "meaning": {
+        "mr": "पसायदानाची सुरुवात: विश्वरूप देवाने या वाणीच्या यज्ञाने प्रसन्न व्हावे आणि प्रसन्न होऊन मला हे प्रसाद-दान द्यावे.",
+        "hi": "पसायदान का आरंभ: विश्वरूप भगवान इस वाणी-यज्ञ से प्रसन्न हों और प्रसन्न होकर मुझे यह प्रसाद-दान दें।",
+        "en": "The start of the Pasayadan: may the God who is the universe be pleased by this offering of words, and, pleased, grant me this gift of grace."
+      }
+    }
+  ]
+}

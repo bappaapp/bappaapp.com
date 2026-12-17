@@ -1,0 +1,62 @@
+{
+  "day": "04-19",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1975,
+      "title": {
+        "mr": "आर्यभट्ट उपग्रह अवकाशात",
+        "hi": "आर्यभट उपग्रह अंतरिक्ष में",
+        "en": "Aryabhata, India's first satellite"
+      },
+      "text": {
+        "mr": "भारताचा पहिला उपग्रह 'आर्यभट्ट' १९ एप्रिल १९७५ रोजी अवकाशात सोडण्यात आला. महान खगोलशास्त्रज्ञ आर्यभट्ट यांचे नाव त्याला देण्यात आले.",
+        "hi": "भारत का पहला उपग्रह 'आर्यभट' 19 अप्रैल 1975 को अंतरिक्ष में भेजा गया। महान खगोलशास्त्री आर्यभट के नाम पर उसका नाम रखा गया।",
+        "en": "India's first satellite, Aryabhata, was launched on 19 April 1975. It was named after the great astronomer Aryabhata."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "चंद्र आणि सत्तावीस नक्षत्रे",
+        "hi": "चंद्रमा और सत्ताईस नक्षत्र",
+        "en": "The moon and the twenty-seven stars"
+      },
+      "image": "https://bappaapp.com/art/chandra-moon-god.webp",
+      "text": {
+        "mr": "दक्ष प्रजापतीने आपल्या सत्तावीस कन्यांचा, म्हणजे सत्तावीस नक्षत्रांचा, विवाह चंद्राशी लावला. पण चंद्र फक्त रोहिणीवरच प्रेम करायचा. इतर बहिणींनी तक्रार केली, आणि रागावलेल्या दक्षाने चंद्राला क्षयरोगाचा शाप दिला. चंद्र झिजू लागला. शिवाने त्याला आश्रय दिला आणि शाप सौम्य केला: पंधरा दिवस क्षय, पंधरा दिवस वृद्धी. म्हणून आकाशात चंद्र रोज वेगळ्या नक्षत्रात दिसतो. सर्वांशी समान वागावे.",
+        "hi": "दक्ष प्रजापति ने अपनी सत्ताईस कन्याओं, यानी सत्ताईस नक्षत्रों, का विवाह चंद्रमा से किया। पर चंद्रमा केवल रोहिणी से प्रेम करते थे। बाक़ी बहनों ने शिकायत की, और क्रोधित दक्ष ने चंद्रमा को क्षय रोग का शाप दिया। चंद्रमा घटने लगे। शिव ने उन्हें आश्रय दिया और शाप नरम किया: पंद्रह दिन क्षय, पंद्रह दिन वृद्धि। इसीलिए आकाश में चंद्रमा रोज़ अलग नक्षत्र में दिखते हैं। सबसे समान व्यवहार करना चाहिए।",
+        "en": "Daksha gave his twenty-seven daughters, the lunar mansions, in marriage to the moon. But the moon loved only Rohini. The other sisters complained, and Daksha cursed the moon to waste away. Shiva sheltered him and softened the curse: fifteen days of waning, fifteen of waxing. That is why the moon appears in a different star each night. Treat everyone fairly."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शून्याचा शोध लावणाऱ्या देशासाठी आकाशही लहान आहे.",
+        "hi": "शून्य की खोज करने वाले देश के लिए आकाश भी छोटा है।",
+        "en": "For the land that gave the world zero, even the sky is small."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "मुलांसोबत आज रात्री चंद्र आणि ताऱ्यांचे निरीक्षण करा.",
+        "hi": "आज रात बच्चों के साथ चाँद और तारों को देखिए।",
+        "en": "Watch the moon and stars with the children tonight."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "जे खळांची व्यंकटी सांडो । तयां सत्कर्मीं रती वाढो ॥\nभूतां परस्परें पडो । मैत्र जीवांचें ॥"
+      },
+      "meaning": {
+        "mr": "दुष्टांचा दुष्टपणा नाहीसा होवो, त्यांना सत्कर्माची आवड लागो, आणि सर्व जीवांमध्ये परस्पर मैत्री निर्माण होवो.",
+        "hi": "दुष्टों की कुटिलता मिट जाए, उनमें सत्कर्म की रुचि बढ़े, और सब जीवों में आपसी मैत्री हो।",
+        "en": "May the crookedness of the wicked fall away, may they come to love good deeds, and may all beings be bound in friendship."
+      }
+    }
+  ]
+}

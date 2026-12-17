@@ -1,0 +1,63 @@
+{
+  "day": "04-21",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1947,
+      "title": {
+        "mr": "नागरी सेवा दिन",
+        "hi": "सिविल सेवा दिवस",
+        "en": "Civil Services Day"
+      },
+      "text": {
+        "mr": "२१ एप्रिल १९४७ रोजी सरदार वल्लभभाई पटेल यांनी प्रशासकीय सेवेतील पहिल्या तुकडीला संबोधित करताना त्यांना 'भारताची पोलादी चौकट' म्हटले. त्यानिमित्त आज नागरी सेवा दिन.",
+        "hi": "21 अप्रैल 1947 को सरदार वल्लभभाई पटेल ने प्रशासनिक सेवा के पहले बैच को संबोधित करते हुए उन्हें 'भारत का स्टील फ़्रेम' कहा। इसी उपलक्ष्य में आज सिविल सेवा दिवस है।",
+        "en": "On 21 April 1947 Sardar Vallabhbhai Patel addressed the first batch of officers of the administrative services, calling them the 'steel frame of India'. The day is Civil Services Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "राजसूय यज्ञात कृष्ण",
+        "hi": "राजसूय यज्ञ में कृष्ण",
+        "en": "Krishna at the royal sacrifice"
+      },
+      "image": "https://bappaapp.com/art/yudhishthira.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "युधिष्ठिराच्या राजसूय यज्ञासाठी प्रत्येकाने काम वाटून घेतले. कृष्णाला विचारले, 'तुम्ही कोणते काम घ्याल?' कृष्ण म्हणाला, 'पाहुण्यांचे पाय धुण्याचे, आणि जेवणानंतर उष्टी पाने उचलण्याचे.' सर्वांत पूज्य असूनही त्याने सर्वांत साधे काम निवडले. यज्ञात अग्रपूजेचा मान त्यालाच मिळाला. सेवेचे कोणतेही काम हलके नसते; ते करणारा मोठा होतो.",
+        "hi": "युधिष्ठिर के राजसूय यज्ञ के लिए सबने काम बाँट लिए। कृष्ण से पूछा गया, 'आप कौन-सा काम लेंगे?' कृष्ण बोले, 'अतिथियों के पैर धोने का, और भोजन के बाद जूठी पत्तलें उठाने का।' सबसे पूज्य होकर भी उन्होंने सबसे साधारण काम चुना। यज्ञ में अग्रपूजा का मान उन्हीं को मिला। सेवा का कोई काम छोटा नहीं होता; उसे करने वाला बड़ा होता है।",
+        "en": "For Yudhishthira's royal sacrifice, everyone took on a task. Krishna was asked which he would choose. 'Washing the guests' feet,' he said, 'and clearing the leaf-plates after the meal.' The most honoured of all chose the humblest work, and he was given the first honour at the ceremony. No work of service is lowly; it lifts up the one who does it."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "सत्ता सेवेसाठी असते, अधिकार गाजवण्यासाठी नव्हे.",
+        "hi": "सत्ता सेवा के लिए होती है, अधिकार जताने के लिए नहीं।",
+        "en": "Power exists to serve, not to command."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज कोणत्याही कार्यालयात गेलात तर कर्मचाऱ्यांशी आदराने बोला.",
+        "hi": "आज किसी भी दफ़्तर जाएँ तो कर्मचारियों से आदर से बात कीजिए।",
+        "en": "If you visit an office today, speak to the staff with respect."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "अणुरेणुया थोकडा ।\nतुका आकाशाएवढा ॥"
+      },
+      "meaning": {
+        "mr": "तुकाराम अणुरेणूपेक्षाही लहान झाला, आणि तरीही आकाशाएवढा विशाल झाला. अहंकार सोडला की माणूस खरा मोठा होतो.",
+        "hi": "तुका अणु-रेणु से भी छोटा हुआ, और फिर भी आकाश जितना विशाल। अहंकार छूटते ही मनुष्य सच में बड़ा होता है।",
+        "en": "Tuka became smaller than an atom, and yet as vast as the sky. Let go of ego and you truly grow."
+      }
+    }
+  ]
+}

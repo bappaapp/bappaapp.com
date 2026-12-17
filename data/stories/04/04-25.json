@@ -1,0 +1,63 @@
+{
+  "day": "04-25",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1874,
+      "title": {
+        "mr": "मार्कोनी जन्मदिन",
+        "hi": "मार्कोनी जन्मदिवस",
+        "en": "Marconi's birthday"
+      },
+      "text": {
+        "mr": "बिनतारी संदेशवहनाचे जनक गुग्लिएल्मो मार्कोनी यांचा जन्म २५ एप्रिल १८७४ रोजी इटलीत झाला. त्यांच्या संशोधनातून रेडिओचा जन्म झाला.",
+        "hi": "बेतार संचार के जनक गुग्लिल्मो मार्कोनी का जन्म 25 अप्रैल 1874 को इटली में हुआ। उनके शोध से रेडियो का जन्म हुआ।",
+        "en": "Guglielmo Marconi, pioneer of wireless communication, was born in Italy on 25 April 1874. His work gave birth to radio."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नल-दमयंतीचा हंसदूत",
+        "hi": "नल-दमयंती का हंस दूत",
+        "en": "The swan who carried a message"
+      },
+      "image": "https://bappaapp.com/art/hamsa-swan-vahana.webp",
+      "scene": "https://bappaapp.com/art/scene-palace-hall.webp",
+      "text": {
+        "mr": "निषध देशाचा राजा नल एकदा बागेत एक सोनेरी हंस पकडतो. हंस म्हणतो, 'मला सोड, मी तुझ्यासाठी उपकार करीन.' नलाने त्याला सोडले. हंस विदर्भात राजकन्या दमयंतीकडे गेला आणि नलाचे गुण वर्णन केले, मग नलाकडे परत येऊन दमयंतीचे. न भेटताही दोघांची मने जुळली, आणि स्वयंवरात दमयंतीने नलालाच निवडले. चांगल्या संदेशवाहकाचे शब्द दोन मने जोडतात.",
+        "hi": "निषध देश के राजा नल ने एक बार बाग़ में एक सुनहरा हंस पकड़ा। हंस बोला, 'मुझे छोड़ दो, मैं तुम्हारा उपकार करूँगा।' नल ने उसे छोड़ दिया। हंस विदर्भ में राजकुमारी दमयंती के पास गया और नल के गुण बताए, फिर नल के पास लौटकर दमयंती के। बिना मिले ही दोनों के मन मिल गए, और स्वयंवर में दमयंती ने नल को ही चुना। अच्छे संदेशवाहक के शब्द दो मनों को जोड़ते हैं।",
+        "en": "King Nala of Nishadha once caught a golden swan in his garden. 'Let me go,' said the swan, 'and I will do you a good turn.' Nala released it. The swan flew to Princess Damayanti of Vidarbha and praised Nala's virtues, then returned and told Nala of hers. Without having met, their hearts were joined, and at her swayamvara Damayanti chose Nala. A good messenger's words can bring two hearts together."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "शब्द दूरवर जातात, म्हणून ते जपून वापरा.",
+        "hi": "शब्द दूर तक जाते हैं, इसलिए उन्हें सँभलकर बोलिए।",
+        "en": "Words travel far, so use them with care."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज एखाद्याबद्दल चांगली गोष्ट दुसऱ्याला सांगा.",
+        "hi": "आज किसी के बारे में कोई अच्छी बात किसी और को बताइए।",
+        "en": "Tell someone something good about another person today."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "राजस सुकुमार मदनाचा पुतळा ।\nरविशशिकळा लोपलिया ॥"
+      },
+      "meaning": {
+        "mr": "विठ्ठलाचे रूप इतके राजस आणि सुकुमार आहे की त्यापुढे सूर्य-चंद्राचे तेजही फिके पडते.",
+        "hi": "विट्ठल का रूप इतना राजसी और सुकोमल है कि उसके आगे सूर्य-चंद्र की आभा भी फीकी पड़ जाती है।",
+        "en": "So regal and tender is Vitthal's form that even the light of sun and moon fades before it."
+      }
+    }
+  ]
+}

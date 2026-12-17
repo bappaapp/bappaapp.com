@@ -1,0 +1,63 @@
+{
+  "day": "04-18",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1859,
+      "title": {
+        "mr": "तात्या टोपे बलिदान दिन",
+        "hi": "तात्या टोपे बलिदान दिवस",
+        "en": "Tatya Tope's martyrdom"
+      },
+      "text": {
+        "mr": "१८५७ च्या स्वातंत्र्यसमरातील शूर सेनानी तात्या टोपे यांना १८ एप्रिल १८५९ रोजी शिवपुरी येथे फाशी देण्यात आली. गनिमी काव्याने त्यांनी इंग्रजांना वर्षभर झुंजवले. आज जागतिक वारसा दिनही आहे.",
+        "hi": "1857 के स्वतंत्रता संग्राम के वीर सेनानी तात्या टोपे को 18 अप्रैल 1859 को शिवपुरी में फाँसी दी गई। छापामार युद्ध से उन्होंने अंग्रेज़ों को साल भर छकाया। आज विश्व धरोहर दिवस भी है।",
+        "en": "Tatya Tope, a brave commander of the 1857 uprising, was hanged at Shivpuri on 18 April 1859. With guerrilla tactics he kept the British at bay for a year. Today is also World Heritage Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "लक्ष्मण आणि इंद्रजित",
+        "hi": "लक्ष्मण और मेघनाद",
+        "en": "Lakshmana and Indrajit"
+      },
+      "image": "https://bappaapp.com/art/lakshmana-bow.webp",
+      "scene": "https://bappaapp.com/art/scene-lanka.webp",
+      "text": {
+        "mr": "रावणपुत्र इंद्रजित, म्हणजे मेघनाद, ढगांत लपून युद्ध करायचा आणि अजिंक्य वाटायचा. त्याला वर होता की यज्ञ पूर्ण झाल्यावर तो कोणालाही हरणार नाही. बिभीषणाने हे रहस्य सांगितले. लक्ष्मणाने वानरसेनेसह यज्ञस्थळी जाऊन यज्ञ पूर्ण होण्याआधीच त्याला युद्धाला भाग पाडले आणि घनघोर युद्धानंतर त्याचा पराभव केला. शत्रूची ताकद समजून योग्य वेळी कृती करणे हेच डावपेच.",
+        "hi": "रावणपुत्र इंद्रजित, यानी मेघनाद, बादलों में छिपकर युद्ध करता और अजेय लगता था। उसे वर था कि यज्ञ पूरा होने पर वह किसी से नहीं हारेगा। विभीषण ने यह रहस्य बताया। लक्ष्मण ने वानर सेना के साथ यज्ञ स्थल पर जाकर यज्ञ पूरा होने से पहले ही उसे युद्ध के लिए विवश किया और घोर युद्ध के बाद उसे परास्त किया। शत्रु की शक्ति समझकर सही समय पर कार्य करना ही रणनीति है।",
+        "en": "Ravana's son Indrajit fought hidden in the clouds and seemed invincible. He had a boon that once his sacrifice was complete, no one could defeat him. Vibhishana revealed the secret. Lakshmana led the monkeys to the sacrificial ground, forced Indrajit to fight before the rite was finished, and defeated him after a fierce battle. Understanding the enemy's strength and acting at the right moment: that is strategy."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "वारसा जपला तरच इतिहास जिवंत राहतो.",
+        "hi": "विरासत सँभाली जाए तो ही इतिहास जीवित रहता है।",
+        "en": "History lives only if we preserve our heritage."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "जवळच्या एखाद्या जुन्या मंदिराला किंवा वास्तूला भेट द्या.",
+        "hi": "पास के किसी पुराने मंदिर या इमारत को देखने जाइए।",
+        "en": "Visit an old temple or building near you."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "chokhamela",
+      "text": {
+        "mr": "अबीर गुलाल उधळीत रंग ।\nनाथाघरीं नाचे माझा सखा पांडुरंग ॥"
+      },
+      "meaning": {
+        "mr": "अबीर-गुलालाचे रंग उधळले जात आहेत; भक्ताच्या घरी माझा सखा पांडुरंग आनंदाने नाचतो आहे.",
+        "hi": "अबीर-गुलाल के रंग उड़ रहे हैं; भक्त के घर में मेरा सखा पांडुरंग आनंद से नाच रहा है।",
+        "en": "Colours of abir and gulal fly through the air; in the devotee's home my friend Pandurang dances with joy."
+      }
+    }
+  ]
+}

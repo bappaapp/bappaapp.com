@@ -1,0 +1,62 @@
+{
+  "day": "04-10",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1755,
+      "title": {
+        "mr": "जागतिक होमिओपॅथी दिन",
+        "hi": "विश्व होम्योपैथी दिवस",
+        "en": "World Homeopathy Day"
+      },
+      "text": {
+        "mr": "होमिओपॅथीचे जनक डॉ. सॅम्युअल हानेमन यांचा जन्म १० एप्रिल १७५५ रोजी जर्मनीत झाला. त्यांच्या जन्मदिनी जागतिक होमिओपॅथी दिन साजरा होतो.",
+        "hi": "होम्योपैथी के जनक डॉ. सैमुअल हैनिमैन का जन्म 10 अप्रैल 1755 को जर्मनी में हुआ। उनके जन्मदिन पर विश्व होम्योपैथी दिवस मनाया जाता है।",
+        "en": "Dr Samuel Hahnemann, founder of homeopathy, was born in Germany on 10 April 1755. His birthday is marked as World Homeopathy Day."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "लक्ष्मीचे वाहन घुबड",
+        "hi": "लक्ष्मी का वाहन उल्लू",
+        "en": "Why Lakshmi rides an owl"
+      },
+      "image": "https://bappaapp.com/art/uluka-owl-vahana.webp",
+      "text": {
+        "mr": "सृष्टीच्या सुरुवातीला लक्ष्मीने प्राण्यांना विचारले, 'माझे वाहन कोण होईल?' सर्वजण दिवसा धावत आले, पण घुबड रात्री शांतपणे आले; ते अंधारातही स्पष्ट पाहू शकत होते. लक्ष्मीने त्याला निवडले. जाणते सांगतात, यात एक सूचना आहे: धनाच्या मागे आंधळेपणाने धावू नका; अंधारातही नीट पाहणारी सजगता ठेवा. संपत्तीसोबत डोळस विवेक हवा, नाहीतर तीच अंधार आणते.",
+        "hi": "सृष्टि के आरंभ में लक्ष्मी ने प्राणियों से पूछा, 'मेरा वाहन कौन बनेगा?' सब दिन में दौड़े आए, पर उल्लू रात में शांति से आया; वह अँधेरे में भी साफ़ देख सकता था। लक्ष्मी ने उसे चुना। जानकार कहते हैं, इसमें एक सीख है: धन के पीछे अंधे होकर मत भागो; अँधेरे में भी ठीक देखने वाली सजगता रखो। संपत्ति के साथ खुली आँखों वाला विवेक चाहिए, वरना वही अँधेरा लाती है।",
+        "en": "At the dawn of creation, Lakshmi asked the creatures, 'Who will be my mount?' All came running by day, but the owl came quietly at night; it could see clearly in the dark. Lakshmi chose it. The wise see a lesson here: don't chase wealth blindly; keep the alertness that sees clearly even in darkness. Riches need clear-eyed wisdom, or they bring darkness."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "औषधाइतकीच काळजी आणि विश्वासही बरे करतात.",
+        "hi": "दवा जितनी ही देखभाल और भरोसा भी ठीक करते हैं।",
+        "en": "Care and trust heal as much as medicine."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज लवकर झोपा; झोप हे शरीराचे औषध आहे.",
+        "hi": "आज जल्दी सोइए; नींद शरीर की दवा है।",
+        "en": "Go to bed early tonight; sleep is the body's medicine."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "janabai",
+      "text": {
+        "mr": "येग येग विठाबाई ।\nमाझे पंढरीचे आई ॥"
+      },
+      "meaning": {
+        "mr": "ये गं विठाबाई, माझ्या पंढरीच्या आई; जनाबाई विठ्ठलाला आईच्या मायेने हाक मारते.",
+        "hi": "आओ विठाबाई, मेरी पंढरी की माँ; जनाबाई विट्ठल को माँ के प्यार से पुकारती हैं।",
+        "en": "Come, Vithabai, my mother of Pandharpur: Janabai calls Vitthal with a child's love for her mother."
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "day": "04-04",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1889,
+      "title": {
+        "mr": "माखनलाल चतुर्वेदी जयंती",
+        "hi": "माखनलाल चतुर्वेदी जयंती",
+        "en": "Makhanlal Chaturvedi's birth anniversary"
+      },
+      "text": {
+        "mr": "'पुष्प की अभिलाषा' चे कवी माखनलाल चतुर्वेदी यांचा जन्म ४ एप्रिल १८८९ रोजी झाला. 'मला त्या वाटेवर टाका, जिथून वीर देशासाठी जातात,' असे फुलाचे स्वप्न त्यांनी शब्दांत मांडले.",
+        "hi": "'पुष्प की अभिलाषा' के कवि माखनलाल चतुर्वेदी का जन्म 4 अप्रैल 1889 को हुआ। 'मुझे तोड़ लेना वनमाली, उस पथ पर देना तुम फेंक,' कहकर उन्होंने फूल की देशभक्ति को शब्द दिए।",
+        "en": "Makhanlal Chaturvedi, poet of 'Pushp ki Abhilasha' (A Flower's Wish), was born on 4 April 1889. In it, a flower asks to be strewn on the path where heroes march for their country."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "नामदेवाचा नैवेद्य",
+        "hi": "नामदेव का नैवेद्य",
+        "en": "Little Namdev's offering"
+      },
+      "image": "https://bappaapp.com/art/vitthal-with-rukmini.webp",
+      "scene": "https://bappaapp.com/art/scene-pandharpur.webp",
+      "text": {
+        "mr": "लहानग्या नामदेवाला वडिलांनी मंदिरात विठ्ठलाला दुधाचा नैवेद्य दाखवायला पाठवले. नामदेवाने वाटी ठेवली आणि वाट पाहू लागला: 'देवा, पी ना!' देव पीत नाही हे पाहून तो रडू लागला, 'तू पिणार नसशील तर मीही जगणार नाही.' त्या निरागस भक्तीपुढे विठ्ठल प्रकट झाला आणि दूध प्याला. घरी कोणी विश्वास ठेवला नाही, पण नामदेवाला देव मिळाला होता. निरागस श्रद्धा देवाला सर्वात प्रिय.",
+        "hi": "नन्हे नामदेव को पिता ने मंदिर में विट्ठल को दूध का भोग लगाने भेजा। नामदेव ने कटोरी रखी और प्रतीक्षा करने लगे: 'भगवान, पियो ना!' भगवान नहीं पी रहे, यह देखकर वे रोने लगे, 'तुम नहीं पियोगे तो मैं भी नहीं जिऊँगा।' उस निश्छल भक्ति के आगे विट्ठल प्रकट हुए और दूध पी लिया। घर पर किसी ने विश्वास नहीं किया, पर नामदेव को भगवान मिल गए थे। निश्छल श्रद्धा भगवान को सबसे प्रिय है।",
+        "en": "Little Namdev's father sent him to the temple to offer milk to Vitthal. Namdev set down the bowl and waited: 'Drink it, Lord!' When the Lord didn't drink, he began to cry: 'If you won't drink, I won't live either.' Before such innocent devotion, Vitthal appeared and drank the milk. No one at home believed him, but Namdev had found God. Innocent faith is dearest to God."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "फुलासारखे जगा: सुगंध द्या, आणि देशासाठी अर्पण व्हा.",
+        "hi": "फूल की तरह जियो: सुगंध दो, और देश के लिए अर्पित हो।",
+        "en": "Live like a flower: give fragrance, and offer yourself to your country."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "मुलांच्या प्रश्नांना हसू नका; त्यात कधी कधी सर्वात खोल श्रद्धा असते.",
+        "hi": "बच्चों के प्रश्नों पर हँसिए मत; उनमें कभी-कभी सबसे गहरी श्रद्धा होती है।",
+        "en": "Don't laugh at children's questions; they sometimes hold the deepest faith."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "dnyaneshwar",
+      "text": {
+        "mr": "ॐ नमोजी आद्या । वेदप्रतिपाद्या ॥\nजय जय स्वसंवेद्या । आत्मरूपा ॥"
+      },
+      "meaning": {
+        "mr": "ज्ञानेश्वरीची सुरुवात: आदिरूप, वेदांनी वर्णिलेल्या, स्वतःलाच जाणवणाऱ्या आत्मरूप परमेश्वराला नमस्कार.",
+        "hi": "ज्ञानेश्वरी का आरंभ: आदिरूप, वेदों में वर्णित, स्वयं को ही अनुभव होने वाले आत्मरूप परमेश्वर को नमन।",
+        "en": "The opening of the Dnyaneshwari: salutations to the Primal One, whom the Vedas describe, who is known only by experience, the very Self."
+      }
+    }
+  ]
+}

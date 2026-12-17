@@ -1,0 +1,63 @@
+{
+  "day": "04-06",
+  "status": "published",
+  "stories": [
+    {
+      "kind": "dinvishesh",
+      "year": 1930,
+      "title": {
+        "mr": "दांडीत मिठाचा सत्याग्रह",
+        "hi": "दांडी में नमक सत्याग्रह",
+        "en": "Salt is made at Dandi"
+      },
+      "text": {
+        "mr": "२४ दिवसांच्या पदयात्रेनंतर ६ एप्रिल १९३० रोजी सकाळी महात्मा गांधींनी दांडीच्या किनाऱ्यावर चिमूटभर मीठ उचलून मिठाचा कायदा मोडला. देशभर सविनय कायदेभंगाची लाट उसळली.",
+        "hi": "24 दिन की पदयात्रा के बाद 6 अप्रैल 1930 की सुबह महात्मा गांधी ने दांडी के तट पर चुटकी भर नमक उठाकर नमक क़ानून तोड़ा। देश भर में सविनय अवज्ञा की लहर उठी।",
+        "en": "On the morning of 6 April 1930, after a 24-day march, Mahatma Gandhi picked up a pinch of salt on the shore at Dandi and broke the salt law. A wave of civil disobedience swept the country."
+      }
+    },
+    {
+      "kind": "katha",
+      "title": {
+        "mr": "समुद्रातून प्रकटली लक्ष्मी",
+        "hi": "समुद्र से प्रकट हुईं लक्ष्मी",
+        "en": "Lakshmi rises from the ocean"
+      },
+      "image": "https://bappaapp.com/art/lakshmi-lotus-coins.webp",
+      "scene": "https://bappaapp.com/art/scene-samudra-manthan.webp",
+      "text": {
+        "mr": "समुद्रमंथनात एके क्षणी कमळावर बसलेली, हातात कमळ घेतलेली लक्ष्मी प्रकट झाली. देव, असुर, ऋषी सारेच तिला मिळवायला उत्सुक होते. पण लक्ष्मीने गर्विष्ठ, रागीट किंवा स्वार्थी कोणालाही निवडले नाही. तिने शांत, धीर धरणाऱ्या आणि सर्वांचे पालन करणाऱ्या विष्णूच्या गळ्यात माळ घातली. समृद्धी शांत आणि जबाबदार मनाकडेच टिकते.",
+        "hi": "समुद्र मंथन में एक क्षण कमल पर विराजमान, हाथ में कमल लिए लक्ष्मी प्रकट हुईं। देवता, असुर, ऋषि सभी उन्हें पाने को उत्सुक थे। पर लक्ष्मी ने घमंडी, क्रोधी या स्वार्थी किसी को नहीं चुना। उन्होंने शांत, धैर्यवान और सबका पालन करने वाले विष्णु के गले में माला डाली। समृद्धि शांत और ज़िम्मेदार मन के पास ही टिकती है।",
+        "en": "During the churning of the ocean, Lakshmi appeared seated on a lotus, a lotus in her hand. Gods, demons and sages all longed to win her. But she chose no one proud, angry or selfish. She placed her garland around the neck of Vishnu, calm, patient and the sustainer of all. Prosperity stays with a calm and responsible mind."
+      }
+    },
+    {
+      "kind": "suvichar",
+      "text": {
+        "mr": "अन्यायी कायद्याला शांतपणे नकार देणे हेही धैर्य आहे.",
+        "hi": "अन्यायपूर्ण क़ानून को शांति से नकारना भी साहस है।",
+        "en": "Calmly refusing an unjust law is courage too."
+      }
+    },
+    {
+      "kind": "motivation",
+      "text": {
+        "mr": "आज अन्नात मीठ कमी वापरा; आरोग्य जपा.",
+        "hi": "आज भोजन में नमक कम डालिए; सेहत सँभालिए।",
+        "en": "Use less salt today; look after your health."
+      }
+    },
+    {
+      "kind": "abhang",
+      "sant": "tukaram",
+      "text": {
+        "mr": "हेंचि दान देगा देवा । तुझा विसर न व्हावा ॥\nगुण गाईन आवडी । हेंचि माझी सर्व जोडी ॥"
+      },
+      "meaning": {
+        "mr": "देवा, मला एवढेच दान दे की तुझा कधी विसर पडू नये. आवडीने तुझे गुण गाणे हीच माझी खरी कमाई.",
+        "hi": "हे प्रभु, बस यही दान दो कि तुम्हें कभी न भूलूँ। प्रेम से तुम्हारे गुण गाना ही मेरी सच्ची कमाई है।",
+        "en": "Grant me only this, O Lord: that I never forget you. Singing your glories with love is all the wealth I want."
+      }
+    }
+  ]
+}
