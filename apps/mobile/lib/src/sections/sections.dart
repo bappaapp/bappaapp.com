@@ -7,6 +7,7 @@ import '../cards/card_occasions_screen.dart';
 import '../panchang/panchang_card.dart';
 import '../screens/content_detail_screen.dart';
 import '../screens/async_view.dart';
+import '../screens/jap_screen.dart';
 import '../ui/theme.dart';
 import '../ui/widgets.dart';
 
@@ -188,40 +189,44 @@ class AartiOfDaySection extends StatelessWidget {
   }
 }
 
+/// Icons and colours of the creation tools (biodata, invitations,
+/// greetings), shared by the home shortcuts and the sadhana tab.
+const createIcons = {
+  'biodata': Icons.favorite_rounded,
+  'invite': Icons.mail_rounded,
+  'greeting': Icons.celebration_rounded,
+};
+
+const createGradients = {
+  'biodata': Gradients.rose,
+  'invite': Gradients.sunrise,
+  'greeting': Gradients.gold,
+};
+
+/// Opens the creation tool [item], or says it is coming soon when the
+/// server has not turned it on.
+void openCreateTool(BuildContext context, AppState app, String item) {
+  final nav = Navigator.of(context);
+  if (item == 'biodata' && (app.config?.flag('biodata') ?? false)) {
+    nav.push(MaterialPageRoute(builder: (_) => const BiodataListScreen()));
+    return;
+  }
+  // Greetings and invitations open when the server sends occasions for them.
+  if ((item == 'greeting' || item == 'invite') &&
+      (app.cardCatalog?.ofKind(item).isNotEmpty ?? false)) {
+    nav.push(
+      MaterialPageRoute(builder: (_) => CardOccasionsScreen(kind: item)),
+    );
+    return;
+  }
+  ScaffoldMessenger.of(context)
+    ..hideCurrentSnackBar()
+    ..showSnackBar(SnackBar(content: Text(app.t('create.coming_soon'))));
+}
+
 class CreateShortcutsSection extends StatelessWidget {
   const CreateShortcutsSection({super.key, required this.config});
   final SectionConfig config;
-
-  static const _icons = {
-    'biodata': Icons.favorite_rounded,
-    'invite': Icons.mail_rounded,
-    'greeting': Icons.celebration_rounded,
-  };
-
-  static const _gradients = {
-    'biodata': Gradients.rose,
-    'invite': Gradients.sunrise,
-    'greeting': Gradients.gold,
-  };
-
-  void _open(BuildContext context, AppState app, String item) {
-    final nav = Navigator.of(context);
-    if (item == 'biodata' && (app.config?.flag('biodata') ?? false)) {
-      nav.push(MaterialPageRoute(builder: (_) => const BiodataListScreen()));
-      return;
-    }
-    // Greetings and invitations open when the server sends occasions for them.
-    if ((item == 'greeting' || item == 'invite') &&
-        (app.cardCatalog?.ofKind(item).isNotEmpty ?? false)) {
-      nav.push(
-        MaterialPageRoute(builder: (_) => CardOccasionsScreen(kind: item)),
-      );
-      return;
-    }
-    ScaffoldMessenger.of(context)
-      ..hideCurrentSnackBar()
-      ..showSnackBar(SnackBar(content: Text(app.t('create.coming_soon'))));
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -245,11 +250,11 @@ class CreateShortcutsSection extends StatelessWidget {
                   ? app.t('create.$item.desc')
                   : null;
               return Pressable(
-                onTap: () => _open(context, app, item),
+                onTap: () => openCreateTool(context, app, item),
                 child: SizedBox(
                   width: 150,
                   child: GradientPanel(
-                    gradient: _gradients[item] ?? Gradients.forKey(item),
+                    gradient: createGradients[item] ?? Gradients.forKey(item),
                     radius: BorderRadius.circular(24),
                     padding: const EdgeInsets.all(16),
                     mandalaSize: 150,
@@ -264,7 +269,7 @@ class CreateShortcutsSection extends StatelessWidget {
                             color: Colors.white.withValues(alpha: 0.22),
                             shape: BoxShape.circle,
                           ),
-                          child: Icon(_icons[item] ?? Icons.add_rounded),
+                          child: Icon(createIcons[item] ?? Icons.add_rounded),
                         ),
                         const Spacer(),
                         Text(
@@ -308,7 +313,9 @@ class JapCardSection extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.fromLTRB(16, 24, 16, 0),
       child: Pressable(
-        onTap: () => app.tab.value = 2,
+        onTap: () => Navigator.of(context).push(
+          MaterialPageRoute(builder: (_) => const JapScreen(standalone: true)),
+        ),
         child: ListenableBuilder(
           listenable: app.jap,
           builder: (context, _) => GradientPanel(

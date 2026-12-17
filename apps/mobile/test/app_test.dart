@@ -44,6 +44,8 @@ MockClient fakeBackend({bool mandalFromServer = false}) =>
               'nav.home': 'मुख्यपृष्ठ',
               'nav.library': 'संग्रह',
               'nav.jap': 'नामजप',
+              'nav.sadhana': 'साधना',
+              'sadhana.title': 'साधना',
               'nav.mandal': 'मंडळे',
               'jap.today': 'आज {count} जप',
               'profile.title': 'प्रोफाइल',
@@ -193,9 +195,14 @@ void main() {
     expect(find.text('मुख्यपृष्ठ'), findsOneWidget, reason: 'home still shows');
   });
 
-  testWidgets('jap screen counts taps', (tester) async {
+  testWidgets('the sadhana tab opens namjap, which counts taps', (
+    tester,
+  ) async {
     final state = await startApp(tester, prefs: {'lang': 'mr'});
     state.tab.value = 2;
+    await tester.pumpAndSettle();
+    expect(find.text('साधना'), findsWidgets, reason: 'tab and title');
+    await tester.tap(find.byKey(const Key('sadhana-jap')));
     await tester.pumpAndSettle();
     for (var i = 0; i < 3; i++) {
       await tester.tap(find.byKey(const Key('jap-tap-area')));
@@ -203,6 +210,22 @@ void main() {
     await tester.pumpAndSettle();
     expect(state.jap.today, 3);
     expect(find.text('आज 3 जप'), findsOneWidget);
+
+    // Back on the tab, the tile shows the new count.
+    await tester.tap(find.byType(BackButton));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('sadhana-jap')), findsOneWidget);
+    expect(find.text('आज 3 जप'), findsOneWidget);
+  });
+
+  testWidgets('the home jap card opens namjap on its own page', (tester) async {
+    await startApp(tester, prefs: {'lang': 'mr'});
+    await tester.ensureVisible(find.text('आज 0 जप'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('आज 0 जप'));
+    await tester.pumpAndSettle();
+    expect(find.byKey(const Key('jap-tap-area')), findsOneWidget);
+    expect(find.byType(BackButton), findsOneWidget);
   });
 
   testWidgets('the profile button opens the profile, with a login', (

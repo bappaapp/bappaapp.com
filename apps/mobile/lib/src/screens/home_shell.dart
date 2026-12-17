@@ -3,7 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../app_state.dart';
 import '../library/library_screen.dart';
 import 'home_screen.dart';
-import 'jap_screen.dart';
+import '../sadhana/sadhana_screen.dart';
 
 /// Bottom navigation, floating over the content.
 class HomeShell extends StatelessWidget {
@@ -33,9 +33,9 @@ class HomeShell extends StatelessWidget {
         NavigationDestination(
           icon: const Icon(Icons.self_improvement_outlined),
           selectedIcon: const Icon(Icons.self_improvement),
-          label: app.t('nav.jap'),
+          label: app.t('nav.sadhana'),
         ),
-        const JapScreen(),
+        const SadhanaScreen(),
       ),
     ];
     return ValueListenableBuilder<int>(

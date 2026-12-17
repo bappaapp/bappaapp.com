@@ -18,6 +18,8 @@ dependencies:
   pdf: ^3.13.1
   google_sign_in: ^7.2.0
   google_sign_in_web: ^1.1.3
+  wakelock_plus: ^1.8.2
+  audioplayers: ^6.8.1
 
 dev_dependencies:
   flutter_test:
@@ -32,6 +34,7 @@ flutter:
   # Both under the SIL Open Font License; see assets/fonts/OFL-*.txt.
   assets:
     - assets/brand/logo.png
+    - assets/sounds/bell.wav
   fonts:
     - family: Mukta
       fonts:

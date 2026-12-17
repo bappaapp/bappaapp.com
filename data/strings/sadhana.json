@@ -1,0 +1,322 @@
+{
+  "dhyan.done": {
+    "en": "Dhyan complete",
+    "hi": "ध्यान पूर्ण",
+    "mr": "ध्यान पूर्ण"
+  },
+  "dhyan.intro": {
+    "en": "Sit comfortably, close your eyes and watch your breath. A bell begins and ends the session.",
+    "hi": "आराम से बैठें, आँखें बंद करें और साँस पर ध्यान दें। घंटी से शुरुआत और अंत होगा।",
+    "mr": "आरामात बसा, डोळे मिटा आणि श्वासाकडे लक्ष द्या. घंटानादाने सुरुवात आणि शेवट होईल."
+  },
+  "dhyan.today.one": {
+    "en": "{count} min of dhyan today",
+    "hi": "आज {count} मिनट ध्यान",
+    "mr": "आज {count} मिनिट ध्यान"
+  },
+  "dhyan.today.other": {
+    "en": "{count} min of dhyan today",
+    "hi": "आज {count} मिनट ध्यान",
+    "mr": "आज {count} मिनिटे ध्यान"
+  },
+  "jap.malas.one": {
+    "en": "{count} mala",
+    "hi": "{count} माला",
+    "mr": "{count} माळ"
+  },
+  "nav.sadhana": {
+    "en": "Sadhana",
+    "hi": "साधना",
+    "mr": "साधना"
+  },
+  "pranayam.anulom": {
+    "en": "Anulom-vilom",
+    "hi": "अनुलोम-विलोम",
+    "mr": "अनुलोम-विलोम"
+  },
+  "pranayam.anulom.desc": {
+    "en": "Breathe in through one nostril, out through the other.",
+    "hi": "एक नथुने से साँस लें, दूसरे से छोड़ें।",
+    "mr": "एका नाकपुडीने श्वास घ्या, दुसरीने सोडा."
+  },
+  "pranayam.bhramari": {
+    "en": "Bhramari",
+    "hi": "भ्रामरी",
+    "mr": "भ्रामरी"
+  },
+  "pranayam.bhramari.desc": {
+    "en": "Hum like a bee as you breathe out.",
+    "hi": "साँस छोड़ते हुए भौंरे जैसी गुंजन करें।",
+    "mr": "श्वास सोडताना भ्रमरासारखा गुंजारव करा."
+  },
+  "pranayam.caution": {
+    "en": "Never strain the breath. Stop if you feel unwell, and ask a doctor if you have a health condition.",
+    "hi": "साँस पर कभी ज़ोर न डालें। तकलीफ़ हो तो रुकें; बीमारी हो तो डॉक्टर की सलाह लें।",
+    "mr": "श्वास कधीही ताणू नका. त्रास वाटल्यास थांबा; आजार असल्यास डॉक्टरांचा सल्ला घ्या."
+  },
+  "pranayam.cue.hold": {
+    "en": "Hold",
+    "hi": "रोकें",
+    "mr": "थांबा"
+  },
+  "pranayam.cue.hum": {
+    "en": "Hum as you breathe out",
+    "hi": "गुंजन करते हुए छोड़ें",
+    "mr": "गुंजारव करत सोडा"
+  },
+  "pranayam.cue.in": {
+    "en": "Breathe in",
+    "hi": "साँस लें",
+    "mr": "श्वास घ्या"
+  },
+  "pranayam.cue.in_left": {
+    "en": "In through the left",
+    "hi": "बाएँ से साँस लें",
+    "mr": "डावीकडून श्वास घ्या"
+  },
+  "pranayam.cue.in_right": {
+    "en": "In through the right",
+    "hi": "दाएँ से साँस लें",
+    "mr": "उजवीकडून श्वास घ्या"
+  },
+  "pranayam.cue.out": {
+    "en": "Breathe out",
+    "hi": "साँस छोड़ें",
+    "mr": "श्वास सोडा"
+  },
+  "pranayam.cue.out_left": {
+    "en": "Out through the left",
+    "hi": "बाएँ से छोड़ें",
+    "mr": "डावीकडून सोडा"
+  },
+  "pranayam.cue.out_right": {
+    "en": "Out through the right",
+    "hi": "दाएँ से छोड़ें",
+    "mr": "उजवीकडून सोडा"
+  },
+  "pranayam.deergha": {
+    "en": "Deep breathing",
+    "hi": "दीर्घ श्वसन",
+    "mr": "दीर्घ श्वसन"
+  },
+  "pranayam.deergha.desc": {
+    "en": "Slow, deep breaths, breathing out a little longer.",
+    "hi": "धीमी, गहरी साँस; छोड़ना थोड़ा लंबा।",
+    "mr": "हळू, खोल श्वास; श्वास सोडणे थोडे लांब."
+  },
+  "pranayam.done": {
+    "en": "Pranayam complete",
+    "hi": "प्राणायाम पूर्ण",
+    "mr": "प्राणायाम पूर्ण"
+  },
+  "pranayam.round": {
+    "en": "Round {n} of {of}",
+    "hi": "चक्र {n} / {of}",
+    "mr": "फेरी {n} / {of}"
+  },
+  "pranayam.sama": {
+    "en": "Sama vritti",
+    "hi": "सम वृत्ति",
+    "mr": "सम वृत्ती"
+  },
+  "pranayam.sama.desc": {
+    "en": "In, hold, out, hold, all four equal.",
+    "hi": "लें, रोकें, छोड़ें, रोकें — चारों बराबर।",
+    "mr": "घ्या, थांबा, सोडा, थांबा — चारही समान."
+  },
+  "sadhana.again": {
+    "en": "Again",
+    "hi": "फिर से करें",
+    "mr": "पुन्हा करा"
+  },
+  "sadhana.dhyan": {
+    "en": "Dhyan",
+    "hi": "ध्यान",
+    "mr": "ध्यान"
+  },
+  "sadhana.dhyan.desc": {
+    "en": "A meditation timer with a bell",
+    "hi": "घंटी के साथ ध्यान का टाइमर",
+    "mr": "घंटानादासह ध्यानाचा टायमर"
+  },
+  "sadhana.jap": {
+    "en": "Naam jap",
+    "hi": "नाम जप",
+    "mr": "नामजप"
+  },
+  "sadhana.minutes.one": {
+    "en": "{count} min",
+    "hi": "{count} मिनट",
+    "mr": "{count} मिनिट"
+  },
+  "sadhana.minutes.other": {
+    "en": "{count} min",
+    "hi": "{count} मिनट",
+    "mr": "{count} मिनिटे"
+  },
+  "sadhana.paused": {
+    "en": "Paused",
+    "hi": "रुका हुआ है",
+    "mr": "थांबवले आहे"
+  },
+  "sadhana.practices": {
+    "en": "Daily practice",
+    "hi": "रोज़ की साधना",
+    "mr": "रोजची साधना"
+  },
+  "sadhana.pranayam": {
+    "en": "Pranayam",
+    "hi": "प्राणायाम",
+    "mr": "प्राणायाम"
+  },
+  "sadhana.pranayam.desc": {
+    "en": "Mind the breath, calm the mind",
+    "hi": "साँस पर ध्यान, मन को शांति",
+    "mr": "श्वासावर लक्ष, मनाला शांती"
+  },
+  "sadhana.start": {
+    "en": "Begin",
+    "hi": "शुरू करें",
+    "mr": "सुरू करा"
+  },
+  "sadhana.subtitle": {
+    "en": "Jap, pranayam, surya namaskar and dhyan",
+    "hi": "जप, प्राणायाम, सूर्य नमस्कार और ध्यान",
+    "mr": "जप, प्राणायाम, सूर्यनमस्कार आणि ध्यान"
+  },
+  "sadhana.surya": {
+    "en": "Surya namaskar",
+    "hi": "सूर्य नमस्कार",
+    "mr": "सूर्यनमस्कार"
+  },
+  "sadhana.surya.desc": {
+    "en": "Twelve poses, twelve mantras",
+    "hi": "बारह आसन, बारह मंत्र",
+    "mr": "बारा आसने, बारा मंत्र"
+  },
+  "sadhana.tap_pause": {
+    "en": "Tap to pause",
+    "hi": "रोकने के लिए टैप करें",
+    "mr": "थांबवण्यासाठी टॅप करा"
+  },
+  "sadhana.title": {
+    "en": "Sadhana",
+    "hi": "साधना",
+    "mr": "साधना"
+  },
+  "surya.asana.ashtanga_namaskara": {
+    "en": "Ashtanga namaskara",
+    "hi": "अष्टांग नमस्कार",
+    "mr": "अष्टांग नमस्कार"
+  },
+  "surya.asana.ashtanga_namaskara.how": {
+    "en": "Chin, chest, both hands, both knees and both feet: eight points touch the floor.",
+    "hi": "ठुड्डी, छाती, दोनों हथेलियाँ, दोनों घुटने और दोनों पंजे — आठ अंग ज़मीन से छुएँ।",
+    "mr": "हनुवटी, छाती, दोन्ही हात, दोन्ही गुडघे आणि दोन्ही पाय — आठ अंगे जमिनीला टेका."
+  },
+  "surya.asana.ashwa_sanchalanasana": {
+    "en": "Ashwa sanchalanasana",
+    "hi": "अश्व संचालनासन",
+    "mr": "अश्व संचालनासन"
+  },
+  "surya.asana.ashwa_sanchalanasana.how": {
+    "en": "Step one leg back, knee down, look up.",
+    "hi": "एक पैर पीछे ले जाएँ, घुटना ज़मीन पर, नज़र ऊपर।",
+    "mr": "एक पाय मागे न्या, गुडघा जमिनीवर, नजर वर."
+  },
+  "surya.asana.bhujangasana": {
+    "en": "Bhujangasana",
+    "hi": "भुजंगासन",
+    "mr": "भुजंगासन"
+  },
+  "surya.asana.bhujangasana.how": {
+    "en": "Press through the hands to lift the chest; look up.",
+    "hi": "हाथों के बल छाती ऊपर उठाएँ, नज़र ऊपर।",
+    "mr": "हातांवर जोर देऊन छाती वर उचला, नजर वर."
+  },
+  "surya.asana.dandasana": {
+    "en": "Dandasana",
+    "hi": "दंडासन",
+    "mr": "दंडासन"
+  },
+  "surya.asana.dandasana.how": {
+    "en": "Take the other leg back too; keep the body straight as a staff.",
+    "hi": "दूसरा पैर भी पीछे ले जाएँ; शरीर डंडे जैसा सीधा रखें।",
+    "mr": "दुसरा पायही मागे न्या; शरीर काठीसारखे सरळ ठेवा."
+  },
+  "surya.asana.hasta_uttanasana": {
+    "en": "Hasta uttanasana",
+    "hi": "हस्त उत्तानासन",
+    "mr": "हस्त उत्तानासन"
+  },
+  "surya.asana.hasta_uttanasana.how": {
+    "en": "Raise the arms and bend gently back.",
+    "hi": "हाथ ऊपर ले जाकर थोड़ा पीछे झुकें।",
+    "mr": "हात वर नेऊन थोडे मागे झुका."
+  },
+  "surya.asana.padahastasana": {
+    "en": "Padahastasana",
+    "hi": "पादहस्तासन",
+    "mr": "पादहस्तासन"
+  },
+  "surya.asana.padahastasana.how": {
+    "en": "Bend forward, hands to the floor beside the feet.",
+    "hi": "आगे झुककर हाथ पैरों के पास ज़मीन पर रखें।",
+    "mr": "पुढे वाकून हात पायांजवळ जमिनीवर टेका."
+  },
+  "surya.asana.parvatasana": {
+    "en": "Parvatasana",
+    "hi": "पर्वतासन",
+    "mr": "पर्वतासन"
+  },
+  "surya.asana.parvatasana.how": {
+    "en": "Lift the hips into an upside-down V, heels toward the floor.",
+    "hi": "कूल्हे ऊपर उठाएँ; शरीर उल्टा 'V', एड़ियाँ ज़मीन की ओर।",
+    "mr": "नितंब वर उचला; शरीराचा उलटा 'V' करा, टाचा जमिनीकडे."
+  },
+  "surya.asana.pranamasana": {
+    "en": "Pranamasana",
+    "hi": "प्रणामासन",
+    "mr": "प्रणामासन"
+  },
+  "surya.asana.pranamasana.how": {
+    "en": "Stand tall, palms joined before the chest.",
+    "hi": "सीधे खड़े हों, दोनों हाथ छाती के सामने जोड़ें।",
+    "mr": "सरळ उभे राहा, दोन्ही हात छातीसमोर जोडा."
+  },
+  "surya.auto_off": {
+    "en": "Auto",
+    "hi": "अपने-आप आगे",
+    "mr": "स्वयं पुढे"
+  },
+  "surya.auto_on": {
+    "en": "Pause",
+    "hi": "रोकें",
+    "mr": "थांबवा"
+  },
+  "surya.done.one": {
+    "en": "{count} round done",
+    "hi": "{count} सूर्य नमस्कार पूर्ण",
+    "mr": "{count} सूर्यनमस्कार पूर्ण"
+  },
+  "surya.done.other": {
+    "en": "{count} rounds done",
+    "hi": "{count} सूर्य नमस्कार पूर्ण",
+    "mr": "{count} सूर्यनमस्कार पूर्ण"
+  },
+  "surya.intro": {
+    "en": "One round is twelve poses. Say each pose's mantra and keep to the breath.",
+    "hi": "बारह आसनों का एक चक्र। हर आसन का मंत्र बोलें और साँस की लय रखें।",
+    "mr": "बारा आसनांची एक फेरी. प्रत्येक आसनाचा मंत्र म्हणा आणि श्वासाची लय पाळा."
+  },
+  "surya.round": {
+    "en": "Round {n} of {of}",
+    "hi": "चक्र {n} / {of}",
+    "mr": "फेरी {n} / {of}"
+  },
+  "surya.rounds": {
+    "en": "How many rounds?",
+    "hi": "कितने चक्र?",
+    "mr": "किती फेऱ्या?"
+  }
+}

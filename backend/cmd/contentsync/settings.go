@@ -27,6 +27,7 @@ var pulledConfigs = []string{"home_layout", "master.darshan", "master.library", 
 var pulledStrings = map[string][]string{
 	"library":  {"library.", "remedy.cat.", "deity."},
 	"stories":  {"stories.", "sant."},
+	"sadhana":  {"sadhana.", "pranayam.", "surya.", "dhyan.", "jap.", "nav.sadhana"},
 	"panchang": {"panchang.", "tithi.", "paksha.", "nakshatra.", "yoga.", "karana.", "masa.", "ritu.", "samvatsara.", "time."},
 }
 

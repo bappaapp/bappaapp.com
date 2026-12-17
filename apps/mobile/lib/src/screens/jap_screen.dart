@@ -8,7 +8,11 @@ import '../ui/widgets.dart';
 /// Tap anywhere to count one jap. A mala is 108; each finished mala gives a
 /// stronger vibration (FR-3.3). The ring lights one bead per jap.
 class JapScreen extends StatelessWidget {
-  const JapScreen({super.key});
+  const JapScreen({super.key, this.standalone = false});
+
+  /// Opened on its own page (from the sadhana tab or home) rather than as a
+  /// tab: it has a back button and no navigation bar to keep clear of.
+  final bool standalone;
 
   @override
   Widget build(BuildContext context) {
@@ -36,9 +40,15 @@ class JapScreen extends StatelessWidget {
                 child: Column(
                   children: [
                     Padding(
-                      padding: const EdgeInsets.fromLTRB(24, 12, 12, 0),
+                      padding: EdgeInsets.fromLTRB(
+                        standalone ? 4 : 24,
+                        12,
+                        12,
+                        0,
+                      ),
                       child: Row(
                         children: [
+                          if (standalone) const BackButton(color: Colors.white),
                           Expanded(
                             child: Text(
                               app.t('nav.jap'),
@@ -87,7 +97,7 @@ class JapScreen extends StatelessWidget {
                     ),
                     if (app.strings.has('jap.tap_hint'))
                       Padding(
-                        padding: const EdgeInsets.only(bottom: 110),
+                        padding: EdgeInsets.only(bottom: standalone ? 32 : 110),
                         child: Row(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
@@ -105,7 +115,7 @@ class JapScreen extends StatelessWidget {
                         ),
                       )
                     else
-                      const SizedBox(height: 110),
+                      SizedBox(height: standalone ? 32 : 110),
                   ],
                 ),
               ),
