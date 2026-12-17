@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: ghcr.io/bappaapp/bappaapp-backend:pilot-04db21d
+          image: ghcr.io/bappaapp/bappaapp-backend:pilot-007ae82
           imagePullPolicy: Always
           envFrom:
             # APP_ENV, DATABASE_URL, TOKEN_SECRET, CORS_ORIGINS
