@@ -199,6 +199,16 @@ void main() {
     expect(calls.last.queryParameters, containsPair('category', 'shiv'));
     expect(find.byKey(const Key('item-lavthavati')), findsOneWidget);
     expect(find.byKey(const Key('deity-badge-shiv')), findsOneWidget);
+    // Titled by the deity, the aarti's own name under it.
+    final row = find.byKey(const Key('item-lavthavati'));
+    expect(
+      find.descendant(of: row, matching: find.text('शिव')),
+      findsOneWidget,
+    );
+    expect(
+      find.descendant(of: row, matching: find.text('लवथवती')),
+      findsOneWidget,
+    );
     expect(find.byKey(const Key('item-sukhkarta')), findsNothing);
 
     await tester.tap(find.byKey(const Key('item-lavthavati')));
@@ -235,7 +245,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byKey(const Key('item-sukhkarta')), findsOneWidget);
     expect(find.byKey(const Key('item-lavthavati')), findsOneWidget);
-    expect(find.text('शिव'), findsOneWidget, reason: 'category under title');
+    expect(find.text('शिव'), findsOneWidget, reason: 'deity as title');
   });
 
   testWidgets('one category opens straight on its items, prose with a note', (

@@ -336,8 +336,18 @@ class ShelfItemsScreen extends StatelessWidget {
                       separatorBuilder: (_, _) => const SizedBox(height: 10),
                       itemBuilder: (context, i) {
                         final it = items[i];
-                        // With all categories mixed, say which one each is in.
-                        final sub = category == null && it.category.isNotEmpty
+                        // An aarti of a known deity is titled by the deity,
+                        // with its own name under it. Otherwise, with all
+                        // categories mixed, say which one each is in.
+                        final deity = app.config?.deity(
+                          it.deity.isEmpty ? it.category : it.deity,
+                        );
+                        final title = deity == null
+                            ? it.title
+                            : app.t(deity.nameKey);
+                        final sub = deity != null
+                            ? it.title
+                            : category == null && it.category.isNotEmpty
                             ? _categoryName(app, it.category)
                             : null;
                         return FadeSlideIn(
@@ -361,12 +371,8 @@ class ShelfItemsScreen extends StatelessWidget {
                                 child: Row(
                                   children: [
                                     _DeityBadge(
-                                      deity: app.config?.deity(
-                                        it.deity.isEmpty
-                                            ? it.category
-                                            : it.deity,
-                                      ),
-                                      glyph: it.title.characters.first,
+                                      deity: deity,
+                                      glyph: title.characters.first,
                                       gradient: Gradients.forKey(
                                         it.category.isEmpty
                                             ? it.slug
@@ -381,7 +387,7 @@ class ShelfItemsScreen extends StatelessWidget {
                                             CrossAxisAlignment.start,
                                         children: [
                                           Text(
-                                            it.title,
+                                            title,
                                             style: const TextStyle(
                                               fontFamily: displayFont,
                                               fontSize: 19,
