@@ -3,6 +3,8 @@ import 'dart:typed_data';
 import 'package:bappa_core/bappa_core.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../ui/widgets.dart';
+
 /// A biodata drawn on an A4 page (595 × 842 points). Layout and colours come
 /// from the design in config; labels are in the biodata's language, or in two
 /// languages side by side (FR-4.3).
@@ -191,15 +193,31 @@ class BiodataSheet extends StatelessWidget {
     );
   }
 
-  Widget _watermark(Color color) => watermark
-      ? Padding(
-          padding: const EdgeInsets.only(top: 6),
-          child: Text(
-            strings.t('biodata.watermark'),
-            style: TextStyle(fontSize: 8, color: color),
+  /// The small "Made with bappaapp.com" note at the foot of the page, with
+  /// the app's mark.
+  Widget _watermark(Color color) {
+    if (!watermark) return const SizedBox.shrink();
+    const site = 'bappaapp.com';
+    final line = strings.t('biodata.made_with', vars: {'site': site});
+    return Padding(
+      padding: const EdgeInsets.only(top: 6),
+      child: Row(
+        key: const Key('made-with'),
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          ClipRRect(
+            borderRadius: BorderRadius.circular(2.5),
+            child: Image.asset(BrandMark.asset, width: 11, height: 11),
           ),
-        )
-      : const SizedBox.shrink();
+          const SizedBox(width: 4),
+          Text(
+            line == 'biodata.made_with' ? site : line,
+            style: TextStyle(fontSize: 8, color: color, letterSpacing: 0.2),
+          ),
+        ],
+      ),
+    );
+  }
 
   Widget _classic() => Padding(
     padding: const EdgeInsets.all(16),

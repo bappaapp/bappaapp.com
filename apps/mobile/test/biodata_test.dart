@@ -25,7 +25,10 @@ const _mr = {
   'biodata.header.kuldevta': '॥ श्री {name} प्रसन्न ॥',
   'biodata.header.shri': '॥ श्री ॥',
   'biodata.header.ganesh': '॥ श्री गणेशाय नमः ॥',
-  'biodata.watermark': 'बाप्पा ॲप',
+  'biodata.made_with': '{site} वर बनवले',
+  'biodata.step_of': 'पायरी {n} / {total}',
+  'biodata.step.style': 'स्टाइल',
+  'biodata.use_style': 'ही स्टाइल वापरा',
   'biodata.my_list': 'माझे बायोडाटा',
   'biodata.new': 'नवीन बायोडाटा',
   'biodata.save': 'जतन करा',
@@ -215,6 +218,13 @@ MockClient fakeBackend() => MockClient((req) async {
         'has_photo': false,
         'updated_at': '2026-12-16T10:00:00Z',
       };
+    case 'PUT /v1/biodatas/b2':
+      body = {
+        ...(bodies['PUT /v1/biodatas/b2']! as Map<String, dynamic>),
+        'id': 'b2',
+        'has_photo': false,
+        'updated_at': '2026-12-16T11:00:00Z',
+      };
     default:
       return http.Response(
         '{"error":{"code":"not_found","message":"no"}}',
@@ -309,7 +319,11 @@ void main() {
         findsNothing,
         reason: 'empty fields are skipped',
       );
-      expect(find.text('बाप्पा ॲप'), findsOneWidget, reason: 'watermark');
+      expect(
+        find.text('bappaapp.com वर बनवले'),
+        findsOneWidget,
+        reason: 'made-with note at the foot',
+      );
       expect(tester.takeException(), isNull, reason: 'no overflow');
     },
   );
@@ -342,34 +356,41 @@ void main() {
   Map<String, dynamic> lastSaved() =>
       bodies['POST /v1/biodatas']! as Map<String, dynamic>;
 
-  testWidgets(
-    'details: a half-filled draft saves; next needs required fields',
-    (tester) async {
-      tallView(tester);
-      await startApp(tester);
-      await push(tester, const BiodataEditorScreen());
+  testWidgets('details: one section per step; next checks only that section', (
+    tester,
+  ) async {
+    tallView(tester);
+    await startApp(tester);
+    await push(tester, const BiodataEditorScreen());
 
-      await tester.tap(find.byKey(const Key('biodata-next')));
-      await tester.pumpAndSettle();
-      expect(
-        find.text('आवश्यक'),
-        findsNWidgets(2),
-        reason: 'name and birth date are needed before the design step',
-      );
-      expect(find.byKey(const Key('biodata-finish')), findsNothing);
-      expect(requests, isNot(contains('POST /v1/biodatas')));
+    expect(find.text('पायरी 1 / 4'), findsOneWidget, reason: '2 sections');
+    expect(find.byKey(const Key('field-full_name')), findsOneWidget);
+    expect(
+      find.byKey(const Key('field-rashi')),
+      findsNothing,
+      reason: 'horoscope is its own step',
+    );
 
-      await tester.enterText(find.byKey(const Key('field-education')), 'B.Com');
-      await tester.tap(find.byKey(const Key('biodata-save')));
-      await tester.pumpAndSettle();
-      expect(requests, contains('POST /v1/biodatas'));
-      expect(lastSaved()['status'], 'draft');
-      expect(lastSaved()['data'], {'education': 'B.Com'});
-      expect(find.text('मसुदा जतन झाला'), findsOneWidget);
-    },
-  );
+    await tester.tap(find.byKey(const Key('biodata-next')));
+    await tester.pumpAndSettle();
+    expect(
+      find.text('आवश्यक'),
+      findsNWidgets(2),
+      reason: 'name and birth date are needed before moving on',
+    );
+    expect(find.text('पायरी 1 / 4'), findsOneWidget, reason: 'stays put');
+    expect(requests, isNot(contains('POST /v1/biodatas')));
 
-  testWidgets('design: premium is locked; finish saves ready and shows share', (
+    await tester.enterText(find.byKey(const Key('field-education')), 'B.Com');
+    await tester.tap(find.byKey(const Key('biodata-save')));
+    await tester.pumpAndSettle();
+    expect(requests, contains('POST /v1/biodatas'));
+    expect(lastSaved()['status'], 'draft');
+    expect(lastSaved()['data'], {'education': 'B.Com'});
+    expect(find.text('मसुदा जतन झाला'), findsOneWidget);
+  });
+
+  testWidgets('completing the details saves; styles swipe, premium is locked', (
     tester,
   ) async {
     tallView(tester);
@@ -382,37 +403,60 @@ void main() {
       data: {'full_name': 'सई पाटील', 'birth_date': '1999-04-14'},
     );
     await push(tester, BiodataEditorScreen(biodata: b));
-    expect(
-      find.byKey(const Key('biodata-next')),
-      findsOneWidget,
-      reason: 'a draft opens on the details step',
-    );
+
+    await tester.tap(find.byKey(const Key('biodata-next')));
+    await tester.pumpAndSettle();
+    expect(find.text('पायरी 2 / 4'), findsOneWidget);
+    expect(find.byKey(const Key('field-rashi')), findsOneWidget);
+    expect(requests, isNot(contains('POST /v1/biodatas')));
+
+    // Back goes to the previous section, not out of the screen.
+    await tester.tap(find.byType(BackButton));
+    await tester.pumpAndSettle();
+    expect(find.text('पायरी 1 / 4'), findsOneWidget);
+    await tester.tap(find.byKey(const Key('biodata-next')));
+    await tester.pumpAndSettle();
 
     await tester.tap(find.byKey(const Key('biodata-next')));
     await tester.pumpAndSettle();
     expect(
-      find.byType(BiodataSheet),
-      findsNWidgets(3),
-      reason: 'a large preview and one thumbnail per design',
+      lastSaved()['status'],
+      'ready',
+      reason: 'saved once the details are complete',
     );
+    expect(find.text('पायरी 3 / 4'), findsOneWidget);
+    expect(find.byKey(const Key('style-pages')), findsOneWidget);
+    expect(find.byKey(const Key('template-classic_saffron')), findsOneWidget);
 
-    await tester.tap(find.byKey(const Key('template-classic_maroon')));
+    await tester.drag(
+      find.byKey(const Key('style-pages')),
+      const Offset(-400, 0),
+    );
     await tester.pumpAndSettle();
-    expect(find.text('प्रीमियम डिझाइन'), findsOneWidget);
+    expect(find.text('प्रीमियम डिझाइन'), findsWidgets, reason: 'locked');
+    final finish = tester.widget<ButtonStyleButton>(
+      find.byKey(const Key('biodata-finish')),
+    );
+    expect(finish.onPressed, isNull, reason: 'a locked style cannot be used');
 
     await tester.ensureVisible(find.byKey(const Key('header-kuldevta')));
     await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('header-kuldevta')));
     await tester.pumpAndSettle();
-    expect(requests, isNot(contains('POST /v1/biodatas')));
-
+    await tester.drag(
+      find.byKey(const Key('style-pages')),
+      const Offset(400, 0),
+    );
+    await tester.pumpAndSettle();
     await tester.tap(find.byKey(const Key('biodata-finish')));
     await tester.pumpAndSettle();
-    expect(lastSaved()['status'], 'ready');
-    expect(lastSaved()['header'], 'kuldevta');
-    expect(lastSaved()['template'], 'classic_saffron');
+    final update = bodies['PUT /v1/biodatas/b2']! as Map<String, dynamic>;
+    expect(update['status'], 'ready', reason: 'the style choice is saved');
+    expect(update['header'], 'kuldevta');
+    expect(update['template'], 'classic_saffron');
     expect(find.byKey(const Key('biodata-share-image')), findsOneWidget);
     expect(find.text('तयार आहे'), findsOneWidget);
+    expect(find.text('bappaapp.com वर बनवले'), findsOneWidget);
   });
 
   testWidgets(

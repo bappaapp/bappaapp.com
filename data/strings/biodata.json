@@ -1,0 +1,37 @@
+{
+  "biodata.made_with": {
+    "en": "Made with {site}",
+    "hi": "{site} से बनाया",
+    "mr": "{site} वर बनवले"
+  },
+  "biodata.next": {
+    "en": "Next",
+    "hi": "आगे",
+    "mr": "पुढे"
+  },
+  "biodata.save_continue": {
+    "en": "Save & choose style",
+    "hi": "सेव करें और स्टाइल चुनें",
+    "mr": "जतन करा व स्टाइल निवडा"
+  },
+  "biodata.step.style": {
+    "en": "Style",
+    "hi": "स्टाइल",
+    "mr": "स्टाइल"
+  },
+  "biodata.step_of": {
+    "en": "Step {n} of {total}",
+    "hi": "चरण {n} / {total}",
+    "mr": "पायरी {n} / {total}"
+  },
+  "biodata.style_hint": {
+    "en": "Swipe to see every style",
+    "hi": "सभी स्टाइल देखने के लिए स्वाइप करें",
+    "mr": "सर्व स्टाइल पाहण्यासाठी स्वाइप करा"
+  },
+  "biodata.use_style": {
+    "en": "Use this style",
+    "hi": "यह स्टाइल चुनें",
+    "mr": "ही स्टाइल वापरा"
+  }
+}

@@ -14,16 +14,19 @@ import 'biodata_sheet.dart';
 /// Largest photo the server accepts.
 const maxPhotoBytes = 2 << 20;
 
-/// The biodata maker, in three steps:
+/// The biodata maker, as a row of short steps:
 ///
-/// 1. **Details**: the profile itself. Saved as a draft as often as the user
-///    likes, even half filled, and reopened to carry on.
-/// 2. **Design**: the finished details drawn in each design; pick one, the
-///    top line and the languages.
+/// 1. **Details**, one step per form section (personal, horoscope, family…),
+///    so the user never faces the whole form at once. Next checks only the
+///    section on screen. The last section checks everything and saves the
+///    biodata to the server. A draft can be saved at any point.
+/// 2. **Style**: a page of full-size previews of every design, drawn with
+///    the user's own details; swipe between them. Locked designs show a lock.
 /// 3. **Share**: as an image or a PDF.
 ///
-/// The form comes from the server config (`form.<field set>`), so admins can
-/// add fields without an app release.
+/// A bar at the top shows which step the user is on. The form comes from the
+/// server config (`form.<field set>`), so admins can add fields and sections
+/// without an app release.
 class BiodataEditorScreen extends StatefulWidget {
   const BiodataEditorScreen({super.key, this.biodata, this.picker});
 
@@ -36,7 +39,7 @@ class BiodataEditorScreen extends StatefulWidget {
   State<BiodataEditorScreen> createState() => _BiodataEditorScreenState();
 }
 
-enum _Step { details, design, share }
+enum _Stage { details, style, share }
 
 class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
   final _sheetKey = GlobalKey();
@@ -44,7 +47,13 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
   FormSchema? _schema;
   bool _schemaFailed = false;
   Map<String, String> _errors = {};
-  _Step _step = _Step.details;
+  _Stage _stage = _Stage.details;
+
+  /// The form section on screen while on [_Stage.details].
+  int _section = 0;
+
+  /// The design in view on the style page.
+  String? _viewed;
 
   /// Bumped when the form must be rebuilt from [_b], e.g. after a field set
   /// change, so text fields pick up their values again.
@@ -88,8 +97,8 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
             header: 'ganesh',
             lang: app.lang ?? 'en',
           );
-    // A finished biodata opens ready to share; a draft where it was left.
-    if (existing != null && existing.isReady) _step = _Step.share;
+    // A finished biodata opens ready to share; a draft at the start.
+    if (existing != null && existing.isReady) _stage = _Stage.share;
     _loadSchema();
     _loadStrings();
     if (existing?.hasPhoto == true && existing?.id != null) {
@@ -108,7 +117,12 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
     try {
       final form = app.biodataCatalog?.fieldSet(_b.fieldSet).form ?? 'biodata';
       final s = await app.formFor(form);
-      if (mounted) setState(() => _schema = s);
+      if (mounted) {
+        setState(() {
+          _schema = s;
+          _section = _section.clamp(0, _sectionCount - 1);
+        });
+      }
     } catch (_) {
       if (mounted) setState(() => _schemaFailed = true);
     }
@@ -129,6 +143,21 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
       if (mounted && identical(_strings, f)) setState(() => _loadedStrings = v);
     }, onError: (_) {});
   }
+
+  /// Form sections, at least one so the first step exists while loading.
+  int get _sectionCount {
+    final n = _schema?.sections.length ?? 0;
+    return n == 0 ? 1 : n;
+  }
+
+  bool get _lastSection => _section >= _sectionCount - 1;
+
+  /// The step on screen, counting every form section, then style and share.
+  int get _stepIndex => switch (_stage) {
+    _Stage.details => _section,
+    _Stage.style => _sectionCount,
+    _Stage.share => _sectionCount + 1,
+  };
 
   void _set(String id, Object? v) => setState(() {
     if (v == null || (v is String && v.isEmpty)) {
@@ -163,6 +192,11 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
     });
   }
 
+  void _fixFieldsToast() => _toast(
+    ScaffoldMessenger.of(context),
+    SnackBar(content: Text(AppScope.read(context).t('biodata.fix_fields'))),
+  );
+
   /// Checks the details; a draft only needs well-formed values.
   bool _validate({required bool complete}) {
     final all = _schema!.validate(_b.data);
@@ -173,13 +207,29 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
               if (e.value != 'required') e.key: e.value,
           };
     setState(() => _errors = errs);
-    if (errs.isNotEmpty) {
-      _toast(
-        ScaffoldMessenger.of(context),
-        SnackBar(content: Text(AppScope.read(context).t('biodata.fix_fields'))),
-      );
-    }
+    if (errs.isNotEmpty) _fixFieldsToast();
     return errs.isEmpty;
+  }
+
+  /// Checks only the fields of the section on screen.
+  bool _validateSection() {
+    final ids = {for (final f in _schema!.sections[_section].$2) f.id};
+    final errs = {
+      for (final e in _schema!.validate(_b.data).entries)
+        if (ids.contains(e.key)) e.key: e.value,
+    };
+    setState(() => _errors = errs);
+    if (errs.isNotEmpty) _fixFieldsToast();
+    return errs.isEmpty;
+  }
+
+  /// The first section holding one of [_errors], to send the user back to.
+  int? _sectionWithError() {
+    final sections = _schema!.sections;
+    for (var i = 0; i < sections.length; i++) {
+      if (sections[i].$2.any((f) => _errors.containsKey(f.id))) return i;
+    }
+    return null;
   }
 
   /// Saves to the server as [status]. Returns whether it worked.
@@ -221,8 +271,11 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
       if (e.status == 401) await app.signOut();
       setState(() {
         _errors = e.fields;
-        // Field problems are fixed on the details step.
-        if (e.fields.isNotEmpty) _step = _Step.details;
+        // Field problems are fixed on the details steps.
+        if (e.fields.isNotEmpty) {
+          _stage = _Stage.details;
+          _section = _sectionWithError() ?? _section;
+        }
       });
       _toast(messenger, SnackBar(content: Text(msg)));
       return false;
@@ -259,37 +312,57 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
     }
   }
 
-  void _toDesign() {
-    if (_schema == null || !_validate(complete: true)) return;
-    setState(() => _step = _Step.design);
-  }
-
-  Future<void> _finish() async {
-    if (_schema == null || !_validate(complete: true)) return;
-    if (await _persist(Biodata.ready)) setState(() => _step = _Step.share);
-  }
-
-  void _goTo(_Step s) {
-    if (s.index < _step.index) {
-      setState(() => _step = s);
-    } else if (s.index == _step.index + 1) {
-      _step == _Step.details ? _toDesign() : _finish();
-    } else if (s == _Step.share && _step == _Step.details) {
-      if (_b.isReady && !_dirty) setState(() => _step = _Step.share);
-    }
-  }
-
-  void _chooseTemplate(BiodataTemplate t) {
-    if (t.premium) {
-      _toast(
-        ScaffoldMessenger.of(context),
-        SnackBar(content: Text(AppScope.read(context).t('biodata.premium'))),
-      );
+  /// Next on a details step: on to the next section, or after the last one,
+  /// with everything filled in, save to the server and pick a style.
+  Future<void> _next() async {
+    if (_schema == null) return;
+    if (!_lastSection) {
+      if (_validateSection()) setState(() => _section++);
       return;
     }
-    setState(() {
+    if (!_validate(complete: true)) {
+      setState(() => _section = _sectionWithError() ?? _section);
+      return;
+    }
+    final needsSave = _dirty || !_b.isReady || _b.id == null;
+    if (needsSave && !await _persist(Biodata.ready)) return;
+    if (mounted) {
+      setState(() {
+        _stage = _Stage.style;
+        _viewed = _b.template;
+      });
+    }
+  }
+
+  /// Keeps the design in view and moves on to sharing.
+  Future<void> _useStyle() async {
+    final app = AppScope.read(context);
+    final t = app.biodataCatalog?.template(_viewed ?? _b.template);
+    if (t == null || t.premium) return;
+    if (t.key != _b.template) {
       _b.template = t.key;
       _dirty = true;
+    }
+    if (_dirty && !await _persist(Biodata.ready)) return;
+    if (mounted) setState(() => _stage = _Stage.share);
+  }
+
+  /// Taps on the step bar: back to any earlier step. A finished biodata with
+  /// nothing unsaved can also jump ahead.
+  void _goTo(int i) {
+    final s = _sectionCount;
+    final canJump = _b.isReady && !_dirty && _schema != null;
+    if (i >= _stepIndex && !canJump) return;
+    setState(() {
+      if (i < s) {
+        _stage = _Stage.details;
+        _section = i;
+      } else if (i == s) {
+        _stage = _Stage.style;
+        _viewed = _b.template;
+      } else {
+        _stage = _Stage.share;
+      }
     });
   }
 
@@ -324,11 +397,18 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
     }
   }
 
-  /// Back goes from design to details; elsewhere it leaves, offering to keep
-  /// unsaved changes as a draft.
+  /// Back steps through the form and from style to details; elsewhere it
+  /// leaves, offering to keep unsaved changes as a draft.
   Future<void> _back() async {
-    if (_step == _Step.design) {
-      setState(() => _step = _Step.details);
+    if (_stage == _Stage.style) {
+      setState(() {
+        _stage = _Stage.details;
+        _section = _sectionCount - 1;
+      });
+      return;
+    }
+    if (_stage == _Stage.details && _section > 0) {
+      setState(() => _section--);
       return;
     }
     final nav = Navigator.of(context);
@@ -362,6 +442,16 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
     nav.pop(_saved);
   }
 
+  List<String> _stepLabels(AppState app) => [
+    if (_schema == null || _schema!.sections.isEmpty)
+      app.t('biodata.step.details')
+    else
+      for (final (section, _) in _schema!.sections)
+        section == null ? app.t('biodata.step.details') : app.t(section),
+    app.t('biodata.step.style'),
+    app.t('biodata.step.share'),
+  ];
+
   @override
   Widget build(BuildContext context) {
     final app = AppScope.of(context);
@@ -375,7 +465,7 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
           leading: BackButton(onPressed: _back),
           actions: [
             // Saving is always at hand while filling in details.
-            if (_step == _Step.details)
+            if (_stage == _Stage.details)
               Padding(
                 padding: const EdgeInsets.only(right: 8),
                 child: TextButton.icon(
@@ -401,15 +491,13 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
                   ),
           ),
           bottom: PreferredSize(
-            preferredSize: const Size.fromHeight(52),
-            child: _StepBar(
-              step: _step.index,
-              labels: [
-                app.t('biodata.step.details'),
-                app.t('biodata.step.design'),
-                app.t('biodata.step.share'),
-              ],
-              onTap: (i) => _goTo(_Step.values[i]),
+            preferredSize: const Size.fromHeight(46),
+            child: StepProgress(
+              step: _stepIndex,
+              labels: _stepLabels(app),
+              stepOf: (n, total) =>
+                  app.t('biodata.step_of', vars: {'n': n, 'total': total}),
+              onTap: _goTo,
             ),
           ),
         ),
@@ -421,10 +509,10 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
         ),
         body: AnimatedSwitcher(
           duration: const Duration(milliseconds: 220),
-          child: switch (_step) {
-            _Step.details => _details(app),
-            _Step.design => _design(),
-            _Step.share => _shareView(app),
+          child: switch (_stage) {
+            _Stage.details => _details(app),
+            _Stage.style => _style(),
+            _Stage.share => _shareView(app),
           },
         ),
       ),
@@ -440,66 +528,85 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
 
   Widget _actions(AppState app) {
     final ready = _schema != null && !_saving;
-    return switch (_step) {
-      _Step.details => FilledButton.icon(
-        key: const Key('biodata-next'),
-        onPressed: ready ? _toDesign : null,
-        iconAlignment: IconAlignment.end,
-        icon: const Icon(Icons.arrow_forward_rounded),
-        label: Text(app.t('biodata.next_design')),
-      ),
-      _Step.design => Row(
-        children: [
-          Expanded(
-            child: OutlinedButton(
-              onPressed: _saving
-                  ? null
-                  : () => setState(() => _step = _Step.details),
-              child: Text(app.t('biodata.back')),
+    switch (_stage) {
+      case _Stage.details:
+        return Row(
+          children: [
+            if (_section > 0) ...[
+              Expanded(
+                child: OutlinedButton(
+                  key: const Key('biodata-prev'),
+                  onPressed: _saving ? null : () => setState(() => _section--),
+                  child: Text(app.t('biodata.back')),
+                ),
+              ),
+              const SizedBox(width: 12),
+            ],
+            Expanded(
+              flex: 2,
+              child: FilledButton.icon(
+                key: const Key('biodata-next'),
+                onPressed: ready ? _next : null,
+                iconAlignment: IconAlignment.end,
+                icon: Icon(
+                  _lastSection
+                      ? Icons.check_rounded
+                      : Icons.arrow_forward_rounded,
+                ),
+                label: _busy(
+                  Text(
+                    app.t(
+                      _lastSection ? 'biodata.save_continue' : 'biodata.next',
+                    ),
+                  ),
+                ),
+              ),
             ),
+          ],
+        );
+      case _Stage.style:
+        final t = app.biodataCatalog?.template(_viewed ?? _b.template);
+        final locked = t?.premium ?? false;
+        return FilledButton.icon(
+          key: const Key('biodata-finish'),
+          onPressed: ready && !locked ? _useStyle : null,
+          icon: Icon(locked ? Icons.lock_rounded : Icons.check_rounded),
+          label: _busy(
+            Text(app.t(locked ? 'biodata.premium' : 'biodata.use_style')),
           ),
-          const SizedBox(width: 12),
-          Expanded(
-            flex: 2,
-            child: FilledButton.icon(
-              key: const Key('biodata-finish'),
-              onPressed: ready ? _finish : null,
-              icon: const Icon(Icons.check_rounded),
-              label: _busy(Text(app.t('biodata.finish'))),
+        );
+      case _Stage.share:
+        return Row(
+          children: [
+            Expanded(
+              child: FilledButton.icon(
+                key: const Key('biodata-share-image'),
+                onPressed: _sharing ? null : () => _share(pdf: false),
+                icon: const Icon(Icons.image_outlined),
+                label: Text(app.t('biodata.share_image')),
+              ),
             ),
-          ),
-        ],
-      ),
-      _Step.share => Row(
-        children: [
-          Expanded(
-            child: FilledButton.icon(
-              key: const Key('biodata-share-image'),
-              onPressed: _sharing ? null : () => _share(pdf: false),
-              icon: const Icon(Icons.image_outlined),
-              label: Text(app.t('biodata.share_image')),
+            const SizedBox(width: 12),
+            Expanded(
+              child: OutlinedButton.icon(
+                onPressed: _sharing ? null : () => _share(pdf: true),
+                icon: const Icon(Icons.picture_as_pdf_outlined),
+                label: Text(app.t('biodata.share_pdf')),
+              ),
             ),
-          ),
-          const SizedBox(width: 12),
-          Expanded(
-            child: OutlinedButton.icon(
-              onPressed: _sharing ? null : () => _share(pdf: true),
-              icon: const Icon(Icons.picture_as_pdf_outlined),
-              label: Text(app.t('biodata.share_pdf')),
-            ),
-          ),
-        ],
-      ),
-    };
+          ],
+        );
+    }
   }
 
   Widget _details(AppState app) {
     final catalog = app.biodataCatalog;
+    final first = _section == 0;
     return ListView(
-      key: ValueKey('details-$_formVersion'),
+      key: ValueKey('details-$_formVersion-$_section'),
       padding: const EdgeInsets.all(16),
       children: [
-        if (catalog != null && catalog.fieldSets.length > 1)
+        if (first && catalog != null && catalog.fieldSets.length > 1)
           Padding(
             padding: const EdgeInsets.only(bottom: 12),
             child: DropdownButtonFormField<String>(
@@ -519,12 +626,13 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
                   _b.fieldSet = v;
                   _dirty = true;
                   _formVersion++;
+                  _section = 0;
                 });
                 _loadSchema();
               },
             ),
           ),
-        _photoRow(app),
+        if (first) _photoRow(app),
         if (_schemaFailed)
           Padding(
             padding: const EdgeInsets.all(24),
@@ -538,21 +646,22 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
             padding: EdgeInsets.all(24),
             child: Center(child: CircularProgressIndicator()),
           )
-        else
-          ..._fields(app, _schema!),
+        else if (_schema!.sections.isNotEmpty)
+          ..._sectionFields(app, _schema!, _section),
       ],
     );
   }
 
-  Widget _design() => _schema == null
+  Widget _style() => _schema == null
       ? const Center(child: CircularProgressIndicator())
-      : BiodataDesignStep(
-          key: const ValueKey('design'),
+      : BiodataStylePage(
+          key: const ValueKey('style'),
           biodata: _b,
           schema: _schema!,
           strings: _loadedStrings,
           photo: _photo,
-          onTemplate: _chooseTemplate,
+          initial: _viewed ?? _b.template,
+          onViewed: (t) => setState(() => _viewed = t.key),
           onHeader: (h) => setState(() {
             _b.header = h;
             _dirty = true;
@@ -679,20 +788,22 @@ class _BiodataEditorScreenState extends State<BiodataEditorScreen> {
     ],
   );
 
-  List<Widget> _fields(AppState app, FormSchema schema) => [
-    for (final (section, fields) in schema.sections) ...[
+  /// The fields of section [i], with its heading.
+  List<Widget> _sectionFields(AppState app, FormSchema schema, int i) {
+    final (section, fields) = schema.sections[i];
+    return [
       if (section != null)
         SectionHeader(
           app.t(section),
-          padding: const EdgeInsets.only(top: 24, bottom: 6),
+          padding: const EdgeInsets.only(top: 16, bottom: 6),
         ),
       for (final f in fields)
         Padding(
           padding: const EdgeInsets.symmetric(vertical: 6),
           child: _field(app, f),
         ),
-    ],
-  ];
+    ];
+  }
 
   String? _error(AppState app, FormFieldDef f) {
     final code = _errors[f.id];
@@ -826,104 +937,92 @@ bool isJpegOrPng(Uint8List b) =>
 String photoContentType(Uint8List b) =>
     b[0] == 0x89 ? 'image/png' : 'image/jpeg';
 
-/// Details · Design · Share, with the current step lit and finished ones
-/// ticked. Earlier steps can be tapped to go back.
-class _StepBar extends StatelessWidget {
-  const _StepBar({
+/// Where the user is in the biodata maker: "Step 2 of 7" with the step's
+/// name, over a segmented bar with one segment per step. Finished segments
+/// are filled; tapping one goes back to it.
+class StepProgress extends StatelessWidget {
+  const StepProgress({
+    super.key,
     required this.step,
     required this.labels,
+    required this.stepOf,
     required this.onTap,
   });
 
   final int step;
   final List<String> labels;
+  final String Function(int n, int total) stepOf;
   final ValueChanged<int> onTap;
 
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
+    final text = Theme.of(context).textTheme;
+    final current = step.clamp(0, labels.length - 1);
     return Padding(
       padding: const EdgeInsets.fromLTRB(16, 0, 16, 10),
-      child: Row(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
         children: [
-          for (var i = 0; i < labels.length; i++) ...[
-            if (i > 0)
-              AnimatedContainer(
-                duration: const Duration(milliseconds: 250),
-                width: 18,
-                height: 2,
-                margin: const EdgeInsets.symmetric(horizontal: 4),
-                color: i <= step ? scheme.primary : scheme.outlineVariant,
+          Row(
+            children: [
+              Text(
+                stepOf(current + 1, labels.length),
+                key: const Key('step-of'),
+                style: text.labelMedium?.copyWith(
+                  color: scheme.onSurfaceVariant,
+                ),
               ),
-            Flexible(
-              child: InkWell(
-                key: Key('step-$i'),
-                borderRadius: BorderRadius.circular(20),
-                onTap: () => onTap(i),
-                child: Padding(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 4,
-                    vertical: 4,
-                  ),
-                  child: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      AnimatedContainer(
-                        duration: const Duration(milliseconds: 250),
-                        width: 26,
-                        height: 26,
-                        alignment: Alignment.center,
-                        decoration: BoxDecoration(
-                          shape: BoxShape.circle,
-                          color: i <= step
-                              ? scheme.primary
-                              : scheme.surfaceContainerLowest,
-                          border: Border.all(
-                            color: i <= step
-                                ? scheme.primary
-                                : scheme.outlineVariant,
-                            width: 1.5,
-                          ),
-                        ),
-                        child: i < step
-                            ? Icon(
-                                Icons.check_rounded,
-                                size: 16,
-                                color: scheme.onPrimary,
-                              )
-                            : Text(
-                                '${i + 1}',
-                                style: TextStyle(
-                                  fontWeight: FontWeight.w700,
-                                  fontSize: 13,
-                                  color: i == step
-                                      ? scheme.onPrimary
-                                      : scheme.onSurfaceVariant,
-                                ),
-                              ),
-                      ),
-                      const SizedBox(width: 6),
-                      Flexible(
-                        child: Text(
-                          labels[i],
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          style: TextStyle(
-                            fontWeight: i == step
-                                ? FontWeight.w700
-                                : FontWeight.w500,
-                            color: i == step
-                                ? scheme.onSurface
-                                : scheme.onSurfaceVariant,
-                          ),
-                        ),
-                      ),
-                    ],
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(
+                  labels[current],
+                  key: const Key('step-label'),
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  textAlign: TextAlign.end,
+                  style: text.labelLarge?.copyWith(
+                    fontWeight: FontWeight.w700,
+                    color: scheme.primary,
                   ),
                 ),
               ),
-            ),
-          ],
+            ],
+          ),
+          const SizedBox(height: 6),
+          Row(
+            children: [
+              for (var i = 0; i < labels.length; i++)
+                Expanded(
+                  child: Semantics(
+                    button: true,
+                    selected: i == current,
+                    label: labels[i],
+                    child: GestureDetector(
+                      key: Key('step-$i'),
+                      behavior: HitTestBehavior.opaque,
+                      onTap: () => onTap(i),
+                      child: Padding(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 2,
+                          vertical: 6,
+                        ),
+                        child: AnimatedContainer(
+                          duration: const Duration(milliseconds: 250),
+                          height: i == current ? 6 : 4,
+                          decoration: BoxDecoration(
+                            borderRadius: BorderRadius.circular(3),
+                            color: i <= current
+                                ? scheme.primary
+                                : scheme.outlineVariant,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+            ],
+          ),
         ],
       ),
     );
